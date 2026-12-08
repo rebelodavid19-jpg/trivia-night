@@ -20,3 +20,6 @@ It needs no sign-up, but it is best-effort: if the broker is down, use one-phone
 - `questions.json`: the question bank
 - `pn-live.js`: the live-play connection
 - `mqtt.min.js`: MQTT client library (MIT licence, from the `mqtt` npm package)
+
+- `qrcode.js`: QR code generator (MIT licence, Kazuhiko Arase)
+- `preview.png`: the link-preview picture

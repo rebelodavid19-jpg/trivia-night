@@ -66,9 +66,18 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 .msg p{color:var(--mute);max-width:36ch;margin:0 auto 18px}
 .msg .stack{max-width:340px;margin:0 auto}
 </style>
+<script src="qrcode.js"></script>
 <script src="mqtt.min.js"></script>
 <script src="pn-live.js"></script>
 <meta name="description" content="Pie Night: trivia on your phones">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pie Night Trivia">
+<meta property="og:description" content="Fill your pie! 600+ fact-checked questions. Play on your phones, no sign-up.">
+<meta property="og:url" content="https://rebelodavid19-jpg.github.io/trivia-night/">
+<meta property="og:image" content="https://rebelodavid19-jpg.github.io/trivia-night/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <div id="app">
@@ -122,6 +131,8 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 <style>
 .codebox{text-align:center;padding:18px 12px;border-radius:20px;background:var(--ink);color:var(--bg);margin-bottom:14px}
 .codebox small{display:block;font-weight:700;opacity:.75}
+.qrw{width:min(210px,58vw);margin:10px auto 8px;padding:10px;border-radius:14px;background:#fff;line-height:0}.qrw svg{width:100%;height:auto;display:block}
+.codebox .inv{margin:2px auto 10px;background:var(--bg);color:var(--ink);border-color:var(--bg)}
 .code{display:flex;justify-content:center;gap:8px;margin:8px 0 6px}
 .code span{display:grid;place-items:center;width:clamp(50px,15vw,64px);height:clamp(60px,18vw,76px);border-radius:14px;background:var(--bg);color:var(--ink);font:700 clamp(34px,10vw,44px)/1 Fredoka,sans-serif}
 .lteam{margin-bottom:12px}
@@ -270,6 +281,10 @@ const DP={easy:1,medium:2,hard:3};
 const WST=[[1,'Less'],[2,'Normal'],[4,'More']];
 const LT='ABCD';
 const CODECH='ABCDEFGHJKLMNPQRSTUVWXYZ';
+/* invite links: inside Claude this page can't see its own claude.ai address, so it is written here; the web build sets PN_SHARE_BASE */
+const SHARE_BASE=window.PN_SHARE_BASE||'https://claude.ai/artifact/T9dvwLBppj1K1u4q4h9Eks';
+const inviteUrl=c=>SHARE_BASE+'#join-'+c;
+function qrSvg(t){try{if(typeof window.qrcode!=='function')return'';const q=window.qrcode(0,'M');q.addData(t);q.make();return q.createSvgTag({cellSize:4,margin:2,scalable:true,alt:'QR code',title:'Scan to join'})}catch(e){return''}}
 const PERM='Couldn’t reach the live game server. Check your internet connection and try again, or play on one phone instead.';
 const DEF={unit:'teams',style:'streak',steal:false,points:'flat',wedges:true,rounds:6,endless:false,cats:{geography:2,entertainment:2,history:2,arts:2,science:2,sports:2},diffs:{easy:true,medium:true,hard:true},dmode:'standard',era:{classic:true,y80:true,y00:true,y10:true},mix:{film:true,tv:true,music:true,games:true,celebs:true},canada:'normal',timer:0,shuffle:true,facts:true};
 /* More options: era [key, chip, chip note, from, to, summary]; mix keys match the question's `sub` (internet counts as games) */
@@ -637,7 +652,8 @@ function vLobbyHost(){const G=A.G,ros=liveRoster(),teams=G.S.unit==='teams',unit
  else if(teams){const none=ros.filter(p=>!G.teams.some(t=>t.id===teamOf(G,p)));list=G.teams.map(t=>{const ps=ros.filter(p=>teamOf(G,p)===t.id);return `<div class="lteam"><h4><span>${esc(t.name)}</span><span class="mute">${ps.length}</span></h4>${ps.length?`<ul class="plist">${ps.map(row).join('')}</ul>`:'<p class="empty" style="padding:10px">Nobody yet</p>'}</div>`}).join('')+(none.length?`<div class="lteam"><h4>No team yet</h4><ul class="plist">${none.map(row).join('')}</ul></div>`:'')}
  else list=`<ul class="plist">${ros.map(row).join('')}</ul>`;
  const n=units.length;
- return `<div class="codebox"><small>Room code</small>${codeTiles(G.code)}<small>Everyone opens this same page, taps Join a game, and enters the code.</small></div>
+ const qr=qrSvg(inviteUrl(G.code));
+  return `<div class="codebox"><small>Room code</small>${codeTiles(G.code)}${qr?`<div class="qrw" aria-label="QR code to join this game">${qr}</div>`:''}<button class="btn sm inv" data-a="copyInvite">Copy invite link</button><small>${qr?'Friends scan this or open your invite link.':'Friends open your invite link.'} They can also tap Join a game and type the code.</small></div>
  <div class="row" style="justify-content:space-between;margin-bottom:8px"><h3 style="font-size:20px">${ros.length} joined</h3><button class="btn sm" data-a="sheet" data-s="settings">Settings</button></div>${list}
  <div class="sticky"><button class="btn big pri" data-a="hstart" ${n?'':'disabled'}>${n?`Start game with ${n} ${teams?(n>1?'teams':'team'):(n>1?'players':'player')}`:'Waiting for players'}</button><div class="hostrow"><button class="btn" data-a="cancelLive">Cancel game</button><button class="btn" data-a="exitHost">Leave lobby</button></div></div>`}
 function vLobbyPlayer(){const m=A.pub,ros=liveRoster(),teams=m.S.unit==='teams',myT=myUnit(),assigned=!!(m.assign||{})[A.P.pid];
@@ -768,6 +784,7 @@ function act(a,d){const n=x=>parseInt(x,10);let S;
   case 'rounds':S=tgtS(d);S.rounds=Math.max(1,Math.min(30,S.rounds+n(d.d)));changed(d);break;
   case 'togCat':S=tgtS(d);if(S.cats[d.k]>0){if(CATS.filter(c=>S.cats[c.k]>0).length<=1){toast('Keep at least one category on.');break}S.cats[d.k]=0}else S.cats[d.k]=2;changed(d);break;
   case 'setW':S=tgtS(d);S.cats[d.k]=n(d.w);changed(d);break;
+  case 'copyInvite':{const u=A.G&&A.G.code?inviteUrl(A.G.code):'';if(!u)break;try{navigator.clipboard.writeText(u).then(()=>toast('Invite link copied. Paste it in your group chat.'),()=>toast('Copy this link: '+u))}catch(e){toast('Copy this link: '+u)}break}
   case 'preset':S=tgtS(d);CATS.forEach(c=>S.cats[c.k]=2);changed(d);toast('All categories set to Normal.');break;
   case 'dmode':S=tgtS(d);S.dmode=d.v;changed(d);break;
   case 'more':A.more[d.t||'d']=!A.more[d.t||'d'];paint();break;

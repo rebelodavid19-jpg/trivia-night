@@ -5,6 +5,8 @@
    Nothing here is private: game data (names, picks, scores) passes through the public broker. */
 (function () {
   'use strict';
+  // invite links (QR code / Copy invite link) point at this site's own address
+  window.PN_SHARE_BASE = window.PN_SHARE_BASE || (location.origin + location.pathname);
   if (window.claude && typeof window.claude.use === 'function') return; // inside Claude: use the real thing
 
   var BROKERS = window.PN_BROKERS || [
