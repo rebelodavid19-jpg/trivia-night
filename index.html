@@ -107,6 +107,15 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 .stepper .btn{width:50px;font-size:22px}
 .foot{position:sticky;bottom:0;margin:24px -16px 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 22%)}
 .foot .err{margin-bottom:8px;text-align:center}
+.seg.dm button{line-height:1.15}
+.mhd{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:52px;padding:8px 14px;border-radius:14px;border:2px solid var(--line);background:var(--card);font:600 19px/1.1 Fredoka,Nunito,sans-serif;cursor:pointer;text-align:left;touch-action:manipulation}
+.mhd svg{flex:none;transition:transform .15s}.mhd[aria-expanded=true] svg{transform:rotate(180deg)}
+.msum{font-weight:700}
+.mbody h4{font-size:17px;margin:18px 0 8px}
+.mchips{display:flex;flex-wrap:wrap;gap:6px}
+.mc{display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:6px 14px;border-radius:99px;border:2px solid var(--line);background:var(--card);font-weight:800;font-size:15px;line-height:1.15;cursor:pointer;text-align:left;touch-action:manipulation}
+.mc[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.mc small{font-weight:700;font-size:12px;opacity:.8}
 #r-foot{position:sticky;bottom:0;z-index:3}/* paint() wraps each part in its own div: stick the wrapper so Start stays in reach on the long setup page */
 </style>
 
@@ -142,6 +151,11 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 .band .cn{flex:1;font:600 19px/1.1 Fredoka,sans-serif}
 .band .tag{font-weight:800;font-size:13px;padding:3px 10px;border-radius:99px;background:rgb(255 255 255/.9);color:#201a28;white-space:nowrap}
 .qtext{font-size:clamp(22px,6.4vw,30px);line-height:1.18;padding:16px 16px 6px;font-weight:600}
+.tmr{display:flex;align-items:center;gap:10px;padding:10px 14px 0;min-height:28px}
+.tmr .trk{flex:1;height:8px;border-radius:9px;background:var(--soft);overflow:hidden}
+.tmr i{display:block;height:100%;width:100%;border-radius:9px;background:var(--ink)}
+.tmr b{min-width:5.4em;text-align:right;font:600 16px/1 Fredoka,Nunito,sans-serif;white-space:nowrap}
+.tmr.low i{background:var(--bad)}.tmr.low b,.tmr.up b{color:var(--bad)}.tmr.up i{width:0!important}.tmr.off{visibility:hidden}
 .opts{display:grid;gap:9px;padding:12px}
 .opt.ro{min-height:46px;padding:7px 12px;cursor:default;background:var(--soft);border-color:transparent}
 @media (max-height:740px){.qtext{font-size:clamp(20px,5.6vw,26px);padding:12px 14px 4px}.opts{gap:7px;padding:10px}.opt{min-height:52px}.opt.ro{min-height:44px}}
@@ -257,7 +271,13 @@ const WST=[[1,'Less'],[2,'Normal'],[4,'More']];
 const LT='ABCD';
 const CODECH='ABCDEFGHJKLMNPQRSTUVWXYZ';
 const PERM='Couldn’t reach the live game server. Check your internet connection and try again, or play on one phone instead.';
-const DEF={unit:'teams',style:'streak',steal:false,points:'flat',wedges:true,rounds:6,endless:false,cats:{geography:2,entertainment:2,history:2,arts:2,science:2,sports:2},diffs:{easy:true,medium:true,hard:true}};
+const DEF={unit:'teams',style:'streak',steal:false,points:'flat',wedges:true,rounds:6,endless:false,cats:{geography:2,entertainment:2,history:2,arts:2,science:2,sports:2},diffs:{easy:true,medium:true,hard:true},dmode:'standard',era:{classic:true,y80:true,y00:true,y10:true},mix:{film:true,tv:true,music:true,games:true,celebs:true},canada:'normal',timer:0,shuffle:true,facts:true};
+/* More options: era [key, chip, chip note, from, to, summary]; mix keys match the question's `sub` (internet counts as games) */
+const ERAS=[['classic','Classic','before 1980',-1e9,1979,'Before 1980'],['y80','’80s & ’90s','',1980,1999,'’80s & ’90s'],['y00','2000s','',2000,2009,'2000s'],['y10','2010s & later','',2010,1e9,'2010s & later']];
+const MIX=[['film','Movies'],['tv','TV'],['music','Music'],['games','Games & internet'],['celebs','Celebrities']];
+const DMODES=[['standard','Standard'],['ramp','Harder each round'],['custom','Custom']];
+const RAMP=[{easy:3,medium:2,hard:1},{easy:1,medium:3,hard:1},{easy:1,medium:2,hard:3}];
+const CANW={fewer:.25,normal:1,more:3};
 const $=id=>document.getElementById(id);
 const main=$('main');
 const RM=matchMedia('(prefers-reduced-motion: reduce)');
@@ -266,13 +286,16 @@ const rnd=n=>Math.floor(Math.random()*n);
 const uid=p=>(p||'')+Math.random().toString(36).slice(2,10);
 const clone=o=>JSON.parse(JSON.stringify(o));
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const wpick=(a,w)=>{let r=Math.random()*a.reduce((s,x)=>s+w(x),0);for(const x of a){r-=w(x);if(r<0)return x}return a[a.length-1]};
 const store={get(k,d){try{const v=localStorage.getItem('pn.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('pn.'+k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem('pn.'+k)}catch(e){}}};
 const IC={
  x:'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>',
  back:'<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>',
  check:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>',
  crown:'<svg class="crown" viewBox="0 0 24 24" width="18" height="18" aria-label="Full pie"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z" fill="currentColor"/></svg>',
- dots:'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="5" cy="12" r="2.2" fill="currentColor"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><circle cx="19" cy="12" r="2.2" fill="currentColor"/></svg>'};
+ dots:'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="5" cy="12" r="2.2" fill="currentColor"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><circle cx="19" cy="12" r="2.2" fill="currentColor"/></svg>',
+ chev:'<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>'};
 function pie(have,size,hi){
  let p='',ln='';
  CATS.forEach((c,i)=>{const a0=(i*60-120)*Math.PI/180,a1=(i*60-60)*Math.PI/180;
@@ -285,9 +308,13 @@ function pie(have,size,hi){
 function catStyle(k){const c=CAT[k]||CATS[0];return `--cc:${c.c};--ct:${c.t}`}
 
 /* ---------- app state ---------- */
-const A={view:'home',bank:null,bankErr:null,used:new Set(store.get('used',[])),caps:{},role:null,G:null,undo:[],live:null,P:null,pub:null,pubState:null,roster:{},myPending:null,myErr:null,rolled:null,sheet:null,modal:null,setupMode:'local',jf:{code:'',name:store.get('lastName',''),err:'',busy:false,game:null},busyMsg:'',hostHere:true,roomSince:0,cur:null,parts:{}};
+const A={view:'home',bank:null,bankErr:null,used:new Set(store.get('used',[])),caps:{},role:null,G:null,undo:[],live:null,P:null,pub:null,pubState:null,roster:{},myPending:null,myErr:null,rolled:null,sheet:null,modal:null,setupMode:'local',jf:{code:'',name:store.get('lastName',''),err:'',busy:false,game:null},busyMsg:'',hostHere:true,roomSince:0,cur:null,parts:{},more:{}};
 function defDraft(){return{S:clone(DEF),teams:[{id:'t1',name:'Macky & Rita',members:['Macky','Rita']},{id:'t2',name:'David & Ria',members:['David','Ria']},{id:'t3',name:'Adam & Alexx',members:['Adam','Alexx']}],solo:['Macky','Rita','David','Ria','Adam','Alexx'].map((n,i)=>({id:'s'+(i+1),name:n})),host:{name:'',plays:true}}}
-function fixS(s){s=s&&typeof s==='object'?s:{};const o={...clone(DEF),...s};o.cats={...DEF.cats,...(s.cats||{})};o.diffs={...DEF.diffs,...(s.diffs||{})};o.rounds=Math.max(1,Math.min(30,parseInt(o.rounds)||6));return o}
+function fixS(s){s=s&&typeof s==='object'?s:{};const o={...clone(DEF),...s};o.cats={...DEF.cats,...(s.cats||{})};o.diffs={...DEF.diffs,...(s.diffs||{})};o.rounds=Math.max(1,Math.min(30,parseInt(o.rounds)||6));
+ /* settings from before Difficulty modes: all three levels on = Standard, anything else = Custom */
+ if(!DMODES.some(m=>m[0]===s.dmode))o.dmode=Object.values(o.diffs).every(Boolean)?'standard':'custom';if(!Object.values(o.diffs).some(Boolean))o.diffs={...DEF.diffs};
+ for(const [k,L] of [['era',ERAS],['mix',MIX]]){o[k]={...DEF[k],...(s[k]&&typeof s[k]==='object'?s[k]:{})};if(!L.some(e=>o[k][e[0]]))o[k]={...DEF[k]}}
+ if(!CANW[o.canada])o.canada='normal';o.timer=[0,15,30,45].includes(+o.timer)?+o.timer:0;o.shuffle=o.shuffle!==false;o.facts=o.facts!==false;return o}
 let D=(()=>{const d=store.get('draft',null);if(!d||!Array.isArray(d.teams)||!Array.isArray(d.solo))return defDraft();d.S=fixS(d.S);d.host=d.host||{name:'',plays:true};return d})();
 function saveDraft(){store.set('draft',D)}
 
@@ -302,21 +329,32 @@ async function loadBank(){A.bank=null;A.bankErr=null;paint();
   if(!A.bank.length)throw new Error('no usable questions');
  }catch(e){A.bank=null;A.bankErr=String(e&&e.message||e)}
  paint()}
-function freshCount(S){if(!A.bank)return 0;return A.bank.filter(q=>S.cats[q.category]>0&&S.diffs[q.difficulty]&&!A.used.has(q.id)).length}
-function draw(){const G=A.G,S=G.S,seen=new Set(G.seen);
- let cats=CATS.map(c=>c.k).filter(k=>S.cats[k]>0),none=false;
- if(!cats.some(k=>A.bank.some(q=>q.category===k))){none=cats.length>0;cats=CATS.map(c=>c.k).filter(k=>A.bank.some(q=>q.category===k))}if(!cats.length)cats=CATS.map(c=>c.k);
+/* era + mix filter Entertainment only; a missing year or sub always passes */
+function fits(S,q){if(q.category!=='entertainment')return true;const y=q.year,s=q.sub==='internet'?'games':q.sub;
+ if(Number.isInteger(y)){const e=ERAS.find(e=>y>=e[3]&&y<=e[4]);if(e&&!S.era[e[0]])return false}return !(s&&S.mix[s]===false)}
+const dOK=(S,d)=>S.dmode!=='custom'||!!S.diffs[d];
+const qOK=(S,q)=>S.cats[q.category]>0&&fits(S,q)&&dOK(S,q.difficulty);
+function freshCount(S){if(!A.bank)return 0;return A.bank.filter(q=>qOK(S,q)&&!A.used.has(q.id)).length}
+/* Standard: a shuffled [E,M,M,H] bag per team/player (one shared bag in Everyone answers), kept in the host's game state */
+function bagNext(G){const k=G.S.style==='streak'?G.order[G.turn]||'*':'*',B=G.bags=G.bags||{};if(!Array.isArray(B[k])||!B[k].length)B[k]=shuf(['easy','medium','medium','hard']);return B[k].pop()}
+/* Harder each round: thirds of the game by round (Endless: rounds 1-2, 3-4, 5+); every unit in a round gets the same weights */
+function rampT(G){const S=G.S,r=G.round||1;return S.endless?(r<=2?0:r<=4?1:2):Math.max(0,Math.min(2,Math.floor(3*(r-.5)/S.rounds)))}
+function draw(keep){const G=A.G,S=G.S,seen=new Set(G.seen),inC=k=>A.bank.some(q=>q.category===k);
+ let cats=CATS.map(c=>c.k).filter(k=>S.cats[k]>0),none='';
+ if(!cats.some(k=>A.bank.some(q=>q.category===k&&fits(S,q)))){none=!cats.length?'':cats.some(inC)?'filt':'empty';cats=CATS.map(c=>c.k).filter(inC)}if(!cats.length)cats=CATS.map(c=>c.k);
  const w=k=>S.cats[k]>0?S.cats[k]:2;let pools=null,note='';
- for(const [iu,id] of [[false,false],[true,false],[true,true]]){const p={};for(const k of cats){const l=A.bank.filter(q=>q.category===k&&(id||S.diffs[q.difficulty])&&!seen.has(q.id)&&(iu||!A.used.has(q.id)));if(l.length)p[k]=l}
+ for(const [iu,id] of [[false,false],[true,false],[true,true]]){const p={};for(const k of cats){const l=A.bank.filter(q=>q.category===k&&fits(S,q)&&(id||dOK(S,q.difficulty))&&!seen.has(q.id)&&(iu||!A.used.has(q.id)));if(l.length)p[k]=l}
   if(Object.keys(p).length){pools=p;note=id?'diff':iu?'reshuffle':'';break}}
- if(!pools){G.seen=[];pools={};for(const k of cats){const l=A.bank.filter(q=>q.category===k);if(l.length)pools[k]=l}if(!Object.keys(pools).length)CATS.forEach(c=>{const l=A.bank.filter(q=>q.category===c.k);if(l.length)pools[c.k]=l});note='repeat'}
- if(note==='reshuffle'){A.bank.forEach(q=>{if(cats.includes(q.category)&&S.diffs[q.difficulty])A.used.delete(q.id)});toast("You've seen every question in this mix, so it's been reshuffled.")}
+ if(!pools){G.seen=[];pools={};for(const k of cats){const l=A.bank.filter(q=>q.category===k&&fits(S,q));if(l.length)pools[k]=l}if(!Object.keys(pools).length)CATS.forEach(c=>{const l=A.bank.filter(q=>q.category===c.k);if(l.length)pools[c.k]=l});note='repeat'}
+ if(note==='reshuffle'){A.bank.forEach(q=>{if(cats.includes(q.category)&&fits(S,q)&&dOK(S,q.difficulty))A.used.delete(q.id)});toast("You've seen every question in this mix, so it's been reshuffled.")}
  else if(note==='diff')toast('This difficulty mix ran out, so other levels are mixed in.');
  else if(note==='repeat')toast('Every question has been used this game. Repeats are back on.');
- if(none)toast('Those categories have no questions yet, so other categories are mixed in.');
- const ks=Object.keys(pools);let r=Math.random()*ks.reduce((a,k)=>a+w(k),0),cat=ks[ks.length-1];
- for(const k of ks){r-=w(k);if(r<0){cat=k;break}}
- const q=pools[cat][rnd(pools[cat].length)];
+ if(none)toast(none==='filt'?'No questions in your categories match the pop culture filters, so other categories are mixed in.':'Those categories have no questions yet, so other categories are mixed in.');
+ const cat=wpick(Object.keys(pools),w),l=pools[cat],lv=d=>l.filter(q=>q.difficulty===d);let sub=l,want=null;
+ if(S.dmode==='standard'){want=keep&&G.want||bagNext(G);/* nearest level if the bag's level is used up here; never takes a second bag item */
+  sub=(want==='medium'?['medium',...shuf(['easy','hard'])]:[want,'medium',want==='easy'?'hard':'easy']).map(lv).find(x=>x.length)||l}
+ else if(S.dmode==='ramp'){const W=RAMP[rampT(G)];sub=lv(wpick(['easy','medium','hard'].filter(d=>lv(d).length),d=>W[d]))}
+ G.want=want;const q=wpick(sub,x=>x.canada?CANW[S.canada]:1);
  A.used.add(q.id);store.set('used',[...A.used]);G.seen.push(q.id);return q}
 
 /* ---------- game engine (host) ---------- */
@@ -333,11 +371,17 @@ function startGame(){const G=A.G;G.units=unitsFrom(G);
  if(!G.units.length){toast(G.mode==='live'?'Nobody has joined a team yet.':'Add at least one player.');return false}
  G.order=G.units.map(u=>u.id);G.scores={};G.wedges={};G.streak={};G.best={};G.right={};G.deficit={};G.order.forEach(u=>initUnit(G,u));
  G.turn=0;G.round=1;G.qInRound=0;G.status='play';G.firstPie=null;G.hl=null;A.undo=[];A.rolled='start';newQ();afterChange();return true}
-function newQ(){const G=A.G,q=draw();G.qNo++;G.q={id:q.id,category:q.category,difficulty:q.difficulty,question:q.question,options:q.options.slice()};G.ans=q.answer;G.fact=q.fact||'';G.phase='question';G.picks={};G.elim=null;G.stealer=null;G.missed=null;G.reveal=null;G.endsTurn=false}
+/* shuffle, facts and timer are fixed here, once, on the host: players and the reveal use the stored copy */
+function newQ(keep){const G=A.G,S=G.S,q=draw(keep);G.qNo++;let o=q.options.slice(),a=q.answer;
+ if(S.shuffle&&!o.every(x=>/\d/.test(x))){const p=shuf([0,1,2,3]);o=p.map(i=>q.options[i]);a=p.indexOf(q.answer)}/* numbers and years keep their order */
+ G.q={id:q.id,category:q.category,difficulty:q.difficulty,question:q.question,options:o};G.ans=a;G.fact=S.facts?q.fact||'':'';G.phase='question';G.picks={};G.elim=null;G.stealer=null;G.missed=null;G.reveal=null;G.endsTurn=false;
+ G.tl=S.timer||0;G.dl=G.tl?Date.now()+G.tl*1000:0;G.lk=null;G.frz=null}
+function tLeft(m){if(!m||!m.tl||!m.dl||m.status!=='play'||(m.phase!=='question'&&m.phase!=='steal'))return null;return Math.max(0,Math.min(m.tl*1000,m.dl-Date.now()))}/* clamp: tolerates small clock skew */
+function tUp(m){return !!m&&(tLeft(m)===0||(!!m.lk&&m.lk===akOf(m)))}
 function activeUnit(m){if(!m||m.status!=='play')return null;if(m.phase==='steal')return m.stealer;if(m.S.style==='streak')return m.order[m.turn]||null;return null}
 function eligibleUnits(m){const a=activeUnit(m);return a?[a]:(m.order||[]).slice()}
 function akOf(m){return m.gid+'.'+m.qNo+'.'+(m.phase==='steal'?'s':'q')}
-function livePicks(m){const ak=akOf(m),out={};
+function livePicks(m){const ak=akOf(m),out={};if(m.frz&&m.frz.ak===ak)return m.frz.p;/* host froze picks when time ran out */
  for(const p of liveRoster()){const d=A.roster[p.id];let c=d.ak===ak&&Number.isInteger(d.choice)?d.choice:null,at=+d.at||0;
   if(A.myPending&&A.myPending.pid===p.id&&A.myPending.ak===ak){c=A.myPending.choice;at=A.myPending.at}
   if(c==null||c<0||c>3)continue;const u=m.S.unit==='teams'?teamOf(m,p):p.id;if(!u)continue;
@@ -356,22 +400,22 @@ function doReveal(){const G=A.G;if(G.status!=='play'||G.phase==='reveal')return;
   if(G.phase==='question'){const u=G.order[G.turn],c=picks[u]??null,ok=c===G.ans;
    if(ok){const a=award(G,u,pts);G.streak[u]++;G.best[u]=Math.max(G.best[u]||0,G.streak[u]);res=[{u,c,ok:true,...a}];G.endsTurn=false;msg=`${uName(G,u)} got it and keep${G.S.unit==='teams'?'':'s'} going.`}
    else{G.streak[u]=0;
-    if(G.S.steal&&G.order.length>1){G.phase='steal';G.elim=c;G.stealer=G.order[(G.turn+1)%G.order.length];G.missed={u,c};afterChange();return}
+    if(G.S.steal&&G.order.length>1){G.phase='steal';G.elim=c;G.stealer=G.order[(G.turn+1)%G.order.length];G.missed={u,c};G.dl=G.tl?Date.now()+G.tl*1000:0;G.lk=null;G.frz=null;afterChange();return}
     res=[{u,c,ok:false}];G.endsTurn=true;msg=`Turn passes to ${uName(G,G.order[(G.turn+1)%G.order.length])}.`}}
   else{const s=G.stealer,c=picks[s]??null,ok=c===G.ans;res=[{u:G.missed.u,c:G.missed.c,ok:false}];
    if(ok){const a=award(G,s,pts);res.push({u:s,c,ok:true,steal:true,...a});msg=`${uName(G,s)} stole it! They're up next.`}
    else{res.push({u:s,c,ok:false,steal:true});msg=`No steal. ${uName(G,s)} is up next.`}G.endsTurn=true}}
  else{res=G.order.map(u=>{const c=picks[u]??null,ok=c===G.ans;if(ok){const a=award(G,u,pts);G.streak[u]++;G.best[u]=Math.max(G.best[u]||0,G.streak[u]);return{u,c,ok,...a}}G.streak[u]=0;return{u,c,ok}})}
  const top=Math.max(0,...G.order.map(u=>G.scores[u]||0));G.order.forEach(u=>{G.deficit[u]=Math.max(G.deficit[u]||0,top-(G.scores[u]||0))});
- G.phase='reveal';G.reveal={answer:G.ans,fact:G.fact,results:res,msg,last:willEnd(G)};afterChange()}
+ G.phase='reveal';G.dl=0;G.lk=null;G.frz=null;G.reveal={answer:G.ans,fact:G.fact,results:res,msg,last:willEnd(G)};afterChange()}
 function willEnd(G){if(G.S.endless)return false;if(G.S.style==='streak')return G.endsTurn&&G.turn===G.order.length-1&&G.round>=G.S.rounds;return G.qInRound+1>=6&&G.round>=G.S.rounds}
 function next(){const G=A.G;if(G.phase!=='reveal')return;pushUndo();
  if(G.S.style==='streak'){if(G.endsTurn){G.turn=(G.turn+1)%G.order.length;if(G.turn===0)G.round++}}
  else{G.qInRound++;if(G.qInRound>=6){G.qInRound=0;G.round++}}
  if(!G.S.endless&&G.round>G.S.rounds){finish();return}
  newQ();afterChange()}
-function skipQ(){const G=A.G;if(G.status!=='play')return;pushUndo();toast('New question. The turn stays the same.');newQ();A.sheet=null;afterChange()}
-function undo(){if(!A.undo.length){toast('Nothing to undo.');return}A.G=A.undo.pop();A.sheet=null;afterChange();toast('Undone.')}
+function skipQ(){const G=A.G;if(G.status!=='play')return;pushUndo();toast('New question. The turn stays the same.');newQ(true);A.sheet=null;afterChange()}
+function undo(){if(!A.undo.length){toast('Nothing to undo.');return}A.G=A.undo.pop();A.G.dl=0;A.G.lk=null;A.G.frz=null;/* the timer clears on undo */A.sheet=null;afterChange();toast('Undone.')}
 function ranked(m){return (m.order||[]).map((u,i)=>({u,i,s:(m.scores||{})[u]||0})).sort((a,b)=>b.s-a.s||a.i-b.i)}
 function finish(){const G=A.G;G.status='final';G.phase=null;const rk=ranked(G),top=rk.length?rk[0].s:0,champs=rk.filter(r=>r.s===top).map(r=>r.u);
  let ls=null;G.order.forEach(u=>{const b=G.best[u]||0;if(b>1&&(!ls||b>ls.n))ls={u,n:b}});
@@ -381,7 +425,7 @@ function playAgain(){const o=A.G,G=baseG(o.mode);Object.assign(G,{code:o.code,S:
 function adjust(u,d){const G=A.G;G.scores[u]=Math.max(0,(G.scores[u]||0)+d);afterChange()}
 function addLate(pid){const G=A.G,p=liveRoster().find(x=>x.id===pid);if(!p||G.order.includes(pid))return;G.units.push({id:pid,name:p.name});G.order.push(pid);initUnit(G,pid);afterChange();toast(p.name+' is in.')}
 function saveHost(){if(A.G)store.set('host',{G:A.G,undo:A.undo.slice(-10),at:Date.now()})}
-function pubOut(){const G=A.G;return clone({v:1,gid:G.gid,code:G.code,status:G.status,phase:G.phase,S:G.S,teams:G.teams.map(t=>({id:t.id,name:t.name})),units:G.units,order:G.order,scores:G.scores,wedges:G.wedges,streak:G.streak,best:G.best,turn:G.turn,round:G.round,qInRound:G.qInRound,qNo:G.qNo,q:G.q,elim:G.elim,stealer:G.stealer,missed:G.missed,reveal:G.reveal,firstPie:G.firstPie,assign:G.assign,kicked:G.kicked,hl:G.hl,hostPid:G.hostPid,ts:Date.now()})}
+function pubOut(){const G=A.G;return clone({v:1,gid:G.gid,code:G.code,status:G.status,phase:G.phase,S:G.S,teams:G.teams.map(t=>({id:t.id,name:t.name})),units:G.units,order:G.order,scores:G.scores,wedges:G.wedges,streak:G.streak,best:G.best,turn:G.turn,round:G.round,qInRound:G.qInRound,qNo:G.qNo,q:G.q,dl:G.dl||0,tl:G.tl||0,lk:G.lk||null,elim:G.elim,stealer:G.stealer,missed:G.missed,reveal:G.reveal,firstPie:G.firstPie,assign:G.assign,kicked:G.kicked,hl:G.hl,hostPid:G.hostPid,ts:Date.now()})}
 function afterChange(){saveHost();if(A.G&&A.G.mode==='live'&&A.live&&A.live.write)A.live.write(pubOut());paint()}
 
 /* ---------- live plumbing ---------- */
@@ -465,7 +509,7 @@ function myDoc(){if(A.role==='host'){const G=A.G,me=A.roster[G.hostPid]||{};retu
 function myPid(){return A.role==='host'?(A.G&&A.G.hostPid):(A.P&&A.P.pid)}
 function M(){return A.role==='host'?A.G:A.pub}
 function myUnit(){const m=M(),pid=myPid();if(!m||!pid||(m.kicked||[]).includes(pid))return null;if(m.S.unit!=='teams')return pid;const d=A.roster[pid];return (m.assign||{})[pid]||(d&&d.team)||(A.role==='player'?A.P.team:null)}
-function canAnswer(){const m=M();if(!m||m.status!=='play'||m.phase==='reveal')return false;if(A.role==='host'&&m.mode==='local')return false;const u=myUnit();if(!u||!(m.order||[]).includes(u))return false;const a=activeUnit(m);return a?u===a:true}
+function canAnswer(){const m=M();if(!m||m.status!=='play'||m.phase==='reveal')return false;if(A.role==='host'&&m.mode==='local')return false;if(tUp(m))return false;const u=myUnit();if(!u||!(m.order||[]).includes(u))return false;const a=activeUnit(m);return a?u===a:true}
 function answer(i){const m=M();if(!canAnswer()||!A.live||!A.live.myWrite)return;const ak=akOf(m),at=Date.now();A.myPending={pid:myPid(),ak,choice:i,at};A.myErr=null;paint();A.live.myWrite({...myDoc(),ak,choice:i,at});nudge('answered')}
 function setMyTeam(team){if(!A.live||!A.live.myWrite)return;if(A.role==='player'){A.P.team=team;store.set('player',A.P)}const d={...myDoc(),team,ak:'',choice:null,at:0};A.roster={...A.roster,[myPid()]:{...(A.roster[myPid()]||{}),...d}};A.live.myWrite(d);paint()}
 function leaveGame(){disconnect();store.del('player');A.P=null;A.pub=null;A.role=null;A.view='home';A.sheet=null;try{history.replaceState(null,'','#')}catch(e){}paint()}
@@ -473,6 +517,8 @@ function exitHost(){disconnect();try{history.replaceState(null,'',location.pathn
 
 /* ---------- setup validation & start ---------- */
 function validateDraft(mode){const S=D.S;if(!CATS.some(c=>S.cats[c.k]>0))return 'Turn on at least one category.';if(A.bank&&!A.bank.some(q=>S.cats[q.category]>0))return 'The categories you picked have no questions yet. Turn on another category.';if(!Object.values(S.diffs).some(Boolean))return 'Pick at least one difficulty.';
+ if(A.bank&&!A.bank.some(q=>qOK(S,q))){const on=q=>S.cats[q.category]>0,fl=A.bank.some(q=>on(q)&&dOK(S,q.difficulty)),df=A.bank.some(q=>on(q)&&fits(S,q));
+  return fl?'No Entertainment questions match your pop culture era and mix. Turn more on in More options, or turn on another category.':df?'No questions in these categories match the difficulty levels you picked. Pick another level.':'No questions match your difficulty levels and pop culture filters. Loosen them in Difficulty or More options.'}
  if(mode==='live'){if(S.unit==='teams'&&!D.teams.length)return 'Add at least one team.';if(D.host.plays&&!(D.host.name||'').trim())return 'Enter your name, or turn off “I’m playing too”.';return ''}
  if(S.unit==='teams'){if(!D.teams.length)return 'Add at least one team.'}else if(!D.solo.some(p=>p.name.trim()))return 'Add at least one player.';return ''}
 function startLocal(){if(!A.bank){toast('Questions are still loading.');return}const err=validateDraft('local');if(err){A.setupErr=err;paint();return}
@@ -485,7 +531,7 @@ function paint(){const r=render();
  for(const [p,h] of Object.entries(r.parts)){if(A.parts[p]!==h){const el=$('r-'+p);if(el){el.innerHTML=h;A.parts[p]=h}}}
  /* a new question starts at the top, even if the last reveal was scrolled down to read the fact */
  {const m=A.view==='game'?M():null,qk=m&&m.status==='play'&&m.q?m.gid+':'+m.qNo:'';if(qk!==A.qk){A.qk=qk;if(qk)window.scrollTo(0,0)}}
- paintSheet();paintModal();maybeRoll()}
+ paintSheet();paintModal();maybeRoll();tmDraw()}
 function render(){switch(A.view){
  case 'home':return{k:'home',parts:{main:vHome()}};
  case 'setup':return{k:'setup',parts:vSetup()};
@@ -520,8 +566,27 @@ function catsHTML(S,t){const T=t?` data-t="${t}"`:'';
  return `<div class="sec"><h3>Categories</h3><div class="presets"><button class="btn sm" data-a="preset" data-p="even"${T}>Even mix</button></div>
  ${CATS.map(c=>{const w=S.cats[c.k],on=w>0;return `<div class="catrow${on?'':' off'}" style="${catStyle(c.k)}"><button class="catchip" data-a="togCat" data-k="${c.k}"${T} aria-pressed="${on}"><span class="ck">${IC.check}</span><span>${esc(c.n)}${A.bank&&!A.bank.some(q=>q.category===c.k)?'<small class="nq">No questions yet</small>':''}</span></button><div class="seg sm" role="group" aria-label="${esc(c.n)} amount">${WST.map(([v,l])=>`<button data-a="setW" data-k="${c.k}" data-w="${v}"${T} aria-pressed="${on&&w===v}" ${on?'':'disabled'}>${l}</button>`).join('')}</div></div>`}).join('')}
  <p class="hint">More shows up about twice as often as Normal; Less about half as often.</p></div>
- <div class="sec"><h3>Difficulty</h3><div class="diffs">${['easy','medium','hard'].map(d=>`<button data-a="togDiff" data-d="${d}"${T} aria-pressed="${!!S.diffs[d]}">${d[0].toUpperCase()+d.slice(1)}</button>`).join('')}</div>
+ <div class="sec"><h3>Difficulty</h3><div class="seg dm" role="group" aria-label="Difficulty">${DMODES.map(([v,l])=>`<button data-a="dmode" data-v="${v}"${T} aria-pressed="${S.dmode===v}">${l}</button>`).join('')}</div>
+ <p class="hint">${S.dmode==='standard'?`A random mix of easy, medium and hard (1 : 2 : 1), dealt evenly so every ${S.unit==='teams'?'team':'player'} gets the same mix.`:S.dmode==='ramp'?(S.endless?'Rounds 1–2 lean easy, 3–4 are mixed, then it leans hard. Everyone in a round gets the same odds.':'Early rounds lean easy and the last rounds lean hard. Everyone in a round gets the same odds.'):'Questions come randomly from the levels you pick.'}</p>
+ ${S.dmode==='custom'?`<div class="diffs" style="margin-top:10px">${['easy','medium','hard'].map(d=>`<button data-a="togDiff" data-d="${d}"${T} aria-pressed="${!!S.diffs[d]}">${d[0].toUpperCase()+d.slice(1)}</button>`).join('')}</div>`:''}
  <p class="hint">${A.bank?`${freshCount(S)} unplayed questions match (${A.bank.length} in the bank).`:'Loading questions…'} <button class="link" data-a="resetSeen" ${A.used.size?'':'disabled'}>Reset seen questions</button></p></div>`}
+function moreSum(S){const o=[],on=ERAS.filter(e=>S.era[e[0]]);
+ if(on.length<ERAS.length){const i=ERAS.indexOf(on[0]),j=ERAS.indexOf(on[on.length-1]);o.push(on.length>1&&j-i+1===on.length?(i===0?'Before '+(ERAS[j][4]+1):j===ERAS.length-1?ERAS[i][3]+'s & later':ERAS[i][3]+'–'+ERAS[j][4]):on.map(e=>e[5]).join(', '))}
+ const mx=MIX.filter(x=>S.mix[x[0]]);if(mx.length<MIX.length)o.push(mx.map(x=>x[1]).join(', '));
+ if(S.canada!=='normal')o.push(S.canada==='more'?'More Canadian':'Fewer Canadian');if(S.timer)o.push('Timer '+S.timer+' s');if(!S.shuffle)o.push('Answers not shuffled');if(!S.facts)o.push('No fun facts');return o}
+function moreHTML(S,t){const T=t?` data-t="${t}"`:'',open=!!A.more[t||'d'],sum=moreSum(S);
+ const ch=(a,k,on,l)=>`<button class="mc" data-a="${a}" data-k="${k}"${T} aria-pressed="${!!on}">${on?IC.check:''}<span>${l}</span></button>`;
+ const seg=(a,L,cur,lab)=>`<div class="seg sm" role="group" aria-label="${lab}">${L.map(([v,l])=>`<button data-a="${a}" data-v="${v}"${T} aria-pressed="${cur===v}">${l}</button>`).join('')}</div>`;
+ const tg=(a,on,l,s)=>`<button class="sw" data-a="${a}"${T} aria-pressed="${!!on}"><span>${l}<small>${s}</small></span><span class="tk"></span></button>`;
+ return `<div class="sec"><button class="mhd" data-a="more"${T} aria-expanded="${open}"><span>More options</span>${IC.chev}</button>${!open&&sum.length?`<p class="hint msum">${esc(sum.join(' · '))}</p>`:''}
+ ${open?`<div class="mbody"><h4>Pop culture era</h4><div class="mchips">${ERAS.map(e=>ch('era',e[0],S.era[e[0]],e[1]+(e[2]?` <small>${e[2]}</small>`:''))).join('')}</div>
+ <h4>Pop culture mix</h4><div class="mchips">${MIX.map(([k,l])=>ch('mix',k,S.mix[k],l)).join('')}</div>
+ <p class="hint">${S.cats.entertainment>0?'For Entertainment questions. Ones without a year or type always stay in.':'Entertainment is off, so era and mix don’t apply.'}</p>
+ <h4>Canadian questions</h4>${seg('canada',[['fewer','Fewer'],['normal','Normal'],['more','More']],S.canada,'Canadian questions')}
+ <h4>Answer timer</h4>${seg('timer',[[0,'Off'],[15,'15 s'],[30,'30 s'],[45,'45 s']],S.timer,'Answer timer')}
+ <p class="hint">${S.timer?'A countdown shows for everyone. At zero, answers on phones lock; the host still taps Reveal.':'No time limit.'}</p>
+ ${tg('shuffle',S.shuffle,'Shuffle answer order','Numbers and years stay in order')}${tg('facts',S.facts,'Show fun facts','A short fact after each reveal')}
+ <p class="hint">${A.bank?`<b class="mcount">${freshCount(S)}</b> unplayed questions match these settings.`:''} <button class="link" data-a="moreReset"${T}>Reset to defaults</button></p></div>`:''}</div>`}
 function vSetup(){const S=D.S,live=A.setupMode==='live';let who='';
  if(S.unit==='teams'){who=D.teams.map((t,i)=>`<div class="team"><div class="row"><input class="in" data-f="tname" data-i="${i}" value="${esc(t.name)}" maxlength="28" aria-label="Team name" placeholder="Team name"><button class="icon" data-a="rmTeam" data-i="${i}" aria-label="Remove team ${esc(t.name)}">${IC.x}</button></div>
   ${live?'':`<div class="chips">${t.members.map((m,j)=>`<span class="chip">${esc(m)}<button class="icon" data-a="rmMem" data-i="${i}" data-j="${j}" aria-label="Remove ${esc(m)}">${IC.x}</button></span>`).join('')||'<span class="mute" style="font-size:14px">No players listed (optional)</span>'}</div>
@@ -531,7 +596,7 @@ function vSetup(){const S=D.S,live=A.setupMode==='live';let who='';
  const hostCard=live?`<div class="sec"><h3>You</h3><input class="in" data-f="hname" value="${esc(D.host.name)}" maxlength="24" placeholder="Your name" aria-label="Your name"><button class="sw" data-a="hostPlays" aria-pressed="${!!D.host.plays}"><span>I’m playing too<small>You answer on this screen; answers stay hidden until you reveal</small></span><span class="tk"></span></button></div>`:'';
  return{head:`<div class="top"><button class="icon" data-a="home" aria-label="Back">${IC.back}</button><h2>${live?'Host a live game':'One-phone game'}</h2></div>`,
   who:`${hostCard}<div class="sec"><h3>Play as</h3><div class="seg">${[['teams','Teams'],['solo','Individuals']].map(([v,l])=>`<button data-a="unit" data-v="${v}" aria-pressed="${S.unit===v}">${l}</button>`).join('')}</div></div><div class="sec">${who}</div>`,
-  rules:rulesHTML(S,'',false),cats:catsHTML(S,''),
+  rules:rulesHTML(S,'',false),cats:catsHTML(S,''),more:moreHTML(S,''),
   foot:`<div class="foot">${A.setupErr?`<p class="err">${esc(A.setupErr)}</p>`:''}<button class="btn big pri" data-a="${live?'createLive':'startLocal'}" ${A.bank?'':'disabled'}>${live?'Create room':'Start game'}</button></div>`}}
 
 function vJoin(){const f=A.jf;return `<div class="top"><button class="icon" data-a="home" aria-label="Back">${IC.back}</button><h2>Join a game</h2></div>
@@ -601,18 +666,19 @@ function vPlay(m){const host=A.role==='host',local=m.mode==='local',S=m.S,q=m.q|
   if(host&&local&&!act&&!reveal)return `<div class="opt ro"><span class="L">${LT[i]}</span><span class="ot">${esc(o)}</span></div>`;
   return `<button class="opt ${cls}" data-a="pick" data-i="${i}" ${dis?'disabled':''}><span class="L">${LT[i]}</span><span class="ot">${esc(o)}</span>${mark?`<span class="om">${mark}</span>`:''}</button>`}).join('');
  const pts=S.points==='weighted'?DP[q.difficulty]:1;
- const qh=`<article class="qcard" style="${catStyle(q.category)}"><div class="band">${pie([q.category],30,q.category)}<span class="cn">${esc(c.n)}</span><span class="tag">${esc(q.difficulty||'')} · ${pts} pt${pts>1?'s':''}</span></div><h2 class="qtext">${esc(q.question)}</h2><div class="opts">${opts}</div></article>`;
+ const qh=`<article class="qcard" style="${catStyle(q.category)}"><div class="band">${pie([q.category],30,q.category)}<span class="cn">${esc(c.n)}</span><span class="tag">${esc(q.difficulty||'')} · ${pts} pt${pts>1?'s':''}</span></div>${m.tl?`<div class="tmr${tUp(m)?' up':tLeft(m)==null?' off':''}" role="timer" aria-label="Answer timer"><span class="trk"><i></i></span><b>${tUp(m)?'Time’s up':''}</b></div>`:''}<h2 class="qtext">${esc(q.question)}</h2><div class="opts">${opts}</div></article>`;
  return{bar,turn,q:qh,ctx:`<div class="ctx">${reveal?ctxReveal(m):ctxAsk(m,lp,mu)}</div>`}}
 function lateBanner(m){if(A.role!=='host'||m.mode!=='live'||m.S.unit==='teams')return '';const late=liveRoster().filter(p=>!m.order.includes(p.id));if(!late.length)return '';
  return late.slice(0,3).map(p=>`<div class="banner"><span>${esc(p.name)} joined.</span><button class="btn sm" data-a="addLate" data-p="${esc(p.id)}">Add to game</button></div>`).join('')}
-function ctxAsk(m,lp,mu){const host=A.role==='host',local=m.mode==='local',act=activeUnit(m),steal=m.phase==='steal';let h='';
- if(host&&local){
+function ctxAsk(m,lp,mu){const host=A.role==='host',local=m.mode==='local',act=activeUnit(m),steal=m.phase==='steal',up=tUp(m);let h='';
+ if(host&&local){if(up)h+=`<div class="state bad"><span><b>Time’s up!</b> Tap in the answer${act?'':'s'}, then reveal.</span></div>`;
   if(act){const sel=(m.picks||{})[act];h+=`<div class="state">${steal?`${esc(uName(m,act))} can steal. `:''}Tap ${esc(uName(m,act))}’s answer above, then reveal.${Number.isInteger(sel)?` <b>Picked ${LT[sel]}.</b>`:''}</div>`}
   else{h+=`<p class="hint" style="margin:0 0 4px">Tap each ${m.S.unit==='teams'?'team':'player'}’s answer, then reveal.</p>`+m.order.map(u=>`<div class="prow"><span class="pn">${esc(uName(m,u))}</span><div class="pl">${[0,1,2,3].map(i=>`<button class="lt" data-a="lpick" data-u="${esc(u)}" data-i="${i}" aria-pressed="${(m.picks||{})[u]===i}" aria-label="${esc(uName(m,u))} picked ${LT[i]}">${LT[i]}</button>`).join('')}</div></div>`).join('')+'<div style="height:12px"></div>'}
   const none=!Object.entries(m.picks||{}).some(([u,c])=>Number.isInteger(c)&&(!act||u===act));/* same warning as live: a stray tap would pass the turn */
   return h+`<div class="sticky"><button class="btn big pri" data-a="reveal">${none?'Reveal (no answer picked)':'Reveal answer'}</button></div>`}
  const elig=eligibleUnits(m),mine=mu&&(m.order||[]).includes(mu);
  if(canAnswer()){const p=mu&&lp[mu];h+=p&&p.by===myPid()&&A.myPending&&A.myPending.failed?`<div class="state bad"><span>Your answer (${LT[p.c]}) didn’t reach the host.${A.myErr==='perm'?'':' Tap it again.'}</span></div>`:p?`<div class="state ok">${IC.check}<span>${p.by===myPid()?'Answer in':'Your team answered'}: ${LT[p.c]}. You can change it until the reveal.</span></div>`:`<div class="state"><span class="dot"></span>${steal?'Steal chance! ':''}Tap your answer. You can change it until the reveal.</div>`}
+ else if(up){const p=mu&&elig.includes(mu)&&lp[mu];h+=`<div class="state bad"><span><b>Time’s up!</b> ${p?`Locked in: ${LT[p.c]}. `:''}${host?'Tap Reveal when you’re ready.':'Waiting for the host to reveal.'}</span></div>`}
  else if(host&&!A.G.hostPid){}
  else if(mine&&act&&mu!==act)h+=`<div class="state"><span class="dot"></span>${esc(uName(m,act))} ${steal?'is trying to steal':'is answering'}. Hang tight.</div>`;
  else if(!mine)h+=`<div class="state">${m.S.unit==='teams'?'Your team isn’t in this game. Ask the host to move you to a playing team.':'You’ll be in from the next question once the host adds you.'}</div>`;
@@ -649,7 +715,7 @@ function paintSheet(){const el=$('sheet'),sc=$('scrim');let h='';const m=M();
    <button class="btn" data-a="sheet" data-s="settings">Game settings<small>Categories, difficulty, points, length</small></button>
    ${G.mode==='live'?`<button class="btn" data-a="sheet" data-s="people">Players &amp; teams</button><button class="btn" data-a="toOne">Switch to one phone</button>`:''}
    <button class="btn warn" data-a="askEnd">End game now</button><button class="btn" data-a="exitHost">Leave to start screen<small>You can resume from there</small></button></div>`}
-  else if(A.sheet==='settings'&&A.role==='host'){const G=A.G,mid=G.status!=='lobby';h=`<div class="grab"></div><div class="sh-h"><h3>Game settings</h3>${close}</div>${mid?'<p class="hint">Changes apply from the next question.</p>':`<div class="sec"><h3>Play as</h3><div class="seg">${[['teams','Teams'],['solo','Individuals']].map(([v,l])=>`<button data-a="unit" data-v="${v}" data-t="g" aria-pressed="${G.S.unit===v}">${l}</button>`).join('')}</div></div>`}${rulesHTML(G.S,'g',mid)}${catsHTML(G.S,'g')}<div style="height:8px"></div><button class="btn pri" data-a="close">Done</button>`}
+  else if(A.sheet==='settings'&&A.role==='host'){const G=A.G,mid=G.status!=='lobby';h=`<div class="grab"></div><div class="sh-h"><h3>Game settings</h3>${close}</div>${mid?'<p class="hint">Changes apply from the next question.</p>':`<div class="sec"><h3>Play as</h3><div class="seg">${[['teams','Teams'],['solo','Individuals']].map(([v,l])=>`<button data-a="unit" data-v="${v}" data-t="g" aria-pressed="${G.S.unit===v}">${l}</button>`).join('')}</div></div>`}${rulesHTML(G.S,'g',mid)}${catsHTML(G.S,'g')}${moreHTML(G.S,'g')}<div style="height:8px"></div><button class="btn pri" data-a="close">Done</button>`}
   else if(A.sheet==='people'&&A.role==='host'){const G=A.G,ros=liveRoster(),teams=G.S.unit==='teams',inT=G.teams.filter(t=>G.order.includes(t.id));
    h=`<div class="grab"></div><div class="sh-h"><h3>Players &amp; teams</h3>${close}</div><ul class="plist">${ros.map(p=>`<li><span>${esc(p.name)}</span>${teams?`<select class="in" data-f="assign" data-p="${esc(p.id)}" aria-label="Team for ${esc(p.name)}">${inT.some(t=>t.id===teamOf(G,p))?'':'<option value="" selected>Not playing</option>'}${inT.map(t=>`<option value="${esc(t.id)}" ${teamOf(G,p)===t.id?'selected':''}>${esc(t.name)}</option>`).join('')}</select>`:(G.order.includes(p.id)?'<span class="mute">Playing</span>':`<button class="btn sm" data-a="addLate" data-p="${esc(p.id)}">Add</button>`)}</li>`).join('')||'<li><span class="mute">No players yet</span></li>'}</ul>`}
   else if(A.sheet==='pmenu'){h=`<div class="grab"></div><div class="sh-h"><h3>Menu</h3>${close}</div><div class="menu"><button class="btn" data-a="sheet" data-s="scores">Scores</button><button class="btn warn" data-a="askLeave">Leave game</button></div>`}}
@@ -667,6 +733,13 @@ function showRoll(cat){const el=$('roll'),i=Math.max(0,CATS.findIndex(c=>c.k===c
  try{wh.animate([{transform:'rotate(0deg)'},{transform:`rotate(${1080-i*60}deg)`}],{duration:850,easing:'cubic-bezier(.15,.7,.2,1)',fill:'forwards'})}catch(e){}
  clearTimeout(rollT);setTimeout(()=>lab.classList.add('on'),650);rollT=setTimeout(hideRoll,1250)}
 function hideRoll(){clearTimeout(rollT);const el=$('roll');el.classList.remove('on');el.innerHTML=''}
+/* answer timer: the bar and seconds are drawn here (not in render) so repaints don't restart it */
+function tmDraw(){const el=document.querySelector('.tmr:not(.off):not(.up)'),m=el&&M(),l=tLeft(m);if(l==null)return;
+ el.querySelector('i').style.width=(l/m.tl/10)+'%';el.querySelector('b').textContent=Math.ceil(l/1000)+' s';el.classList.toggle('low',l<=5000)}
+function tick(){const m=A.view==='game'?M():null,l=tLeft(m);tmDraw();if(l==null)return;const k=akOf(m);if(l>0){A.tRun=k;return}if(A.tUp===k)return;A.tUp=k;if(A.tRun===k)beep();
+ if(A.role==='host'&&m.mode==='live'&&m.lk!==k){m.frz={ak:k,p:livePicks(m)};m.lk=k;afterChange()}else paint()}/* host freezes live picks at zero: late picks don't count */
+function beep(){try{const ac=A.ac;if(!ac)return;if(ac.state==='suspended')ac.resume();const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.frequency.value=880;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.25,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+.35);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.4)}catch(e){}}
+setInterval(tick,200);
 let toastT=0;function toast(t){const el=$('toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),2800)}
 
 /* ---------- actions ---------- */
@@ -692,6 +765,13 @@ function act(a,d){const n=x=>parseInt(x,10);let S;
   case 'togCat':S=tgtS(d);if(S.cats[d.k]>0){if(CATS.filter(c=>S.cats[c.k]>0).length<=1){toast('Keep at least one category on.');break}S.cats[d.k]=0}else S.cats[d.k]=2;changed(d);break;
   case 'setW':S=tgtS(d);S.cats[d.k]=n(d.w);changed(d);break;
   case 'preset':S=tgtS(d);CATS.forEach(c=>S.cats[c.k]=2);changed(d);toast('All categories set to Normal.');break;
+  case 'dmode':S=tgtS(d);S.dmode=d.v;changed(d);break;
+  case 'more':A.more[d.t||'d']=!A.more[d.t||'d'];paint();break;
+  case 'era':case 'mix':{S=tgtS(d);const o=S[a];if(o[d.k]&&Object.values(o).filter(Boolean).length<=1){toast(a==='era'?'Keep at least one era on.':'Keep at least one type on.');break}o[d.k]=!o[d.k];changed(d);break}
+  case 'canada':S=tgtS(d);S.canada=d.v;changed(d);break;
+  case 'timer':S=tgtS(d);S.timer=n(d.v);changed(d);break;
+  case 'shuffle':case 'facts':S=tgtS(d);S[a]=!S[a];changed(d);break;
+  case 'moreReset':S=tgtS(d);['era','mix','canada','timer','shuffle','facts'].forEach(k=>S[k]=clone(DEF[k]));changed(d);toast('More options are back to the defaults.');break;
   case 'togDiff':S=tgtS(d);if(S.diffs[d.d]&&Object.values(S.diffs).filter(Boolean).length<=1){toast('Keep at least one difficulty on.');break}S.diffs[d.d]=!S.diffs[d.d];changed(d);break;
   case 'resetSeen':ask('Reset seen questions?','Questions you’ve already played on this phone can come up again.','Reset',()=>{A.used.clear();store.set('used',[]);toast('Seen questions reset.');paint()});break;
   case 'addTeam':D.teams.push({id:uid('t'),name:'Team '+(D.teams.length+1),members:[]});saveDraft();paint();break;
@@ -745,7 +825,9 @@ function field(f,v,d,el){const i=parseInt(d.i,10);
   case 'assign':{const G=A.G;G.assign={...G.assign};if(v)G.assign[d.p]=v;else delete G.assign[d.p];afterChange();break}}}
 
 /* ---------- events & init ---------- */
-document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;if(b.id==='scrim'&&A.modal)return;e.preventDefault();act(b.dataset.a,b.dataset)});
+document.addEventListener('click',e=>{/* the timer beep needs an AudioContext made inside a user gesture */
+ if(!A.ac){const m=M();if(D.S.timer||(m&&m.S&&m.S.timer))try{const C=window.AudioContext||window.webkitAudioContext;if(C)A.ac=new C()}catch(x){}}
+ const b=e.target.closest('[data-a]');if(!b||b.disabled)return;if(b.id==='scrim'&&A.modal)return;e.preventDefault();act(b.dataset.a,b.dataset)});
 document.addEventListener('input',e=>{const t=e.target;if(t.tagName!=='SELECT'&&t.dataset&&t.dataset.f)field(t.dataset.f,t.value,t.dataset,t)});
 document.addEventListener('change',e=>{const t=e.target;if(t.tagName==='SELECT'&&t.dataset.f)field(t.dataset.f,t.value,t.dataset,t)});
 document.addEventListener('keydown',e=>{const t=e.target;if(e.key==='Enter'&&t.dataset&&t.dataset.enter){e.preventDefault();act(t.dataset.enter,t.dataset)}if(e.key==='Escape'){if(A.modal){A.modal=null;paint()}else if(A.sheet){A.sheet=null;paint()}else if($('roll').classList.contains('on'))hideRoll()}});
