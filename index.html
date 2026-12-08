@@ -78,6 +78,13 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pie Night">
+<meta name="theme-color" content="#111827">
 </head>
 <body>
 <div id="app">
@@ -554,7 +561,14 @@ function paint(){const r=render();
  for(const [p,h] of Object.entries(r.parts)){if(A.parts[p]!==h){const el=$('r-'+p);if(el){el.innerHTML=h;A.parts[p]=h}}}
  /* a new question starts at the top, even if the last reveal was scrolled down to read the fact */
  {const m=A.view==='game'?M():null,qk=m&&m.status==='play'&&m.q?m.gid+':'+m.qNo:'';if(qk!==A.qk){A.qk=qk;if(qk)window.scrollTo(0,0)}}
- paintSheet();paintModal();maybeRoll();tmDraw()}
+ paintSheet();paintModal();maybeRoll();tmDraw();wakeSync()}
+/* keep the screen on while a game is open (a phone that dims and locks mid-game can drop out of live play); does nothing where unsupported */
+let wakeL=null,wakeBusy=false;
+function wakeWant(){if(A.view!=='game'||document.visibilityState!=='visible')return false;const m=M();return !(m&&m.status==='final')}
+async function wakeSync(){if(wakeBusy)return;wakeBusy=true;try{const want=wakeWant();
+ if(want&&!wakeL&&navigator.wakeLock){const l=await navigator.wakeLock.request('screen');wakeL=l;l.addEventListener('release',()=>{if(wakeL===l)wakeL=null})}
+ else if(!want&&wakeL){const l=wakeL;wakeL=null;await l.release()}}catch(e){}finally{wakeBusy=false}}
+document.addEventListener('visibilitychange',()=>{wakeSync()});
 function render(){switch(A.view){
  case 'home':return{k:'home',parts:{main:vHome()}};
  case 'setup':return{k:'setup',parts:vSetup()};
