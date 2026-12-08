@@ -1,5 +1,447 @@
 [
 {
+"id": "art2-001",
+"category": "arts",
+"difficulty": "easy",
+"question": "In which province is 'Anne of Green Gables' set?",
+"options": [
+"Nova Scotia",
+"Prince Edward Island",
+"New Brunswick",
+"Ontario"
+],
+"answer": 1,
+"fact": "Author L. M. Montgomery grew up in Cavendish, PEI, the model for Anne's village of Avonlea.",
+"year": 1908,
+"sub": null,
+"canada": true
+},
+{
+"id": "art2-002",
+"category": "arts",
+"difficulty": "easy",
+"question": "Who wrote 'The Old Man and the Sea'?",
+"options": [
+"John Steinbeck",
+"William Faulkner",
+"Ernest Hemingway",
+"Herman Melville"
+],
+"answer": 2,
+"fact": "The 1952 novella won a Pulitzer Prize and helped Hemingway win the Nobel Prize in 1954.",
+"year": 1952,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-003",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which pop artist famously painted Campbell's Soup cans?",
+"options": [
+"Roy Lichtenstein",
+"Keith Haring",
+"Andy Warhol",
+"Jasper Johns"
+],
+"answer": 2,
+"fact": "His 1962 series has 32 canvases, one for each soup flavour Campbell's sold at the time.",
+"year": 1962,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-004",
+"category": "arts",
+"difficulty": "easy",
+"question": "Who wrote 'Les Misérables'?",
+"options": [
+"Alexandre Dumas",
+"Gustave Flaubert",
+"Émile Zola",
+"Victor Hugo"
+],
+"answer": 3,
+"fact": "Hugo also wrote 'The Hunchback of Notre-Dame'; 'Les Misérables' came out in 1862.",
+"year": 1862,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-006",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Greek myth, who flew too close to the Sun on wings of feathers and wax?",
+"options": [
+"Icarus",
+"Daedalus",
+"Perseus",
+"Phaethon"
+],
+"answer": 0,
+"fact": "The wings were made by his father, the inventor Daedalus, to escape from Crete.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-007",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'Harry Potter and the Philosopher's Stone', what is the name of Hagrid's three-headed dog?",
+"options": [
+"Fang",
+"Norbert",
+"Fluffy",
+"Buckbeak"
+],
+"answer": 2,
+"fact": "Fluffy guards the trapdoor leading to the Stone and falls asleep whenever music plays.",
+"year": 1997,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-008",
+"category": "arts",
+"difficulty": "easy",
+"question": "When the Statue of Liberty was unveiled in 1886, what colour was it?",
+"options": [
+"Pale green",
+"Stone grey",
+"Marble white",
+"Copper brown"
+],
+"answer": 3,
+"fact": "Its thin copper skin gradually weathered into the green patina we see today.",
+"year": 1886,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-009",
+"category": "arts",
+"difficulty": "easy",
+"question": "Before writing Sherlock Holmes, Arthur Conan Doyle trained for which profession?",
+"options": [
+"Doctor",
+"Lawyer",
+"Police detective",
+"Journalist"
+],
+"answer": 0,
+"fact": "Holmes's sharp powers of observation were partly inspired by Doyle's Edinburgh teacher, Dr Joseph Bell.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-010",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who painted 'American Gothic', the stern farmer with a pitchfork beside a woman?",
+"options": [
+"Grant Wood",
+"Norman Rockwell",
+"Edward Hopper",
+"Andrew Wyeth"
+],
+"answer": 0,
+"fact": "The models were Wood's sister and his dentist; the 1930 painting belongs to the Art Institute of Chicago.",
+"year": 1930,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-011",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who composed the opera 'Aida'?",
+"options": [
+"Giacomo Puccini",
+"Gioachino Rossini",
+"Giuseppe Verdi",
+"Richard Wagner"
+],
+"answer": 2,
+"fact": "Set in ancient Egypt, it premiered in Cairo in 1871.",
+"year": 1871,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-012",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who painted 'The Night Watch'?",
+"options": [
+"Johannes Vermeer",
+"Rembrandt",
+"Frans Hals",
+"Peter Paul Rubens"
+],
+"answer": 1,
+"fact": "Finished in 1642, the huge group portrait is the star of Amsterdam's Rijksmuseum.",
+"year": 1642,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-013",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who wrote 'One Hundred Years of Solitude'?",
+"options": [
+"Isabel Allende",
+"Jorge Luis Borges",
+"Mario Vargas Llosa",
+"Gabriel García Márquez"
+],
+"answer": 3,
+"fact": "The 1967 novel follows the Buendía family in the fictional town of Macondo.",
+"year": 1967,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-014",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which architect led the 2008 redesign of Toronto's Art Gallery of Ontario?",
+"options": [
+"Daniel Libeskind",
+"Frank Gehry",
+"Moshe Safdie",
+"Arthur Erickson"
+],
+"answer": 1,
+"fact": "Toronto-born Gehry also designed Bilbao's Guggenheim; the ROM's angular Crystal is by Daniel Libeskind.",
+"year": 2008,
+"sub": null,
+"canada": true
+},
+{
+"id": "art2-015",
+"category": "arts",
+"difficulty": "medium",
+"question": "Frida Kahlo was married to which fellow Mexican artist?",
+"options": [
+"Diego Rivera",
+"José Clemente Orozco",
+"David Alfaro Siqueiros",
+"Rufino Tamayo"
+],
+"answer": 0,
+"fact": "The famous muralist married Kahlo twice: in 1929, and again in 1940 after a divorce.",
+"year": 1929,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-016",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who wrote the play 'Waiting for Godot'?",
+"options": [
+"Harold Pinter",
+"Tom Stoppard",
+"Eugène Ionesco",
+"Samuel Beckett"
+],
+"answer": 3,
+"fact": "Beckett, an Irishman living in Paris, wrote it in French first; it premiered there in 1953.",
+"year": 1953,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-020",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which composer wrote '4′33″', a piece in which the performer plays no notes at all?",
+"options": [
+"Philip Glass",
+"John Cage",
+"Steve Reich",
+"Erik Satie"
+],
+"answer": 1,
+"fact": "Pianist David Tudor premiered it in 1952; the 'music' is whatever sounds the room provides.",
+"year": 1952,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-021",
+"category": "arts",
+"difficulty": "medium",
+"question": "Dr. Seuss wrote 'Green Eggs and Ham' to win a bet that he couldn't write a book using only how many different words?",
+"options": [
+"25",
+"50",
+"100",
+"200"
+],
+"answer": 1,
+"fact": "The bet was made by his publisher, Bennett Cerf; the 1960 book became one of Seuss's bestsellers.",
+"year": 1960,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-022",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which much-loved children's author flew fighter planes for Britain's Royal Air Force in WWII?",
+"options": [
+"C. S. Lewis",
+"A. A. Milne",
+"Roald Dahl",
+"Enid Blyton"
+],
+"answer": 2,
+"fact": "Dahl crash-landed in the North African desert in 1940 and later flew Hurricanes over Greece.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-023",
+"category": "arts",
+"difficulty": "medium",
+"question": "Painter Emily Carr is best known for depicting the forests and Indigenous villages of which province?",
+"options": [
+"Ontario",
+"Quebec",
+"Alberta",
+"British Columbia"
+],
+"answer": 3,
+"fact": "Also a writer, she won a Governor General's Award in 1941 for her book 'Klee Wyck'.",
+"year": null,
+"sub": null,
+"canada": true
+},
+{
+"id": "art2-024",
+"category": "arts",
+"difficulty": "hard",
+"question": "In Greek mythology, which Muse presided over epic poetry?",
+"options": [
+"Clio",
+"Erato",
+"Thalia",
+"Calliope"
+],
+"answer": 3,
+"fact": "Clio was the Muse of history, Erato of love poetry and Thalia of comedy.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-025",
+"category": "arts",
+"difficulty": "hard",
+"question": "Marcel Duchamp's 1917 'Fountain', a signed urinal, is a landmark of which art movement?",
+"options": [
+"Dada",
+"Surrealism",
+"Futurism",
+"Cubism"
+],
+"answer": 0,
+"fact": "Duchamp signed it 'R. Mutt'; the original was lost, and the ones in museums are later replicas.",
+"year": 1917,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-026",
+"category": "arts",
+"difficulty": "hard",
+"question": "Who painted the fantastical triptych 'The Garden of Earthly Delights'?",
+"options": [
+"Pieter Bruegel the Elder",
+"Hieronymus Bosch",
+"Jan van Eyck",
+"Albrecht Dürer"
+],
+"answer": 1,
+"fact": "Painted around 1500 by the Dutch master, it now hangs in Madrid's Prado Museum.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-027",
+"category": "arts",
+"difficulty": "hard",
+"question": "Gustav Klimt, painter of 'The Kiss', came from which country?",
+"options": [
+"Germany",
+"Switzerland",
+"Austria",
+"Hungary"
+],
+"answer": 2,
+"fact": "Klimt co-founded the Vienna Secession; 'The Kiss' is displayed at Vienna's Belvedere.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-028",
+"category": "arts",
+"difficulty": "hard",
+"question": "Who stole the Mona Lisa from the Louvre in 1911?",
+"options": [
+"Vincenzo Peruggia",
+"Pablo Picasso",
+"Guillaume Apollinaire",
+"Adam Worth"
+],
+"answer": 0,
+"fact": "The poet Apollinaire was briefly jailed and Picasso questioned; the painting resurfaced in Florence in 1913.",
+"year": 1911,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-029",
+"category": "arts",
+"difficulty": "hard",
+"question": "In 1926, crime writer Agatha Christie mysteriously vanished for how many days?",
+"options": [
+"3",
+"11",
+"30",
+"60"
+],
+"answer": 1,
+"fact": "She was found at a Harrogate spa hotel, registered under the surname of her husband's mistress.",
+"year": 1926,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-030",
+"category": "arts",
+"difficulty": "hard",
+"question": "Which Shakespeare play contains the famous stage direction 'Exit, pursued by a bear'?",
+"options": [
+"The Tempest",
+"As You Like It",
+"The Winter's Tale",
+"Cymbeline"
+],
+"answer": 2,
+"fact": "The unlucky character chased offstage is Antigonus, a Sicilian lord.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
 "id": "art-001",
 "category": "arts",
 "difficulty": "medium",
@@ -2057,6 +2499,431 @@
 "canada": false
 },
 {
+"id": "geo2-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital of Turkey?",
+"options": [
+"Istanbul",
+"Ankara",
+"Izmir",
+"Antalya"
+],
+"answer": 1,
+"fact": "Atatürk made Ankara the capital in 1923; Istanbul is still Turkey's largest city.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-002",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital of Brazil?",
+"options": [
+"Rio de Janeiro",
+"São Paulo",
+"Salvador",
+"Brasília"
+],
+"answer": 3,
+"fact": "Brasília was purpose-built inland and replaced Rio de Janeiro as the capital in 1960.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-003",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Great Barrier Reef lies off the coast of which Australian state?",
+"options": [
+"Queensland",
+"New South Wales",
+"Western Australia",
+"Victoria"
+],
+"answer": 0,
+"fact": "Stretching about 2,300 km, it is the world's largest coral reef system.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-004",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Strait of Gibraltar separates Spain from which African country?",
+"options": [
+"Algeria",
+"Tunisia",
+"Morocco",
+"Libya"
+],
+"answer": 2,
+"fact": "At its narrowest, the strait is under 15 km wide; on clear days you can see Morocco from Spain.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-007",
+"category": "geography",
+"difficulty": "easy",
+"question": "The village with the famously long name Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch is in which country?",
+"options": [
+"Scotland",
+"Ireland",
+"Wales",
+"Iceland"
+],
+"answer": 2,
+"fact": "Locals usually shorten it to Llanfairpwll; it sits on the island of Anglesey.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-008",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which US city is nicknamed 'The Big Easy'?",
+"options": [
+"Memphis",
+"Nashville",
+"Miami",
+"New Orleans"
+],
+"answer": 3,
+"fact": "It's also called the Crescent City, after the bend in the Mississippi River it sits on.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-009",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Galápagos Islands belong to which country?",
+"options": [
+"Ecuador",
+"Peru",
+"Chile",
+"Colombia"
+],
+"answer": 0,
+"fact": "The islands lie more than 900 km off the mainland and straddle the equator.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-010",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which mountain range is traditionally seen as dividing European Russia from Siberia?",
+"options": [
+"Caucasus",
+"Ural Mountains",
+"Altai Mountains",
+"Carpathians"
+],
+"answer": 1,
+"fact": "The Urals stretch roughly 2,500 km from the Arctic coast down toward Kazakhstan.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-011",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Matterhorn straddles the border between Switzerland and which country?",
+"options": [
+"Austria",
+"France",
+"Germany",
+"Italy"
+],
+"answer": 3,
+"fact": "Italians call it Monte Cervino; the Swiss resort of Zermatt sits at its foot.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-012",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Okavango Delta, a vast inland delta that never reaches the sea, is in which country?",
+"options": [
+"Botswana",
+"Namibia",
+"Zambia",
+"Zimbabwe"
+],
+"answer": 0,
+"fact": "The Okavango River spreads out into the Kalahari, where most of its water evaporates instead of reaching an ocean.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-013",
+"category": "geography",
+"difficulty": "medium",
+"question": "Into which body of water does the Danube River flow?",
+"options": [
+"Adriatic Sea",
+"Aegean Sea",
+"Caspian Sea",
+"Black Sea"
+],
+"answer": 3,
+"fact": "It empties through a huge delta on the Romania–Ukraine border, mostly in Romania.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-014",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which is the only US state that borders exactly one other state?",
+"options": [
+"Florida",
+"Maine",
+"Washington",
+"Delaware"
+],
+"answer": 1,
+"fact": "Maine's only state neighbour is New Hampshire; the rest of its land border is with Quebec and New Brunswick.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-015",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which is Canada's largest province by area?",
+"options": [
+"Ontario",
+"British Columbia",
+"Quebec",
+"Alberta"
+],
+"answer": 2,
+"fact": "Quebec covers about 1.5 million km², though the territory of Nunavut is even bigger.",
+"year": null,
+"sub": null,
+"canada": true
+},
+{
+"id": "geo2-016",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which Canadian city lies directly south of downtown Detroit?",
+"options": [
+"Sarnia",
+"Windsor",
+"London",
+"Niagara Falls"
+],
+"answer": 1,
+"fact": "Thanks to a bend in the Detroit River, you head south from Detroit to reach Canada.",
+"year": null,
+"sub": null,
+"canada": true
+},
+{
+"id": "geo2-020",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which country's official national animal is the unicorn?",
+"options": [
+"Wales",
+"Scotland",
+"Ireland",
+"Norway"
+],
+"answer": 1,
+"fact": "Two unicorns once supported Scotland's royal arms; today one appears on the UK's royal coat of arms.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-021",
+"category": "geography",
+"difficulty": "medium",
+"question": "Point Roberts, a sliver of the US that you can reach by land only through Canada, belongs to which state?",
+"options": [
+"Washington",
+"Minnesota",
+"Maine",
+"Michigan"
+],
+"answer": 0,
+"fact": "Cut off by the 49th parallel, it dangles below British Columbia; Minnesota's Northwest Angle is similarly isolated.",
+"year": null,
+"sub": null,
+"canada": true
+},
+{
+"id": "geo2-022",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which African country splits its government among three capital cities?",
+"options": [
+"Nigeria",
+"Kenya",
+"Egypt",
+"South Africa"
+],
+"answer": 3,
+"fact": "Pretoria is the executive capital, Cape Town the legislative and Bloemfontein the judicial.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-023",
+"category": "geography",
+"difficulty": "medium",
+"question": "Lake Hillier, famous for its bubblegum-pink water, is in which country?",
+"options": [
+"Australia",
+"Senegal",
+"Bolivia",
+"Canada"
+],
+"answer": 0,
+"fact": "Salt-loving microalgae and bacteria are thought to give the Western Australian lake its colour.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-024",
+"category": "geography",
+"difficulty": "hard",
+"question": "Counting overseas territories, which country spans the most time zones?",
+"options": [
+"Russia",
+"United States",
+"France",
+"United Kingdom"
+],
+"answer": 2,
+"fact": "With territories from French Polynesia to New Caledonia, France uses 12 time zones, or 13 counting its Antarctic claim.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-025",
+"category": "geography",
+"difficulty": "hard",
+"question": "Liechtenstein and which other country are the world's only doubly landlocked nations?",
+"options": [
+"Uzbekistan",
+"Kazakhstan",
+"Mongolia",
+"Afghanistan"
+],
+"answer": 0,
+"fact": "Doubly landlocked means every neighbour is landlocked too; all five of Uzbekistan's neighbours lack an ocean coast.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-026",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which African country was called Upper Volta until 1984?",
+"options": [
+"Niger",
+"Mali",
+"Chad",
+"Burkina Faso"
+],
+"answer": 3,
+"fact": "The new name, chosen under Thomas Sankara, roughly means 'land of upright people'.",
+"year": 1984,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-027",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which is the largest country lying entirely within Europe?",
+"options": [
+"Ukraine",
+"France",
+"Spain",
+"Sweden"
+],
+"answer": 0,
+"fact": "Russia and Turkey are bigger but span two continents; Ukraine covers about 600,000 km².",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-028",
+"category": "geography",
+"difficulty": "hard",
+"question": "The town of Boring, which teamed up with the village of Dull in Scotland in 2012, is in which US state?",
+"options": [
+"Ohio",
+"Kansas",
+"Oregon",
+"Nebraska"
+],
+"answer": 2,
+"fact": "Boring is named after William H. Boring, an early settler; Bland, Australia, later joined the so-called 'Trinity of Tedium'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-029",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which US state has the only non-rectangular state flag?",
+"options": [
+"Texas",
+"Ohio",
+"Alaska",
+"Hawaii"
+],
+"answer": 1,
+"fact": "Ohio's swallowtail-shaped flag is known as a burgee.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-030",
+"category": "geography",
+"difficulty": "hard",
+"question": "The 'Door to Hell', a natural-gas crater famous for its decades-long fire, is in which country?",
+"options": [
+"Azerbaijan",
+"Iran",
+"Kazakhstan",
+"Turkmenistan"
+],
+"answer": 3,
+"fact": "The Darvaza crater lies in the Karakum Desert; geologists are thought to have lit it to burn off escaping gas.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
 "id": "his-001",
 "category": "history",
 "difficulty": "easy",
@@ -2204,7 +3071,7 @@
 "Yuri Andropov"
 ],
 "answer": 2,
-"fact": "He resigned on December 25, 1991, and the Soviet Union formally dissolved the next day.",
+"fact": "He resigned on December 25, 1991; that evening the Soviet flag over the Kremlin was lowered for the last time.",
 "year": 1991,
 "sub": null,
 "canada": false
@@ -2833,7 +3700,7 @@
 "Hernán Cortés"
 ],
 "answer": 0,
-"fact": "Only the Victoria, one of five ships, made it back to Spain in 1522, with just 18 of the crew.",
+"fact": "Of the five ships that set out, only the Victoria completed the voyage, reaching Spain in September 1522 with just 18 men aboard.",
 "year": 1522,
 "sub": null,
 "canada": false
@@ -2901,7 +3768,7 @@
 "Operation Torch"
 ],
 "answer": 1,
-"fact": "It was named after a room in the cliffs below Dover Castle that once housed a dynamo.",
+"fact": "Vice Admiral Bertram Ramsay directed it from tunnels beneath Dover Castle, and over 338,000 Allied soldiers were rescued.",
 "year": 1940,
 "sub": null,
 "canada": false
@@ -2981,7 +3848,7 @@
 "question": "Which of these was established first?",
 "options": [
 "The Ottoman Empire",
-"The Aztec city of Tenochtitlan",
+"Tenochtitlan",
 "China's Ming dynasty",
 "The University of Oxford"
 ],
@@ -3039,6 +3906,448 @@
 "answer": 1,
 "fact": "Sultan Mehmed II was just 21 when his forces took the city, ending the Byzantine Empire.",
 "year": 1453,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-001",
+"category": "history",
+"difficulty": "easy",
+"question": "Napoleon's final defeat, in 1815, came at which battle?",
+"options": [
+"Austerlitz",
+"Leipzig",
+"Waterloo",
+"Trafalgar"
+],
+"answer": 2,
+"fact": "Wellington and the Prussian commander Blücher beat him near Brussels; he was then exiled to Saint Helena.",
+"year": 1815,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-002",
+"category": "history",
+"difficulty": "easy",
+"question": "Which ship carried the Pilgrims to North America in 1620?",
+"options": [
+"Santa María",
+"Mayflower",
+"Endeavour",
+"Golden Hind"
+],
+"answer": 1,
+"fact": "The Pilgrims founded Plymouth Colony in what is now Massachusetts.",
+"year": 1620,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-003",
+"category": "history",
+"difficulty": "easy",
+"question": "Which of the Seven Wonders of the Ancient World is the only one still standing?",
+"options": [
+"Hanging Gardens of Babylon",
+"Colossus of Rhodes",
+"Temple of Artemis",
+"Great Pyramid of Giza"
+],
+"answer": 3,
+"fact": "It was the tallest human-made structure on Earth for more than 3,800 years.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-004",
+"category": "history",
+"difficulty": "easy",
+"question": "What was the name of the first artificial satellite, launched in 1957?",
+"options": [
+"Sputnik 1",
+"Explorer 1",
+"Vostok 1",
+"Luna 1"
+],
+"answer": 0,
+"fact": "The Soviet satellite was a polished metal sphere about 58 cm wide that beeped radio signals back to Earth.",
+"year": 1957,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-006",
+"category": "history",
+"difficulty": "easy",
+"question": "Hadrian's Wall, the Roman frontier in Britain, lies entirely within which modern country?",
+"options": [
+"England",
+"Scotland",
+"Wales",
+"Northern Ireland"
+],
+"answer": 0,
+"fact": "Begun around AD 122, it runs about 117 km coast to coast and stays south of the Scottish border.",
+"year": 122,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-007",
+"category": "history",
+"difficulty": "easy",
+"question": "The wreck of the Endurance was found in Antarctica's Weddell Sea in 2022. Whose expedition ship was it?",
+"options": [
+"Robert Falcon Scott",
+"Ernest Shackleton",
+"Roald Amundsen",
+"John Franklin"
+],
+"answer": 1,
+"fact": "It sank in 1915 and was found about 3,000 m down, remarkably well preserved.",
+"year": 2022,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-008",
+"category": "history",
+"difficulty": "easy",
+"question": "The 1932 'Great Emu War', in which soldiers with machine guns battled flocks of birds, took place in which country?",
+"options": [
+"New Zealand",
+"South Africa",
+"Argentina",
+"Australia"
+],
+"answer": 3,
+"fact": "The emus proved so hard to hit that the birds are widely joked to have won.",
+"year": 1932,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-009",
+"category": "history",
+"difficulty": "easy",
+"question": "The Roman town of Pompeii was buried in AD 79 by the eruption of which volcano?",
+"options": [
+"Etna",
+"Vesuvius",
+"Stromboli",
+"Vulcano"
+],
+"answer": 1,
+"fact": "The ash preserved the town so well that excavators have found carbonised loaves of bread.",
+"year": 79,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-010",
+"category": "history",
+"difficulty": "medium",
+"question": "In which year did Canadian troops capture Vimy Ridge?",
+"options": [
+"1915",
+"1916",
+"1917",
+"1918"
+],
+"answer": 2,
+"fact": "It was the first time all four Canadian divisions attacked together; the battle began on Easter Monday, April 9.",
+"year": 1917,
+"sub": null,
+"canada": true
+},
+{
+"id": "his2-011",
+"category": "history",
+"difficulty": "medium",
+"question": "Which British general was killed at the Battle of Queenston Heights in 1812?",
+"options": [
+"James Wolfe",
+"John Graves Simcoe",
+"Isaac Brock",
+"Guy Carleton"
+],
+"answer": 2,
+"fact": "Brock's Monument now towers over the battlefield near Niagara-on-the-Lake.",
+"year": 1812,
+"sub": null,
+"canada": true
+},
+{
+"id": "his2-012",
+"category": "history",
+"difficulty": "medium",
+"question": "Cleopatra VII, the famous queen of Egypt, came from a dynasty of what origin?",
+"options": [
+"Egyptian",
+"Macedonian Greek",
+"Roman",
+"Persian"
+],
+"answer": 1,
+"fact": "Her Ptolemaic dynasty descended from one of Alexander the Great's generals.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-013",
+"category": "history",
+"difficulty": "medium",
+"question": "Who was the first woman to fly solo across the Atlantic Ocean?",
+"options": [
+"Bessie Coleman",
+"Amelia Earhart",
+"Amy Johnson",
+"Beryl Markham"
+],
+"answer": 1,
+"fact": "In May 1932 she flew from Harbour Grace, Newfoundland, and landed in a pasture near Derry, Northern Ireland.",
+"year": 1932,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-014",
+"category": "history",
+"difficulty": "medium",
+"question": "Which country did the Soviet Union invade in December 1979?",
+"options": [
+"Afghanistan",
+"Iran",
+"Poland",
+"Czechoslovakia"
+],
+"answer": 0,
+"fact": "The war lasted nearly a decade; the last Soviet troops withdrew in February 1989.",
+"year": 1979,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-015",
+"category": "history",
+"difficulty": "medium",
+"question": "Which Aztec emperor ruled when Hernán Cortés arrived in Mexico?",
+"options": [
+"Cuauhtémoc",
+"Atahualpa",
+"Itzcóatl",
+"Moctezuma II"
+],
+"answer": 3,
+"fact": "Cortés landed in 1519; Moctezuma died in 1520 while held captive by the Spanish.",
+"year": 1519,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-016",
+"category": "history",
+"difficulty": "medium",
+"question": "Who was crowned 'Emperor of the Romans' by Pope Leo III on Christmas Day in the year 800?",
+"options": [
+"Charlemagne",
+"Otto I",
+"Clovis I",
+"Pepin the Short"
+],
+"answer": 0,
+"fact": "Charlemagne, king of the Franks, ruled much of western Europe from his capital at Aachen.",
+"year": 800,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-019",
+"category": "history",
+"difficulty": "medium",
+"question": "Which Roman emperor, according to ancient writers, planned to make his favourite horse a consul?",
+"options": [
+"Nero",
+"Commodus",
+"Caligula",
+"Tiberius"
+],
+"answer": 2,
+"fact": "The horse, Incitatus, reportedly had a marble stall and an ivory manger.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-020",
+"category": "history",
+"difficulty": "medium",
+"question": "The 1859 'Pig War', whose only casualty was a pig, was a border standoff between the United States and which country?",
+"options": [
+"Britain",
+"Mexico",
+"Spain",
+"Russia"
+],
+"answer": 0,
+"fact": "The dispute over the San Juan Islands was settled peacefully in 1872, with Germany's Kaiser as arbitrator.",
+"year": 1859,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-021",
+"category": "history",
+"difficulty": "medium",
+"question": "The Great Fire of London in 1666 started in a bakery on which street?",
+"options": [
+"Baker Street",
+"Fleet Street",
+"Drury Lane",
+"Pudding Lane"
+],
+"answer": 3,
+"fact": "It began in Thomas Farriner's bakery; the Monument now stands near the spot.",
+"year": 1666,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-022",
+"category": "history",
+"difficulty": "medium",
+"question": "Which female pharaoh was often portrayed wearing the ceremonial false beard of a king?",
+"options": [
+"Nefertiti",
+"Hatshepsut",
+"Nefertari",
+"Cleopatra VII"
+],
+"answer": 1,
+"fact": "She ruled Egypt as pharaoh for about two decades in the 15th century BC.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-023",
+"category": "history",
+"difficulty": "medium",
+"question": "Which city became the first capital of the Province of Canada, in 1841?",
+"options": [
+"Montreal",
+"Toronto",
+"Quebec City",
+"Kingston"
+],
+"answer": 3,
+"fact": "Kingston held the title until 1844; Queen Victoria later chose Ottawa, in 1857.",
+"year": 1841,
+"sub": null,
+"canada": true
+},
+{
+"id": "his2-024",
+"category": "history",
+"difficulty": "hard",
+"question": "Who first deciphered Egyptian hieroglyphs, using the Rosetta Stone, in 1822?",
+"options": [
+"Thomas Young",
+"Jean-François Champollion",
+"Howard Carter",
+"Flinders Petrie"
+],
+"answer": 1,
+"fact": "Thomas Young made early progress, but the French scholar Champollion cracked the system.",
+"year": 1822,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-025",
+"category": "history",
+"difficulty": "hard",
+"question": "Which Byzantine emperor built the Hagia Sophia that still stands in Istanbul?",
+"options": [
+"Constantine the Great",
+"Theodosius II",
+"Justinian I",
+"Basil II"
+],
+"answer": 2,
+"fact": "Finished in 537, it was turned into a mosque after the Ottoman conquest of 1453.",
+"year": 537,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-026",
+"category": "history",
+"difficulty": "hard",
+"question": "Which 1648 peace settlement ended the Thirty Years' War?",
+"options": [
+"Peace of Westphalia",
+"Treaty of Utrecht",
+"Treaty of Paris",
+"Peace of Augsburg"
+],
+"answer": 0,
+"fact": "Negotiated in Münster and Osnabrück, it is often seen as the birth of the modern system of sovereign states.",
+"year": 1648,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-027",
+"category": "history",
+"difficulty": "hard",
+"question": "Which was the first country to adopt Christianity as its official state religion?",
+"options": [
+"Roman Empire",
+"Ethiopia",
+"Georgia",
+"Armenia"
+],
+"answer": 3,
+"fact": "Tradition dates King Tiridates III's conversion to 301, decades before Rome made Christianity official.",
+"year": 301,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-029",
+"category": "history",
+"difficulty": "hard",
+"question": "In 1518, a 'dancing plague' broke out, with people dancing uncontrollably for days, in which city?",
+"options": [
+"Strasbourg",
+"Venice",
+"Prague",
+"Bruges"
+],
+"answer": 0,
+"fact": "It reportedly began with a single woman in July and soon swept up dozens of others.",
+"year": 1518,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-030",
+"category": "history",
+"difficulty": "hard",
+"question": "Which US president is the only one to have held a patent?",
+"options": [
+"Thomas Jefferson",
+"Herbert Hoover",
+"Abraham Lincoln",
+"Jimmy Carter"
+],
+"answer": 2,
+"fact": "His 1849 invention used inflatable chambers to lift boats over shoals, but it was never manufactured.",
+"year": 1849,
 "sub": null,
 "canada": false
 },
@@ -4006,7 +5315,7 @@
 "Ringo Starr"
 ],
 "answer": 0,
-"fact": "Ringo Starr, often assumed to be the baby of the group, was actually the oldest, born in July 1940.",
+"fact": "Ringo Starr, the last of the four to join, was actually the oldest Beatle, born in July 1940.",
 "year": 1962,
 "sub": "music",
 "canada": false
@@ -4304,7 +5613,7 @@
 "id": "mus-020",
 "category": "entertainment",
 "difficulty": "hard",
-"question": "Who wrote and first released the soul hit 'Respect' in 1965?",
+"question": "Who first recorded and released the soul hit 'Respect' in 1965?",
 "options": [
 "Aretha Franklin",
 "Sam Cooke",
@@ -4499,7 +5808,7 @@
 "Tina Turner"
 ],
 "answer": 0,
-"fact": "Dolly wrote it in 1973 as a farewell to her mentor and duet partner Porter Wagoner.",
+"fact": "Dolly wrote it as a farewell to her mentor and duet partner Porter Wagoner when she left his TV show.",
 "year": 1974,
 "sub": "music",
 "canada": false
@@ -4568,7 +5877,7 @@
 ],
 "answer": 2,
 "fact": "Barbie's full name is Barbara Millicent Roberts; Ken was named after creator Ruth Handler's son.",
-"year": 1959,
+"year": 1961,
 "sub": "games",
 "canada": false
 },
@@ -4712,7 +6021,7 @@
 "id": "mus-044",
 "category": "entertainment",
 "difficulty": "medium",
-"question": "In which country was the video game Tetris created in 1984?",
+"question": "In which country was the video game Tetris created?",
 "options": [
 "Japan",
 "United States",
@@ -4910,6 +6219,924 @@
 "fact": "'21' won the Grammy for Album of the Year in 2012.",
 "year": 2008,
 "sub": "music",
+"canada": false
+},
+{
+"id": "pm-002",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who voiced Puss in Boots, the swashbuckling cat introduced in Shrek 2?",
+"options": [
+"Javier Bardem",
+"Andy García",
+"Benicio del Toro",
+"Antonio Banderas"
+],
+"answer": 3,
+"fact": "Puss later headlined his own spin-off films, still voiced by Banderas.",
+"year": 2004,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-003",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Mean Girls, on which day of the week do the Plastics wear pink?",
+"options": [
+"Friday",
+"Monday",
+"Tuesday",
+"Wednesday"
+],
+"answer": 3,
+"fact": "Tina Fey wrote the film and also plays the math teacher, Ms. Norbury.",
+"year": 2004,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-004",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which actor broke his toes kicking a helmet in The Two Towers, with the painful take kept in the film?",
+"options": [
+"Viggo Mortensen",
+"Orlando Bloom",
+"Sean Astin",
+"John Rhys-Davies"
+],
+"answer": 0,
+"fact": "Aragorn's anguished scream in that scene was partly real pain, and Peter Jackson used the take.",
+"year": 2002,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-005",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "In Pixar's Cars, what is Lightning McQueen's racing number?",
+"options": [
+"43",
+"51",
+"86",
+"95"
+],
+"answer": 3,
+"fact": "The 95 is a nod to 1995, the year Pixar released Toy Story.",
+"year": 2006,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-006",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Avatar and Titanic director James Cameron was born in which country?",
+"options": [
+"United States",
+"Canada",
+"New Zealand",
+"United Kingdom"
+],
+"answer": 1,
+"fact": "Cameron was born in Kapuskasing, Ontario, and moved to California as a teenager.",
+"year": 1984,
+"sub": "film",
+"canada": true
+},
+{
+"id": "pm-007",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "How many Oscars did The Lord of the Rings: The Return of the King win?",
+"options": [
+"9",
+"10",
+"11",
+"12"
+],
+"answer": 2,
+"fact": "It won every one of the 11 Oscars it was nominated for, including Best Picture.",
+"year": 2003,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-008",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Inception, what object does Cobb use as his totem?",
+"options": [
+"A loaded die",
+"A spinning top",
+"A chess bishop",
+"A coin"
+],
+"answer": 1,
+"fact": "The top originally belonged to his late wife, Mal, played by Marion Cotillard.",
+"year": 2010,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-009",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Who voices Groot in Guardians of the Galaxy?",
+"options": [
+"Vin Diesel",
+"Bradley Cooper",
+"Dave Bautista",
+"Chris Pratt"
+],
+"answer": 0,
+"fact": "Bradley Cooper voices Groot's partner, Rocket, the gun-loving raccoon.",
+"year": 2014,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-010",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "At the 2017 Oscars, La La Land was wrongly announced as Best Picture. Which film had actually won?",
+"options": [
+"Moonlight",
+"Manchester by the Sea",
+"Hidden Figures",
+"Arrival"
+],
+"answer": 0,
+"fact": "Presenters Warren Beatty and Faye Dunaway had been handed the Best Actress envelope by mistake.",
+"year": 2017,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-011",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "At the end of Toy Story 3, Andy gives his toys to a little girl named what?",
+"options": [
+"Molly",
+"Hannah",
+"Emily",
+"Bonnie"
+],
+"answer": 3,
+"fact": "Andy passes the toys on to Bonnie just before he leaves for college.",
+"year": 2010,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-012",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Before winning an Oscar for Everything Everywhere All at Once, Ke Huy Quan was a child star in which film?",
+"options": [
+"Gremlins",
+"The Karate Kid",
+"Indiana Jones and the Temple of Doom",
+"The NeverEnding Story"
+],
+"answer": 2,
+"fact": "He played Indy's young sidekick, Short Round, and later played gadget-loving Data in The Goonies.",
+"year": 1984,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-013",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "In Pixar's Coco, how is Mamá Coco related to Miguel?",
+"options": [
+"Grandmother",
+"Great-grandmother",
+"Great-aunt",
+"Great-great-grandmother"
+],
+"answer": 1,
+"fact": "Her father turns out to be Héctor, the musician Miguel meets in the Land of the Dead.",
+"year": 2017,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-014",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which film finally won Leonardo DiCaprio his first Oscar?",
+"options": [
+"The Wolf of Wall Street",
+"The Departed",
+"The Revenant",
+"Titanic"
+],
+"answer": 2,
+"fact": "He won Best Actor for playing real-life frontiersman Hugh Glass.",
+"year": 2015,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-019",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Who won the very first season of the US version of Survivor in 2000?",
+"options": [
+"Richard Hatch",
+"Kelly Wiglesworth",
+"Rudy Boesch",
+"Sue Hawk"
+],
+"answer": 0,
+"fact": "Hatch edged out runner-up Kelly Wiglesworth in a close final jury vote.",
+"year": 2000,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-020",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In The Office (US), what crop does Dwight Schrute grow on his family farm?",
+"options": [
+"Beets",
+"Potatoes",
+"Turnips",
+"Pumpkins"
+],
+"answer": 0,
+"fact": "Schrute Farms also doubles as an agritourism bed and breakfast.",
+"year": 2005,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-021",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In The Office (US), Michael Scott leaves Scranton to move to Colorado with which woman?",
+"options": [
+"Jan Levinson",
+"Holly Flax",
+"Carol Stills",
+"Helene Beesly"
+],
+"answer": 1,
+"fact": "Holly, the HR rep who shares Michael's goofy sense of humour, is played by Amy Ryan.",
+"year": 2005,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-022",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "At the start of The Big Bang Theory, where does Penny work as a waitress?",
+"options": [
+"The Cheesecake Factory",
+"Olive Garden",
+"Applebee's",
+"Denny's"
+],
+"answer": 0,
+"fact": "Penny later quits waitressing to become a pharmaceutical sales rep.",
+"year": 2007,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-023",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In Hannah Montana, what is the name of the 'regular girl' who secretly lives as pop star Hannah?",
+"options": [
+"Miley Cyrus",
+"Miley Stewart",
+"Lilly Truscott",
+"Lola Luftnagle"
+],
+"answer": 1,
+"fact": "Her TV dad, Robby Ray, was played by her real-life dad, Billy Ray Cyrus.",
+"year": 2006,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-024",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "In the first High School Musical (2006), which singer supplied much of Troy Bolton's singing voice?",
+"options": [
+"Drew Seeley",
+"Corbin Bleu",
+"Jesse McCartney",
+"Nick Jonas"
+],
+"answer": 0,
+"fact": "Ottawa-born Seeley also co-wrote 'Get'cha Head in the Game' and sang Troy's parts on the concert tour.",
+"year": 2006,
+"sub": "tv",
+"canada": true
+},
+{
+"id": "pm-025",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Breaking Bad fans kept tossing what onto the roof of the real house used as Walter White's home?",
+"options": [
+"Pink teddy bears",
+"Pizzas",
+"Porkpie hats",
+"Rubber ducks"
+],
+"answer": 1,
+"fact": "Fans were copying a scene where Walter angrily hurls a whole pizza onto his own roof.",
+"year": 2008,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-026",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Before Breaking Bad, Bryan Cranston played Hal, the dad, in which sitcom?",
+"options": [
+"Malcolm in the Middle",
+"Everybody Loves Raymond",
+"The King of Queens",
+"Home Improvement"
+],
+"answer": 0,
+"fact": "Cranston also had a recurring role on Seinfeld as Tim Whatley, the dentist.",
+"year": 2000,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-027",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which pop star made a cameo as a singing Lannister soldier in Game of Thrones?",
+"options": [
+"Harry Styles",
+"Shawn Mendes",
+"Ed Sheeran",
+"Sam Smith"
+],
+"answer": 2,
+"fact": "He sang by a campfire with Lannister soldiers when Arya Stark stopped to share their meal.",
+"year": 2017,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-028",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In 2019, viewers spotted a stray modern coffee cup in an episode of which show's final season?",
+"options": [
+"Game of Thrones",
+"The Crown",
+"Vikings",
+"Outlander"
+],
+"answer": 0,
+"fact": "HBO later digitally erased the cup from the episode.",
+"year": 2019,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-029",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In Schitt's Creek, what is the name of the general store David opens?",
+"options": [
+"Blouse Barn",
+"Rosebud Boutique",
+"Café Tropical",
+"Rose Apothecary"
+],
+"answer": 3,
+"fact": "In 2020, Schitt's Creek swept all seven major comedy categories at the Emmys.",
+"year": 2015,
+"sub": "tv",
+"canada": true
+},
+{
+"id": "pm-030",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Who played Queen Elizabeth II in the first two seasons of The Crown?",
+"options": [
+"Olivia Colman",
+"Claire Foy",
+"Imelda Staunton",
+"Vanessa Kirby"
+],
+"answer": 1,
+"fact": "Olivia Colman took over for seasons 3 and 4, and Imelda Staunton for the final two.",
+"year": 2016,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-031",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In Squid Game, what is the first game the players face?",
+"options": [
+"Tug-of-war",
+"Red Light, Green Light",
+"Marbles",
+"Glass stepping stones"
+],
+"answer": 1,
+"fact": "The game is policed by a giant robotic doll that spots anyone who moves.",
+"year": 2021,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-032",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Before managing AFC Richmond, which sport did Ted Lasso coach in the US?",
+"options": [
+"American football",
+"Baseball",
+"Basketball",
+"Ice hockey"
+],
+"answer": 0,
+"fact": "Jason Sudeikis first played Ted in NBC Sports promos for its Premier League coverage.",
+"year": 2020,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-033",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "In Brooklyn Nine-Nine, what is the name of Captain Holt's corgi?",
+"options": [
+"Brie",
+"Cheddar",
+"Gouda",
+"Biscuit"
+],
+"answer": 1,
+"fact": "Captain Holt was played by Andre Braugher, beloved for his perfectly deadpan delivery.",
+"year": 2013,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-037",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which 2006 Amy Winehouse album includes the hit 'Rehab'?",
+"options": [
+"Frank",
+"Back to Black",
+"Lioness: Hidden Treasures",
+"Rockferry"
+],
+"answer": 1,
+"fact": "Mark Ronson and Salaam Remi produced Back to Black.",
+"year": 2006,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-038",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which OutKast member wrote and sang the 2003 hit 'Hey Ya!'?",
+"options": [
+"Big Boi",
+"CeeLo Green",
+"Pharrell Williams",
+"André 3000"
+],
+"answer": 3,
+"fact": "It came from The Love Below, André's half of the double album Speakerboxxx/The Love Below.",
+"year": 2003,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-039",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which band released 'Mr. Brightside' on its 2004 debut album, Hot Fuss?",
+"options": [
+"The Strokes",
+"The Killers",
+"Franz Ferdinand",
+"Kings of Leon"
+],
+"answer": 1,
+"fact": "The Killers formed in Las Vegas.",
+"year": 2004,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-040",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Gnarls Barkley, the duo behind 2006's 'Crazy', was CeeLo Green and which producer?",
+"options": [
+"Timbaland",
+"Pharrell Williams",
+"DJ Shadow",
+"Danger Mouse"
+],
+"answer": 3,
+"fact": "Danger Mouse first made waves with The Grey Album, which mashed up Jay-Z and the Beatles.",
+"year": 2006,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-041",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Taylor Swift's 'Love Story' comes from which of her albums?",
+"options": [
+"Speak Now",
+"Red",
+"Fearless",
+"Taylor Swift"
+],
+"answer": 2,
+"fact": "The song retells Romeo and Juliet, but with a happy ending.",
+"year": 2008,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-042",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Eminem's 'Lose Yourself' became the first rap song to win which award?",
+"options": [
+"Grammy for Song of the Year",
+"Grammy for Record of the Year",
+"Oscar for Best Original Song",
+"Golden Globe for Best Song"
+],
+"answer": 2,
+"fact": "Eminem wasn't at the 2003 ceremony; co-writer Luis Resto accepted the award for him.",
+"year": 2002,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-043",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which rapper features on Rihanna's 2007 hit 'Umbrella'?",
+"options": [
+"Jay-Z",
+"Kanye West",
+"Lil Wayne",
+"T.I."
+],
+"answer": 0,
+"fact": "'Umbrella' was the lead single from her third album, Good Girl Gone Bad.",
+"year": 2007,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-044",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "What was the title of Drake's 2010 debut studio album?",
+"options": [
+"Take Care",
+"Thank Me Later",
+"So Far Gone",
+"Nothing Was the Same"
+],
+"answer": 1,
+"fact": "So Far Gone was a mixtape, and Take Care became his second studio album.",
+"year": 2010,
+"sub": "music",
+"canada": true
+},
+{
+"id": "pm-045",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "What is The Weeknd's real first name?",
+"options": [
+"Abel",
+"Aubrey",
+"Shawn",
+"Daniel"
+],
+"answer": 0,
+"fact": "Abel Tesfaye grew up in Scarborough, Toronto, and broke out with the mixtape House of Balloons.",
+"year": 2011,
+"sub": "music",
+"canada": true
+},
+{
+"id": "pm-046",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Adele won an Oscar for the theme song of which James Bond film?",
+"options": [
+"Skyfall",
+"Spectre",
+"Quantum of Solace",
+"No Time to Die"
+],
+"answer": 0,
+"fact": "She co-wrote 'Skyfall' with producer Paul Epworth.",
+"year": 2012,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-047",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who produced Billie Eilish's 2019 debut album, When We All Fall Asleep, Where Do We Go?",
+"options": [
+"Jack Antonoff",
+"Mark Ronson",
+"Max Martin",
+"Finneas"
+],
+"answer": 3,
+"fact": "Finneas is her older brother; they made the album in his small bedroom studio at the family home.",
+"year": 2019,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-048",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The original 2017 version of Luis Fonsi's 'Despacito' featured which artist?",
+"options": [
+"Daddy Yankee",
+"Justin Bieber",
+"Bad Bunny",
+"J Balvin"
+],
+"answer": 0,
+"fact": "Justin Bieber joined a later remix, which helped push the song to No. 1 in the US.",
+"year": 2017,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-049",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Daft Punk's 2013 hit 'Get Lucky' featured Pharrell Williams and which guitar legend?",
+"options": [
+"Slash",
+"John Mayer",
+"Lenny Kravitz",
+"Nile Rodgers"
+],
+"answer": 3,
+"fact": "Rodgers co-founded the disco band Chic, famous for 'Le Freak'.",
+"year": 2013,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-050",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Kate Bush song found a whole new audience after Stranger Things used it in 2022?",
+"options": [
+"Wuthering Heights",
+"Babooshka",
+"This Woman's Work",
+"Running Up That Hill"
+],
+"answer": 3,
+"fact": "First released in 1985, it reached No. 1 in the UK for the first time in 2022.",
+"year": 2022,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-055",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What are the customizable cartoon avatars on the Nintendo Wii called?",
+"options": [
+"Sims",
+"Amiibos",
+"Miis",
+"Bitmojis"
+],
+"answer": 2,
+"fact": "Miis star in Wii Sports, which came bundled with the console in most regions.",
+"year": 2006,
+"sub": "games",
+"canada": false
+},
+{
+"id": "pm-056",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Angry Birds was made by Rovio, a game studio from which country?",
+"options": [
+"Sweden",
+"Denmark",
+"Finland",
+"Japan"
+],
+"answer": 2,
+"fact": "Rovio is based in Espoo, just outside Helsinki.",
+"year": 2009,
+"sub": "games",
+"canada": false
+},
+{
+"id": "pm-057",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Where was 'Me at the zoo', the first video ever uploaded to YouTube, filmed?",
+"options": [
+"Bronx Zoo",
+"London Zoo",
+"Toronto Zoo",
+"San Diego Zoo"
+],
+"answer": 3,
+"fact": "Co-founder Jawed Karim posted the short clip, remarking on the elephants' really long trunks.",
+"year": 2005,
+"sub": "internet",
+"canada": false
+},
+{
+"id": "pm-058",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "The kids' online game Club Penguin was created in which country?",
+"options": [
+"United States",
+"United Kingdom",
+"Sweden",
+"Canada"
+],
+"answer": 3,
+"fact": "It was made by a small studio in Kelowna, B.C., before Disney bought it.",
+"year": 2005,
+"sub": "games",
+"canada": true
+},
+{
+"id": "pm-059",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In April 2020, which rapper performed a giant virtual concert inside Fortnite?",
+"options": [
+"Drake",
+"Lil Nas X",
+"Travis Scott",
+"Post Malone"
+],
+"answer": 2,
+"fact": "More than 12 million players watched the first 'Astronomical' show live, a Fortnite record at the time.",
+"year": 2020,
+"sub": "games",
+"canada": false
+},
+{
+"id": "pm-060",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "What was the real name of the internet-famous Grumpy Cat?",
+"options": [
+"Lil Bub",
+"Maru",
+"Tardar Sauce",
+"Mittens"
+],
+"answer": 2,
+"fact": "Her permanent frown came from an underbite and feline dwarfism.",
+"year": 2012,
+"sub": "internet",
+"canada": false
+},
+{
+"id": "pm-061",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "The 'Left Shark' meme was born during which singer's Super Bowl halftime show?",
+"options": [
+"Lady Gaga",
+"Katy Perry",
+"Beyoncé",
+"Madonna"
+],
+"answer": 1,
+"fact": "One of her two backup-dancing sharks fumbled the moves at the 2015 show and became an instant internet star.",
+"year": 2015,
+"sub": "internet",
+"canada": false
+},
+{
+"id": "pm-065",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which pop star wore matching head-to-toe denim with Justin Timberlake at the 2001 American Music Awards?",
+"options": [
+"Christina Aguilera",
+"Jessica Simpson",
+"Mandy Moore",
+"Britney Spears"
+],
+"answer": 3,
+"fact": "She wore a patchwork denim gown; he matched it with a denim suit and hat.",
+"year": 2001,
+"sub": "celebs",
+"canada": false
+},
+{
+"id": "pm-066",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "At the 2009 VMAs, Kanye West interrupted Taylor Swift to say which artist deserved the award?",
+"options": [
+"Rihanna",
+"Beyoncé",
+"Lady Gaga",
+"Pink"
+],
+"answer": 1,
+"fact": "Later that night, Beyoncé invited Swift back onstage to finish her speech.",
+"year": 2009,
+"sub": "celebs",
+"canada": false
+},
+{
+"id": "pm-067",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which singer famously wore a swan-shaped dress to the 2001 Oscars?",
+"options": [
+"Björk",
+"Cher",
+"Celine Dion",
+"Gwen Stefani"
+],
+"answer": 0,
+"fact": "She was there as a nominee for Best Original Song, for a song from Dancer in the Dark.",
+"year": 2001,
+"sub": "celebs",
+"canada": false
+},
+{
+"id": "pm-068",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "At the 2014 Oscars, which star held the phone for Ellen DeGeneres's famous group selfie?",
+"options": [
+"Brad Pitt",
+"Jennifer Lawrence",
+"Meryl Streep",
+"Bradley Cooper"
+],
+"answer": 3,
+"fact": "Ellen set up the shot, then handed the phone to Cooper to take it.",
+"year": 2014,
+"sub": "celebs",
+"canada": false
+},
+{
+"id": "pm-069",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "At which 2010 awards show did Lady Gaga wear her famous dress made of raw meat?",
+"options": [
+"Grammy Awards",
+"Met Gala",
+"MTV Video Music Awards",
+"American Music Awards"
+],
+"answer": 2,
+"fact": "She won Video of the Year that night for 'Bad Romance'.",
+"year": 2010,
+"sub": "celebs",
 "canada": false
 },
 {
@@ -5607,6 +7834,448 @@
 "fact": "Mark Harmon got the title next, in 1986.",
 "year": 1985,
 "sub": "celebs",
+"canada": false
+},
+{
+"id": "sci2-001",
+"category": "science",
+"difficulty": "easy",
+"question": "Who discovered penicillin in 1928?",
+"options": [
+"Louis Pasteur",
+"Alexander Fleming",
+"Joseph Lister",
+"Edward Jenner"
+],
+"answer": 1,
+"fact": "Fleming noticed mould killing bacteria in a dish left out while he was on holiday.",
+"year": 1928,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-002",
+"category": "science",
+"difficulty": "easy",
+"question": "What is the most abundant element in the universe?",
+"options": [
+"Helium",
+"Oxygen",
+"Hydrogen",
+"Carbon"
+],
+"answer": 2,
+"fact": "Hydrogen makes up about three-quarters of all ordinary matter by mass.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-003",
+"category": "science",
+"difficulty": "easy",
+"question": "Which vitamin does your skin produce when exposed to sunlight?",
+"options": [
+"Vitamin A",
+"Vitamin C",
+"Vitamin K",
+"Vitamin D"
+],
+"answer": 3,
+"fact": "Ultraviolet B rays trigger its production, which is why it's nicknamed the 'sunshine vitamin'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-004",
+"category": "science",
+"difficulty": "easy",
+"question": "Olympus Mons, a gigantic volcano, is found on which planet?",
+"options": [
+"Mars",
+"Venus",
+"Mercury",
+"Jupiter"
+],
+"answer": 0,
+"fact": "Its peak is more than twice as high as Mount Everest.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-007",
+"category": "science",
+"difficulty": "easy",
+"question": "Which animal is famous for producing cube-shaped poop?",
+"options": [
+"Koala",
+"Wombat",
+"Kangaroo",
+"Platypus"
+],
+"answer": 1,
+"fact": "Wombats leave the cubes on rocks and logs to mark their territory.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-008",
+"category": "science",
+"difficulty": "easy",
+"question": "Which bird can fly backwards?",
+"options": [
+"Swift",
+"Albatross",
+"Hummingbird",
+"Swallow"
+],
+"answer": 2,
+"fact": "Special flight muscles drive dozens of wingbeats per second, letting hummingbirds hover in place and even fly in reverse.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-009",
+"category": "science",
+"difficulty": "easy",
+"question": "How many compartments does a cow's stomach have?",
+"options": [
+"One",
+"Two",
+"Three",
+"Four"
+],
+"answer": 3,
+"fact": "They are the rumen, reticulum, omasum and abomasum.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-010",
+"category": "science",
+"difficulty": "medium",
+"question": "Which planet in our solar system is less dense than water?",
+"options": [
+"Jupiter",
+"Saturn",
+"Uranus",
+"Neptune"
+],
+"answer": 1,
+"fact": "Saturn's average density is about 0.7 g/cm³, so in theory it would float in a big enough bathtub.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-011",
+"category": "science",
+"difficulty": "medium",
+"question": "Which part of the brain is chiefly responsible for balance and coordination?",
+"options": [
+"Hippocampus",
+"Cerebellum",
+"Medulla oblongata",
+"Frontal lobe"
+],
+"answer": 1,
+"fact": "Its name is Latin for 'little brain', and it sits at the back of the skull below the cerebrum.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-012",
+"category": "science",
+"difficulty": "medium",
+"question": "Who worked out the three laws describing how planets orbit the Sun?",
+"options": [
+"Galileo Galilei",
+"Isaac Newton",
+"Nicolaus Copernicus",
+"Johannes Kepler"
+],
+"answer": 3,
+"fact": "Kepler showed that orbits are ellipses, not circles, using Tycho Brahe's careful observations.",
+"year": 1609,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-013",
+"category": "science",
+"difficulty": "medium",
+"question": "Which element was discovered in the Sun's spectrum before it was found on Earth?",
+"options": [
+"Helium",
+"Neon",
+"Argon",
+"Hydrogen"
+],
+"answer": 0,
+"fact": "Spotted during an 1868 solar eclipse, it was named after Helios, the Greek sun god.",
+"year": 1868,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-014",
+"category": "science",
+"difficulty": "medium",
+"question": "Which gas makes up about 95% of the atmosphere of Mars?",
+"options": [
+"Nitrogen",
+"Methane",
+"Carbon dioxide",
+"Argon"
+],
+"answer": 2,
+"fact": "The Martian air is also extremely thin, under 1% of Earth's surface pressure.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-015",
+"category": "science",
+"difficulty": "medium",
+"question": "The Kármán line, often treated as the edge of space, lies at what altitude?",
+"options": [
+"10 km",
+"50 km",
+"100 km",
+"400 km"
+],
+"answer": 2,
+"fact": "It is named after physicist Theodore von Kármán; the International Space Station orbits roughly 400 km up.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-018",
+"category": "science",
+"difficulty": "medium",
+"question": "What is a group of flamingos called?",
+"options": [
+"A parliament",
+"A flamboyance",
+"A pandemonium",
+"A conspiracy"
+],
+"answer": 1,
+"fact": "Flamingos get their pink colour from pigments in the algae and shrimp they eat.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-019",
+"category": "science",
+"difficulty": "medium",
+"question": "Bananas are very slightly radioactive because they contain which element?",
+"options": [
+"Uranium",
+"Radium",
+"Potassium",
+"Iodine"
+],
+"answer": 2,
+"fact": "Scientists even joke about a 'banana equivalent dose' as a unit of tiny radiation exposure.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-020",
+"category": "science",
+"difficulty": "medium",
+"question": "A 'googol', the number that inspired Google's name, is 1 followed by how many zeros?",
+"options": [
+"10",
+"100",
+"1,000",
+"1,000,000"
+],
+"answer": 1,
+"fact": "The word was coined by a 9-year-old boy, the nephew of mathematician Edward Kasner.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-021",
+"category": "science",
+"difficulty": "medium",
+"question": "Which planet has a huge six-sided storm pattern swirling around its north pole?",
+"options": [
+"Jupiter",
+"Uranus",
+"Neptune",
+"Saturn"
+],
+"answer": 3,
+"fact": "Each side of the hexagon is wider than Earth.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-022",
+"category": "science",
+"difficulty": "medium",
+"question": "Which animal has the densest fur of any mammal?",
+"options": [
+"Sea otter",
+"Polar bear",
+"Musk ox",
+"Arctic fox"
+],
+"answer": 0,
+"fact": "With no blubber, sea otters rely on up to a million hairs per square inch to stay warm.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-023",
+"category": "science",
+"difficulty": "medium",
+"question": "Venus flytraps grow wild only in which part of the world?",
+"options": [
+"The Carolinas, USA",
+"Madagascar",
+"The Amazon",
+"Borneo"
+],
+"answer": 0,
+"fact": "A trap usually snaps shut only when its trigger hairs are touched twice within about 20 seconds.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-024",
+"category": "science",
+"difficulty": "hard",
+"question": "Which Canadian engineer proposed the worldwide system of standard time zones?",
+"options": [
+"Sandford Fleming",
+"Alexander Graham Bell",
+"Reginald Fessenden",
+"Frederick Banting"
+],
+"answer": 0,
+"fact": "Fleming also designed Canada's first postage stamp, the Threepenny Beaver of 1851.",
+"year": 1879,
+"sub": null,
+"canada": true
+},
+{
+"id": "sci2-025",
+"category": "science",
+"difficulty": "hard",
+"question": "Who is credited with discovering the electron, in 1897?",
+"options": [
+"Ernest Rutherford",
+"J. J. Thomson",
+"Niels Bohr",
+"Max Planck"
+],
+"answer": 1,
+"fact": "Thomson won the 1906 Nobel Prize in Physics; his former student Rutherford later discovered the atomic nucleus.",
+"year": 1897,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-026",
+"category": "science",
+"difficulty": "hard",
+"question": "Horseshoe crabs have blue blood because it carries oxygen using which metal?",
+"options": [
+"Copper",
+"Iron",
+"Zinc",
+"Cobalt"
+],
+"answer": 0,
+"fact": "Their copper-based blood is harvested to test vaccines and medical equipment for bacterial contamination.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-027",
+"category": "science",
+"difficulty": "hard",
+"question": "Who first proposed the idea that became the Big Bang theory?",
+"options": [
+"Edwin Hubble",
+"Fred Hoyle",
+"Stephen Hawking",
+"Georges Lemaître"
+],
+"answer": 3,
+"fact": "The Belgian priest-physicist called it the 'primeval atom'; rival Fred Hoyle coined the name 'Big Bang' on BBC radio in 1949.",
+"year": 1931,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-028",
+"category": "science",
+"difficulty": "hard",
+"question": "Which animal has the largest eyes in the animal kingdom?",
+"options": [
+"Blue whale",
+"Ostrich",
+"Colossal squid",
+"Giant tortoise"
+],
+"answer": 2,
+"fact": "Each eye is about 27 cm across, roughly the size of a soccer ball.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-029",
+"category": "science",
+"difficulty": "hard",
+"question": "Which tiny animal, nicknamed the 'water bear', has survived direct exposure to outer space?",
+"options": [
+"Rotifer",
+"Nematode",
+"Copepod",
+"Tardigrade"
+],
+"answer": 3,
+"fact": "In 2007, dried-out tardigrades spent 10 days exposed to open space on the FOTON-M3 mission and survived.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-030",
+"category": "science",
+"difficulty": "hard",
+"question": "Which part of the human body has no blood vessels and takes in oxygen directly from the air?",
+"options": [
+"Cornea",
+"Eardrum",
+"Earlobe",
+"Lips"
+],
+"answer": 0,
+"fact": "Blood vessels would cloud your vision, so the cornea gets oxygen from the air and nutrients from tears and eye fluid.",
+"year": null,
+"sub": null,
 "canada": false
 },
 {
@@ -6677,6 +9346,380 @@
 "answer": 2,
 "fact": "That's around five times hotter than the surface of the Sun. The sudden expansion of the heated air creates thunder.",
 "year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-001",
+"category": "sports",
+"difficulty": "easy",
+"question": "In the Tour de France, what colour jersey does the overall race leader wear?",
+"options": [
+"Green",
+"Yellow",
+"Pink",
+"White"
+],
+"answer": 1,
+"fact": "Yellow is said to match the yellow newsprint of L'Auto, the newspaper that founded the race in 1903.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-002",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which Grand Slam tennis tournament is played on clay courts?",
+"options": [
+"Wimbledon",
+"Australian Open",
+"French Open",
+"US Open"
+],
+"answer": 2,
+"fact": "Rafael Nadal won it a record 14 times.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-003",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which expensive spice comes from the dried stigmas of a crocus flower?",
+"options": [
+"Vanilla",
+"Cardamom",
+"Turmeric",
+"Saffron"
+],
+"answer": 3,
+"fact": "Each flower yields only three stigmas, so a single kilogram takes well over 100,000 flowers.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-007",
+"category": "sports",
+"difficulty": "easy",
+"question": "Nachos were invented in which country?",
+"options": [
+"Mexico",
+"United States",
+"Spain",
+"Guatemala"
+],
+"answer": 0,
+"fact": "Ignacio 'Nacho' Anaya is credited with improvising them in the 1940s in Piedras Negras, just across the border from Eagle Pass, Texas.",
+"year": 1943,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-008",
+"category": "sports",
+"difficulty": "easy",
+"question": "What is the total number of dots on a standard six-sided die?",
+"options": [
+"18",
+"21",
+"24",
+"36"
+],
+"answer": 1,
+"fact": "Opposite faces always add up to seven: 1 and 6, 2 and 5, 3 and 4.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-009",
+"category": "sports",
+"difficulty": "easy",
+"question": "In which casino card game might you 'hit', 'stand' or 'double down'?",
+"options": [
+"Poker",
+"Baccarat",
+"Rummy",
+"Blackjack"
+],
+"answer": 3,
+"fact": "The aim is to get closer to 21 than the dealer without going over.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-010",
+"category": "sports",
+"difficulty": "medium",
+"question": "Lord Stanley, who donated hockey's Stanley Cup, held which job at the time?",
+"options": [
+"Prime Minister of Britain",
+"Governor General of Canada",
+"Mayor of Montreal",
+"President of the NHL"
+],
+"answer": 1,
+"fact": "The cup was first awarded in 1893, more than two decades before the NHL existed.",
+"year": 1893,
+"sub": null,
+"canada": true
+},
+{
+"id": "spo2-011",
+"category": "sports",
+"difficulty": "medium",
+"question": "What was Muhammad Ali's birth name?",
+"options": [
+"Joe Louis Barrow",
+"Rocco Marchegiano",
+"Cassius Clay",
+"Walker Smith Jr."
+],
+"answer": 2,
+"fact": "He changed his name in 1964, soon after first winning the world heavyweight title from Sonny Liston.",
+"year": 1964,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-012",
+"category": "sports",
+"difficulty": "medium",
+"question": "Paella originated in which region of Spain?",
+"options": [
+"Valencia",
+"Andalusia",
+"Catalonia",
+"Basque Country"
+],
+"answer": 0,
+"fact": "The name comes from the wide, shallow pan; the classic Valencian version uses chicken and rabbit, not seafood.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-013",
+"category": "sports",
+"difficulty": "medium",
+"question": "The mojito cocktail originated in which country?",
+"options": [
+"Mexico",
+"Brazil",
+"Puerto Rico",
+"Cuba"
+],
+"answer": 3,
+"fact": "It mixes white rum, lime, sugar, mint and soda water, and is closely tied to Havana.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-014",
+"category": "sports",
+"difficulty": "medium",
+"question": "In a standard game of bridge, how many cards is each player dealt?",
+"options": [
+"10",
+"12",
+"13",
+"14"
+],
+"answer": 2,
+"fact": "Bridge is played by two partnerships of two, so the whole 52-card deck is dealt out.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-015",
+"category": "sports",
+"difficulty": "medium",
+"question": "Who was the first person to run a mile in under four minutes, in 1954?",
+"options": [
+"John Landy",
+"Roger Bannister",
+"Sebastian Coe",
+"Jim Ryun"
+],
+"answer": 1,
+"fact": "The British medical student ran 3:59.4 in Oxford; Australia's John Landy beat his time less than two months later.",
+"year": 1954,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-016",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which Japanese martial art's name means 'the gentle way'?",
+"options": [
+"Karate",
+"Aikido",
+"Kendo",
+"Judo"
+],
+"answer": 3,
+"fact": "Judo was founded by Jigoro Kano in 1882 and became an Olympic sport at Tokyo 1964.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-021",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which astronaut famously hit golf balls on the Moon in 1971?",
+"options": [
+"Neil Armstrong",
+"Pete Conrad",
+"John Glenn",
+"Alan Shepard"
+],
+"answer": 3,
+"fact": "On Apollo 14 he attached a six-iron head to a lunar sample tool and hit two balls.",
+"year": 1971,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-022",
+"category": "sports",
+"difficulty": "medium",
+"question": "NBA legend Kobe Bryant was named after what?",
+"options": [
+"A Japanese beef",
+"His grandfather",
+"A jazz musician",
+"A Japanese baseball team"
+],
+"answer": 0,
+"fact": "His parents spotted Kobe beef on a restaurant menu; the beef is named after the Japanese city.",
+"year": 1996,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-023",
+"category": "sports",
+"difficulty": "medium",
+"question": "Why are hockey pucks kept frozen before NHL games?",
+"options": [
+"To make them easier to see",
+"To make them heavier",
+"To keep them from bouncing",
+"To stop them from cracking"
+],
+"answer": 2,
+"fact": "Frozen rubber glides faster and bounces less, so officials swap pucks out as they warm up.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-024",
+"category": "sports",
+"difficulty": "hard",
+"question": "Monopoly was based on 'The Landlord's Game', invented by whom?",
+"options": [
+"Charles Darrow",
+"Lizzie Magie",
+"Milton Bradley",
+"George Parker"
+],
+"answer": 1,
+"fact": "Magie patented it in 1904 to show the harms of land monopolies; Darrow later sold his version to Parker Brothers.",
+"year": 1904,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-025",
+"category": "sports",
+"difficulty": "hard",
+"question": "The Uber Cup is the women's world team championship in which sport?",
+"options": [
+"Badminton",
+"Table tennis",
+"Squash",
+"Volleyball"
+],
+"answer": 0,
+"fact": "It is named after English player Betty Uber; the men's equivalent is the Thomas Cup.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-026",
+"category": "sports",
+"difficulty": "hard",
+"question": "The card game Uno was invented in which country?",
+"options": [
+"Italy",
+"Germany",
+"United States",
+"Spain"
+],
+"answer": 2,
+"fact": "An Ohio barber, Merle Robbins, created it in 1971.",
+"year": 1971,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-027",
+"category": "sports",
+"difficulty": "hard",
+"question": "The murder-mystery board game Clue (Cluedo) was invented in which country?",
+"options": [
+"England",
+"United States",
+"Canada",
+"France"
+],
+"answer": 0,
+"fact": "Musician Anthony Pratt devised it in Birmingham; it launched in 1949 as Cluedo, a play on 'Ludo'.",
+"year": 1949,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-029",
+"category": "sports",
+"difficulty": "hard",
+"question": "German chocolate cake is named after what?",
+"options": [
+"The country Germany",
+"A man named Sam German",
+"Germantown, Pennsylvania",
+"A German baking contest"
+],
+"answer": 1,
+"fact": "Samuel German created a sweet baking chocolate for Baker's in the 1850s; the cake recipe using it appeared in a Dallas newspaper in 1957.",
+"year": 1957,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-030",
+"category": "sports",
+"difficulty": "hard",
+"question": "The term 'hat-trick' was first used in which sport?",
+"options": [
+"Ice hockey",
+"Soccer",
+"Cricket",
+"Baseball"
+],
+"answer": 2,
+"fact": "In 1858 a bowler who took three wickets with three balls was given a hat bought with a collection.",
+"year": 1858,
 "sub": null,
 "canada": false
 },
