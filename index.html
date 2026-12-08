@@ -315,7 +315,7 @@ function fixS(s){s=s&&typeof s==='object'?s:{};const o={...clone(DEF),...s};o.ca
  if(!DMODES.some(m=>m[0]===s.dmode))o.dmode=Object.values(o.diffs).every(Boolean)?'standard':'custom';if(!Object.values(o.diffs).some(Boolean))o.diffs={...DEF.diffs};
  for(const [k,L] of [['era',ERAS],['mix',MIX]]){o[k]={...DEF[k],...(s[k]&&typeof s[k]==='object'?s[k]:{})};if(!L.some(e=>o[k][e[0]]))o[k]={...DEF[k]}}
  if(!CANW[o.canada])o.canada='normal';o.timer=[0,15,30,45].includes(+o.timer)?+o.timer:0;o.shuffle=o.shuffle!==false;o.facts=o.facts!==false;return o}
-let D=(()=>{const d=store.get('draft',null);if(!d||!Array.isArray(d.teams)||!Array.isArray(d.solo))return defDraft();d.S=fixS(d.S);d.host=d.host||{name:'',plays:true};return d})();
+let D=(()=>{const d=store.get('draft',null);if(!d||!Array.isArray(d.teams)||!Array.isArray(d.solo))return defDraft();d.S=fixS(d.S);d.S.cats=clone(DEF.cats);d.host=d.host||{name:'',plays:true};return d})();
 function saveDraft(){store.set('draft',D)}
 
 /* ---------- capabilities ---------- */
@@ -339,6 +339,10 @@ function freshCount(S){if(!A.bank)return 0;return A.bank.filter(q=>qOK(S,q)&&!A.
 function bagNext(G){const k=G.S.style==='streak'?G.order[G.turn]||'*':'*',B=G.bags=G.bags||{};if(!Array.isArray(B[k])||!B[k].length)B[k]=shuf(['easy','medium','medium','hard']);return B[k].pop()}
 /* Harder each round: thirds of the game by round (Endless: rounds 1-2, 3-4, 5+); every unit in a round gets the same weights */
 function rampT(G){const S=G.S,r=G.round||1;return S.endless?(r<=2?0:r<=4?1:2):Math.max(0,Math.min(2,Math.floor(3*(r-.5)/S.rounds)))}
+/* categories come from a shuffled bag so a game stays even (random order, but each category appears equally often unless a tilt is chosen) */
+function catNext(G,keys,w){const sig=keys.slice().sort().map(k=>k+':'+w(k)).join(',');if(G.cbagSig!==sig||!Array.isArray(G.cbag)){G.cbagSig=sig;G.cbag=[]}
+ if(!G.cbag.some(k=>keys.includes(k))){const b=[];keys.forEach(k=>{for(let i=0;i<w(k);i++)b.push(k)});G.cbag=shuf(b)}
+ const i=G.cbag.findIndex(k=>keys.includes(k));return G.cbag.splice(i,1)[0]}
 function draw(keep){const G=A.G,S=G.S,seen=new Set(G.seen),inC=k=>A.bank.some(q=>q.category===k);
  let cats=CATS.map(c=>c.k).filter(k=>S.cats[k]>0),none='';
  if(!cats.some(k=>A.bank.some(q=>q.category===k&&fits(S,q)))){none=!cats.length?'':cats.some(inC)?'filt':'empty';cats=CATS.map(c=>c.k).filter(inC)}if(!cats.length)cats=CATS.map(c=>c.k);
@@ -350,7 +354,7 @@ function draw(keep){const G=A.G,S=G.S,seen=new Set(G.seen),inC=k=>A.bank.some(q=
  else if(note==='diff')toast('This difficulty mix ran out, so other levels are mixed in.');
  else if(note==='repeat')toast('Every question has been used this game. Repeats are back on.');
  if(none)toast(none==='filt'?'No questions in your categories match the pop culture filters, so other categories are mixed in.':'Those categories have no questions yet, so other categories are mixed in.');
- const cat=wpick(Object.keys(pools),w),l=pools[cat],lv=d=>l.filter(q=>q.difficulty===d);let sub=l,want=null;
+ const cat=catNext(G,Object.keys(pools),w),l=pools[cat],lv=d=>l.filter(q=>q.difficulty===d);let sub=l,want=null;
  if(S.dmode==='standard'){want=keep&&G.want||bagNext(G);/* nearest level if the bag's level is used up here; never takes a second bag item */
   sub=(want==='medium'?['medium',...shuf(['easy','hard'])]:[want,'medium',want==='easy'?'hard':'easy']).map(lv).find(x=>x.length)||l}
  else if(S.dmode==='ramp'){const W=RAMP[rampT(G)];sub=lv(wpick(['easy','medium','hard'].filter(d=>lv(d).length),d=>W[d]))}
