@@ -132,6 +132,8 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 .codebox{text-align:center;padding:18px 12px;border-radius:20px;background:var(--ink);color:var(--bg);margin-bottom:14px}
 .codebox small{display:block;font-weight:700;opacity:.75}
 .qrw{width:min(210px,58vw);margin:10px auto 8px;padding:10px;border-radius:14px;background:#fff;line-height:0}.qrw svg{width:100%;height:auto;display:block}
+.codebox .free{margin-top:8px}.codebox .free a{color:inherit;text-decoration:underline}
+.freebtn{display:flex;width:max-content;max-width:100%;margin:6px auto 0;align-items:center;justify-content:center;min-height:44px;text-decoration:none}
 .codebox .inv{margin:2px auto 10px;background:var(--bg);color:var(--ink);border-color:var(--bg)}
 .code{display:flex;justify-content:center;gap:8px;margin:8px 0 6px}
 .code span{display:grid;place-items:center;width:clamp(50px,15vw,64px);height:clamp(60px,18vw,76px);border-radius:14px;background:var(--bg);color:var(--ink);font:700 clamp(34px,10vw,44px)/1 Fredoka,sans-serif}
@@ -282,7 +284,9 @@ const WST=[[1,'Less'],[2,'Normal'],[4,'More']];
 const LT='ABCD';
 const CODECH='ABCDEFGHJKLMNPQRSTUVWXYZ';
 /* invite links: inside Claude this page can't see its own claude.ai address, so it is written here; the web build sets PN_SHARE_BASE */
-const SHARE_BASE=window.PN_SHARE_BASE||'https://claude.ai/artifact/T9dvwLBppj1K1u4q4h9Eks';
+const IN_CLAUDE=false;/* the no-account web build flips this to false */
+const FREE_SITE='https://rebelodavid19-jpg.github.io/trivia-night/';
+const SHARE_BASE=window.PN_SHARE_BASE||(location.origin+location.pathname);
 const inviteUrl=c=>SHARE_BASE+'#join-'+c;
 function qrSvg(t){try{if(typeof window.qrcode!=='function')return'';const q=window.qrcode(0,'M');q.addData(t);q.make();return q.createSvgTag({cellSize:4,margin:2,scalable:true,alt:'QR code',title:'Scan to join'})}catch(e){return''}}
 const PERM='Couldn’t reach the live game server. Check your internet connection and try again, or play on one phone instead.';
@@ -569,7 +573,7 @@ function vHome(){const hs=store.get('host',null),ps=store.get('player',null);let
  <div class="stack"><button class="btn big pri" data-a="goSetup" data-m="live" ${A.bank?'':'disabled'}>Host a live game<small>Everyone answers on their own phone</small></button>
  <button class="btn big" data-a="goJoin">Join a game<small>Got a 4-letter code? Start here</small></button>
  <button class="btn big" data-a="goSetup" data-m="local" ${A.bank?'':'disabled'}>Play on one phone<small>You read out questions and tap in answers</small></button></div>
- <p class="status">${bank}<br>${esc(live)}</p></section>`}
+ <p class="status">${bank}<br>${esc(live)}</p>${IN_CLAUDE?`<p class="status">Playing with friends who don’t have Claude?</p><a class="btn sm freebtn" href="${FREE_SITE}" target="_blank" rel="noopener">Open the free version (no accounts)</a>`:''}</section>`}
 
 function rulesHTML(S,t,mid){const T=t?` data-t="${t}"`:'';const tg=(a,on,l,s)=>`<button class="sw" data-a="${a}"${T} aria-pressed="${!!on}"><span>${l}${s?`<small>${s}</small>`:''}</span><span class="tk"></span></button>`;
  return `${mid?'':`<div class="sec"><h3>Scoring style</h3><div class="seg">${[['streak','Hot streak'],['all','Everyone answers']].map(([v,l])=>`<button data-a="style" data-v="${v}"${T} aria-pressed="${S.style===v}">${l}</button>`).join('')}</div>
@@ -653,7 +657,7 @@ function vLobbyHost(){const G=A.G,ros=liveRoster(),teams=G.S.unit==='teams',unit
  else list=`<ul class="plist">${ros.map(row).join('')}</ul>`;
  const n=units.length;
  const qr=qrSvg(inviteUrl(G.code));
-  return `<div class="codebox"><small>Room code</small>${codeTiles(G.code)}${qr?`<div class="qrw" aria-label="QR code to join this game">${qr}</div>`:''}<button class="btn sm inv" data-a="copyInvite">Copy invite link</button><small>${qr?'Friends scan this or open your invite link.':'Friends open your invite link.'} They can also tap Join a game and type the code.</small></div>
+  return `<div class="codebox"><small>Room code</small>${codeTiles(G.code)}${qr?`<div class="qrw" aria-label="QR code to join this game">${qr}</div>`:''}<button class="btn sm inv" data-a="copyInvite">${IN_CLAUDE?'Copy invite link (friends need Claude)':'Copy invite link'}</button><small>${qr?'Friends scan this or open your invite link.':'Friends open your invite link.'} They can also tap Join a game and type the code.</small>${IN_CLAUDE?`<small class="free">Friends without Claude? Host from the free version instead. Nobody needs an account there.</small><a class="btn sm inv freebtn" href="${FREE_SITE}" target="_blank" rel="noopener">Open the free version</a>`:''}</div>
  <div class="row" style="justify-content:space-between;margin-bottom:8px"><h3 style="font-size:20px">${ros.length} joined</h3><button class="btn sm" data-a="sheet" data-s="settings">Settings</button></div>${list}
  <div class="sticky"><button class="btn big pri" data-a="hstart" ${n?'':'disabled'}>${n?`Start game with ${n} ${teams?(n>1?'teams':'team'):(n>1?'players':'player')}`:'Waiting for players'}</button><div class="hostrow"><button class="btn" data-a="cancelLive">Cancel game</button><button class="btn" data-a="exitHost">Leave lobby</button></div></div>`}
 function vLobbyPlayer(){const m=A.pub,ros=liveRoster(),teams=m.S.unit==='teams',myT=myUnit(),assigned=!!(m.assign||{})[A.P.pid];
