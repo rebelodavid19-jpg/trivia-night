@@ -66,10 +66,10 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 .msg p{color:var(--mute);max-width:36ch;margin:0 auto 18px}
 .msg .stack{max-width:340px;margin:0 auto}
 </style>
-<script src="qrcode.js?v=e5a72b542d"></script>
-<script>window.PN_VERSION="e5a72b542d";</script>
-<script src="mqtt.min.js?v=e5a72b542d"></script>
-<script src="pn-live.js?v=e5a72b542d"></script>
+<script src="qrcode.js?v=0db0beaf1a"></script>
+<script>window.PN_VERSION="0db0beaf1a";</script>
+<script src="mqtt.min.js?v=0db0beaf1a"></script>
+<script src="pn-live.js?v=0db0beaf1a"></script>
 <meta name="description" content="Pie Night: trivia on your phones">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pie Night Trivia">
@@ -351,7 +351,7 @@ function cap(n){if(!capP[n])capP[n]=(async()=>{try{const c=window.claude;if(!c||
 
 /* ---------- question bank ---------- */
 async function loadBank(){A.bank=null;A.bankErr=null;paint();
- try{const r=await fetch('questions.json?v=e5a72b542d',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d))throw new Error('the file is not a list');
+ try{const r=await fetch('questions.json?v=0db0beaf1a',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d))throw new Error('the file is not a list');
   const seen=new Set();A.bank=d.filter(q=>q&&typeof q.id==='string'&&CAT[q.category]&&DP[q.difficulty]&&typeof q.question==='string'&&q.question.trim()&&Array.isArray(q.options)&&q.options.length===4&&q.options.every(o=>typeof o==='string'&&o.trim())&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4&&!seen.has(q.id)&&seen.add(q.id));
   if(!A.bank.length)throw new Error('no usable questions');
  }catch(e){A.bank=null;A.bankErr=String(e&&e.message||e)}

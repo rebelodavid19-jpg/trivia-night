@@ -1,6 +1,6 @@
 # Pie Night Trivia
 
-A party trivia game for your phones: 624 fact-checked multiple-choice questions across six categories,
+A party trivia game for your phones: 913 multiple-choice questions across six categories,
 teams or individuals, "Hot streak" or "Everyone answers" scoring, wedges and pies, category emphasis,
 and live play where friends join with a 4-letter room code. No accounts needed.
 
