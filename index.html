@@ -467,6 +467,14 @@ function throttle(fn,ms){let t=0,q=false;return()=>{const n=Date.now();if(n-t>ms
 /* room methods may return a promise or nothing: never let them throw or reject into the app */
 function quiet(f){try{const r=f();if(r&&typeof r.catch==='function')r.catch(()=>{})}catch(e){}}
 let paintQ=false;function paintSoon(){if(paintQ)return;paintQ=true;requestAnimationFrame(()=>{paintQ=false;paint()})}
+/* individuals, Hot streak: the player whose turn it is may reveal their own answer; the host's phone carries it out */
+function soloTurns(m){return !!m&&m.S&&m.S.unit!=='teams'&&m.S.style==='streak'}
+function turnUnit(m){return m&&m.S&&m.S.style==='streak'?(m.order||[])[m.turn]||null:null}
+function playerRevealCheck(){const G=A.G;if(A.role!=='host'||!G||G.mode!=='live'||G.status!=='play'||G.phase==='reveal'||!soloTurns(G))return;
+ const u=activeUnit(G),d=u&&A.roster[u],ak=akOf(G);if(d&&d.rv===ak&&livePicks(G)[u])doReveal()}
+/* ...and, after the reveal, move the game on to the next question */
+function playerNextCheck(){const G=A.G;if(A.role!=='host'||!G||G.mode!=='live'||G.status!=='play'||G.phase!=='reveal'||!soloTurns(G))return;
+ const u=turnUnit(G),d=u&&A.roster[u];if(d&&d.nx===akOf(G))next()}
 function setRoster(s){const m={};s.docs.forEach(d=>{if(d.exists){const v=d.data();if(v&&typeof v==='object')m[d.id]=v}});A.roster=m}
 function disconnect(){const L=A.live;if(L){(L.unsubs||[]).forEach(f=>{try{f()}catch(e){}});if(L.room){const r=L.room;quiet(()=>r.leave())}clearTimeout(L.timer)}A.live=null;A.roster={};A.myPending=null;A.myErr=null}
 async function joinRoom(role){const L=A.live;if(!L)return;const room=await cap('room');if(!room||A.live!==L)return;
@@ -485,7 +493,7 @@ async function connectHost(){const G=A.G,db=await cap('db');if(!db)throw{code:'n
  L.write=makeWriter(L.gameRef,()=>{if(L.err==='net'){L.err=null;paintSoon()}if(L.room){const r=L.room;quiet(()=>r.emit('sync',{q:A.G?A.G.qNo:0}))}},hostWriteErr);
  if(G.hostPid){L.myRef=db.doc('games/'+G.code+'/players/'+G.hostPid);L.myWrite=makeWriter(L.myRef,()=>{A.myErr=null},myWriteErr)}
  L.timer=setTimeout(()=>{if(!L.loaded){L.slow=true;paint()}},10000);
- L.unsubs.push(L.col.onSnapshot(s=>{if(!s.metadata.fromCache){clearTimeout(L.timer);L.slow=false}L.loaded=true;setRoster(s);paintSoon()},()=>{clearTimeout(L.timer);L.slow=true;paint()}));
+ L.unsubs.push(L.col.onSnapshot(s=>{if(!s.metadata.fromCache){clearTimeout(L.timer);L.slow=false}L.loaded=true;setRoster(s);paintSoon();setTimeout(()=>{playerRevealCheck();playerNextCheck()},0)},()=>{clearTimeout(L.timer);L.slow=true;paint()}));
  joinRoom('host')}
 async function createLive(){
  if(!A.bank){toast('Questions are still loading.');return}
@@ -721,7 +729,10 @@ function ctxAsk(m,lp,mu){const host=A.role==='host',local=m.mode==='local',act=a
  else if(mine&&act&&mu!==act)h+=`<div class="state"><span class="dot"></span>${esc(uName(m,act))} ${steal?'is trying to steal':'is answering'}. Hang tight.</div>`;
  else if(!mine)h+=`<div class="state">${m.S.unit==='teams'?'Your team isn’t in this game. Ask the host to move you to a playing team.':'You’ll be in from the next question once the host adds you.'}</div>`;
  h+=`<ul class="inlist" aria-label="Who has answered">${elig.map(u=>{const ok=!!lp[u];return `<li class="${ok?'in':''}">${ok?IC.check:'<span class="dot" style="width:8px;height:8px"></span>'}${esc(uName(m,u))}</li>`}).join('')}</ul>`;
+ const solo=soloTurns(m)&&act;
  if(host)h+=`<div class="sticky"><button class="btn big pri" data-a="reveal">${Object.keys(lp).some(u=>elig.includes(u))?'Reveal answer':'Reveal (no answers yet)'}</button></div>`;
+ else if(solo&&mu===act){const p=lp[mu],busy=A.revReq===akOf(m);h+=`<div class="sticky"><button class="btn big pri" data-a="selfReveal" ${p&&!busy?'':'disabled'}>${busy?'Revealing…':p?'Lock in &amp; reveal':'Pick an answer first'}</button></div>`}
+ else if(solo)h+=`<p class="hint">${esc(uName(m,act))} reveals when ready, or the host can.</p>`;
  else h+=`<p class="hint">The host reveals the answer when everyone’s in.</p>`;
  return h}
 function ctxReveal(m){const R=m.reveal||{},host=A.role==='host',q=m.q||{options:[]},mu=m.mode==='local'?null:myUnit();let h='';
@@ -732,6 +743,8 @@ function ctxReveal(m){const R=m.reveal||{},host=A.role==='host',q=m.q||{options:
  /* results first: who scored and any wedge stay above the fold; the fun fact follows */
  h+=`<div class="fact"><b>${LT[R.answer]}. ${esc(q.options[R.answer])}</b>${R.fact?`<p>${esc(R.fact)}</p>`:''}</div>`;
  if(host)h+=`<div class="sticky"><button class="btn big pri" data-a="next">${R.last?'See final results':'Next question'}</button></div>`;
+ else if(soloTurns(m)&&mu&&turnUnit(m)===mu){const busy=A.nextReq===akOf(m);h+=`<div class="sticky"><button class="btn big pri" data-a="selfNext" ${busy?'disabled':''}>${busy?'Loading…':R.last?'See final results':'Next question'}</button></div>`}
+ else if(soloTurns(m)&&turnUnit(m))h+=`<div class="state"><span class="dot"></span>Waiting for ${esc(uName(m,turnUnit(m)))} or the host to continue…</div>`;
  else h+=`<div class="state"><span class="dot"></span>Waiting for the next question…</div>`;
  return h}
 function boardHTML(m,adj){return `<ol class="board">${ranked(m).map((r,i)=>{const w=(m.wedges||{})[r.u]||[];return `<li><span class="rk">${i+1}</span>${pie(w,36)}<span class="bn">${esc(uName(m,r.u))}${w.length===6?IC.crown:''}<small>${m.S.wedges?w.length+' of 6 wedges':''}${(m.best||{})[r.u]>1?(m.S.wedges?' · ':'')+'best streak '+m.best[r.u]:''}</small></span><span class="bs">${r.s}</span>${adj?`<span class="adj"><button data-a="adj" data-u="${esc(r.u)}" data-d="-1" aria-label="Take a point from ${esc(uName(m,r.u))}">−</button><button data-a="adj" data-u="${esc(r.u)}" data-d="1" aria-label="Give a point to ${esc(uName(m,r.u))}">+</button></span>`:''}</li>`}).join('')}</ol>`}
@@ -837,6 +850,10 @@ function act(a,d){const n=x=>parseInt(x,10);let S;
   case 'pick':{const i=n(d.i),m=M();if(A.role==='host'&&m.mode==='local'){const u=activeUnit(m);if(!u)break;if(m.picks[u]===i)delete m.picks[u];else m.picks[u]=i;saveHost();paint()}else answer(i);break}
   case 'lpick':{const G=A.G,i=n(d.i);if(G.picks[d.u]===i)delete G.picks[d.u];else G.picks[d.u]=i;saveHost();paint();break}
   case 'reveal':doReveal();break;
+  case 'selfNext':{const m=M();if(!m||!A.live||!A.live.myWrite||!soloTurns(m)||m.phase!=='reveal'||turnUnit(m)!==myUnit())break;const ak=akOf(m),cur=A.roster[myPid()]||{};
+   A.nextReq=ak;paint();A.live.myWrite({...myDoc(),ak:cur.ak||'',choice:Number.isInteger(cur.choice)?cur.choice:null,at:cur.at||0,nx:ak});nudge('answered');setTimeout(()=>{if(A.nextReq===ak){A.nextReq=null;paint()}},8000);break}
+  case 'selfReveal':{const m=M();if(!m||!A.live||!A.live.myWrite||!soloTurns(m))break;const mu=myUnit(),p=livePicks(m)[mu],ak=akOf(m);if(!p||activeUnit(m)!==mu)break;
+   A.revReq=ak;paint();A.live.myWrite({...myDoc(),ak,choice:p.c,at:p.at||Date.now(),rv:ak});nudge('answered');setTimeout(()=>{if(A.revReq===ak){A.revReq=null;paint()}},8000);break}
   case 'next':next();break;
   case 'skip':skipQ();break;
   case 'undo':undo();break;
