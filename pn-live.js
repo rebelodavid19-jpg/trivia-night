@@ -5,6 +5,28 @@
    Nothing here is private: game data (names, picks, scores) passes through the public broker. */
 (function () {
   'use strict';
+  // updates: phones (and Home Screen apps) can keep an old copy of the page. Check for a newer build and offer a one-tap update.
+  (function () {
+    var shown = false;
+    function check() {
+      if (shown || !window.PN_VERSION || document.visibilityState !== 'visible') return;
+      fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null }).then(function (d) {
+        if (!d || !d.v || d.v === window.PN_VERSION || shown) return;
+        shown = true;
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = 'New version available. Tap to update';
+        b.setAttribute('style', 'position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:9999;' +
+          'min-height:48px;padding:10px 18px;border:0;border-radius:999px;background:#f2c230;color:#111827;font:800 16px/1.2 system-ui,sans-serif;' +
+          'box-shadow:0 4px 14px rgb(0 0 0/.3);max-width:calc(100% - 24px)');
+        b.onclick = function () { location.replace(location.pathname + '?v=' + encodeURIComponent(d.v) + location.hash) };
+        document.body.appendChild(b);
+      }).catch(function () {});
+    }
+    document.addEventListener('visibilitychange', check);
+    window.addEventListener('load', function () { setTimeout(check, 1500) });
+    setInterval(check, 5 * 60 * 1000);
+  })();
   // invite links (QR code / Copy invite link) point at this site's own address
   window.PN_SHARE_BASE = window.PN_SHARE_BASE || (location.origin + location.pathname);
   if (window.claude && typeof window.claude.use === 'function') return; // inside Claude: use the real thing
