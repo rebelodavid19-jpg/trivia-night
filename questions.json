@@ -629,23 +629,6 @@
 "canada": false
 },
 {
-"id": "ezart-008",
-"category": "arts",
-"difficulty": "easy",
-"question": "Antoni Gaudí's spectacular basilica, the Sagrada Família, is in which city?",
-"options": [
-"Madrid",
-"Seville",
-"Barcelona",
-"Valencia"
-],
-"answer": 2,
-"fact": "Building began in 1882; Gaudí worked on it for 43 years and is buried in its crypt.",
-"year": 1882,
-"sub": null,
-"canada": false
-},
-{
 "id": "ezart-009",
 "category": "arts",
 "difficulty": "easy",
@@ -2425,7 +2408,7 @@
 "Anger"
 ],
 "answer": 1,
-"fact": "The others in her head are Joy, Fear, Anger and Disgust.",
+"fact": "In the 2015 original, the other emotions in her head are Joy, Fear, Anger and Disgust.",
 "year": 2015,
 "sub": "film",
 "canada": false
@@ -2748,7 +2731,7 @@
 "Justin Bieber"
 ],
 "answer": 3,
-"fact": "Manager Scooter Braun spotted the clips of the Stratford, Ontario, teen in 2008.",
+"fact": "His mom began posting the clips in 2007; Scooter Braun, later his manager, found one by accident while looking for another singer.",
 "year": 2009,
 "sub": "music",
 "canada": true
@@ -2903,7 +2886,7 @@
 "answer": 0,
 "fact": "The Tramp first waddled onto the screen in 1914.",
 "year": 1914,
-"sub": "celebs",
+"sub": "film",
 "canada": false
 },
 {
@@ -14597,7 +14580,7 @@
 "7"
 ],
 "answer": 1,
-"fact": "Coubertin designed them in 1913; with the white background, their colours covered every national flag of the day.",
+"fact": "Pierre de Coubertin designed them in 1913, and the five-ring flag first flew at an Olympic Games in Antwerp in 1920.",
 "year": null,
 "sub": null,
 "canada": false
@@ -14886,7 +14869,7 @@
 "12"
 ],
 "answer": 2,
-"fact": "That includes the goalkeeper, the only player who may handle the ball, and only inside their own penalty area.",
+"fact": "That includes the goalkeeper, the only player allowed to handle the ball in open play, and only inside their own penalty area.",
 "year": null,
 "sub": null,
 "canada": false
@@ -14954,7 +14937,7 @@
 "Diving"
 ],
 "answer": 1,
-"fact": "Named after Norwegian skater Axel Paulsen, the axel is the only jump that takes off facing forward.",
+"fact": "Named after Norwegian skater Axel Paulsen, the axel is the only standard competition jump that takes off facing forward.",
 "year": null,
 "sub": null,
 "canada": false
@@ -14988,7 +14971,7 @@
 "Knight"
 ],
 "answer": 3,
-"fact": "It's also the only piece that can leap over other pieces.",
+"fact": "It's also the only piece that can jump over other pieces in a normal move.",
 "year": null,
 "sub": null,
 "canada": false
