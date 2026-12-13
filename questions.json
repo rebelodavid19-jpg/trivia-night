@@ -714,6 +714,23 @@
 "canada": false
 },
 {
+"id": "ezart-014",
+"category": "arts",
+"difficulty": "easy",
+"question": "From which platform at King's Cross station does the Hogwarts Express depart?",
+"options": [
+"Platform 7½",
+"Platform 9¾",
+"Platform 10¾",
+"Platform 9½"
+],
+"answer": 1,
+"fact": "The real King's Cross has a Platform 9¾ sign with a luggage trolley vanishing into the wall.",
+"year": 1997,
+"sub": null,
+"canada": false
+},
+{
 "id": "ezart-015",
 "category": "arts",
 "difficulty": "easy",
@@ -929,7 +946,7 @@
 "Robert Louis Stevenson"
 ],
 "answer": 0,
-"fact": "Stoker, who was Irish, spent decades managing London's Lyceum Theatre for actor Henry Irving.",
+"fact": "Stoker, who was Irish, spent 27 years as business manager to actor Henry Irving, running London's Lyceum Theatre.",
 "year": 1897,
 "sub": null,
 "canada": false
@@ -12387,7 +12404,7 @@
 "Anteater"
 ],
 "answer": 0,
-"fact": "The greenish algae helps camouflage sloths among the leaves.",
+"fact": "The greenish algae is thought to help camouflage sloths among the leaves.",
 "year": null,
 "sub": null,
 "canada": false
@@ -12753,7 +12770,7 @@
 "id": "ezsci-044",
 "category": "science",
 "difficulty": "easy",
-"question": "Which scientist developed the first rabies vaccine and a germ-killing heat treatment for milk?",
+"question": "Which scientist developed the first rabies vaccine and the germ-killing heat treatment now used on milk?",
 "options": [
 "Joseph Lister",
 "Louis Pasteur",
@@ -12761,7 +12778,7 @@
 "Edward Jenner"
 ],
 "answer": 1,
-"fact": "That heat treatment, pasteurization, is named after him.",
+"fact": "That heat treatment, pasteurization, is named after him; he first used it on wine in the 1860s.",
 "year": null,
 "sub": null,
 "canada": false
@@ -12795,7 +12812,7 @@
 "Nikola Tesla"
 ],
 "answer": 0,
-"fact": "Bell later said the telephone problem was solved at his father's home near Brantford, in 1874.",
+"fact": "In August 1876, Bell made the world's first long-distance phone call, between Brantford and nearby Paris, Ontario.",
 "year": 1876,
 "sub": null,
 "canada": true
@@ -12863,8 +12880,8 @@
 "Beaver"
 ],
 "answer": 3,
-"fact": "It has also appeared on the back of the Canadian nickel since 1937.",
-"year": null,
+"fact": "A beaver on a log first appeared on the back of the Canadian nickel in 1937.",
+"year": 1975,
 "sub": null,
 "canada": true
 },
