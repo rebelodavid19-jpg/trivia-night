@@ -68,6 +68,23 @@
 "canada": false
 },
 {
+"id": "art2-005",
+"category": "arts",
+"difficulty": "easy",
+"question": "In October 2025, thieves used a truck-mounted lift to steal French crown jewels from which Paris museum?",
+"options": [
+"Louvre",
+"Musée d'Orsay",
+"Centre Pompidou",
+"Musée Rodin"
+],
+"answer": 0,
+"fact": "They broke into the Galerie d'Apollon and escaped on motorbikes with eight pieces within minutes.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
 "id": "art2-006",
 "category": "arts",
 "difficulty": "easy",
@@ -251,6 +268,57 @@
 "answer": 3,
 "fact": "Beckett, an Irishman living in Paris, wrote it in French first; it premiered there in 1953.",
 "year": 1953,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-017",
+"category": "arts",
+"difficulty": "medium",
+"question": "Maurizio Cattelan's artwork 'Comedian', which sold for $6.2 million in 2024, consists of what?",
+"options": [
+"A gold-plated toilet",
+"A banana duct-taped to a wall",
+"An unmade bed",
+"A single brick on a plinth"
+],
+"answer": 1,
+"fact": "Crypto entrepreneur Justin Sun bought it, getting a certificate of authenticity and instructions for replacing the banana.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-018",
+"category": "arts",
+"difficulty": "medium",
+"question": "Samantha Harvey's 2024 Booker Prize-winning novel 'Orbital' is set where?",
+"options": [
+"On a cruise ship",
+"In a lighthouse",
+"On the Moon",
+"On the International Space Station"
+],
+"answer": 3,
+"fact": "It's the first Booker winner set in space and, at 136 pages, the second-shortest ever to win.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "art2-019",
+"category": "arts",
+"difficulty": "medium",
+"question": "Han Kang, winner of the 2024 Nobel Prize in Literature, is from which country?",
+"options": [
+"Japan",
+"China",
+"South Korea",
+"Vietnam"
+],
+"answer": 2,
+"fact": "She was the first Asian woman to win the literature prize; 'The Vegetarian' is her best-known novel in English.",
+"year": 2024,
 "sub": null,
 "canada": false
 },
@@ -4080,6 +4148,40 @@
 "canada": false
 },
 {
+"id": "geo2-005",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Paris 2024 Olympics opened with a boat parade of athletes along which river?",
+"options": [
+"Loire",
+"Rhône",
+"Seine",
+"Marne"
+],
+"answer": 2,
+"fact": "Instead of marching into a stadium, athletes sailed past Paris landmarks on boats.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-006",
+"category": "geography",
+"difficulty": "easy",
+"question": "Expo 2025, the world's fair that ran from April to October 2025, was held in which Japanese city?",
+"options": [
+"Tokyo",
+"Osaka",
+"Nagoya",
+"Kyoto"
+],
+"answer": 1,
+"fact": "Its 'Grand Ring' was certified by Guinness as the world's largest wooden architectural structure.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
 "id": "geo2-007",
 "category": "geography",
 "difficulty": "easy",
@@ -4248,6 +4350,57 @@
 "year": null,
 "sub": null,
 "canada": true
+},
+{
+"id": "geo2-017",
+"category": "geography",
+"difficulty": "medium",
+"question": "The surfing events of the Paris 2024 Olympics were held about 15,700 km from Paris, on which island?",
+"options": [
+"Tahiti",
+"Réunion",
+"Martinique",
+"Guadeloupe"
+],
+"answer": 0,
+"fact": "The Teahupo'o venue set a record as the farthest an Olympic medal event has been held from its host city.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-018",
+"category": "geography",
+"difficulty": "medium",
+"question": "Cortina d'Ampezzo, co-host of the 2026 Winter Olympics with Milan, lies in which mountain range?",
+"options": [
+"Pyrenees",
+"Dolomites",
+"Carpathians",
+"Jura"
+],
+"answer": 1,
+"fact": "The resort had hosted the Winter Olympics once before, in 1956.",
+"year": 2026,
+"sub": null,
+"canada": false
+},
+{
+"id": "geo2-019",
+"category": "geography",
+"difficulty": "medium",
+"question": "The 2026 FIFA World Cup final was played at MetLife Stadium, which is in which US state?",
+"options": [
+"New York",
+"Pennsylvania",
+"New Jersey",
+"Connecticut"
+],
+"answer": 2,
+"fact": "The stadium is in East Rutherford, just outside New York City; FIFA called it New York New Jersey Stadium during the tournament.",
+"year": 2026,
+"sub": null,
+"canada": false
 },
 {
 "id": "geo2-020",
@@ -6341,6 +6494,23 @@
 "canada": false
 },
 {
+"id": "his2-005",
+"category": "history",
+"difficulty": "easy",
+"question": "The Grand Egyptian Museum, which fully opened in November 2025, stands near which famous site?",
+"options": [
+"Valley of the Kings",
+"Abu Simbel",
+"Giza pyramids",
+"Karnak Temple"
+],
+"answer": 2,
+"fact": "Its Tutankhamun galleries show almost the boy king's entire tomb collection, thousands of objects, together for the first time since the tomb's 1922 discovery.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
 "id": "his2-006",
 "category": "history",
 "difficulty": "easy",
@@ -6528,6 +6698,40 @@
 "canada": false
 },
 {
+"id": "his2-017",
+"category": "history",
+"difficulty": "medium",
+"question": "In which year did Notre-Dame de Paris reopen after the 2019 fire?",
+"options": [
+"2022",
+"2023",
+"2024",
+"2025"
+],
+"answer": 2,
+"fact": "It reopened on 7 December 2024, more than five years after flames destroyed its spire and roof.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-018",
+"category": "history",
+"difficulty": "medium",
+"question": "A 2024 study found that Stonehenge's six-tonne Altar Stone was hauled there from which country?",
+"options": [
+"Wales",
+"Scotland",
+"Ireland",
+"France"
+],
+"answer": 1,
+"fact": "It came from at least 750 km away in northeast Scotland; most of the smaller bluestones came from Wales.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
 "id": "his2-019",
 "category": "history",
 "difficulty": "medium",
@@ -6677,6 +6881,23 @@
 "answer": 3,
 "fact": "Tradition dates King Tiridates III's conversion to 301, decades before Rome made Christianity official.",
 "year": 301,
+"sub": null,
+"canada": false
+},
+{
+"id": "his2-028",
+"category": "history",
+"difficulty": "hard",
+"question": "In 2025, Egypt announced it had identified the long-lost tomb of which pharaoh, near Luxor?",
+"options": [
+"Ramesses II",
+"Akhenaten",
+"Amenhotep III",
+"Thutmose II"
+],
+"answer": 3,
+"fact": "Its entrance was spotted in 2022, but fragments of alabaster jars inscribed with his name later revealed whose tomb it was.",
+"year": 2025,
 "sub": null,
 "canada": false
 },
@@ -9656,6 +9877,74 @@
 "canada": false
 },
 {
+"id": "pm-015",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Emma Stone won her second Best Actress Oscar in 2024 for which film?",
+"options": [
+"Poor Things",
+"La La Land",
+"The Favourite",
+"Cruella"
+],
+"answer": 0,
+"fact": "Poor Things also won Oscars for costume design, production design, and makeup and hairstyling.",
+"year": 2024,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-016",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which 2025 film had rowdy cinema crowds yelling 'Chicken jockey!' and throwing popcorn?",
+"options": [
+"Sonic the Hedgehog 3",
+"The Super Mario Bros. Movie",
+"Five Nights at Freddy's",
+"A Minecraft Movie"
+],
+"answer": 3,
+"fact": "Jack Black's Steve yells it when a baby zombie riding a chicken appears, a rare sight in the Minecraft game.",
+"year": 2025,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-017",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In Netflix's KPop Demon Hunters, what is the rival boy band of secret demons called?",
+"options": [
+"HUNTR/X",
+"Honmoon",
+"Gwi-Ma",
+"Saja Boys"
+],
+"answer": 3,
+"fact": "The film won two Oscars in 2026: Best Animated Feature and Best Original Song for 'Golden'.",
+"year": 2025,
+"sub": "film",
+"canada": false
+},
+{
+"id": "pm-018",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Which film won Best Picture at the 2026 Oscars?",
+"options": [
+"Sinners",
+"Hamnet",
+"One Battle After Another",
+"Marty Supreme"
+],
+"answer": 2,
+"fact": "Paul Thomas Anderson's film won six Oscars that night, including Best Director.",
+"year": 2026,
+"sub": "film",
+"canada": false
+},
+{
 "id": "pm-019",
 "category": "entertainment",
 "difficulty": "hard",
@@ -9911,6 +10200,57 @@
 "canada": false
 },
 {
+"id": "pm-034",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Which series won Outstanding Drama Series at the 2024 Emmys?",
+"options": [
+"The Crown",
+"Shōgun",
+"Slow Horses",
+"The Morning Show"
+],
+"answer": 1,
+"fact": "Shōgun took home 18 Emmys that year, including wins for stars Hiroyuki Sanada and Anna Sawai.",
+"year": 2024,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-035",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "What filming feat made Netflix's 2025 drama Adolescence famous?",
+"options": [
+"It was shot entirely on iPhones",
+"Each episode is one unbroken take",
+"Each episode plays in reverse",
+"It was filmed in black and white"
+],
+"answer": 1,
+"fact": "Episode 1 used only the second take, while the finale used take 16.",
+"year": 2025,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "pm-036",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Season 3 of The White Lotus (2025) is set in which country?",
+"options": [
+"Thailand",
+"Italy",
+"Japan",
+"Indonesia"
+],
+"answer": 0,
+"fact": "Blackpink's Lisa, who is Thai, plays resort employee Mook.",
+"year": 2025,
+"sub": "tv",
+"canada": false
+},
+{
 "id": "pm-037",
 "category": "entertainment",
 "difficulty": "medium",
@@ -10149,6 +10489,74 @@
 "canada": false
 },
 {
+"id": "pm-051",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In which city did Taylor Swift play the final show of the Eras Tour in December 2024?",
+"options": [
+"Toronto",
+"Indianapolis",
+"Vancouver",
+"Miami"
+],
+"answer": 2,
+"fact": "It was the tour's 149th show, closing a run that began in Glendale, Arizona, in 2023.",
+"year": 2024,
+"sub": "music",
+"canada": true
+},
+{
+"id": "pm-052",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Collins Dictionary's 2024 Word of the Year, 'brat', came from which singer's album?",
+"options": [
+"Sabrina Carpenter",
+"Chappell Roan",
+"Charli XCX",
+"Dua Lipa"
+],
+"answer": 2,
+"fact": "Brat was Charli XCX's sixth studio album, known for its stark lime-green cover.",
+"year": 2024,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-053",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In 2026, which artist won the Grammy for Album of the Year with the first Spanish-language album ever to win it?",
+"options": [
+"Shakira",
+"Bad Bunny",
+"Karol G",
+"Rosalía"
+],
+"answer": 1,
+"fact": "The winning album, Debí Tirar Más Fotos, celebrates the music and culture of his native Puerto Rico.",
+"year": 2026,
+"sub": "music",
+"canada": false
+},
+{
+"id": "pm-054",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Kendrick Lamar diss track won both Record and Song of the Year at the 2025 Grammys?",
+"options": [
+"Euphoria",
+"Meet the Grahams",
+"Like That",
+"Not Like Us"
+],
+"answer": 3,
+"fact": "'Not Like Us' won all five Grammys it was nominated for, including Best Rap Song.",
+"year": 2025,
+"sub": "music",
+"canada": false
+},
+{
 "id": "pm-055",
 "category": "entertainment",
 "difficulty": "easy",
@@ -10268,6 +10676,57 @@
 "canada": false
 },
 {
+"id": "pm-062",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Moo Deng, the viral baby star of 2024, is what kind of animal?",
+"options": [
+"Capybara",
+"Pygmy hippo",
+"Red panda",
+"Baby rhino"
+],
+"answer": 1,
+"fact": "Her name means 'bouncy pork' in Thai; she was born in July 2024 at Khao Kheow Open Zoo.",
+"year": 2024,
+"sub": "internet",
+"canada": false
+},
+{
+"id": "pm-063",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Which game won Game of the Year at The Game Awards 2024?",
+"options": [
+"Black Myth: Wukong",
+"Balatro",
+"Astro Bot",
+"Final Fantasy VII Rebirth"
+],
+"answer": 2,
+"fact": "The PlayStation 5 platformer by Team Asobi won four awards that night.",
+"year": 2024,
+"sub": "games",
+"canada": false
+},
+{
+"id": "pm-064",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The toothy Labubu dolls that became a 2025 craze are sold by which Chinese toy company?",
+"options": [
+"Miniso",
+"Sanrio",
+"Pop Mart",
+"Bandai"
+],
+"answer": 2,
+"fact": "Labubu first appeared in 2015 in Hong Kong-born artist Kasing Lung's picture-book series The Monsters.",
+"year": 2025,
+"sub": "games",
+"canada": false
+},
+{
 "id": "pm-065",
 "category": "entertainment",
 "difficulty": "easy",
@@ -10349,6 +10808,23 @@
 "answer": 2,
 "fact": "She won Video of the Year that night for 'Bad Romance'.",
 "year": 2010,
+"sub": "celebs",
+"canada": false
+},
+{
+"id": "pm-070",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Taylor Swift and Travis Kelce's 2025 engagement post joked they were 'your English teacher and your...' what?",
+"options": [
+"Gym teacher",
+"Math teacher",
+"School principal",
+"Guidance counsellor"
+],
+"answer": 0,
+"fact": "The couple announced their engagement on Instagram on August 26, 2025.",
+"year": 2025,
 "sub": "celebs",
 "canada": false
 },
@@ -11118,6 +11594,40 @@
 "canada": false
 },
 {
+"id": "sci2-005",
+"category": "science",
+"difficulty": "easy",
+"question": "NASA's Europa Clipper, launched in October 2024, will study an icy moon of which planet?",
+"options": [
+"Saturn",
+"Jupiter",
+"Uranus",
+"Neptune"
+],
+"answer": 1,
+"fact": "It's the largest spacecraft NASA has built for a planetary mission and is due to reach Jupiter in 2030.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-006",
+"category": "science",
+"difficulty": "easy",
+"question": "During the April 2024 total solar eclipse, which of these Ontario cities was in the path of totality?",
+"options": [
+"Toronto",
+"Ottawa",
+"Niagara Falls",
+"London"
+],
+"answer": 2,
+"fact": "Toronto, London and Ottawa lay just north of the path, while Niagara Falls got more than three minutes of totality.",
+"year": 2024,
+"sub": null,
+"canada": true
+},
+{
 "id": "sci2-007",
 "category": "science",
 "difficulty": "easy",
@@ -11267,6 +11777,40 @@
 "answer": 2,
 "fact": "It is named after physicist Theodore von Kármán; the International Space Station orbits roughly 400 km up.",
 "year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "sci2-016",
+"category": "science",
+"difficulty": "medium",
+"question": "Which University of Toronto AI pioneer shared the 2024 Nobel Prize in Physics?",
+"options": [
+"Yoshua Bengio",
+"Yann LeCun",
+"Ilya Sutskever",
+"Geoffrey Hinton"
+],
+"answer": 3,
+"fact": "He shared it with John Hopfield for foundational work on machine learning with artificial neural networks.",
+"year": 2024,
+"sub": null,
+"canada": true
+},
+{
+"id": "sci2-017",
+"category": "science",
+"difficulty": "medium",
+"question": "AlphaFold, the AI system honoured by the 2024 Nobel Prize in Chemistry, predicts the 3D shapes of what?",
+"options": [
+"Proteins",
+"Crystals",
+"Galaxies",
+"Snowflakes"
+],
+"answer": 0,
+"fact": "Google DeepMind's Demis Hassabis and John Jumper shared the prize with protein designer David Baker.",
+"year": 2024,
 "sub": null,
 "canada": false
 },
@@ -13464,6 +14008,57 @@
 "canada": false
 },
 {
+"id": "spo2-004",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which sport made its Olympic debut at Paris 2024?",
+"options": [
+"Breaking",
+"Skateboarding",
+"Surfing",
+"Sport climbing"
+],
+"answer": 0,
+"fact": "Canada's Phil Wizard won the men's gold, but breaking is not on the LA 2028 program.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-005",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which team beat the Toronto Blue Jays in Game 7 of the 2025 World Series?",
+"options": [
+"New York Yankees",
+"Seattle Mariners",
+"Los Angeles Dodgers",
+"Philadelphia Phillies"
+],
+"answer": 2,
+"fact": "Will Smith's 11th-inning homer won it 5–4, and Yoshinobu Yamamoto, who won three games, was named MVP.",
+"year": 2025,
+"sub": null,
+"canada": true
+},
+{
+"id": "spo2-006",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which Toronto swimmer became the first Canadian to win three gold medals at a single Olympics, at Paris 2024?",
+"options": [
+"Penny Oleksiak",
+"Maggie Mac Neil",
+"Kylie Masse",
+"Summer McIntosh"
+],
+"answer": 3,
+"fact": "At 17 she won the 200 m butterfly and both individual medleys, plus silver in the 400 m freestyle.",
+"year": 2024,
+"sub": null,
+"canada": true
+},
+{
 "id": "spo2-007",
 "category": "sports",
 "difficulty": "easy",
@@ -13634,6 +14229,74 @@
 "canada": false
 },
 {
+"id": "spo2-017",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which French swimmer won four individual gold medals at his home Olympics in Paris 2024?",
+"options": [
+"Florent Manaudou",
+"Léon Marchand",
+"Yannick Agnel",
+"Maxime Grousset"
+],
+"answer": 1,
+"fact": "Only Michael Phelps, Mark Spitz and Kristin Otto had won four individual swimming golds at one Games before him.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-018",
+"category": "sports",
+"difficulty": "medium",
+"question": "Yusuf Dikeç, the laid-back shooter who went viral at Paris 2024 with a hand in his pocket, represented which country?",
+"options": [
+"Turkey",
+"Serbia",
+"Greece",
+"Hungary"
+],
+"answer": 0,
+"fact": "Skipping the usual specialist lenses and big ear protectors, he won silver in the mixed team 10 m air pistol.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-019",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which team won the 2025 NBA championship, beating the Indiana Pacers in Game 7?",
+"options": [
+"Boston Celtics",
+"Denver Nuggets",
+"New York Knicks",
+"Oklahoma City Thunder"
+],
+"answer": 3,
+"fact": "Hamilton, Ontario's Shai Gilgeous-Alexander became the first Canadian named NBA Finals MVP.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-020",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which country won the 2026 FIFA World Cup, beating Argentina in the final?",
+"options": [
+"Spain",
+"France",
+"Brazil",
+"England"
+],
+"answer": 0,
+"fact": "Ferran Torres scored in extra time; Spain became the first nation to hold the men's and women's world titles at once.",
+"year": 2026,
+"sub": null,
+"canada": false
+},
+{
 "id": "spo2-021",
 "category": "sports",
 "difficulty": "medium",
@@ -13749,6 +14412,23 @@
 "answer": 0,
 "fact": "Musician Anthony Pratt devised it in Birmingham; it launched in 1949 as Cluedo, a play on 'Ludo'.",
 "year": 1949,
+"sub": null,
+"canada": false
+},
+{
+"id": "spo2-028",
+"category": "sports",
+"difficulty": "hard",
+"question": "Which team won Super Bowl LX in February 2026?",
+"options": [
+"New England Patriots",
+"Kansas City Chiefs",
+"Philadelphia Eagles",
+"Seattle Seahawks"
+],
+"answer": 3,
+"fact": "They beat New England 29–13 in Santa Clara, and running back Kenneth Walker III was named MVP.",
+"year": 2026,
 "sub": null,
 "canada": false
 },
