@@ -2278,6 +2278,873 @@
 "canada": false
 },
 {
+"id": "b1ent-001",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Canadian actor was a Mouseketeer alongside Justin Timberlake and Britney Spears on The All-New Mickey Mouse Club?",
+"options": [
+"Ryan Reynolds",
+"Hayden Christensen",
+"Ryan Gosling",
+"Michael Cera"
+],
+"answer": 2,
+"fact": "Christina Aguilera was also a Mouseketeer in that same mid-1990s cast.",
+"year": 1993,
+"sub": "tv",
+"canada": true
+},
+{
+"id": "b1ent-002",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Justin Timberlake played Napster co-founder Sean Parker in which 2010 film?",
+"options": [
+"Jobs",
+"The Social Network",
+"The Big Short",
+"The Wolf of Wall Street"
+],
+"answer": 1,
+"fact": "Jesse Eisenberg played Facebook founder Mark Zuckerberg in the David Fincher film.",
+"year": 2010,
+"sub": "film",
+"canada": false
+},
+{
+"id": "b1ent-003",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "What was the title of Justin Timberlake's 2002 debut solo album?",
+"options": [
+"Man of the Woods",
+"Justified",
+"FutureSex/LoveSounds",
+"The 20/20 Experience"
+],
+"answer": 1,
+"fact": "It included the hits 'Cry Me a River' and 'Rock Your Body'.",
+"year": 2002,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-004",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Justin Timberlake voiced which grumpy character in DreamWorks' Trolls (2016)?",
+"options": [
+"King Peppy",
+"Poppy",
+"Biggie",
+"Branch"
+],
+"answer": 3,
+"fact": "His song for the film, 'Can't Stop the Feeling!', earned an Oscar nomination for Best Original Song.",
+"year": 2016,
+"sub": "film",
+"canada": false
+},
+{
+"id": "b1ent-005",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Which *NSYNC album sold about 2.4 million copies in its first US week in 2000, a record that stood for 15 years?",
+"options": [
+"No Strings Attached",
+"Home for Christmas",
+"Millennium",
+"Celebrity"
+],
+"answer": 0,
+"fact": "Adele's album 25 finally broke the first-week record in 2015.",
+"year": 2000,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-006",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the early 1960s, the Beatles sharpened their act playing clubs in which German city?",
+"options": [
+"Hamburg",
+"Frankfurt",
+"Berlin",
+"Munich"
+],
+"answer": 0,
+"fact": "They played marathon sets in Hamburg's St. Pauli district, often for hours a night.",
+"year": 1960,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-007",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Beatle wrote 'Here Comes the Sun'?",
+"options": [
+"George Harrison",
+"Ringo Starr",
+"John Lennon",
+"Paul McCartney"
+],
+"answer": 0,
+"fact": "He wrote it in Eric Clapton's garden after skipping a business meeting at Apple.",
+"year": 1969,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-008",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Who discovered and managed the Beatles after seeing them at Liverpool's Cavern Club in 1961?",
+"options": [
+"Allen Klein",
+"Brian Epstein",
+"Andrew Loog Oldham",
+"George Martin"
+],
+"answer": 1,
+"fact": "Epstein ran his family's record shop; George Martin was their producer, not their manager.",
+"year": 1961,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-009",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In 1969, John Lennon and Yoko Ono held a 'bed-in' for peace at a hotel in which Canadian city?",
+"options": [
+"Ottawa",
+"Montreal",
+"Vancouver",
+"Toronto"
+],
+"answer": 1,
+"fact": "They recorded 'Give Peace a Chance' right there in their hotel room.",
+"year": 1969,
+"sub": "music",
+"canada": true
+},
+{
+"id": "b1ent-011",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who sang lead vocals on Santana's 1999 smash hit 'Smooth'?",
+"options": [
+"Rob Thomas",
+"Adam Duritz",
+"Dave Matthews",
+"Chad Kroeger"
+],
+"answer": 0,
+"fact": "The Matchbox Twenty frontman's collaboration with Santana spent 12 weeks at No. 1 on the Billboard Hot 100.",
+"year": 1999,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-012",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Guitar legend Carlos Santana was born in which country?",
+"options": [
+"Mexico",
+"Spain",
+"Colombia",
+"Cuba"
+],
+"answer": 0,
+"fact": "Born in Jalisco, he grew up partly in Tijuana before his family settled in San Francisco.",
+"year": 1969,
+"sub": "celebs",
+"canada": false
+},
+{
+"id": "b1ent-013",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Santana won eight Grammys in one night in 2000, tying Michael Jackson's record, for which 1999 album?",
+"options": [
+"Abraxas",
+"Moonflower",
+"Shaman",
+"Supernatural"
+],
+"answer": 3,
+"fact": "It featured guest stars including Rob Thomas, Lauryn Hill and Eric Clapton.",
+"year": 1999,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-014",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Santana's 1970 hit 'Oye Como Va' was written by which Latin music legend?",
+"options": [
+"Ritchie Valens",
+"Tito Puente",
+"Celia Cruz",
+"Desi Arnaz"
+],
+"answer": 1,
+"fact": "Puente recorded his own version in the early 1960s; Santana's cover appeared on the album Abraxas.",
+"year": 1970,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-015",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Santana's hit 'Black Magic Woman' was first recorded in 1968 by which band?",
+"options": [
+"The Animals",
+"Cream",
+"The Doors",
+"Fleetwood Mac"
+],
+"answer": 3,
+"fact": "Guitarist Peter Green wrote it during Fleetwood Mac's early blues-rock days.",
+"year": 1970,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-016",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Kirk Franklin is a Grammy-winning star of which music genre?",
+"options": [
+"Reggae",
+"Gospel",
+"Smooth jazz",
+"Bluegrass"
+],
+"answer": 1,
+"fact": "His 1993 debut, Kirk Franklin & the Family, spent almost two years on the gospel charts and went platinum.",
+"year": 1993,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-017",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Gospel star Kirk Franklin was born and raised in which Texas city?",
+"options": [
+"Austin",
+"Houston",
+"San Antonio",
+"Fort Worth"
+],
+"answer": 3,
+"fact": "The aunt who raised him recycled aluminum cans to pay for his piano lessons, starting at age four.",
+"year": 1993,
+"sub": "celebs",
+"canada": false
+},
+{
+"id": "b1ent-018",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Kirk Franklin and God's Property's 1997 hit 'Stomp' samples which funk group's 'One Nation Under a Groove'?",
+"options": [
+"Earth, Wind & Fire",
+"Funkadelic",
+"Kool & the Gang",
+"The Gap Band"
+],
+"answer": 1,
+"fact": "The hit remix also featured a rap from Salt of Salt-N-Pepa.",
+"year": 1997,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-019",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Kirk Franklin delivers the closing prayer on 'Ultralight Beam', the opening track of which rapper's 2016 album?",
+"options": [
+"Jay-Z",
+"Kanye West",
+"Drake",
+"Kendrick Lamar"
+],
+"answer": 1,
+"fact": "The track, which opens The Life of Pablo, also features a guest verse by Chance the Rapper.",
+"year": 2016,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-020",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Kirk Franklin hosted which BET gospel singing competition, starting in 2007?",
+"options": [
+"Preachers of L.A.",
+"Bobby Jones Gospel",
+"Sunday Best",
+"The Sing-Off"
+],
+"answer": 2,
+"fact": "The show's winners earned a recording contract.",
+"year": 2007,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-021",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Apple TV+'s Severance, Mark and his co-workers work for which mysterious company?",
+"options": [
+"Hooli",
+"Lumon Industries",
+"Cyberdyne Systems",
+"Initech"
+],
+"answer": 1,
+"fact": "Its 'severed' workers have a procedure that splits their work memories from their home lives.",
+"year": 2022,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-022",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who plays Mark Scout, the lead character in Severance?",
+"options": [
+"John Krasinski",
+"Paul Rudd",
+"Adam Scott",
+"Jason Sudeikis"
+],
+"answer": 2,
+"fact": "He's also known for playing Ben Wyatt on Parks and Recreation.",
+"year": 2022,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-023",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In Severance, Mark, Helly, Dylan and Irving work in which Lumon department?",
+"options": [
+"Wellness",
+"Optics and Design",
+"Mammalians Nurturable",
+"Macrodata Refinement"
+],
+"answer": 3,
+"fact": "Optics and Design is run by Burt, played by Christopher Walken.",
+"year": 2022,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-024",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "The exterior of Lumon's headquarters in Severance is a real building that once housed which company's research labs?",
+"options": [
+"IBM",
+"Xerox",
+"Bell Labs",
+"General Electric"
+],
+"answer": 2,
+"fact": "The Eero Saarinen-designed complex in Holmdel, New Jersey, is now called Bell Works.",
+"year": 2022,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-026",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "HBO's prequel House of the Dragon centres on which royal house?",
+"options": [
+"Lannister",
+"Baratheon",
+"Targaryen",
+"Stark"
+],
+"answer": 2,
+"fact": "It's set nearly two centuries before the events of Game of Thrones.",
+"year": 2022,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-027",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "According to Game of Thrones lore, the Iron Throne was forged from what?",
+"options": [
+"Dragon bones",
+"Valyrian shields",
+"Swords of defeated enemies",
+"Melted-down crowns"
+],
+"answer": 2,
+"fact": "In George R.R. Martin's books, Aegon the Conqueror had it made from about a thousand of his foes' swords.",
+"year": 2011,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-028",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Croatian city's walled old town stood in for King's Landing in Game of Thrones?",
+"options": [
+"Dubrovnik",
+"Zadar",
+"Zagreb",
+"Rijeka"
+],
+"answer": 0,
+"fact": "In Season 1, Malta played King's Landing before filming moved to Dubrovnik.",
+"year": 2011,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-029",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Who composed the famous theme music for Game of Thrones?",
+"options": [
+"Howard Shore",
+"Ramin Djawadi",
+"Hans Zimmer",
+"Bear McCreary"
+],
+"answer": 1,
+"fact": "He also scored Westworld and the first Iron Man film.",
+"year": 2011,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-030",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "How many Emmys did Peter Dinklage win for playing Tyrion Lannister?",
+"options": [
+"2",
+"3",
+"4",
+"5"
+],
+"answer": 2,
+"fact": "He won in 2011, 2015, 2018 and 2019, the first actor to win that supporting category four times.",
+"year": 2011,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-038",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In which sitcom do the friends hang out at MacLaren's Pub?",
+"options": [
+"Cheers",
+"It's Always Sunny in Philadelphia",
+"New Girl",
+"How I Met Your Mother"
+],
+"answer": 3,
+"fact": "The pub's bartender, Carl, is a running background character.",
+"year": 2005,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-039",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Netflix's Wednesday (2022), what is the name of Wednesday Addams's boarding school?",
+"options": [
+"Nevermore Academy",
+"Moordale Secondary",
+"Riverdale High",
+"Rosewood High"
+],
+"answer": 0,
+"fact": "In the show she dances to The Cramps' 'Goo Goo Muck', but the viral TikTok version used Lady Gaga's 'Bloody Mary'.",
+"year": 2022,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-040",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Canadian rock trio released 'Tom Sawyer' in 1981?",
+"options": [
+"The Tragically Hip",
+"Triumph",
+"Rush",
+"Loverboy"
+],
+"answer": 2,
+"fact": "Drummer Neil Peart wrote most of Rush's lyrics.",
+"year": 1981,
+"sub": "music",
+"canada": true
+},
+{
+"id": "b1ent-041",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which company makes the Xbox video game consoles?",
+"options": [
+"Sony",
+"Sega",
+"Microsoft",
+"Nintendo"
+],
+"answer": 2,
+"fact": "The first Xbox launched in North America in November 2001.",
+"year": 2001,
+"sub": "games",
+"canada": false
+},
+{
+"id": "b1ent-042",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Hollywood star married Prince Rainier III to become Princess of Monaco in 1956?",
+"options": [
+"Audrey Hepburn",
+"Rita Hayworth",
+"Grace Kelly",
+"Elizabeth Taylor"
+],
+"answer": 2,
+"fact": "Her final film before leaving Hollywood was the musical High Society (1956).",
+"year": 1956,
+"sub": "celebs",
+"canada": false
+},
+{
+"id": "b1ent-043",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Amazon started in the mid-1990s as an online store selling what?",
+"options": [
+"Books",
+"Music CDs",
+"Toys",
+"Electronics"
+],
+"answer": 0,
+"fact": "Jeff Bezos originally named the company Cadabra.",
+"year": 1995,
+"sub": "internet",
+"canada": false
+},
+{
+"id": "b1ent-044",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In The Matrix (1999), what colour is the pill Neo swallows to learn the truth?",
+"options": [
+"Red",
+"Blue",
+"White",
+"Green"
+],
+"answer": 0,
+"fact": "The blue pill would have sent him back to his comfortable illusion.",
+"year": 1999,
+"sub": "film",
+"canada": false
+},
+{
+"id": "b1ent-045",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In The Shawshank Redemption, where does Andy Dufresne hide his rock hammer?",
+"options": [
+"In his mattress",
+"Behind his poster",
+"Inside a chess box",
+"Inside a hollowed-out Bible"
+],
+"answer": 3,
+"fact": "The hollow began at the Book of Exodus, a sly hint at his plan.",
+"year": 1994,
+"sub": "film",
+"canada": false
+},
+{
+"id": "b1ent-046",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "What is the name of the haunted hotel in The Shining?",
+"options": [
+"The Overlook Hotel",
+"Timberline Lodge",
+"The Stanley Hotel",
+"The Grand Budapest Hotel"
+],
+"answer": 0,
+"fact": "Stephen King was inspired by a stay at Colorado's real Stanley Hotel.",
+"year": 1980,
+"sub": "film",
+"canada": false
+},
+{
+"id": "b1ent-047",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Canadian director made Arrival (2016) and the Dune films?",
+"options": [
+"Jean-Marc Vallée",
+"David Cronenberg",
+"James Cameron",
+"Denis Villeneuve"
+],
+"answer": 3,
+"fact": "The Quebec-born filmmaker also directed Blade Runner 2049.",
+"year": 2016,
+"sub": "film",
+"canada": true
+},
+{
+"id": "b1ent-048",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Scrubs is set at which fictional teaching hospital?",
+"options": [
+"Princeton-Plainsboro",
+"Seattle Grace",
+"County General",
+"Sacred Heart"
+],
+"answer": 3,
+"fact": "The other three hospitals belong to Grey's Anatomy, ER and House.",
+"year": 2001,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-049",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "What is Homer Simpson's middle name?",
+"options": [
+"Jay",
+"Joseph",
+"John",
+"James"
+],
+"answer": 0,
+"fact": "Matt Groening says the 'J' is a nod to Bullwinkle J. Moose and Rocky J. Squirrel.",
+"year": 1989,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "b1ent-050",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which guitarist famously set his guitar on fire at the 1967 Monterey Pop Festival?",
+"options": [
+"Jimi Hendrix",
+"Pete Townshend",
+"Jimmy Page",
+"Eric Clapton"
+],
+"answer": 0,
+"fact": "At the same festival, The Who's Pete Townshend smashed his guitar.",
+"year": 1967,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-051",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "What does 'GIF', the animated image format, stand for?",
+"options": [
+"Graphic Internet Frame",
+"Graphics Interchange Format",
+"Graphic Image File",
+"General Image Format"
+],
+"answer": 1,
+"fact": "CompuServe introduced it in 1987; its creator, Steve Wilhite, said it's pronounced 'jif'.",
+"year": 1987,
+"sub": "internet",
+"canada": false
+},
+{
+"id": "b1ent-052",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The 'Distracted Boyfriend' meme comes from what?",
+"options": [
+"A movie still",
+"A TV commercial",
+"A music video",
+"A stock photo"
+],
+"answer": 3,
+"fact": "Spanish photographer Antonio Guillem took it in 2015; it went viral two years later.",
+"year": 2017,
+"sub": "internet",
+"canada": false
+},
+{
+"id": "b1ent-053",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Keanu Reeves spent most of his childhood in which Canadian city?",
+"options": [
+"Montreal",
+"Calgary",
+"Vancouver",
+"Toronto"
+],
+"answer": 3,
+"fact": "Born in Beirut, Lebanon, he played goalie on his Toronto high-school hockey team.",
+"year": 1989,
+"sub": "celebs",
+"canada": true
+},
+{
+"id": "b1ent-054",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which singer was born Peter Gene Hernandez?",
+"options": [
+"Ricky Martin",
+"Pitbull",
+"Bruno Mars",
+"Marc Anthony"
+],
+"answer": 2,
+"fact": "His dad nicknamed him Bruno as a toddler, after pro wrestler Bruno Sammartino.",
+"year": 2010,
+"sub": "celebs",
+"canada": false
+},
+{
+"id": "b1ent-055",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In the Super Mario games, Bowser is the king of which creatures?",
+"options": [
+"Goombas",
+"Shy Guys",
+"Boos",
+"Koopas"
+],
+"answer": 3,
+"fact": "He's often called King Koopa, and his Japanese name is Kuppa.",
+"year": 1985,
+"sub": "games",
+"canada": false
+},
+{
+"id": "b1ent-056",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "In Casablanca (1942), what is the name of Rick's nightclub?",
+"options": [
+"Club Tropicana",
+"The Blue Parrot",
+"The Copacabana",
+"Rick's Café Américain"
+],
+"answer": 3,
+"fact": "The Blue Parrot is the rival club run by Signor Ferrari.",
+"year": 1942,
+"sub": "film",
+"canada": false
+},
+{
+"id": "b1ent-057",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "In which Alfred Hitchcock film is Cary Grant chased across open farmland by a crop-dusting plane?",
+"options": [
+"Vertigo",
+"North by Northwest",
+"The Birds",
+"Rear Window"
+],
+"answer": 1,
+"fact": "The film's finale has Grant clambering across the faces of Mount Rushmore.",
+"year": 1959,
+"sub": "film",
+"canada": false
+},
+{
+"id": "b1ent-058",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Duran Duran took their name from a villain in which 1968 sci-fi film?",
+"options": [
+"Barbarella",
+"2001: A Space Odyssey",
+"Planet of the Apes",
+"Fantastic Voyage"
+],
+"answer": 0,
+"fact": "The villain, Dr. Durand Durand, was played by Milo O'Shea.",
+"year": 1981,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-059",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "The Grand Theft Auto series was first created by a studio in which country?",
+"options": [
+"Japan",
+"Canada",
+"Scotland",
+"United States"
+],
+"answer": 2,
+"fact": "DMA Design of Dundee made the 1997 original; the studio later became Rockstar North.",
+"year": 1997,
+"sub": "games",
+"canada": false
+},
+{
+"id": "b1ent-060",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Google's founders originally called their search engine what?",
+"options": [
+"BackRub",
+"WebCrawler",
+"Archie",
+"Jeeves"
+],
+"answer": 0,
+"fact": "Larry Page and Sergey Brin built BackRub at Stanford before renaming it Google.",
+"year": 1998,
+"sub": "internet",
+"canada": false
+},
+{
 "id": "ezent-001",
 "category": "entertainment",
 "difficulty": "easy",
@@ -6932,6 +7799,618 @@
 "answer": 2,
 "fact": "His 1849 invention used inflatable chambers to lift boats over shoals, but it was never manufactured.",
 "year": 1849,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-001",
+"category": "history",
+"difficulty": "easy",
+"question": "According to the Gospels, in which town in Galilee did Jesus grow up?",
+"options": [
+"Jericho",
+"Bethlehem",
+"Hebron",
+"Nazareth"
+],
+"answer": 3,
+"fact": "That's why he is often called Jesus of Nazareth.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-002",
+"category": "history",
+"difficulty": "easy",
+"question": "According to the Gospels, John the Baptist baptized Jesus in which river?",
+"options": [
+"Jordan",
+"Orontes",
+"Nile",
+"Euphrates"
+],
+"answer": 0,
+"fact": "The Jordan flows south from the Sea of Galilee to the Dead Sea.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-003",
+"category": "history",
+"difficulty": "medium",
+"question": "Historians widely agree that Jesus's everyday spoken language was what?",
+"options": [
+"Latin",
+"Coptic",
+"Arabic",
+"Aramaic"
+],
+"answer": 3,
+"fact": "Mark's Gospel preserves a few of his Aramaic words, such as 'Talitha koum'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-004",
+"category": "history",
+"difficulty": "medium",
+"question": "According to the Gospels, Jesus was born in Bethlehem, a town in which region?",
+"options": [
+"Judea",
+"Samaria",
+"Phoenicia",
+"Galilee"
+],
+"answer": 0,
+"fact": "Matthew and Luke both tell of his birth there; Bethlehem was known as the City of David, King David's hometown.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-005",
+"category": "history",
+"difficulty": "medium",
+"question": "According to the Gospels, at a wedding in which village did Jesus turn water into wine?",
+"options": [
+"Nain",
+"Emmaus",
+"Bethany",
+"Cana"
+],
+"answer": 3,
+"fact": "John's Gospel calls it the first of his signs.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-006",
+"category": "history",
+"difficulty": "hard",
+"question": "Which Roman emperor reigned during Jesus's public ministry?",
+"options": [
+"Caligula",
+"Augustus",
+"Nero",
+"Tiberius"
+],
+"answer": 3,
+"fact": "Luke's Gospel dates John the Baptist's preaching to the 15th year of Tiberius's reign.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-007",
+"category": "history",
+"difficulty": "easy",
+"question": "Germany's June 1941 invasion of which country was code-named Operation Barbarossa?",
+"options": [
+"Poland",
+"Norway",
+"France",
+"Soviet Union"
+],
+"answer": 3,
+"fact": "It was named after Frederick Barbarossa, a 12th-century Holy Roman Emperor.",
+"year": 1941,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-008",
+"category": "history",
+"difficulty": "easy",
+"question": "Wojtek, who helped Polish troops carry ammunition crates at Monte Cassino in 1944, was what kind of animal?",
+"options": [
+"A camel",
+"A Great Dane",
+"A brown bear",
+"A mule"
+],
+"answer": 2,
+"fact": "Adopted as a cub in Iran, he became his unit's mascot and later retired to Edinburgh Zoo.",
+"year": 1944,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-009",
+"category": "history",
+"difficulty": "easy",
+"question": "Which future queen trained as a mechanic and army truck driver during WWII?",
+"options": [
+"Margrethe II of Denmark",
+"Beatrix of the Netherlands",
+"Juliana of the Netherlands",
+"Elizabeth II"
+],
+"answer": 3,
+"fact": "She joined Britain's Auxiliary Territorial Service in 1945 as Second Subaltern Elizabeth Windsor.",
+"year": 1945,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-010",
+"category": "history",
+"difficulty": "medium",
+"question": "What was the overall code name for the 1944 Allied invasion of Normandy?",
+"options": [
+"Operation Overlord",
+"Operation Torch",
+"Operation Market Garden",
+"Operation Sea Lion"
+],
+"answer": 0,
+"fact": "The landing phase on D-Day itself was called Operation Neptune.",
+"year": 1944,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-011",
+"category": "history",
+"difficulty": "medium",
+"question": "Which major WWII battle was fought in the city now called Volgograd?",
+"options": [
+"Moscow",
+"Stalingrad",
+"Leningrad",
+"Kursk"
+],
+"answer": 1,
+"fact": "The city was renamed Volgograd in 1961; before 1925 it was called Tsaritsyn.",
+"year": 1942,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-012",
+"category": "history",
+"difficulty": "medium",
+"question": "In which 1942 battle did US forces sink four Japanese aircraft carriers, turning the tide in the Pacific?",
+"options": [
+"Midway",
+"Iwo Jima",
+"Coral Sea",
+"Guadalcanal"
+],
+"answer": 0,
+"fact": "American codebreakers had learned of the Japanese plan in advance.",
+"year": 1942,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-013",
+"category": "history",
+"difficulty": "medium",
+"question": "Which US general promised 'I shall return' after leaving the Philippines in 1942?",
+"options": [
+"Chester Nimitz",
+"Douglas MacArthur",
+"Dwight D. Eisenhower",
+"George S. Patton"
+],
+"answer": 1,
+"fact": "He kept his word, wading ashore at Leyte in October 1944.",
+"year": 1942,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-014",
+"category": "history",
+"difficulty": "medium",
+"question": "The US Marines' famous WWII 'code talkers' in the Pacific built their code on which Native American language?",
+"options": [
+"Cherokee",
+"Lakota",
+"Navajo",
+"Comanche"
+],
+"answer": 2,
+"fact": "Comanche code talkers did similar work for the US Army in Europe.",
+"year": 1942,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-015",
+"category": "history",
+"difficulty": "medium",
+"question": "Which future US president's torpedo boat, PT-109, was sunk in the Pacific in 1943?",
+"options": [
+"George H. W. Bush",
+"Gerald Ford",
+"John F. Kennedy",
+"Richard Nixon"
+],
+"answer": 2,
+"fact": "He helped his crew reach an island; the coconut that carried their rescue message later sat on his desk.",
+"year": 1943,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-016",
+"category": "history",
+"difficulty": "hard",
+"question": "Britain declared war on Germany on September 3, 1939. When did Canada follow?",
+"options": [
+"The same day",
+"One week later",
+"One month later",
+"Three months later"
+],
+"answer": 1,
+"fact": "Canada waited for its own Parliament to decide, declaring war on September 10, 1939.",
+"year": 1939,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1his-017",
+"category": "history",
+"difficulty": "hard",
+"question": "Princess Margriet of the Netherlands was born in 1943 in which city, where her family sheltered during WWII?",
+"options": [
+"New York",
+"Toronto",
+"London",
+"Ottawa"
+],
+"answer": 3,
+"fact": "In thanks, the Dutch sent tulips to Ottawa, inspiring the annual Canadian Tulip Festival.",
+"year": 1943,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1his-018",
+"category": "history",
+"difficulty": "hard",
+"question": "The real 'Great Escape' of 1944 was a breakout from which German POW camp?",
+"options": [
+"Colditz Castle",
+"Stalag 17",
+"Stalag VII-A",
+"Stalag Luft III"
+],
+"answer": 3,
+"fact": "Prisoners dug three tunnels nicknamed Tom, Dick and Harry; 76 men crawled out through Harry.",
+"year": 1944,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-019",
+"category": "history",
+"difficulty": "easy",
+"question": "Because of COVID-19, the 'Tokyo 2020' Summer Olympics were actually held in which year?",
+"options": [
+"2020",
+"2021",
+"2022",
+"2023"
+],
+"answer": 1,
+"fact": "It was the first time the modern Olympics had ever been postponed, and the Games kept the name Tokyo 2020.",
+"year": 2021,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-020",
+"category": "history",
+"difficulty": "easy",
+"question": "In April 2020, 99-year-old WWII veteran Captain Tom Moore raised millions for UK health charities by doing what?",
+"options": [
+"Swimming 100 pool lengths",
+"Climbing 100 flights of stairs",
+"Walking 100 laps of his garden",
+"Cycling 100 miles"
+],
+"answer": 2,
+"fact": "Aiming for £1,000 before his 100th birthday, he raised over £32 million and was knighted by the Queen.",
+"year": 2020,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-021",
+"category": "history",
+"difficulty": "medium",
+"question": "In which month of 2020 did the World Health Organization declare COVID-19 a pandemic?",
+"options": [
+"January",
+"March",
+"May",
+"July"
+],
+"answer": 1,
+"fact": "It was March 11, 2020; the WHO had declared a global health emergency in late January.",
+"year": 2020,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-022",
+"category": "history",
+"difficulty": "medium",
+"question": "Which word did Collins Dictionary name its Word of the Year for 2020?",
+"options": [
+"Lockdown",
+"Zoom",
+"Quarantine",
+"Furlough"
+],
+"answer": 0,
+"fact": "Collins counted over 250,000 uses of 'lockdown' in 2020, up from about 4,000 the year before.",
+"year": 2020,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-027",
+"category": "history",
+"difficulty": "easy",
+"question": "Napoleon's 1812 invasion of which country ended in a disastrous winter retreat?",
+"options": [
+"Austria",
+"Spain",
+"Russia",
+"Egypt"
+],
+"answer": 2,
+"fact": "He reached Moscow, only to find it largely abandoned and burning.",
+"year": 1812,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-028",
+"category": "history",
+"difficulty": "easy",
+"question": "The 1605 Gunpowder Plot, foiled when Guy Fawkes was caught, aimed to blow up what?",
+"options": [
+"St Paul's Cathedral",
+"The Houses of Parliament",
+"The Tower of London",
+"Westminster Abbey"
+],
+"answer": 1,
+"fact": "Britain still marks the plot's failure every 5 November on Bonfire Night.",
+"year": 1605,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-029",
+"category": "history",
+"difficulty": "easy",
+"question": "The gladiator Spartacus led a famous slave revolt against which power?",
+"options": [
+"Ptolemaic Egypt",
+"The Persian Empire",
+"The Roman Republic",
+"Carthage"
+],
+"answer": 2,
+"fact": "His uprising lasted from 73 to 71 BC and inspired the 1960 Kirk Douglas film Spartacus.",
+"year": -73,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-030",
+"category": "history",
+"difficulty": "easy",
+"question": "The Eiffel Tower was built as the entrance arch for which event?",
+"options": [
+"The 1900 Paris Olympics",
+"Victor Hugo's state funeral",
+"Napoleon III's coronation",
+"The 1889 World's Fair"
+],
+"answer": 3,
+"fact": "It was meant to stand for only 20 years, but its value as a radio antenna helped save it.",
+"year": 1889,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-031",
+"category": "history",
+"difficulty": "easy",
+"question": "England's Wars of the Roses were fought between the House of Lancaster and which other house?",
+"options": [
+"York",
+"Windsor",
+"Stuart",
+"Tudor"
+],
+"answer": 0,
+"fact": "They ended after Henry Tudor won at Bosworth in 1485 and later married Elizabeth of York.",
+"year": 1455,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-032",
+"category": "history",
+"difficulty": "medium",
+"question": "Mansa Musa, the legendarily wealthy 14th-century ruler, led which West African empire?",
+"options": [
+"Kingdom of Benin",
+"Songhai Empire",
+"Mali Empire",
+"Ghana Empire"
+],
+"answer": 2,
+"fact": "On his 1324 pilgrimage to Mecca, he reportedly gave away so much gold that its value fell in Cairo.",
+"year": 1324,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-033",
+"category": "history",
+"difficulty": "medium",
+"question": "Egypt's Great Pyramid of Giza was built as the tomb of which pharaoh?",
+"options": [
+"Khufu",
+"Tutankhamun",
+"Ramesses II",
+"Khafre"
+],
+"answer": 0,
+"fact": "It was the tallest human-made structure on Earth for more than 3,800 years.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-034",
+"category": "history",
+"difficulty": "medium",
+"question": "The Rosetta Stone has been on display since 1802 in which museum?",
+"options": [
+"The Egyptian Museum, Cairo",
+"The British Museum",
+"The Metropolitan Museum",
+"The Louvre"
+],
+"answer": 1,
+"fact": "French soldiers found it in 1799, but it passed to Britain after France's defeat in Egypt.",
+"year": 1799,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-035",
+"category": "history",
+"difficulty": "medium",
+"question": "In 1803, the United States bought the vast Louisiana Territory from which country?",
+"options": [
+"Mexico",
+"Britain",
+"Spain",
+"France"
+],
+"answer": 3,
+"fact": "The roughly $15 million deal about doubled the size of the young United States.",
+"year": 1803,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-036",
+"category": "history",
+"difficulty": "medium",
+"question": "What was the first permanent English settlement in North America, founded in 1607?",
+"options": [
+"Plymouth",
+"Jamestown",
+"Roanoke",
+"Boston"
+],
+"answer": 1,
+"fact": "Founded in Virginia, it was named after King James I.",
+"year": 1607,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-037",
+"category": "history",
+"difficulty": "medium",
+"question": "In 1783, France's Montgolfier brothers publicly demonstrated which invention?",
+"options": [
+"The hot-air balloon",
+"The steam locomotive",
+"The submarine",
+"The parachute"
+],
+"answer": 0,
+"fact": "The first passengers, at Versailles, were a sheep, a duck and a rooster.",
+"year": 1783,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-038",
+"category": "history",
+"difficulty": "hard",
+"question": "The best-preserved stretches of the Great Wall of China, the ones most tourists visit, were built under which dynasty?",
+"options": [
+"Qin",
+"Ming",
+"Han",
+"Tang"
+],
+"answer": 1,
+"fact": "Qin Shi Huang linked earlier walls, but the brick-and-stone sections tourists see today are mostly Ming.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-039",
+"category": "history",
+"difficulty": "hard",
+"question": "The War of 1812 between Britain and the United States officially ended with which treaty?",
+"options": [
+"Jay Treaty",
+"Treaty of Paris",
+"Treaty of Ghent",
+"Treaty of Utrecht"
+],
+"answer": 2,
+"fact": "It was signed in December 1814, so the Battle of New Orleans was fought weeks after peace was agreed.",
+"year": 1814,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1his-040",
+"category": "history",
+"difficulty": "hard",
+"question": "In which city was George Washington inaugurated as the first US president in 1789?",
+"options": [
+"New York City",
+"Philadelphia",
+"Washington, D.C.",
+"Boston"
+],
+"answer": 0,
+"fact": "He took the oath on the balcony of Federal Hall on Wall Street.",
+"year": 1789,
 "sub": null,
 "canada": false
 },
