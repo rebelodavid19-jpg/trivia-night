@@ -5457,6 +5457,737 @@
 "canada": false
 },
 {
+"id": "b1geo-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which island nation is the native home of lemurs?",
+"options": [
+"Madagascar",
+"Sri Lanka",
+"Mauritius",
+"Indonesia"
+],
+"answer": 0,
+"fact": "Isolated for millions of years, lemurs there evolved into dozens of species, from tiny mouse lemurs to the singing indri.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-002",
+"category": "geography",
+"difficulty": "easy",
+"question": "Komodo dragons, the world's largest lizards, live in the wild only in which country?",
+"options": [
+"Philippines",
+"Indonesia",
+"Malaysia",
+"Papua New Guinea"
+],
+"answer": 1,
+"fact": "They live on a handful of islands, including Komodo, Rinca and Flores.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-003",
+"category": "geography",
+"difficulty": "medium",
+"question": "Wild orangutans live on which two islands?",
+"options": [
+"Java and Bali",
+"Borneo and New Guinea",
+"Borneo and Sumatra",
+"Sumatra and Sri Lanka"
+],
+"answer": 2,
+"fact": "Their name comes from Malay words meaning 'person of the forest'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-004",
+"category": "geography",
+"difficulty": "medium",
+"question": "Most wild giant pandas live in the mountain forests of which Chinese province?",
+"options": [
+"Yunnan",
+"Guangdong",
+"Heilongjiang",
+"Sichuan"
+],
+"answer": 3,
+"fact": "Smaller wild populations also live in neighbouring Shaanxi and Gansu provinces.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-005",
+"category": "geography",
+"difficulty": "medium",
+"question": "The 'spirit bear', a rare white-furred black bear, lives mainly in the coastal rainforests of which province?",
+"options": [
+"Alberta",
+"British Columbia",
+"Quebec",
+"Newfoundland and Labrador"
+],
+"answer": 1,
+"fact": "Also called the Kermode bear, it gets its cream coat from a recessive gene and is BC's official provincial mammal.",
+"year": null,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1geo-006",
+"category": "geography",
+"difficulty": "easy",
+"question": "Churchill, nicknamed the 'Polar Bear Capital of the World', is in which province?",
+"options": [
+"Ontario",
+"Quebec",
+"Manitoba",
+"Newfoundland and Labrador"
+],
+"answer": 2,
+"fact": "Bears gather there each autumn, waiting for Hudson Bay to freeze so they can hunt seals on the ice.",
+"year": null,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1geo-007",
+"category": "geography",
+"difficulty": "hard",
+"question": "Tens of millions of red crabs march to the sea each year on Christmas Island, a territory of which country?",
+"options": [
+"Kiribati",
+"Indonesia",
+"New Zealand",
+"Australia"
+],
+"answer": 3,
+"fact": "Roads close during the migration, and the island has built special crab bridges and underpasses.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-008",
+"category": "geography",
+"difficulty": "easy",
+"question": "Monarch butterflies from eastern Canada and the US fly thousands of kilometres to spend winter in the mountain forests of which country?",
+"options": [
+"Cuba",
+"Mexico",
+"Guatemala",
+"Brazil"
+],
+"answer": 1,
+"fact": "Millions cluster on fir trees, mainly in the Mexican states of Michoacán and México.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-009",
+"category": "geography",
+"difficulty": "hard",
+"question": "The only penguins that live naturally north of the equator are found on which islands?",
+"options": [
+"Canary Islands",
+"Falkland Islands",
+"Azores",
+"Galápagos Islands"
+],
+"answer": 3,
+"fact": "Cold, nutrient-rich ocean currents let the small Galápagos penguin survive right on the equator.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-010",
+"category": "geography",
+"difficulty": "easy",
+"question": "The famous 'snow monkeys' that soak in natural hot springs live wild in which country?",
+"options": [
+"Japan",
+"China",
+"Nepal",
+"South Korea"
+],
+"answer": 0,
+"fact": "Japanese macaques live farther north than any other non-human primate.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-011",
+"category": "geography",
+"difficulty": "medium",
+"question": "Rottnest Island, famous for its smiley, selfie-friendly quokkas, lies just off which Australian city?",
+"options": [
+"Sydney",
+"Perth",
+"Melbourne",
+"Adelaide"
+],
+"answer": 1,
+"fact": "A Dutch explorer named it 'rat's nest island' in 1696, mistaking the quokkas for giant rats.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-012",
+"category": "geography",
+"difficulty": "easy",
+"question": "The famous swimming pigs of Big Major Cay live in which country?",
+"options": [
+"Jamaica",
+"Barbados",
+"Bahamas",
+"Belize"
+],
+"answer": 2,
+"fact": "Nobody knows for sure how the pigs got there; today boatloads of tourists visit to feed them.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-013",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Waitomo Caves, whose ceilings twinkle with thousands of glowworms, are in which country?",
+"options": [
+"Australia",
+"Ireland",
+"Iceland",
+"New Zealand"
+],
+"answer": 3,
+"fact": "The 'glowworms' are fungus gnat larvae that glow to lure insects into sticky silk threads.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-014",
+"category": "geography",
+"difficulty": "hard",
+"question": "Caño Cristales, a river nicknamed the 'river of five colours', is in which country?",
+"options": [
+"Colombia",
+"Peru",
+"Venezuela",
+"Ecuador"
+],
+"answer": 0,
+"fact": "Its vivid red comes from a water plant, Macarenia clavigera, that blooms on the riverbed.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-015",
+"category": "geography",
+"difficulty": "hard",
+"question": "Socotra, an island famous for its umbrella-shaped dragon's blood trees, belongs to which country?",
+"options": [
+"Oman",
+"Yemen",
+"Somalia",
+"Eritrea"
+],
+"answer": 1,
+"fact": "About a third of its plant species grow nowhere else on Earth.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-016",
+"category": "geography",
+"difficulty": "medium",
+"question": "Angel Falls, the world's highest uninterrupted waterfall, is in which country?",
+"options": [
+"Brazil",
+"Guyana",
+"Venezuela",
+"Colombia"
+],
+"answer": 2,
+"fact": "It's named after US pilot Jimmie Angel, who flew over it in the 1930s.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-017",
+"category": "geography",
+"difficulty": "medium",
+"question": "Salar de Uyuni, the world's largest salt flat, is in which country?",
+"options": [
+"Chile",
+"Argentina",
+"Peru",
+"Bolivia"
+],
+"answer": 3,
+"fact": "After rain, a thin layer of water turns it into a giant mirror reflecting the sky.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-018",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Giant's Causeway, made of about 40,000 basalt columns, is in which part of the UK?",
+"options": [
+"Northern Ireland",
+"Scotland",
+"Wales",
+"England"
+],
+"answer": 0,
+"fact": "Legend says the giant Finn McCool built it as a path across the sea to Scotland.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-019",
+"category": "geography",
+"difficulty": "easy",
+"question": "The towering sandstone pillars often credited with inspiring the floating mountains in the film 'Avatar' are in which country?",
+"options": [
+"Vietnam",
+"China",
+"Thailand",
+"Malaysia"
+],
+"answer": 1,
+"fact": "They stand in Zhangjiajie, in Hunan province, part of the Wulingyuan World Heritage Site.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-020",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Great Blue Hole, a giant underwater sinkhole loved by divers, lies off the coast of which country?",
+"options": [
+"Bahamas",
+"Honduras",
+"Belize",
+"Cuba"
+],
+"answer": 2,
+"fact": "It's over 300 m across, and ocean explorer Jacques Cousteau made it famous in 1971.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-021",
+"category": "geography",
+"difficulty": "hard",
+"question": "Pando, a 'forest' of about 47,000 aspen trees that are all one organism, grows in which US state?",
+"options": [
+"Colorado",
+"Oregon",
+"Montana",
+"Utah"
+],
+"answer": 3,
+"fact": "The trees share one root system, making Pando one of the heaviest known living things, at roughly 6,000 tonnes.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-022",
+"category": "geography",
+"difficulty": "hard",
+"question": "Wild Asiatic lions survive only in and around the Gir Forest in which country?",
+"options": [
+"India",
+"Iran",
+"Pakistan",
+"Turkey"
+],
+"answer": 0,
+"fact": "They once roamed from the Middle East to India; Gir, in Gujarat state, is their last wild stronghold.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-028",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which country has coastlines on both the Red Sea and the Persian Gulf?",
+"options": [
+"Yemen",
+"Oman",
+"Egypt",
+"Saudi Arabia"
+],
+"answer": 3,
+"fact": "Its west coast looks across the Red Sea toward Africa, while its east coast faces Iran across the Gulf.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-029",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which US state is closest to Africa?",
+"options": [
+"Florida",
+"North Carolina",
+"Maine",
+"Massachusetts"
+],
+"answer": 2,
+"fact": "The Atlantic narrows to the northeast, so Maine's coast sits closer to Morocco than any part of Florida.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-030",
+"category": "geography",
+"difficulty": "easy",
+"question": "The world's longest international border is shared by which two countries?",
+"options": [
+"Russia and China",
+"Canada and the United States",
+"Argentina and Chile",
+"China and Mongolia"
+],
+"answer": 1,
+"fact": "Counting the Alaska boundary, it runs about 8,900 km. Russia and Kazakhstan share the second-longest.",
+"year": null,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1geo-031",
+"category": "geography",
+"difficulty": "easy",
+"question": "Ljubljana is the capital of which country?",
+"options": [
+"Slovakia",
+"Croatia",
+"Slovenia",
+"Serbia"
+],
+"answer": 2,
+"fact": "The city's symbol is a dragon, and four dragon statues guard its famous Dragon Bridge.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-032",
+"category": "geography",
+"difficulty": "hard",
+"question": "What is Mount Everest's official name in Nepal?",
+"options": [
+"Sagarmatha",
+"Chomolungma",
+"Annapurna",
+"Dhaulagiri"
+],
+"answer": 0,
+"fact": "Chomolungma is its Tibetan name; the Nepali side is protected as Sagarmatha National Park.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-033",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the largest island in the Mediterranean Sea?",
+"options": [
+"Sardinia",
+"Cyprus",
+"Corsica",
+"Sicily"
+],
+"answer": 3,
+"fact": "It's home to Mount Etna, one of the world's most active volcanoes.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-034",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the longest river in Europe?",
+"options": [
+"Volga",
+"Danube",
+"Rhine",
+"Dnieper"
+],
+"answer": 0,
+"fact": "It flows about 3,500 km through Russia before emptying into the Caspian Sea.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-035",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which Pacific nation skipped 30 December 2011 entirely by jumping across the International Date Line?",
+"options": [
+"Fiji",
+"Tonga",
+"Samoa",
+"Kiribati"
+],
+"answer": 2,
+"fact": "It switched sides to line up its working week with major trading partners Australia and New Zealand.",
+"year": 2011,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-036",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which European microstate is jointly headed by the President of France and a Spanish bishop?",
+"options": [
+"Monaco",
+"Andorra",
+"San Marino",
+"Liechtenstein"
+],
+"answer": 1,
+"fact": "The bishop is the Bishop of Urgell in Catalonia, an arrangement dating back to 1278.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-037",
+"category": "geography",
+"difficulty": "medium",
+"question": "Batman is the name of a city and province in which country?",
+"options": [
+"Turkey",
+"Brazil",
+"Indonesia",
+"Philippines"
+],
+"answer": 0,
+"fact": "The city shares its name with the nearby Batman River, and the name has nothing to do with the comic-book hero.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-038",
+"category": "geography",
+"difficulty": "medium",
+"question": "The town of Truth or Consequences, renamed after a radio quiz show in 1950, is in which US state?",
+"options": [
+"Arizona",
+"Nevada",
+"New Mexico",
+"Texas"
+],
+"answer": 2,
+"fact": "Formerly Hot Springs, it took the name after the show's host offered to broadcast from any town that would.",
+"year": 1950,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-039",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which country calls itself 'Suomi' in its own language?",
+"options": [
+"Estonia",
+"Finland",
+"Hungary",
+"Latvia"
+],
+"answer": 1,
+"fact": "Finnish is closely related to Estonian and more distantly to Hungarian.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-040",
+"category": "geography",
+"difficulty": "medium",
+"question": "Toronto's CN Tower was the world's tallest free-standing structure until 2007, when it was overtaken by what?",
+"options": [
+"Taipei 101",
+"Tokyo Skytree",
+"Shanghai Tower",
+"Burj Khalifa"
+],
+"answer": 3,
+"fact": "Opened in 1976, the 553-metre tower held the title for more than 30 years.",
+"year": 2007,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1geo-041",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which of these countries has a national anthem with no official lyrics?",
+"options": [
+"Italy",
+"Spain",
+"Portugal",
+"France"
+],
+"answer": 1,
+"fact": "Spain's 'Marcha Real' is wordless, so its athletes famously stand silent or hum along.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-042",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Faroe Islands, between Iceland and Norway, are a self-governing part of which country's realm?",
+"options": [
+"Denmark",
+"Norway",
+"Iceland",
+"United Kingdom"
+],
+"answer": 0,
+"fact": "The islands have their own national football team, which plays in UEFA competitions.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-043",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which river carved the Grand Canyon?",
+"options": [
+"Rio Grande",
+"Colorado",
+"Snake",
+"Columbia"
+],
+"answer": 1,
+"fact": "Over millions of years it cut a canyon up to about 1.8 km deep.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-044",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the largest country that lies entirely in the Southern Hemisphere?",
+"options": [
+"Brazil",
+"Argentina",
+"Australia",
+"South Africa"
+],
+"answer": 2,
+"fact": "Brazil is bigger, but the equator runs through its north.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-047",
+"category": "geography",
+"difficulty": "easy",
+"question": "Venice and Croatia's Dubrovnik both lie on which sea?",
+"options": [
+"Aegean Sea",
+"Tyrrhenian Sea",
+"Ionian Sea",
+"Adriatic Sea"
+],
+"answer": 3,
+"fact": "The Adriatic separates Italy from the Balkan Peninsula; Venice sits in a lagoon near its northern end.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-048",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Atomium, a giant model of an iron crystal built for the 1958 World's Fair, stands in which city?",
+"options": [
+"Brussels",
+"Paris",
+"Amsterdam",
+"Vienna"
+],
+"answer": 0,
+"fact": "Its nine steel spheres represent iron atoms magnified about 165 billion times.",
+"year": 1958,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-049",
+"category": "geography",
+"difficulty": "hard",
+"question": "Istanbul's Bosphorus strait links the Black Sea with which body of water?",
+"options": [
+"Aegean Sea",
+"Sea of Azov",
+"Sea of Marmara",
+"Caspian Sea"
+],
+"answer": 2,
+"fact": "The Sea of Marmara then connects to the Aegean through a second strait, the Dardanelles.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-050",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which city is generally considered the world's coldest national capital?",
+"options": [
+"Ottawa",
+"Moscow",
+"Reykjavik",
+"Ulaanbaatar"
+],
+"answer": 3,
+"fact": "Mongolia's capital is the only national capital whose average yearly temperature is below freezing.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
 "id": "ezgeo-001",
 "category": "geography",
 "difficulty": "easy",
@@ -15942,6 +16673,618 @@
 "answer": 2,
 "fact": "In 1858 a bowler who took three wickets with three balls was given a hat bought with a collection.",
 "year": 1858,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-001",
+"category": "sports",
+"difficulty": "easy",
+"question": "What is the name of FC Barcelona's famous youth academy, which produced Messi, Xavi and Iniesta?",
+"options": [
+"La Fábrica",
+"Lezama",
+"La Masia",
+"Zubieta"
+],
+"answer": 2,
+"fact": "Masia means 'farmhouse': young players once lived in an 18th-century farmhouse beside Camp Nou. Real Madrid's academy is La Fábrica.",
+"year": 1979,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-002",
+"category": "sports",
+"difficulty": "hard",
+"question": "FC Barcelona was founded in 1899 by Joan Gamper, a businessman and footballer from which country?",
+"options": [
+"England",
+"Germany",
+"France",
+"Switzerland"
+],
+"answer": 3,
+"fact": "He recruited players through a newspaper ad, and Barça's preseason Joan Gamper Trophy is named in his honour.",
+"year": 1899,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-003",
+"category": "sports",
+"difficulty": "medium",
+"question": "In 2006, after more than a century with no sponsor on the front of its shirts, Barcelona added which logo, paying for the privilege?",
+"options": [
+"UNICEF",
+"Red Cross",
+"Nike",
+"Qatar Airways"
+],
+"answer": 0,
+"fact": "Barça donated money to UNICEF each year under the deal. Its first paid shirt sponsor, the Qatar Foundation, arrived in 2011.",
+"year": 2006,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-005",
+"category": "sports",
+"difficulty": "hard",
+"question": "Liverpool's anthem 'You'll Never Walk Alone' was originally written for which Rodgers and Hammerstein musical?",
+"options": [
+"Oklahoma!",
+"South Pacific",
+"The Sound of Music",
+"Carousel"
+],
+"answer": 3,
+"fact": "Liverpool band Gerry and the Pacemakers took it to No. 1 in the UK in 1963, and fans on Anfield's Kop adopted it.",
+"year": 1945,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-006",
+"category": "sports",
+"difficulty": "medium",
+"question": "In the 2005 'Miracle of Istanbul', Liverpool came back from 3-0 down at half-time to win the Champions League final against which club?",
+"options": [
+"Juventus",
+"AC Milan",
+"Real Madrid",
+"Inter Milan"
+],
+"answer": 1,
+"fact": "Liverpool scored three goals in about six minutes, then won the penalty shootout.",
+"year": 2005,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-007",
+"category": "sports",
+"difficulty": "hard",
+"question": "Liverpool FC was created in 1892 after which club left Anfield following a row with its landlord?",
+"options": [
+"Everton",
+"Tranmere Rovers",
+"Preston North End",
+"Bolton Wanderers"
+],
+"answer": 0,
+"fact": "Landlord John Houlding founded Liverpool to fill his empty stadium, while Everton moved across Stanley Park to Goodison Park.",
+"year": 1892,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-010",
+"category": "sports",
+"difficulty": "medium",
+"question": "Norway striker Erling Haaland was born in 2000 in which English city?",
+"options": [
+"Manchester",
+"Leeds",
+"Nottingham",
+"Sheffield"
+],
+"answer": 1,
+"fact": "His father, Alf-Inge Haaland, played for Leeds United, then joined Manchester City in 2000, the year Erling was born.",
+"year": 2000,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-011",
+"category": "sports",
+"difficulty": "hard",
+"question": "How many Premier League goals did Erling Haaland score in his first season, 2022-23?",
+"options": [
+"32",
+"34",
+"36",
+"38"
+],
+"answer": 2,
+"fact": "That broke the single-season record of 34, set by Andy Cole and Alan Shearer in the old 42-game seasons.",
+"year": 2023,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-012",
+"category": "sports",
+"difficulty": "hard",
+"question": "At the 2019 Under-20 World Cup, how many goals did Erling Haaland score in a single match against Honduras?",
+"options": [
+"6",
+"7",
+"8",
+"9"
+],
+"answer": 3,
+"fact": "Norway won the match 12-0 at the tournament in Poland.",
+"year": 2019,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-014",
+"category": "sports",
+"difficulty": "easy",
+"question": "In 2000, Luís Figo made a hugely controversial world-record transfer from Barcelona to which club?",
+"options": [
+"Real Madrid",
+"Juventus",
+"Manchester United",
+"Inter Milan"
+],
+"answer": 0,
+"fact": "Florentino Pérez had promised to sign Figo while campaigning to become Real Madrid's president.",
+"year": 2000,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-015",
+"category": "sports",
+"difficulty": "medium",
+"question": "During a 2002 Clásico at Camp Nou, angry Barça fans threw objects at Real Madrid's Luís Figo, including the head of which animal?",
+"options": [
+"Goat",
+"Cow",
+"Pig",
+"Sheep"
+],
+"answer": 2,
+"fact": "The referee stopped the match for over ten minutes as Figo tried to take a corner amid a hail of missiles.",
+"year": 2002,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-016",
+"category": "sports",
+"difficulty": "hard",
+"question": "Who won the 2000 Ballon d'Or as Europe's best footballer?",
+"options": [
+"Zinedine Zidane",
+"Luís Figo",
+"Rivaldo",
+"Michael Owen"
+],
+"answer": 1,
+"fact": "Zidane finished second. Rivaldo had won in 1999, and Michael Owen would win in 2001.",
+"year": 2000,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-017",
+"category": "sports",
+"difficulty": "medium",
+"question": "Luís Figo's Portugal hosted Euro 2004 but lost the final to which surprise winner?",
+"options": [
+"Denmark",
+"Czech Republic",
+"Netherlands",
+"Greece"
+],
+"answer": 3,
+"fact": "Greece had also beaten Portugal in the tournament's opening match, then won the final 1-0.",
+"year": 2004,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-018",
+"category": "sports",
+"difficulty": "easy",
+"question": "Lionel Messi's first agreement with Barcelona, in 2000, was famously scribbled on what?",
+"options": [
+"A beer mat",
+"A paper napkin",
+"A train ticket",
+"A restaurant menu"
+],
+"answer": 1,
+"fact": "He was 13. Barça also agreed to pay for the growth-hormone treatment he needed.",
+"year": 2000,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-019",
+"category": "sports",
+"difficulty": "medium",
+"question": "Lionel Messi was born in which Argentine city?",
+"options": [
+"Buenos Aires",
+"Córdoba",
+"Rosario",
+"Mendoza"
+],
+"answer": 2,
+"fact": "He played youth football for his hometown club, Newell's Old Boys, before moving to Spain.",
+"year": 1987,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-020",
+"category": "sports",
+"difficulty": "hard",
+"question": "How many goals did Lionel Messi score for club and country in the calendar year 2012?",
+"options": [
+"79",
+"85",
+"88",
+"91"
+],
+"answer": 3,
+"fact": "That beat Gerd Müller's 1972 tally of 85. Seventy-nine of them came for Barcelona.",
+"year": 2012,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-022",
+"category": "sports",
+"difficulty": "easy",
+"question": "A famous 2007 charity-calendar photo shows which footballer, then 20, bathing baby Lamine Yamal?",
+"options": [
+"Ronaldinho",
+"Andrés Iniesta",
+"Xavi",
+"Lionel Messi"
+],
+"answer": 3,
+"fact": "Yamal's family won a UNICEF raffle in their Mataró neighbourhood, earning a photo shoot at Camp Nou.",
+"year": 2007,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-026",
+"category": "sports",
+"difficulty": "easy",
+"question": "Kaká won the 2007 Ballon d'Or while playing for which club?",
+"options": [
+"Real Madrid",
+"AC Milan",
+"Inter Milan",
+"São Paulo"
+],
+"answer": 1,
+"fact": "He was the last winner before Messi and Cristiano Ronaldo shared the award for the next ten years.",
+"year": 2007,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-027",
+"category": "sports",
+"difficulty": "medium",
+"question": "Brazilian star Kaká got his famous nickname from whom?",
+"options": [
+"His younger brother",
+"His first coach",
+"A TV commentator",
+"His grandmother"
+],
+"answer": 0,
+"fact": "As a toddler, his brother couldn't say 'Ricardo'. Kaká's full name is Ricardo Izecson dos Santos Leite.",
+"year": 2002,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-028",
+"category": "sports",
+"difficulty": "medium",
+"question": "Kaká's 2009 move to Real Madrid set a world transfer record, broken days later by which player's move to Madrid?",
+"options": [
+"Karim Benzema",
+"Xabi Alonso",
+"Cristiano Ronaldo",
+"Zlatan Ibrahimović"
+],
+"answer": 2,
+"fact": "Ronaldo's £80 million move from Manchester United made him the world's most expensive player.",
+"year": 2009,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-029",
+"category": "sports",
+"difficulty": "hard",
+"question": "Kaká began his professional career at which Brazilian club?",
+"options": [
+"São Paulo",
+"Santos",
+"Flamengo",
+"Corinthians"
+],
+"answer": 0,
+"fact": "He won the 2002 World Cup with Brazil while still at São Paulo, before joining AC Milan in 2003.",
+"year": 2001,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-036",
+"category": "sports",
+"difficulty": "medium",
+"question": "The Caesar salad was invented in the 1920s in which country?",
+"options": [
+"Italy",
+"United States",
+"Spain",
+"Mexico"
+],
+"answer": 3,
+"fact": "Italian-born restaurateur Caesar Cardini is credited with creating it in Tijuana, a hit with Americans escaping Prohibition.",
+"year": 1924,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-037",
+"category": "sports",
+"difficulty": "medium",
+"question": "Hawaiian pizza, topped with ham and pineapple, was invented in 1962 in which country?",
+"options": [
+"United States",
+"Canada",
+"Australia",
+"Italy"
+],
+"answer": 1,
+"fact": "Greek-born Sam Panopoulos dreamed it up at his restaurant in Chatham, Ontario.",
+"year": 1962,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1spo-038",
+"category": "sports",
+"difficulty": "medium",
+"question": "Vanilla comes from the seed pods of which type of plant?",
+"options": [
+"Orchid",
+"Palm",
+"Laurel",
+"Legume"
+],
+"answer": 0,
+"fact": "Outside its native Mexico and Central America, vanilla flowers usually have to be pollinated by hand, one reason it's so pricey.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-039",
+"category": "sports",
+"difficulty": "easy",
+"question": "Earl Grey tea gets its distinctive flavour from the oil of which citrus fruit?",
+"options": [
+"Bergamot orange",
+"Lemon",
+"Yuzu",
+"Lime"
+],
+"answer": 0,
+"fact": "It's named after Charles Grey, the 2nd Earl Grey, who was Britain's prime minister in the 1830s.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-040",
+"category": "sports",
+"difficulty": "hard",
+"question": "Cashew nuts grow hanging from the bottom of what?",
+"options": [
+"A spiky husk",
+"A woody cone",
+"A fleshy 'cashew apple'",
+"A long bean pod"
+],
+"answer": 2,
+"fact": "The shell holds an irritating oil related to poison ivy's, which is why cashews are never sold in the shell.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-041",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which vegetable is the base of the smoky Middle Eastern dip baba ghanoush?",
+"options": [
+"Chickpea",
+"Zucchini",
+"Red pepper",
+"Eggplant"
+],
+"answer": 3,
+"fact": "The eggplant is charred until soft, then mashed with tahini, lemon juice and garlic.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-042",
+"category": "sports",
+"difficulty": "easy",
+"question": "Gin gets its signature flavour from which berry?",
+"options": [
+"Elderberry",
+"Juniper",
+"Sloe",
+"Blackcurrant"
+],
+"answer": 1,
+"fact": "The name comes from genever, the Dutch word for juniper.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-043",
+"category": "sports",
+"difficulty": "easy",
+"question": "Much of the 'wasabi' served outside Japan is mostly which other root, dyed green?",
+"options": [
+"Ginger",
+"Daikon radish",
+"Horseradish",
+"Turnip"
+],
+"answer": 2,
+"fact": "Real wasabi is a fussy plant traditionally grown in cool mountain streams, so it's expensive.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-044",
+"category": "sports",
+"difficulty": "medium",
+"question": "The block-stacking game Jenga takes its name from a word meaning 'to build' in which language?",
+"options": [
+"Swahili",
+"Zulu",
+"Hawaiian",
+"Māori"
+],
+"answer": 0,
+"fact": "It comes from 'kujenga'. A standard Jenga set has 54 wooden blocks.",
+"year": 1983,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-045",
+"category": "sports",
+"difficulty": "medium",
+"question": "In snooker, how many points is the black ball worth?",
+"options": [
+"5",
+"6",
+"7",
+"10"
+],
+"answer": 2,
+"fact": "A maximum 147 break means potting all 15 reds, each followed by the black, then all six colours.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-046",
+"category": "sports",
+"difficulty": "medium",
+"question": "In curling, what is the name for the target of coloured rings that teams aim their stones at?",
+"options": [
+"The hack",
+"The house",
+"The hog",
+"The rink"
+],
+"answer": 1,
+"fact": "The very centre of the house is called the button.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-047",
+"category": "sports",
+"difficulty": "hard",
+"question": "Which event is the last of the ten in an Olympic decathlon?",
+"options": [
+"400 metres",
+"Javelin",
+"Pole vault",
+"1500 metres"
+],
+"answer": 3,
+"fact": "Day one ends with the 400 m; day two closes with the gruelling 1500 m.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-048",
+"category": "sports",
+"difficulty": "easy",
+"question": "The America's Cup, first contested in 1851, is a trophy in which sport?",
+"options": [
+"Sailing",
+"Polo",
+"Golf",
+"Rowing"
+],
+"answer": 0,
+"fact": "It's named after the schooner America, which won the first race around England's Isle of Wight.",
+"year": 1851,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-049",
+"category": "sports",
+"difficulty": "hard",
+"question": "Which country won the first Rugby World Cup, in 1987?",
+"options": [
+"Australia",
+"South Africa",
+"England",
+"New Zealand"
+],
+"answer": 3,
+"fact": "The All Blacks beat France in the final at Eden Park, Auckland. South Africa first took part in 1995.",
+"year": 1987,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-050",
+"category": "sports",
+"difficulty": "easy",
+"question": "In darts, how many points is the inner bullseye worth?",
+"options": [
+"25",
+"50",
+"60",
+"100"
+],
+"answer": 1,
+"fact": "The outer bull ring scores 25, while a single dart in the treble 20 scores even more, at 60.",
+"year": null,
 "sub": null,
 "canada": false
 },
