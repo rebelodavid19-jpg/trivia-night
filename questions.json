@@ -14377,6 +14377,632 @@
 "canada": false
 },
 {
+"id": "b4hoc-001",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which of these teams was NOT one of the NHL's Original Six?",
+"options": [
+"Chicago Blackhawks",
+"Philadelphia Flyers",
+"Detroit Red Wings",
+"Boston Bruins"
+],
+"answer": 1,
+"fact": "The Original Six are Toronto, Montreal, Boston, Chicago, Detroit and New York. The Flyers arrived when the league doubled in 1967.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b4hoc-002",
+"category": "sports",
+"difficulty": "easy",
+"question": "Sidney Crosby scored the 'Golden Goal' in overtime at the 2010 Olympics against which team?",
+"options": [
+"Russia",
+"Sweden",
+"USA",
+"Finland"
+],
+"answer": 2,
+"fact": "Crosby's overtime winner gave Canada a 3-2 gold-medal victory on home ice in Vancouver.",
+"year": 2010,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey",
+"olympics"
+]
+},
+{
+"id": "b4hoc-003",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which Pittsburgh Penguins star was nicknamed 'Super Mario'?",
+"options": [
+"Mario Lemieux",
+"Jaromir Jagr",
+"Sidney Crosby",
+"Evgeni Malkin"
+],
+"answer": 0,
+"fact": "Lemieux, from Montreal, won Cups as a Penguins player and later as the team's owner.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-004",
+"category": "sports",
+"difficulty": "easy",
+"question": "What perk does every member of a Stanley Cup-winning team get each summer?",
+"options": [
+"A replica Cup to keep",
+"A lifetime NHL pension",
+"A trip to the Cup's vault",
+"A day with the Cup"
+],
+"answer": 3,
+"fact": "Each player and staffer gets a day with the Cup, a tradition made official by the 1995 New Jersey Devils.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b4hoc-005",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which franchise has won the most Stanley Cups?",
+"options": [
+"Toronto Maple Leafs",
+"Montreal Canadiens",
+"Detroit Red Wings",
+"Boston Bruins"
+],
+"answer": 1,
+"fact": "Montreal has about two dozen Cups, far ahead of Toronto's 13.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-006",
+"category": "sports",
+"difficulty": "easy",
+"question": "In which year did the Maple Leafs last win the Stanley Cup?",
+"options": [
+"1962",
+"1972",
+"1977",
+"1967"
+],
+"answer": 3,
+"fact": "It was Canada's Centennial year, and the Leafs beat the Canadiens in the final.",
+"year": 1967,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-007",
+"category": "sports",
+"difficulty": "easy",
+"question": "Before moving to what is now Scotiabank Arena in 1999, the Leafs played at which famous Toronto arena?",
+"options": [
+"Maple Leaf Gardens",
+"Massey Hall",
+"Varsity Arena",
+"Maple Leaf Stadium"
+],
+"answer": 0,
+"fact": "The Gardens opened in 1931 at Carlton and Church streets and was the Leafs' home for nearly 70 years.",
+"year": 1931,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-008",
+"category": "sports",
+"difficulty": "easy",
+"question": "In hockey slang, the 'five-hole' is the gap between a goalie's what?",
+"options": [
+"Glove and blocker",
+"Mask and shoulders",
+"Leg pads",
+"Stick and skate"
+],
+"answer": 2,
+"fact": "Scoring 'five-hole' means sliding the puck between the goalie's legs.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b4hoc-009",
+"category": "sports",
+"difficulty": "medium",
+"question": "What does 'icing' mean in hockey?",
+"options": [
+"Flooding the ice between periods",
+"Clearing the puck past the far goal line",
+"A penalty for shooting over the glass",
+"Entering the zone ahead of the puck"
+],
+"answer": 1,
+"fact": "Icing is whistled when a team shoots the puck from its own half across the opponent's goal line untouched, unless it's short-handed.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b4hoc-010",
+"category": "sports",
+"difficulty": "easy",
+"question": "In hockey slang, what does 'chirping' mean?",
+"options": [
+"Whistling for a penalty",
+"Celebrating a goal loudly",
+"Calling for a line change",
+"Trash-talking opponents"
+],
+"answer": 3,
+"fact": "Chirping is the constant chatter and teasing players aim at each other during games.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b4hoc-011",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which Canadian women's captain, nicknamed 'Captain Clutch', scored the overtime winner in the 2014 Olympic final?",
+"options": [
+"Marie-Philip Poulin",
+"Hayley Wickenheiser",
+"Caroline Ouellette",
+"Jayna Hefford"
+],
+"answer": 0,
+"fact": "Poulin also scored both goals in Canada's 2-0 gold-medal win over the US in 2010.",
+"year": 2014,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey",
+"olympics"
+]
+},
+{
+"id": "b4hoc-012",
+"category": "sports",
+"difficulty": "medium",
+"question": "After retiring from hockey, Olympic gold medallist Hayley Wickenheiser pursued what career?",
+"options": [
+"Airline pilot",
+"Lawyer",
+"Medical doctor",
+"Architect"
+],
+"answer": 2,
+"fact": "She graduated from medical school at the University of Calgary in 2021 and also worked in the Leafs' front office.",
+"year": 2021,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey",
+"olympics"
+]
+},
+{
+"id": "b4hoc-013",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which country won the first Olympic women's hockey gold medal, in Nagano in 1998?",
+"options": [
+"Canada",
+"United States",
+"Finland",
+"Sweden"
+],
+"answer": 1,
+"fact": "The Americans upset favoured Canada 3-1 in the final.",
+"year": 1998,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey",
+"olympics"
+]
+},
+{
+"id": "b4hoc-014",
+"category": "sports",
+"difficulty": "medium",
+"question": "At the 2002 Olympics in Salt Lake City, which Canadian coin was secretly buried under centre ice for luck?",
+"options": [
+"A toonie",
+"A quarter",
+"A nickel",
+"A loonie"
+],
+"answer": 3,
+"fact": "Both Canadian teams won gold, and the lucky loonie now sits in the Hockey Hall of Fame.",
+"year": 2002,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey",
+"olympics"
+]
+},
+{
+"id": "b4hoc-015",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which team did the Quebec Nordiques become when they moved in 1995?",
+"options": [
+"Colorado Avalanche",
+"Dallas Stars",
+"Carolina Hurricanes",
+"Phoenix Coyotes"
+],
+"answer": 0,
+"fact": "The Avalanche won the Stanley Cup in their very first season in Colorado.",
+"year": 1995,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-016",
+"category": "sports",
+"difficulty": "medium",
+"question": "In 1994, captain Mark Messier ended a 54-year Stanley Cup drought for which team?",
+"options": [
+"Chicago Blackhawks",
+"Boston Bruins",
+"New York Rangers",
+"Edmonton Oilers"
+],
+"answer": 2,
+"fact": "The Rangers beat Vancouver in a thrilling seven-game final, their first Cup since 1940.",
+"year": 1994,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-017",
+"category": "sports",
+"difficulty": "medium",
+"question": "What did Leafs rookie Auston Matthews do in his NHL debut in 2016?",
+"options": [
+"Scored two goals and an assist",
+"Scored four goals",
+"Had five assists",
+"Scored the overtime winner"
+],
+"answer": 1,
+"fact": "He became the first modern-era player to score four in a debut, though Toronto lost 5-4 in overtime to Ottawa.",
+"year": 2016,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-018",
+"category": "sports",
+"difficulty": "medium",
+"question": "Leafs captain Darryl Sittler set an NHL record in 1976 with how many points in a single game?",
+"options": [
+"8",
+"9",
+"12",
+"10"
+],
+"answer": 3,
+"fact": "Sittler had six goals and four assists against Boston at Maple Leaf Gardens, and the record still stands.",
+"year": 1976,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-019",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which NHL team was originally named after a Disney movie?",
+"options": [
+"Anaheim Ducks",
+"San Jose Sharks",
+"Florida Panthers",
+"Carolina Hurricanes"
+],
+"answer": 0,
+"fact": "Disney founded the franchise in 1993 as the Mighty Ducks of Anaheim, after its hit film.",
+"year": 1993,
+"sub": null,
+"canada": false,
+"topics": [
+"disney",
+"hockey"
+]
+},
+{
+"id": "b4hoc-020",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which 1977 hockey comedy starring Paul Newman features the rowdy Hanson Brothers?",
+"options": [
+"Youngblood",
+"Miracle",
+"Slap Shot",
+"Goon"
+],
+"answer": 2,
+"fact": "Newman plays the player-coach of a struggling minor-league team in the film.",
+"year": 1977,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b4hoc-021",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which team drafted Connor McDavid first overall in 2015?",
+"options": [
+"Edmonton Oilers",
+"Buffalo Sabres",
+"Arizona Coyotes",
+"Toronto Maple Leafs"
+],
+"answer": 0,
+"fact": "Edmonton won the draft lottery, and Jack Eichel went second to Buffalo.",
+"year": 2015,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-022",
+"category": "sports",
+"difficulty": "easy",
+"question": "Wayne Gretzky, from Brantford, Ontario, is known by which nickname?",
+"options": [
+"The Golden Jet",
+"The Great One",
+"The Rocket",
+"The Moose"
+],
+"answer": 1,
+"fact": "Gretzky starred for Edmonton in the 1980s and won four Stanley Cups with the Oilers.",
+"year": 1978,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-023",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which Detroit Red Wings legend was nicknamed 'Mr. Hockey'?",
+"options": [
+"Maurice Richard",
+"Bobby Hull",
+"Jean Beliveau",
+"Gordie Howe"
+],
+"answer": 3,
+"fact": "Born in Saskatchewan, Howe was still playing in the NHL at age 52.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-024",
+"category": "sports",
+"difficulty": "easy",
+"question": "How long is a standard minor penalty in hockey?",
+"options": [
+"1 minute",
+"5 minutes",
+"2 minutes",
+"10 minutes"
+],
+"answer": 2,
+"fact": "Five minutes is a major penalty, and a minor ends early if the other team scores on the power play.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b4hoc-025",
+"category": "sports",
+"difficulty": "medium",
+"question": "In which city was the first recorded organized indoor hockey game played, in 1875?",
+"options": [
+"Montreal",
+"Toronto",
+"Ottawa",
+"Winnipeg"
+],
+"answer": 0,
+"fact": "It was played at the Victoria Skating Rink, with a flat wooden disc instead of a ball.",
+"year": 1875,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-026",
+"category": "sports",
+"difficulty": "medium",
+"question": "In 1988, Wayne Gretzky was stunningly traded from the Oilers to which team?",
+"options": [
+"New York Rangers",
+"Los Angeles Kings",
+"Toronto Maple Leafs",
+"Chicago Blackhawks"
+],
+"answer": 1,
+"fact": "He later played briefly for the St. Louis Blues, then finished his career with the New York Rangers.",
+"year": 1988,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-027",
+"category": "sports",
+"difficulty": "medium",
+"question": "Bobby Orr's famous flying goal in 1970 won the Stanley Cup for which team?",
+"options": [
+"Montreal Canadiens",
+"Toronto Maple Leafs",
+"Chicago Blackhawks",
+"Boston Bruins"
+],
+"answer": 3,
+"fact": "Orr scored in overtime against St. Louis and was tripped into the air as he celebrated.",
+"year": 1970,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-028",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which Montreal Canadiens goalie popularized the goalie mask by wearing one full-time from 1959?",
+"options": [
+"Ken Dryden",
+"Patrick Roy",
+"Jacques Plante",
+"Terry Sawchuk"
+],
+"answer": 2,
+"fact": "Plante started wearing it after a shot by Andy Bathgate cut his face on November 1, 1959.",
+"year": 1959,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-029",
+"category": "sports",
+"difficulty": "easy",
+"question": "In which city is the Hockey Hall of Fame located?",
+"options": [
+"Montreal",
+"Toronto",
+"Ottawa",
+"Boston"
+],
+"answer": 1,
+"fact": "Its Great Hall is a former Bank of Montreal branch at Yonge and Front.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b4hoc-030",
+"category": "sports",
+"difficulty": "easy",
+"question": "When the Stanley Cup is presented, who traditionally lifts it first?",
+"options": [
+"The winning team's captain",
+"The starting goalie",
+"The head coach",
+"The oldest player"
+],
+"answer": 0,
+"fact": "The commissioner hands it to the captain, who raises it and passes it down the line.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
 "id": "pop-001",
 "category": "entertainment",
 "difficulty": "easy",
@@ -22935,6 +23561,308 @@
 "canada": false
 },
 {
+"id": "b4spa-001",
+"category": "science",
+"difficulty": "easy",
+"question": "Which 1970 Apollo mission survived an onboard explosion and brought its crew home safely?",
+"options": [
+"Apollo 11",
+"Apollo 12",
+"Apollo 13",
+"Apollo 17"
+],
+"answer": 2,
+"fact": "The crew used the lunar module as a lifeboat and never landed on the Moon.",
+"year": 1970,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b4spa-002",
+"category": "science",
+"difficulty": "easy",
+"question": "Who became the first Canadian in space, in 1984?",
+"options": [
+"Marc Garneau",
+"Chris Hadfield",
+"Roberta Bondar",
+"Steve MacLean"
+],
+"answer": 0,
+"fact": "Garneau flew aboard the shuttle Challenger and later became a federal cabinet minister.",
+"year": 1984,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"space"
+]
+},
+{
+"id": "b4spa-003",
+"category": "science",
+"difficulty": "medium",
+"question": "In 2013, Chris Hadfield became the first Canadian to do what aboard the International Space Station?",
+"options": [
+"Walk on the Moon",
+"Spend a full year in orbit",
+"Launch aboard a private rocket",
+"Command the station"
+],
+"answer": 3,
+"fact": "He led Expedition 35 during his five-month stay.",
+"year": 2013,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"space"
+]
+},
+{
+"id": "b4spa-004",
+"category": "science",
+"difficulty": "easy",
+"question": "Who became the first American woman in space, in 1983?",
+"options": [
+"Mae Jemison",
+"Sally Ride",
+"Christa McAuliffe",
+"Peggy Whitson"
+],
+"answer": 1,
+"fact": "Ride flew on the space shuttle Challenger.",
+"year": 1983,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b4spa-005",
+"category": "science",
+"difficulty": "medium",
+"question": "Which NASA probe gave us the first close-up pictures of Pluto, in 2015?",
+"options": [
+"Voyager 2",
+"Cassini",
+"Juno",
+"New Horizons"
+],
+"answer": 3,
+"fact": "It revealed a giant heart-shaped plain on Pluto's surface.",
+"year": 2015,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b4spa-006",
+"category": "science",
+"difficulty": "easy",
+"question": "Which pair are the two moons of Mars?",
+"options": [
+"Phobos and Deimos",
+"Io and Europa",
+"Titan and Triton",
+"Charon and Nix"
+],
+"answer": 0,
+"fact": "Their names come from Greek words for fear and dread.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b4spa-007",
+"category": "science",
+"difficulty": "medium",
+"question": "Which moon of Jupiter is the most volcanically active world in our solar system?",
+"options": [
+"Europa",
+"Io",
+"Ganymede",
+"Callisto"
+],
+"answer": 1,
+"fact": "Jupiter's gravity squeezes Io constantly, powering hundreds of volcanoes.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b4spa-008",
+"category": "science",
+"difficulty": "easy",
+"question": "In Star Wars, Han Solo brags about making the Kessel Run in 12 parsecs. What does a parsec measure?",
+"options": [
+"Time",
+"Speed",
+"Distance",
+"Fuel use"
+],
+"answer": 2,
+"fact": "A parsec is about 3.26 light-years, so the boast is about distance, not speed.",
+"year": 1977,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b4spa-009",
+"category": "science",
+"difficulty": "easy",
+"question": "What is a 'shooting star' really?",
+"options": [
+"A small space rock burning up",
+"A star falling toward Earth",
+"A distant exploding star",
+"A satellite crashing down"
+],
+"answer": 0,
+"fact": "Most are no bigger than a grain of sand, glowing as they burn up in the atmosphere.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b4spa-010",
+"category": "science",
+"difficulty": "medium",
+"question": "Our Sun is classified as which type of star?",
+"options": [
+"Red giant",
+"White dwarf",
+"Red dwarf",
+"Yellow dwarf"
+],
+"answer": 3,
+"fact": "The Sun is a middle-aged star, about 4.6 billion years old.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b4spa-011",
+"category": "science",
+"difficulty": "medium",
+"question": "Which Apollo 11 astronaut stayed in lunar orbit while Armstrong and Aldrin landed on the Moon?",
+"options": [
+"Jim Lovell",
+"Michael Collins",
+"Frank Borman",
+"Pete Conrad"
+],
+"answer": 1,
+"fact": "Collins piloted the command module Columbia around the Moon alone.",
+"year": 1969,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b4spa-012",
+"category": "science",
+"difficulty": "medium",
+"question": "What did NASA attach to the Voyager probes in 1977 as a message for any aliens who find them?",
+"options": [
+"An engraved metal plaque",
+"A capsule of Earth seeds",
+"A gold-plated record",
+"A gold-plated flag"
+],
+"answer": 2,
+"fact": "It holds greetings in 55 languages, plus music and sounds from Earth.",
+"year": 1977,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b4spa-013",
+"category": "science",
+"difficulty": "medium",
+"question": "About how many sunrises do astronauts on the ISS see each day?",
+"options": [
+"16",
+"4",
+"8",
+"24"
+],
+"answer": 0,
+"fact": "The station circles Earth roughly every 90 minutes.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b4spa-014",
+"category": "science",
+"difficulty": "easy",
+"question": "Which spiral galaxy is the nearest large galaxy to our Milky Way?",
+"options": [
+"Whirlpool",
+"Sombrero",
+"Pinwheel",
+"Andromeda"
+],
+"answer": 3,
+"fact": "It is about 2.5 million light-years away and visible to the naked eye from dark skies.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b4spa-015",
+"category": "science",
+"difficulty": "medium",
+"question": "Which moon of Saturn has a thick orange haze and lakes of liquid methane?",
+"options": [
+"Enceladus",
+"Titan",
+"Triton",
+"Europa"
+],
+"answer": 1,
+"fact": "Titan is the only moon in our solar system with a dense atmosphere.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
 "id": "spo2-001",
 "category": "sports",
 "difficulty": "easy",
@@ -26835,5 +27763,291 @@
 "year": null,
 "sub": null,
 "canada": false
+},
+{
+"id": "b4ww2-002",
+"category": "history",
+"difficulty": "medium",
+"question": "In August 1942, thousands of Canadian soldiers took part in a costly raid on which French port?",
+"options": [
+"Calais",
+"Le Havre",
+"Cherbourg",
+"Dieppe"
+],
+"answer": 3,
+"fact": "Lessons from the raid shaped the planning for D-Day two years later.",
+"year": 1942,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"world war ii"
+]
+},
+{
+"id": "b4ww2-003",
+"category": "history",
+"difficulty": "easy",
+"question": "In the Battle of the Atlantic, what were Germany's submarines called?",
+"options": [
+"U-boats",
+"E-boats",
+"Q-ships",
+"PT boats"
+],
+"answer": 0,
+"fact": "Canada's navy grew enormously to escort the convoys that kept Britain supplied.",
+"year": 1939,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"world war ii"
+]
+},
+{
+"id": "b4ww2-004",
+"category": "history",
+"difficulty": "easy",
+"question": "During WWII, what were 'Victory Gardens'?",
+"options": [
+"Memorial parks for fallen soldiers",
+"Flower shows for victory parades",
+"Home gardens growing food",
+"Rooftop air-defence posts"
+],
+"answer": 2,
+"fact": "Families in Canada and the US grew their own vegetables to ease wartime food shortages.",
+"year": 1942,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"world war ii"
+]
+},
+{
+"id": "b4ww2-005",
+"category": "history",
+"difficulty": "medium",
+"question": "Toronto factory worker Veronica Foster became a wartime icon as 'Ronnie the ___ Girl'. Which word fills the blank?",
+"options": [
+"Victory",
+"Spitfire",
+"Maple Leaf",
+"Bren Gun"
+],
+"answer": 3,
+"fact": "She assembled machine guns at the John Inglis plant, and her 1941 photos urged women into war work.",
+"year": 1941,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"world war ii"
+]
+},
+{
+"id": "b4ww2-006",
+"category": "history",
+"difficulty": "easy",
+"question": "Ottawa's famous tulips began as a gift after WWII from which country?",
+"options": [
+"Belgium",
+"Netherlands",
+"Denmark",
+"France"
+],
+"answer": 1,
+"fact": "The Dutch gift began in 1945, thanking Canada for liberating the Netherlands and sheltering the Dutch royal family.",
+"year": 1945,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"world war ii"
+]
+},
+{
+"id": "b4ww2-007",
+"category": "history",
+"difficulty": "medium",
+"question": "The Manhattan Project's main weapons lab, at Los Alamos, was in which US state?",
+"options": [
+"New Mexico",
+"Nevada",
+"Arizona",
+"Texas"
+],
+"answer": 0,
+"fact": "The first atomic test took place in the New Mexico desert in July 1945.",
+"year": 1943,
+"sub": null,
+"canada": false,
+"topics": [
+"world war ii"
+]
+},
+{
+"id": "b4ww2-008",
+"category": "history",
+"difficulty": "easy",
+"question": "Which dictator led Fascist Italy as Hitler's main European ally in WWII?",
+"options": [
+"Francisco Franco",
+"Josip Tito",
+"Benito Mussolini",
+"Antonio Salazar"
+],
+"answer": 2,
+"fact": "Italy signed an armistice with the Allies in September 1943.",
+"year": 1940,
+"sub": null,
+"canada": false,
+"topics": [
+"world war ii"
+]
+},
+{
+"id": "b4ww2-009",
+"category": "history",
+"difficulty": "easy",
+"question": "Who was the Supreme Allied Commander in Europe on D-Day?",
+"options": [
+"Dwight D. Eisenhower",
+"Bernard Montgomery",
+"George Patton",
+"Douglas MacArthur"
+],
+"answer": 0,
+"fact": "Eisenhower later served two terms as US president.",
+"year": 1944,
+"sub": null,
+"canada": false,
+"topics": [
+"world war ii"
+]
+},
+{
+"id": "b4ww2-010",
+"category": "history",
+"difficulty": "easy",
+"question": "Which Japanese city was the target of the first atomic bomb, in August 1945?",
+"options": [
+"Tokyo",
+"Nagasaki",
+"Kyoto",
+"Hiroshima"
+],
+"answer": 3,
+"fact": "A second bomb fell on Nagasaki three days later, and Japan announced its surrender in mid-August.",
+"year": 1945,
+"sub": null,
+"canada": false,
+"topics": [
+"world war ii"
+]
+},
+{
+"id": "b4ww2-011",
+"category": "history",
+"difficulty": "easy",
+"question": "A famous 1945 photo shows US Marines raising a flag on which Pacific island?",
+"options": [
+"Guadalcanal",
+"Iwo Jima",
+"Okinawa",
+"Midway"
+],
+"answer": 1,
+"fact": "Joe Rosenthal's photo, taken on Mount Suribachi, won a Pulitzer Prize.",
+"year": 1945,
+"sub": null,
+"canada": false,
+"topics": [
+"world war ii"
+]
+},
+{
+"id": "b4ww2-012",
+"category": "history",
+"difficulty": "medium",
+"question": "Churchill's 1940 tribute 'so many to so few' honoured which group?",
+"options": [
+"Royal Navy sailors",
+"Dunkirk's small-boat crews",
+"RAF pilots",
+"Bletchley codebreakers"
+],
+"answer": 2,
+"fact": "The 'few' flew Spitfires and Hurricanes in the Battle of Britain.",
+"year": 1940,
+"sub": null,
+"canada": false,
+"topics": [
+"world war ii"
+]
+},
+{
+"id": "b4ww2-013",
+"category": "history",
+"difficulty": "medium",
+"question": "Churchill and Roosevelt held wartime conferences in 1943 and 1944 in which Canadian city?",
+"options": [
+"Quebec City",
+"Ottawa",
+"Halifax",
+"Montreal"
+],
+"answer": 0,
+"fact": "Meetings were held at the Citadelle and the Chateau Frontenac.",
+"year": 1943,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"world war ii"
+]
+},
+{
+"id": "b4ww2-014",
+"category": "history",
+"difficulty": "medium",
+"question": "The 1944-45 Battle of the Bulge was fought in which forested region?",
+"options": [
+"Black Forest",
+"Vosges Mountains",
+"Bavarian Forest",
+"The Ardennes"
+],
+"answer": 3,
+"fact": "It was Germany's last major offensive in the west, launched in winter.",
+"year": 1944,
+"sub": null,
+"canada": false,
+"topics": [
+"world war ii"
+]
+},
+{
+"id": "b4ww2-015",
+"category": "history",
+"difficulty": "easy",
+"question": "Victory in Europe (VE) Day, marking Germany's surrender, is celebrated on which date?",
+"options": [
+"June 6",
+"May 8",
+"August 15",
+"November 11"
+],
+"answer": 1,
+"fact": "Crowds filled streets in London, Ottawa and across the Allied world in 1945.",
+"year": 1945,
+"sub": null,
+"canada": false,
+"topics": [
+"world war ii"
+]
 }
 ]
