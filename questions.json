@@ -14,7 +14,10 @@
 "fact": "Author L. M. Montgomery grew up in Cavendish, PEI, the model for Anne's village of Avonlea.",
 "year": 1908,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "art2-002",
@@ -235,7 +238,10 @@
 "fact": "Toronto-born Gehry also designed Bilbao's Guggenheim; the ROM's angular Crystal is by Daniel Libeskind.",
 "year": 2008,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "art2-015",
@@ -388,7 +394,10 @@
 "fact": "Also a writer, she won a Governor General's Award in 1941 for her book 'Klee Wyck'.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "art2-024",
@@ -524,7 +533,10 @@
 "fact": "He debuted in a 1974 Hulk comic as an agent working for the Canadian government.",
 "year": 1974,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1art-002",
@@ -830,7 +842,10 @@
 "fact": "Canadian writers Irene Sankoff and David Hein based it on how the town hosted thousands of stranded air passengers after 9/11.",
 "year": 2015,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1art-020",
@@ -932,7 +947,10 @@
 "fact": "He quit live concerts in 1964, aged just 31, to focus on studio recording.",
 "year": 1955,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1art-026",
@@ -1102,7 +1120,10 @@
 "fact": "The Swedish Academy praised her 'playful dialogue with the classical tradition'; she has translated Sappho.",
 "year": 2026,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1art-036",
@@ -1272,7 +1293,10 @@
 "fact": "Atwood was 79 when she shared the 2019 prize for 'The Testaments' with Bernardine Evaristo.",
 "year": 2026,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1art-046",
@@ -1289,7 +1313,10 @@
 "fact": "Szalay, who was born in Canada and grew up in London, is the first Hungarian-British author to win it.",
 "year": 2025,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1art-047",
@@ -1629,7 +1656,10 @@
 "fact": "Many of her stories are set in small-town southwestern Ontario.",
 "year": 2013,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b2art-017",
@@ -1646,7 +1676,10 @@
 "fact": "It shared the 1992 Booker Prize and became a 1996 film that won Best Picture.",
 "year": 1992,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b2art-018",
@@ -1698,6 +1731,389 @@
 "year": 1964,
 "sub": null,
 "canada": false
+},
+{
+"id": "b3art-001",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which artist painted the famous 'Sunflowers' series?",
+"options": [
+"Vincent van Gogh",
+"Claude Monet",
+"Paul Gauguin",
+"Paul Cézanne"
+],
+"answer": 0,
+"fact": "Van Gogh painted several versions in Arles to decorate Gauguin's bedroom in the Yellow House.",
+"year": 1888,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b3art-002",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Homer's epic, which Greek hero takes ten years to sail home to Ithaca?",
+"options": [
+"Odysseus",
+"Achilles",
+"Hector",
+"Agamemnon"
+],
+"answer": 0,
+"fact": "His long journey gave us the word 'odyssey'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"mythology"
+]
+},
+{
+"id": "b3art-003",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which musical features the song 'Do-Re-Mi'?",
+"options": [
+"Oliver!",
+"My Fair Lady",
+"The Sound of Music",
+"Annie"
+],
+"answer": 2,
+"fact": "The Rodgers and Hammerstein musical opened on Broadway in 1959.",
+"year": 1959,
+"sub": null,
+"canada": false,
+"topics": [
+"musicals"
+]
+},
+{
+"id": "b3art-004",
+"category": "arts",
+"difficulty": "easy",
+"question": "Yo-Yo Ma is a world-famous player of which instrument?",
+"options": [
+"Violin",
+"Cello",
+"Viola",
+"Double bass"
+],
+"answer": 1,
+"fact": "At age seven he played for Presidents Kennedy and Eisenhower.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b3art-005",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'The Lord of the Rings', what is the name of the Dark Lord who forged the One Ring?",
+"options": [
+"Saruman",
+"Gollum",
+"Sauron",
+"Morgoth"
+],
+"answer": 2,
+"fact": "His glowing Eye sits atop the tower of Barad-dur in Mordor.",
+"year": 1954,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b3art-006",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which composer wrote the 'Moonlight Sonata'?",
+"options": [
+"Ludwig van Beethoven",
+"Wolfgang Amadeus Mozart",
+"Frédéric Chopin",
+"Claude Debussy"
+],
+"answer": 0,
+"fact": "The 'Moonlight' nickname came after Beethoven's death, from critic Ludwig Rellstab's description of the first movement.",
+"year": 1801,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b3art-008",
+"category": "arts",
+"difficulty": "easy",
+"question": "Hans Christian Andersen, author of 'The Ugly Duckling' and 'The Little Mermaid', was from which country?",
+"options": [
+"Sweden",
+"Norway",
+"Denmark",
+"Germany"
+],
+"answer": 2,
+"fact": "A famous bronze Little Mermaid statue sits in Copenhagen harbour.",
+"year": 1837,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b3art-009",
+"category": "arts",
+"difficulty": "easy",
+"question": "Ballet dancers who dance on the tips of their toes wear what kind of shoes?",
+"options": [
+"Jazz shoes",
+"Pointe shoes",
+"Character shoes",
+"Tap shoes"
+],
+"answer": 1,
+"fact": "The shoes have a stiff, reinforced box at the toe.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"dance"
+]
+},
+{
+"id": "b3art-010",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which Russian author wrote 'War and Peace'?",
+"options": [
+"Fyodor Dostoevsky",
+"Anton Chekhov",
+"Leo Tolstoy",
+"Ivan Turgenev"
+],
+"answer": 2,
+"fact": "The 1869 novel is famous for its huge length.",
+"year": 1869,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b3art-011",
+"category": "arts",
+"difficulty": "easy",
+"question": "Hercules famously had how many labours to perform?",
+"options": [
+"7",
+"12",
+"9",
+"8"
+],
+"answer": 1,
+"fact": "The tasks included slaying the Nemean Lion and cleaning the Augean stables.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b3art-012",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who wrote 'Anne of Green Gables'?",
+"options": [
+"Alice Munro",
+"L.M. Montgomery",
+"Margaret Laurence",
+"Louisa May Alcott"
+],
+"answer": 1,
+"fact": "Published in 1908, it was Montgomery's first novel and became a worldwide bestseller.",
+"year": 1908,
+"sub": null,
+"canada": true,
+"topics": [
+"books",
+"canada"
+]
+},
+{
+"id": "b3art-013",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who wrote the satire 'Gulliver's Travels'?",
+"options": [
+"Jonathan Swift",
+"Henry Fielding",
+"Laurence Sterne",
+"Daniel Defoe"
+],
+"answer": 0,
+"fact": "The book was published in 1726 and features the tiny people of Lilliput.",
+"year": 1726,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b3art-014",
+"category": "arts",
+"difficulty": "medium",
+"question": "'The Great Wave off Kanagawa' is a famous woodblock print by which Japanese artist?",
+"options": [
+"Hiroshige",
+"Kuniyoshi",
+"Hokusai",
+"Utamaro"
+],
+"answer": 2,
+"fact": "Hokusai made it around 1831, and it is part of the series 'Thirty-Six Views of Mount Fuji'.",
+"year": 1831,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b3art-015",
+"category": "arts",
+"difficulty": "medium",
+"question": "In 'The Lord of the Rings', what is the name of Gandalf's horse?",
+"options": [
+"Shadowfax",
+"Bill the Pony",
+"Brego",
+"Asfaloth"
+],
+"answer": 0,
+"fact": "Shadowfax is the lord of all horses and the fastest steed in Middle-earth.",
+"year": 1954,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b3art-016",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which English Romantic poet wrote 'I Wandered Lonely as a Cloud'?",
+"options": [
+"John Keats",
+"William Wordsworth",
+"Lord Byron",
+"Percy Bysshe Shelley"
+],
+"answer": 1,
+"fact": "The poem is about a field of daffodils in England's Lake District.",
+"year": 1807,
+"sub": null,
+"canada": false,
+"topics": [
+"poetry"
+]
+},
+{
+"id": "b3art-017",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Italian city is home to the famous opera house La Scala?",
+"options": [
+"Rome",
+"Milan",
+"Venice",
+"Florence"
+],
+"answer": 1,
+"fact": "La Scala opened in 1778.",
+"year": 1778,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b3art-018",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who wrote 'The Jungle Book', which introduced Mowgli?",
+"options": [
+"Robert Louis Stevenson",
+"Rudyard Kipling",
+"Edgar Rice Burroughs",
+"H. Rider Haggard"
+],
+"answer": 1,
+"fact": "Kipling was born in Bombay and won the Nobel Prize in Literature in 1907.",
+"year": 1894,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b3art-019",
+"category": "arts",
+"difficulty": "medium",
+"question": "In Roch Carrier's story 'The Hockey Sweater', which team's jersey is the boy forced to wear?",
+"options": [
+"Montreal Canadiens",
+"Boston Bruins",
+"Detroit Red Wings",
+"Toronto Maple Leafs"
+],
+"answer": 3,
+"fact": "The boy was a Montreal fan who wanted Maurice Richard's sweater.",
+"year": 1979,
+"sub": null,
+"canada": true,
+"topics": [
+"books",
+"canada"
+]
+},
+{
+"id": "b3art-020",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which surrealist painted 'The Son of Man', showing a man in a bowler hat with an apple over his face?",
+"options": [
+"Salvador Dali",
+"Max Ernst",
+"Joan Miro",
+"Rene Magritte"
+],
+"answer": 3,
+"fact": "Magritte was Belgian.",
+"year": 1964,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
 },
 {
 "id": "ezart-001",
@@ -2462,7 +2878,10 @@
 "fact": "It grew out of a troupe of stilt-walking street performers in Baie-Saint-Paul and launched in 1984.",
 "year": 1984,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezart-047",
@@ -2479,7 +2898,10 @@
 "fact": "Designed by architect Daniel Libeskind, the Crystal opened in 2007.",
 "year": 2007,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezart-048",
@@ -2496,7 +2918,10 @@
 "fact": "Its first season, in 1953, was performed in a giant tent.",
 "year": 1953,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezart-049",
@@ -2513,7 +2938,10 @@
 "fact": "Born in Pittsburgh, he told his stories aloud to daycare kids for years before writing them down.",
 "year": 1980,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezart-050",
@@ -2530,7 +2958,10 @@
 "fact": "Created by artist Louise Bourgeois, the spider stands more than 9 metres tall.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "art-001",
@@ -2904,7 +3335,10 @@
 "fact": "Canadian author Yann Martel won the 2002 Booker Prize for 'Life of Pi'.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "art-023",
@@ -2921,7 +3355,10 @@
 "fact": "McCrae wrote it in May 1915, after his friend Alexis Helmer was killed at the Second Battle of Ypres.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "art-024",
@@ -3159,7 +3596,10 @@
 "fact": "His family moved to Cleveland when he was a boy; there he and writer Jerry Siegel created Superman.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "art-038",
@@ -3278,7 +3718,10 @@
 "fact": "Atwood's sequel, 'The Testaments', shared the 2019 Booker Prize with Bernardine Evaristo's 'Girl, Woman, Other'.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "art-045",
@@ -3414,7 +3857,10 @@
 "fact": "Thomson died at Canoe Lake in Algonquin Park; his paintings 'The Jack Pine' and 'The West Wind' are Canadian icons.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "art-053",
@@ -3431,7 +3877,10 @@
 "fact": "Canadian soldier Harry Colebourn named the bear; at London Zoo she inspired Christopher Robin Milne to name his teddy after her.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "art-054",
@@ -3482,7 +3931,10 @@
 "fact": "Donald is their uncle, and Scrooge is Donald's uncle.",
 "year": 1987,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "dis-002",
@@ -3499,7 +3951,10 @@
 "fact": "Marceline, Missouri, where he spent part of his childhood, is said to have inspired Main Street, U.S.A.",
 "year": 1901,
 "sub": "celebs",
-"canada": false
+"canada": false,
+"topics": [
+"disney"
+]
 },
 {
 "id": "dis-003",
@@ -3516,7 +3971,11 @@
 "fact": "The ride opened at Disneyland in 1967.",
 "year": 2003,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "dis-004",
@@ -3533,7 +3992,10 @@
 "fact": "He called her 'Adele Dazeem'; the song won Best Original Song that night.",
 "year": 2014,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "dis-006",
@@ -3550,7 +4012,11 @@
 "fact": "Disney got him back in a deal that sent sportscaster Al Michaels to NBC.",
 "year": 1927,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "dis-007",
@@ -3567,7 +4033,11 @@
 "fact": "Linguini is the human kitchen worker he teams up with.",
 "year": 2007,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "dis-008",
@@ -3584,7 +4054,11 @@
 "fact": "Euro Disney in France followed in 1992.",
 "year": 1983,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "dis-009",
@@ -3601,7 +4075,10 @@
 "fact": "One of them is named Flash, a joke built on his sluggishness.",
 "year": 2016,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "dis-010",
@@ -3618,7 +4095,12 @@
 "fact": "Director Domee Shi grew up in Toronto.",
 "year": 2022,
 "sub": "film",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"disney",
+"movies"
+]
 },
 {
 "id": "dis-011",
@@ -3635,7 +4117,11 @@
 "fact": "Plane Crazy was made earlier but reached general release afterwards.",
 "year": 1928,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "dis-012",
@@ -3652,7 +4138,10 @@
 "fact": "Kristoff often speaks for Sven in a goofy voice, a running gag in the film.",
 "year": 2013,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "dis-013",
@@ -3669,7 +4158,11 @@
 "fact": "The ride's spiel says there is room for a thousand; Disneyland's opened in 1969.",
 "year": 1969,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "dis-014",
@@ -3686,7 +4179,11 @@
 "fact": "Maui's big song in the film is 'You're Welcome'.",
 "year": 2016,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "dis-015",
@@ -3703,7 +4200,10 @@
 "fact": "Newman also scored Monsters, Inc. and won an Oscar for 'If I Didn't Have You'.",
 "year": 1995,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "dis-016",
@@ -3720,7 +4220,10 @@
 "fact": "Mexico is the setting of Pixar's Coco, not Encanto.",
 "year": 2021,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "dis-017",
@@ -3737,7 +4240,10 @@
 "fact": "The 2006 TV movie led to two sequels, the last released in cinemas in 2008.",
 "year": 2006,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "dis-018",
@@ -3754,7 +4260,10 @@
 "fact": "He is Miley Cyrus's real-life father and had a 1992 hit with 'Achy Breaky Heart'.",
 "year": 2006,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "dis-019",
@@ -3771,7 +4280,11 @@
 "fact": "Epcot followed in 1982.",
 "year": 1971,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "dis-020",
@@ -3788,7 +4301,10 @@
 "fact": "Prince Phillip slays the dragon with the Sword of Truth, enchanted by the three good fairies.",
 "year": 1959,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "dis-021",
@@ -3805,7 +4321,11 @@
 "fact": "Williams also voiced the Peddler who tells the story at the very start of the film.",
 "year": 1992,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "dis-022",
@@ -3822,7 +4342,11 @@
 "fact": "Beauty and the Beast followed in 1991.",
 "year": 1989,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "dis-023",
@@ -3839,7 +4363,11 @@
 "fact": "She won the Best Actress Oscar for the role.",
 "year": 1964,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "dis-024",
@@ -3856,7 +4384,11 @@
 "fact": "Sleeping Beauty Castle is the one at Disneyland in California.",
 "year": 1971,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "dis-025",
@@ -3873,7 +4405,11 @@
 "fact": "The show premiered in 2001 and led to a 2003 movie.",
 "year": 2001,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"tv"
+]
 },
 {
 "id": "b1ent-001",
@@ -3890,7 +4426,12 @@
 "fact": "Christina Aguilera was also a Mouseketeer in that same mid-1990s cast.",
 "year": 1993,
 "sub": "tv",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"disney",
+"tv"
+]
 },
 {
 "id": "b1ent-002",
@@ -3907,7 +4448,10 @@
 "fact": "Jesse Eisenberg played Facebook founder Mark Zuckerberg in the David Fincher film.",
 "year": 2010,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "b1ent-003",
@@ -3924,7 +4468,10 @@
 "fact": "It included the hits 'Cry Me a River' and 'Rock Your Body'.",
 "year": 2002,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-004",
@@ -3941,7 +4488,10 @@
 "fact": "His song for the film, 'Can't Stop the Feeling!', earned an Oscar nomination for Best Original Song.",
 "year": 2016,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "b1ent-005",
@@ -3958,7 +4508,10 @@
 "fact": "Adele's album 25 finally broke the first-week record in 2015.",
 "year": 2000,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-006",
@@ -3975,7 +4528,10 @@
 "fact": "They played marathon sets in Hamburg's St. Pauli district, often for hours a night.",
 "year": 1960,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-007",
@@ -3992,7 +4548,10 @@
 "fact": "He wrote it in Eric Clapton's garden after skipping a business meeting at Apple.",
 "year": 1969,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-008",
@@ -4009,7 +4568,10 @@
 "fact": "Epstein ran his family's record shop; George Martin was their producer, not their manager.",
 "year": 1961,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-009",
@@ -4026,7 +4588,11 @@
 "fact": "They recorded 'Give Peace a Chance' right there in their hotel room.",
 "year": 1969,
 "sub": "music",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
 },
 {
 "id": "b1ent-010",
@@ -4043,7 +4609,10 @@
 "fact": "Built from an old John Lennon demo with AI-assisted audio tools, it was accepted by his son Sean Ono Lennon.",
 "year": 2025,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-011",
@@ -4060,7 +4629,10 @@
 "fact": "The Matchbox Twenty frontman's collaboration with Santana spent 12 weeks at No. 1 on the Billboard Hot 100.",
 "year": 1999,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-012",
@@ -4094,7 +4666,10 @@
 "fact": "It featured guest stars including Rob Thomas, Lauryn Hill and Eric Clapton.",
 "year": 1999,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-014",
@@ -4111,7 +4686,10 @@
 "fact": "Puente recorded his own version in the early 1960s; Santana's cover appeared on the album Abraxas.",
 "year": 1970,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-015",
@@ -4128,7 +4706,10 @@
 "fact": "Guitarist Peter Green wrote it during Fleetwood Mac's early blues-rock days.",
 "year": 1970,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-016",
@@ -4145,7 +4726,10 @@
 "fact": "His 1993 debut, Kirk Franklin & the Family, spent almost two years on the gospel charts and went platinum.",
 "year": 1993,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-017",
@@ -4179,7 +4763,10 @@
 "fact": "The hit remix also featured a rap from Salt of Salt-N-Pepa.",
 "year": 1997,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-019",
@@ -4196,7 +4783,10 @@
 "fact": "The track, which opens The Life of Pablo, also features a guest verse by Chance the Rapper.",
 "year": 2016,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-020",
@@ -4213,7 +4803,10 @@
 "fact": "The show's winners earned a recording contract.",
 "year": 2007,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-021",
@@ -4230,7 +4823,10 @@
 "fact": "Its 'severed' workers have a procedure that splits their work memories from their home lives.",
 "year": 2022,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-022",
@@ -4247,7 +4843,10 @@
 "fact": "He's also known for playing Ben Wyatt on Parks and Recreation.",
 "year": 2022,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-023",
@@ -4264,7 +4863,10 @@
 "fact": "Optics and Design is run by Burt, played by Christopher Walken.",
 "year": 2022,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-024",
@@ -4281,7 +4883,10 @@
 "fact": "The Eero Saarinen-designed complex in Holmdel, New Jersey, is now called Bell Works.",
 "year": 2022,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-025",
@@ -4298,7 +4903,10 @@
 "fact": "Playing Mr. Milchick, he became the first Black actor to win that category.",
 "year": 2025,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-026",
@@ -4315,7 +4923,10 @@
 "fact": "It's set nearly two centuries before the events of Game of Thrones.",
 "year": 2022,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-027",
@@ -4332,7 +4943,10 @@
 "fact": "In George R.R. Martin's books, Aegon the Conqueror had it made from about a thousand of his foes' swords.",
 "year": 2011,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-028",
@@ -4349,7 +4963,10 @@
 "fact": "In Season 1, Malta played King's Landing before filming moved to Dubrovnik.",
 "year": 2011,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-029",
@@ -4366,7 +4983,10 @@
 "fact": "He also scored Westworld and the first Iron Man film.",
 "year": 2011,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-030",
@@ -4383,7 +5003,10 @@
 "fact": "He won in 2011, 2015, 2018 and 2019, the first actor to win that supporting category four times.",
 "year": 2011,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-031",
@@ -4400,7 +5023,10 @@
 "fact": "Director Sean Baker won four Oscars that night, tying Walt Disney's record for one ceremony.",
 "year": 2025,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "b1ent-032",
@@ -4417,7 +5043,11 @@
 "fact": "Maya Hawke voices her, and she arrives with fellow newcomers Envy, Ennui and Embarrassment.",
 "year": 2024,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "b1ent-033",
@@ -4434,7 +5064,10 @@
 "fact": "It was the first Mario Kart to pack 24 racers into a single race.",
 "year": 2025,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "b1ent-034",
@@ -4451,7 +5084,10 @@
 "fact": "It was the debut game from French studio Sandfall Interactive.",
 "year": 2025,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "b1ent-035",
@@ -4485,7 +5121,10 @@
 "fact": "It also won Best Country Album that night.",
 "year": 2025,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-037",
@@ -4502,7 +5141,11 @@
 "fact": "Vancouver-born Rogen also won Lead Actor, and the show set a record for most Emmy wins by a comedy in one season.",
 "year": 2025,
 "sub": "tv",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
 },
 {
 "id": "b1ent-038",
@@ -4519,7 +5162,10 @@
 "fact": "The pub's bartender, Carl, is a running background character.",
 "year": 2005,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-039",
@@ -4536,7 +5182,10 @@
 "fact": "In the show she dances to The Cramps' 'Goo Goo Muck', but the viral TikTok version used Lady Gaga's 'Bloody Mary'.",
 "year": 2022,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-040",
@@ -4553,7 +5202,11 @@
 "fact": "Drummer Neil Peart wrote most of Rush's lyrics.",
 "year": 1981,
 "sub": "music",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
 },
 {
 "id": "b1ent-041",
@@ -4570,7 +5223,10 @@
 "fact": "The first Xbox launched in North America in November 2001.",
 "year": 2001,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "b1ent-042",
@@ -4621,7 +5277,10 @@
 "fact": "The blue pill would have sent him back to his comfortable illusion.",
 "year": 1999,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "b1ent-045",
@@ -4638,7 +5297,10 @@
 "fact": "The hollow began at the Book of Exodus, a sly hint at his plan.",
 "year": 1994,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "b1ent-046",
@@ -4655,7 +5317,10 @@
 "fact": "Stephen King was inspired by a stay at Colorado's real Stanley Hotel.",
 "year": 1980,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "b1ent-047",
@@ -4672,7 +5337,11 @@
 "fact": "The Quebec-born filmmaker also directed Blade Runner 2049.",
 "year": 2016,
 "sub": "film",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"movies"
+]
 },
 {
 "id": "b1ent-048",
@@ -4689,7 +5358,10 @@
 "fact": "The other three hospitals belong to Grey's Anatomy, ER and House.",
 "year": 2001,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-049",
@@ -4706,7 +5378,10 @@
 "fact": "Matt Groening says the 'J' is a nod to Bullwinkle J. Moose and Rocky J. Squirrel.",
 "year": 1989,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "b1ent-050",
@@ -4723,7 +5398,10 @@
 "fact": "At the same festival, The Who's Pete Townshend smashed his guitar.",
 "year": 1967,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-051",
@@ -4774,7 +5452,10 @@
 "fact": "Born in Beirut, Lebanon, he played goalie on his Toronto high-school hockey team.",
 "year": 1989,
 "sub": "celebs",
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1ent-054",
@@ -4808,7 +5489,10 @@
 "fact": "He's often called King Koopa, and his Japanese name is Kuppa.",
 "year": 1985,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "b1ent-056",
@@ -4825,7 +5509,10 @@
 "fact": "The Blue Parrot is the rival club run by Signor Ferrari.",
 "year": 1942,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "b1ent-057",
@@ -4842,7 +5529,10 @@
 "fact": "The film's finale has Grant clambering across the faces of Mount Rushmore.",
 "year": 1959,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "b1ent-058",
@@ -4859,7 +5549,10 @@
 "fact": "The villain, Dr. Durand Durand, was played by Milo O'Shea.",
 "year": 1981,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "b1ent-059",
@@ -4876,7 +5569,10 @@
 "fact": "DMA Design of Dundee made the 1997 original; the studio later became Rockstar North.",
 "year": 1997,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "b1ent-060",
@@ -4896,6 +5592,308 @@
 "canada": false
 },
 {
+"id": "b3ent-001",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Canadian-born comedian voices Shrek in the original 2001 film?",
+"options": [
+"Eddie Murphy",
+"Jim Carrey",
+"Seth Rogen",
+"Mike Myers"
+],
+"answer": 3,
+"fact": "Mike Myers, born in Scarborough, Ontario, gave Shrek his Scottish accent; Eddie Murphy voiced Donkey.",
+"year": 2001,
+"sub": "film",
+"canada": true,
+"topics": [
+"canada",
+"movies"
+]
+},
+{
+"id": "b3ent-002",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Tom Hanks film is famous for a line comparing life to a box of chocolates?",
+"options": [
+"Forrest Gump",
+"Big",
+"Cast Away",
+"Philadelphia"
+],
+"answer": 0,
+"fact": "Forrest Gump won six Oscars, including Best Picture, for 1994.",
+"year": 1994,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b3ent-003",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the original Ghostbusters, which giant sugary mascot stomps through New York at the end?",
+"options": [
+"Pillsbury Doughboy",
+"Stay Puft Marshmallow Man",
+"Michelin Man",
+"Mr. Peanut"
+],
+"answer": 1,
+"fact": "Ray Stantz tried to think of the most harmless thing imaginable, and the mascot became the villain.",
+"year": 1984,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b3ent-004",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which 1999 thriller features a boy whispering 'I see dead people'?",
+"options": [
+"The Others",
+"Signs",
+"The Sixth Sense",
+"Unbreakable"
+],
+"answer": 2,
+"fact": "M. Night Shyamalan's twist ending made it one of the most talked-about films of its year.",
+"year": 1999,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b3ent-005",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "On Friends, what is Joey Tribbiani's signature pickup line?",
+"options": [
+"Could I BE any more...",
+"We were on a break!",
+"Oh. My. God.",
+"How you doin'?"
+],
+"answer": 3,
+"fact": "Matt LeBlanc's Joey later got his own spin-off series, 'Joey', which began in 2004.",
+"year": 1994,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b3ent-009",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In Animal Crossing, which raccoon-like shopkeeper sets you up with a house and a loan?",
+"options": [
+"Isabelle",
+"Tom Nook",
+"K.K. Slider",
+"Mr. Resetti"
+],
+"answer": 1,
+"fact": "Tom Nook is a tanuki, the Japanese raccoon dog, which is why he looks like a raccoon.",
+"year": 2001,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b3ent-010",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which 1990s girl group had a smash hit with 'Wannabe'?",
+"options": [
+"Destiny's Child",
+"TLC",
+"All Saints",
+"Spice Girls"
+],
+"answer": 3,
+"fact": "It eventually topped the charts in 37 countries.",
+"year": 1996,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b3ent-011",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which singer is nicknamed the 'Queen of Pop'?",
+"options": [
+"Cher",
+"Madonna",
+"Whitney Houston",
+"Janet Jackson"
+],
+"answer": 1,
+"fact": "Madonna rose to fame in the 1980s with hits like 'Like a Virgin'.",
+"year": 1983,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b3ent-012",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who directed both Pulp Fiction and Kill Bill?",
+"options": [
+"Martin Scorsese",
+"Guy Ritchie",
+"Quentin Tarantino",
+"Robert Rodriguez"
+],
+"answer": 2,
+"fact": "Pulp Fiction won the Palme d'Or at Cannes in 1994.",
+"year": 1994,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b3ent-013",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which 1998 Coen brothers comedy stars Jeff Bridges as a bowling-loving slacker called 'the Dude'?",
+"options": [
+"Fargo",
+"Raising Arizona",
+"The Big Lebowski",
+"Barton Fink"
+],
+"answer": 2,
+"fact": "It underperformed at the box office but grew into a huge cult classic.",
+"year": 1998,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b3ent-014",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which sitcom follows the Bluth family and its frozen banana stand?",
+"options": [
+"30 Rock",
+"Arrested Development",
+"Community",
+"Parks and Recreation"
+],
+"answer": 1,
+"fact": "Ron Howard narrates the series, which began on Fox in 2003.",
+"year": 2003,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b3ent-016",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which British rock star created the alter ego Ziggy Stardust?",
+"options": [
+"David Bowie",
+"Elton John",
+"Marc Bolan",
+"Prince"
+],
+"answer": 0,
+"fact": "Bowie retired Ziggy on stage in 1973, shocking his fans.",
+"year": 1972,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b3ent-017",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Keanu Reeves, who grew up in Toronto, was born in which country?",
+"options": [
+"Canada",
+"England",
+"Lebanon",
+"United States"
+],
+"answer": 2,
+"fact": "He was born in Beirut and moved around before settling in Toronto as a child.",
+"year": 1989,
+"sub": "celebs",
+"canada": true,
+"topics": [
+"canada",
+"celebrities"
+]
+},
+{
+"id": "b3ent-018",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which US city is the setting of the classic sitcom Cheers?",
+"options": [
+"Chicago",
+"Philadelphia",
+"New York",
+"Boston"
+],
+"answer": 3,
+"fact": "Cheers ran for 11 seasons, from 1982 to 1993.",
+"year": 1982,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b3ent-019",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In Pokemon, what is the name of Ash Ketchum's hometown?",
+"options": [
+"Viridian City",
+"Lavender Town",
+"Cerulean City",
+"Pallet Town"
+],
+"answer": 3,
+"fact": "Ash sets out from Pallet Town and is given Pikachu as his starter.",
+"year": 1996,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
 "id": "ezent-001",
 "category": "entertainment",
 "difficulty": "easy",
@@ -4910,7 +5908,10 @@
 "fact": "Toto was played by a female Cairn Terrier named Terry.",
 "year": 1939,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "ezent-002",
@@ -4927,7 +5928,10 @@
 "fact": "It's run by Norman Bates; the 2013 TV series Bates Motel was a modern-day prequel.",
 "year": 1960,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "ezent-003",
@@ -4944,7 +5948,10 @@
 "fact": "Connery played 007 seven times, including the unofficial 1983 film Never Say Never Again.",
 "year": 1962,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "ezent-004",
@@ -4961,7 +5968,10 @@
 "fact": "His Wookiee friend Chewbacca serves as co-pilot.",
 "year": 1977,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "ezent-005",
@@ -4978,7 +5988,10 @@
 "fact": "Arnold Schwarzenegger delivered the line in 1984's The Terminator, directed by James Cameron.",
 "year": 1984,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "ezent-006",
@@ -4995,7 +6008,11 @@
 "fact": "Carrey was born in Newmarket, Ontario; Ace Ventura: Pet Detective came out in 1994.",
 "year": 1994,
 "sub": "film",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"movies"
+]
 },
 {
 "id": "ezent-007",
@@ -5012,7 +6029,11 @@
 "fact": "His forgetful friend Dory is a blue tang.",
 "year": 2003,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "ezent-008",
@@ -5029,7 +6050,10 @@
 "fact": "Iron Man (2008) was the very first film of the Marvel Cinematic Universe.",
 "year": 2008,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "ezent-009",
@@ -5046,7 +6070,11 @@
 "fact": "In the 2015 original, the other emotions in her head are Joy, Fear, Anger and Disgust.",
 "year": 2015,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "ezent-010",
@@ -5063,7 +6091,10 @@
 "fact": "It was the highest-grossing film worldwide of 2023.",
 "year": 2023,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "ezent-011",
@@ -5080,7 +6111,10 @@
 "fact": "Fred and Wilma's next-door neighbours are Barney and Betty Rubble.",
 "year": 1960,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "ezent-012",
@@ -5097,7 +6131,10 @@
 "fact": "TARDIS stands for Time And Relative Dimension In Space.",
 "year": 1963,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "ezent-013",
@@ -5114,7 +6151,11 @@
 "fact": "On Jeopardy!, contestants must phrase their responses in the form of a question.",
 "year": 1984,
 "sub": "tv",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
 },
 {
 "id": "ezent-014",
@@ -5131,7 +6172,10 @@
 "fact": "The show has never revealed which US state Springfield is in.",
 "year": 1989,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "ezent-015",
@@ -5148,7 +6192,10 @@
 "fact": "Ross works at a natural history museum before becoming a university lecturer.",
 "year": 1994,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "ezent-016",
@@ -5165,7 +6212,10 @@
 "fact": "Creator Stephen Hillenburg taught marine biology before becoming an animator.",
 "year": 1999,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "ezent-017",
@@ -5182,7 +6232,10 @@
 "fact": "Jim Parsons won four Emmys for playing Sheldon Cooper.",
 "year": 2007,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "ezent-018",
@@ -5199,7 +6252,10 @@
 "fact": "It won the Emmy for Outstanding Comedy Series five years in a row.",
 "year": 2009,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "ezent-019",
@@ -5216,7 +6272,10 @@
 "fact": "Daenerys spends much of the early story across the sea in Essos.",
 "year": 2011,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "ezent-020",
@@ -5233,7 +6292,10 @@
 "fact": "Eleven, played by Millie Bobby Brown, has a soft spot for Eggo waffles.",
 "year": 2016,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "ezent-021",
@@ -5250,7 +6312,10 @@
 "fact": "His name was finally revealed in the show's second season, in 2020.",
 "year": 2019,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "ezent-022",
@@ -5267,7 +6332,10 @@
 "fact": "His Memphis home, Graceland, is now a museum open to fans.",
 "year": 1956,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "ezent-023",
@@ -5284,7 +6352,10 @@
 "fact": "They honed their sound at Liverpool's Cavern Club.",
 "year": 1962,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "ezent-024",
@@ -5301,7 +6372,10 @@
 "fact": "The band formed at a Dublin high school in 1976.",
 "year": 1980,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "ezent-025",
@@ -5318,7 +6392,11 @@
 "fact": "The song won the Oscar for Best Original Song.",
 "year": 1997,
 "sub": "music",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
 },
 {
 "id": "ezent-026",
@@ -5335,7 +6413,10 @@
 "fact": "His alter ego, Slim Shady, gave his 1999 breakthrough album its name.",
 "year": 1999,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "ezent-027",
@@ -5352,7 +6433,10 @@
 "fact": "The band formed while its members were students at University College London.",
 "year": 2000,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "ezent-028",
@@ -5369,7 +6453,11 @@
 "fact": "His mom began posting the clips in 2007; Scooter Braun, later his manager, found one by accident while looking for another singer.",
 "year": 2009,
 "sub": "music",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
 },
 {
 "id": "ezent-029",
@@ -5386,7 +6474,10 @@
 "fact": "It followed '+' (Plus) and '×' (Multiply) in his maths-symbol album series.",
 "year": 2017,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "ezent-030",
@@ -5403,7 +6494,10 @@
 "fact": "It made them the first all-South Korean act to top the Billboard Hot 100.",
 "year": 2020,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "ezent-031",
@@ -5420,7 +6514,10 @@
 "fact": "In Japan, the game was first released as Puck-Man.",
 "year": 1980,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "ezent-032",
@@ -5437,7 +6534,10 @@
 "fact": "Luigi debuted alongside Mario in the 1983 arcade game Mario Bros.",
 "year": 1983,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "ezent-033",
@@ -5454,7 +6554,10 @@
 "fact": "The green diamond floating over a Sim's head is called a plumbob.",
 "year": 2000,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "ezent-034",
@@ -5471,7 +6574,10 @@
 "fact": "The first Halo launched alongside the original Xbox in 2001.",
 "year": 2001,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "ezent-035",
@@ -5488,7 +6594,10 @@
 "fact": "Its detachable controllers are called Joy-Con.",
 "year": 2017,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "ezent-036",
@@ -5522,7 +6631,10 @@
 "fact": "The Tramp first waddled onto the screen in 1914.",
 "year": 1914,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "ezent-038",
@@ -5607,7 +6719,10 @@
 "fact": "New Brunswick passed its first Official Languages Act in 1969.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "geo-003",
@@ -5828,7 +6943,10 @@
 "fact": "Victoria sits on Vancouver Island, not on the mainland.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "geo-016",
@@ -6032,7 +7150,10 @@
 "fact": "Lake Erie is the smallest by volume, because it's by far the shallowest.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "geo-028",
@@ -6219,7 +7340,10 @@
 "fact": "It was first raised on 15 February 1965, now marked as National Flag of Canada Day.",
 "year": 1965,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "geo-039",
@@ -6304,7 +7428,10 @@
 "fact": "It's in Yukon's Kluane National Park; Mount Robson is only the highest in the Canadian Rockies.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "geo-044",
@@ -6780,7 +7907,10 @@
 "fact": "Instead of marching into a stadium, athletes sailed past Paris landmarks on boats.",
 "year": 2024,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "geo2-006",
@@ -6950,7 +8080,10 @@
 "fact": "Quebec covers about 1.5 million km², though the territory of Nunavut is even bigger.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "geo2-016",
@@ -6967,7 +8100,10 @@
 "fact": "Thanks to a bend in the Detroit River, you head south from Detroit to reach Canada.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "geo2-017",
@@ -6984,7 +8120,10 @@
 "fact": "The Teahupo'o venue set a record as the farthest an Olympic medal event has been held from its host city.",
 "year": 2024,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "geo2-018",
@@ -7001,7 +8140,10 @@
 "fact": "The resort had hosted the Winter Olympics once before, in 1956.",
 "year": 2026,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "geo2-019",
@@ -7035,7 +8177,10 @@
 "fact": "Two unicorns once supported Scotland's royal arms; today one appears on the UK's royal coat of arms.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "geo2-021",
@@ -7052,7 +8197,10 @@
 "fact": "Cut off by the 49th parallel, it dangles below British Columbia; Minnesota's Northwest Angle is similarly isolated.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "geo2-022",
@@ -7290,7 +8438,10 @@
 "fact": "Also called the Kermode bear, it gets its cream coat from a recessive gene and is BC's official provincial mammal.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1geo-006",
@@ -7307,7 +8458,11 @@
 "fact": "Bears gather there each autumn, waiting for Hudson Bay to freeze so they can hunt seals on the ice.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"animals",
+"canada"
+]
 },
 {
 "id": "b1geo-007",
@@ -7358,7 +8513,10 @@
 "fact": "Cold, nutrient-rich ocean currents let the small Galápagos penguin survive right on the equator.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b1geo-010",
@@ -7613,7 +8771,10 @@
 "fact": "The berg broke off Antarctica back in 1986 and was about twice the size of Greater London.",
 "year": 2025,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b1geo-025",
@@ -7647,7 +8808,10 @@
 "fact": "Thought to be the world's rarest penguin, its Māori name means 'noise shouter'.",
 "year": 2024,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b1geo-027",
@@ -7715,7 +8879,10 @@
 "fact": "Counting the Alaska boundary, it runs about 8,900 km. Russia and Kazakhstan share the second-longest.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1geo-031",
@@ -7885,7 +9052,10 @@
 "fact": "Opened in 1976, the 553-metre tower held the title for more than 30 years.",
 "year": 2007,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1geo-041",
@@ -7970,7 +9140,10 @@
 "fact": "Canada hosted 13 games: seven at Vancouver's BC Place and six at Toronto's BMO Field.",
 "year": 2026,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1geo-046",
@@ -8089,7 +9262,10 @@
 "fact": "Regina is Latin for 'queen' and was named in honour of Queen Victoria.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b2geo-003",
@@ -8191,7 +9367,10 @@
 "fact": "Nova Scotia is Latin for 'New Scotland'.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b2geo-009",
@@ -8330,6 +9509,348 @@
 "canada": false
 },
 {
+"id": "b3geo-002",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which European country is famously shaped like a boot?",
+"options": [
+"Italy",
+"Greece",
+"Portugal",
+"Croatia"
+],
+"answer": 0,
+"fact": "Sicily looks like a football about to be kicked by the boot's toe.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"europe"
+]
+},
+{
+"id": "b3geo-003",
+"category": "geography",
+"difficulty": "easy",
+"question": "In which city would you find the Space Needle?",
+"options": [
+"Portland",
+"Seattle",
+"Vancouver",
+"San Francisco"
+],
+"answer": 1,
+"fact": "It was built for the 1962 World's Fair.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b3geo-004",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Brandenburg Gate is a famous landmark in which city?",
+"options": [
+"Vienna",
+"Prague",
+"Munich",
+"Berlin"
+],
+"answer": 3,
+"fact": "It was built in the late 1700s as a symbol of peace.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b3geo-005",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Blue Lagoon, a geothermal spa with milky-blue water, is in which country?",
+"options": [
+"Norway",
+"Iceland",
+"Finland",
+"Greenland"
+],
+"answer": 1,
+"fact": "The water comes from a nearby geothermal power plant's outflow, rich in silica.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"travel"
+]
+},
+{
+"id": "b3geo-006",
+"category": "geography",
+"difficulty": "easy",
+"question": "In Greek mythology, the gods lived on Mount Olympus. In which country is the real mountain?",
+"options": [
+"Greece",
+"Turkey",
+"Italy",
+"Cyprus"
+],
+"answer": 0,
+"fact": "At about 2,900 metres, it is the highest mountain in Greece.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b3geo-007",
+"category": "geography",
+"difficulty": "easy",
+"question": "Spain and which other country share the Iberian Peninsula?",
+"options": [
+"France",
+"Italy",
+"Portugal",
+"Morocco"
+],
+"answer": 2,
+"fact": "The peninsula also includes Andorra and Gibraltar.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"europe"
+]
+},
+{
+"id": "b3geo-008",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Everglades, a huge subtropical wetland, are in which US state?",
+"options": [
+"Louisiana",
+"Georgia",
+"Florida",
+"Texas"
+],
+"answer": 2,
+"fact": "They are home to alligators, crocodiles and Florida panthers.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b3geo-009",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which US city is nicknamed 'Motor City'?",
+"options": [
+"Chicago",
+"Detroit",
+"Cleveland",
+"Pittsburgh"
+],
+"answer": 1,
+"fact": "Ford, GM and Chrysler all built their headquarters in the Detroit area.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"cities"
+]
+},
+{
+"id": "b3geo-010",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital city of California?",
+"options": [
+"Los Angeles",
+"Sacramento",
+"San Francisco",
+"San Diego"
+],
+"answer": 1,
+"fact": "Sacramento became the permanent state capital in 1854.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"cities"
+]
+},
+{
+"id": "b3geo-011",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital of Spain?",
+"options": [
+"Barcelona",
+"Seville",
+"Madrid",
+"Valencia"
+],
+"answer": 2,
+"fact": "Madrid sits almost in the centre of the country.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"cities"
+]
+},
+{
+"id": "b3geo-013",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which is the largest island in the Caribbean?",
+"options": [
+"Hispaniola",
+"Jamaica",
+"Cuba",
+"Puerto Rico"
+],
+"answer": 2,
+"fact": "Cuba is bigger than Hispaniola, which is shared by Haiti and the Dominican Republic.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"islands"
+]
+},
+{
+"id": "b3geo-015",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the capital of Alberta?",
+"options": [
+"Edmonton",
+"Calgary",
+"Red Deer",
+"Lethbridge"
+],
+"answer": 0,
+"fact": "Calgary is bigger, but Edmonton is the capital.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"cities"
+]
+},
+{
+"id": "b3geo-016",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which is the biggest of the Hawaiian islands?",
+"options": [
+"Maui",
+"Oahu",
+"Hawaii (the Big Island)",
+"Kauai"
+],
+"answer": 2,
+"fact": "It is nicknamed the Big Island to avoid confusion with the state.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"islands"
+]
+},
+{
+"id": "b3geo-017",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which is the longest river in Asia?",
+"options": [
+"Yellow River",
+"Mekong",
+"Ganges",
+"Yangtze"
+],
+"answer": 3,
+"fact": "The Yangtze flows about 6,300 km across China.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"rivers"
+]
+},
+{
+"id": "b3geo-018",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which country is the second-largest in the world by total area?",
+"options": [
+"China",
+"United States",
+"Brazil",
+"Canada"
+],
+"answer": 3,
+"fact": "Canada is slightly larger than the US by total area but has far fewer people.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"countries"
+]
+},
+{
+"id": "b3geo-019",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the capital of Pakistan?",
+"options": [
+"Islamabad",
+"Karachi",
+"Lahore",
+"Rawalpindi"
+],
+"answer": 0,
+"fact": "Islamabad was purpose-built as the capital in the 1960s.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"cities"
+]
+},
+{
+"id": "b3geo-020",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which is the smallest US state by area?",
+"options": [
+"Delaware",
+"Connecticut",
+"Hawaii",
+"Rhode Island"
+],
+"answer": 3,
+"fact": "It is roughly 77 km long and 60 km wide.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"usa"
+]
+},
+{
 "id": "ezgeo-001",
 "category": "geography",
 "difficulty": "easy",
@@ -8395,7 +9916,10 @@
 "fact": "Founded in 1885, Banff is Canada's oldest national park.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezgeo-005",
@@ -8412,7 +9936,10 @@
 "fact": "Most of the mighty Horseshoe Falls lies on the Canadian side.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezgeo-006",
@@ -8429,7 +9956,10 @@
 "fact": "UNESCO calls it the only North American city to have kept its ramparts; it's been a World Heritage Site since 1985.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezgeo-007",
@@ -8446,7 +9976,10 @@
 "fact": "The 12.9 km Confederation Bridge links it to New Brunswick.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezgeo-008",
@@ -8463,7 +9996,10 @@
 "fact": "At about 405 hectares, it's bigger than New York's Central Park (about 340 hectares).",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezgeo-009",
@@ -9194,7 +10730,10 @@
 "fact": "It stood on the island of Pharos, which gave French, Italian and Spanish their words for lighthouse.",
 "year": -280,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "his-002",
@@ -9211,7 +10750,10 @@
 "fact": "The phrase 'crossing the Rubicon' still means passing a point of no return.",
 "year": -49,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "his-003",
@@ -9228,7 +10770,10 @@
 "fact": "Philip II of Macedon hired Aristotle to teach his son, who was about 13 when the lessons began.",
 "year": -343,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "his-004",
@@ -9262,7 +10807,10 @@
 "fact": "His opponent was the Persian king Xerxes I, whose army eventually outflanked the defenders.",
 "year": -480,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "his-006",
@@ -9466,7 +11014,10 @@
 "fact": "He scored with 34 seconds left in Moscow, his third straight game-winning goal of the series.",
 "year": 1972,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "his-018",
@@ -9483,7 +11034,10 @@
 "fact": "Settlers from Tyre, in today's Lebanon, founded it; Rome destroyed the city in 146 BC.",
 "year": -814,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "his-019",
@@ -9517,7 +11071,10 @@
 "fact": "Farmers digging a well near Xi'an found the first figures in 1974.",
 "year": -210,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "his-021",
@@ -9585,7 +11142,10 @@
 "fact": "Norse remains at L'Anse aux Meadows, Newfoundland, show Vikings were in North America nearly 500 years before Columbus.",
 "year": 1000,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "his-025",
@@ -9670,7 +11230,11 @@
 "fact": "About 14,000 Canadian soldiers came ashore there, between the British beaches of Gold and Sword.",
 "year": 1944,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"world war ii"
+]
 },
 {
 "id": "his-030",
@@ -9755,7 +11319,10 @@
 "fact": "She took office in June 1993 and served about four months; Jeanne Sauvé was the first female Governor General.",
 "year": 1993,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "his-035",
@@ -9840,7 +11407,10 @@
 "fact": "Ontario, Quebec, Nova Scotia and New Brunswick; Ontario and Quebec were carved from the old Province of Canada.",
 "year": 1867,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "his-040",
@@ -9857,7 +11427,10 @@
 "fact": "Gold found on Bonanza Creek in 1896 sent tens of thousands of stampeders north to the Yukon.",
 "year": 1896,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "his-041",
@@ -9925,7 +11498,10 @@
 "fact": "His son Titus opened it in AD 80, on land that had been part of Nero's palace grounds.",
 "year": 72,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "his-045",
@@ -10265,7 +11841,10 @@
 "fact": "Begun around AD 122, it runs about 117 km coast to coast and stays south of the Scottish border.",
 "year": 122,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "his2-007",
@@ -10316,7 +11895,10 @@
 "fact": "The ash preserved the town so well that excavators have found carbonised loaves of bread.",
 "year": 79,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "his2-010",
@@ -10333,7 +11915,10 @@
 "fact": "It was the first time all four Canadian divisions attacked together; the battle began on Easter Monday, April 9.",
 "year": 1917,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "his2-011",
@@ -10350,7 +11935,10 @@
 "fact": "Brock's Monument now towers over the battlefield near Niagara-on-the-Lake.",
 "year": 1812,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "his2-012",
@@ -10554,7 +12142,10 @@
 "fact": "Kingston held the title until 1844; Queen Victoria later chose Ottawa, in 1857.",
 "year": 1841,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "his2-024",
@@ -10622,7 +12213,10 @@
 "fact": "Tradition dates King Tiridates III's conversion to 301, decades before Rome made Christianity official.",
 "year": 301,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "his2-028",
@@ -10826,7 +12420,10 @@
 "fact": "She joined Britain's Auxiliary Territorial Service in 1945 as Second Subaltern Elizabeth Windsor.",
 "year": 1945,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"world war ii"
+]
 },
 {
 "id": "b1his-010",
@@ -10843,7 +12440,10 @@
 "fact": "The landing phase on D-Day itself was called Operation Neptune.",
 "year": 1944,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"world war ii"
+]
 },
 {
 "id": "b1his-011",
@@ -10860,7 +12460,10 @@
 "fact": "The city was renamed Volgograd in 1961; before 1925 it was called Tsaritsyn.",
 "year": 1942,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"world war ii"
+]
 },
 {
 "id": "b1his-012",
@@ -10911,7 +12514,10 @@
 "fact": "Comanche code talkers did similar work for the US Army in Europe.",
 "year": 1942,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"world war ii"
+]
 },
 {
 "id": "b1his-015",
@@ -10945,7 +12551,10 @@
 "fact": "Canada waited for its own Parliament to decide, declaring war on September 10, 1939.",
 "year": 1939,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1his-017",
@@ -10962,7 +12571,11 @@
 "fact": "In thanks, the Dutch sent tulips to Ottawa, inspiring the annual Canadian Tulip Festival.",
 "year": 1943,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"world war ii"
+]
 },
 {
 "id": "b1his-018",
@@ -10996,7 +12609,10 @@
 "fact": "It was the first time the modern Olympics had ever been postponed, and the Games kept the name Tokyo 2020.",
 "year": 2021,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "b1his-020",
@@ -11013,7 +12629,10 @@
 "fact": "Aiming for £1,000 before his 100th birthday, he raised over £32 million and was knighted by the Queen.",
 "year": 2020,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"world war ii"
+]
 },
 {
 "id": "b1his-021",
@@ -11064,7 +12683,10 @@
 "fact": "Shackleton died aboard in 1922; Quest sank in 1962 and was found 390 metres down.",
 "year": 2024,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1his-024",
@@ -11166,7 +12788,10 @@
 "fact": "His uprising lasted from 73 to 71 BC and inspired the 1960 Kirk Douglas film Spartacus.",
 "year": -73,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "b1his-030",
@@ -11336,7 +12961,10 @@
 "fact": "It was signed in December 1814, so the Battle of New Orleans was fought weeks after peace was agreed.",
 "year": 1814,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1his-040",
@@ -11370,7 +12998,10 @@
 "fact": "Thousands settled in southern Ontario, where Harriet Tubman lived for a time in St. Catharines.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b2his-002",
@@ -11472,7 +13103,10 @@
 "fact": "Stalin led the USSR from the 1920s until his death in 1953.",
 "year": 1941,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"world war ii"
+]
 },
 {
 "id": "b2his-008",
@@ -11523,7 +13157,10 @@
 "fact": "Roosevelt died in April 1945, just weeks before Germany surrendered.",
 "year": 1941,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"world war ii"
+]
 },
 {
 "id": "b2his-012",
@@ -11608,7 +13245,10 @@
 "fact": "Charlottetown is the capital of Prince Edward Island.",
 "year": 1864,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b2his-017",
@@ -11643,6 +13283,187 @@
 "year": 1649,
 "sub": null,
 "canada": false
+},
+{
+"id": "b3his-001",
+"category": "history",
+"difficulty": "easy",
+"question": "The French Revolution kicked off in 1789 with the storming of which prison?",
+"options": [
+"Alcatraz",
+"The Tower of London",
+"Newgate",
+"The Bastille"
+],
+"answer": 3,
+"fact": "July 14 is still celebrated as Bastille Day in France.",
+"year": 1789,
+"sub": null,
+"canada": false,
+"topics": [
+"french history"
+]
+},
+{
+"id": "b3his-002",
+"category": "history",
+"difficulty": "easy",
+"question": "In which theatre was Abraham Lincoln shot in 1865?",
+"options": [
+"Booth's Theatre",
+"Grand Opera House",
+"Broadway Theatre",
+"Ford's Theatre"
+],
+"answer": 3,
+"fact": "He was attending a performance of the comedy 'Our American Cousin' in Washington, D.C.",
+"year": 1865,
+"sub": null,
+"canada": false,
+"topics": [
+"american history"
+]
+},
+{
+"id": "b3his-003",
+"category": "history",
+"difficulty": "easy",
+"question": "In which US city was President John F. Kennedy assassinated in 1963?",
+"options": [
+"Dallas",
+"Houston",
+"Memphis",
+"Austin"
+],
+"answer": 0,
+"fact": "He was visiting Texas ahead of the 1964 election.",
+"year": 1963,
+"sub": null,
+"canada": false,
+"topics": [
+"american history"
+]
+},
+{
+"id": "b3his-010",
+"category": "history",
+"difficulty": "easy",
+"question": "In the legend of the Trojan Horse, the Greeks hid soldiers inside a giant wooden horse to enter which city?",
+"options": [
+"Troy",
+"Sparta",
+"Athens",
+"Carthage"
+],
+"answer": 0,
+"fact": "Homer's Odyssey mentions the horse, but Virgil's Aeneid tells the best-known version.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b3his-011",
+"category": "history",
+"difficulty": "easy",
+"question": "Which British admiral died winning the Battle of Trafalgar in 1805?",
+"options": [
+"Duke of Wellington",
+"Francis Drake",
+"Horatio Nelson",
+"James Cook"
+],
+"answer": 2,
+"fact": "Nelson's flagship was HMS Victory.",
+"year": 1805,
+"sub": null,
+"canada": false,
+"topics": [
+"british history"
+]
+},
+{
+"id": "b3his-013",
+"category": "history",
+"difficulty": "medium",
+"question": "Who was Canada's prime minister throughout the Second World War?",
+"options": [
+"William Lyon Mackenzie King",
+"Robert Borden",
+"Louis St. Laurent",
+"John Diefenbaker"
+],
+"answer": 0,
+"fact": "King held office for over 21 years in total, longer than any other Canadian PM.",
+"year": 1939,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"world war ii"
+]
+},
+{
+"id": "b3his-016",
+"category": "history",
+"difficulty": "medium",
+"question": "Joan of Arc fought for France in which long conflict with England?",
+"options": [
+"The Thirty Years' War",
+"The Wars of the Roses",
+"The Napoleonic Wars",
+"The Hundred Years' War"
+],
+"answer": 3,
+"fact": "Joan helped lift the English siege of Orléans in 1429, a turning point in the war.",
+"year": 1429,
+"sub": null,
+"canada": false,
+"topics": [
+"french history"
+]
+},
+{
+"id": "b3his-019",
+"category": "history",
+"difficulty": "medium",
+"question": "In 1980, Terry Fox began his Marathon of Hope in which city?",
+"options": [
+"Halifax",
+"Toronto",
+"Vancouver",
+"St. John's"
+],
+"answer": 3,
+"fact": "Fox ran more than 5,300 km across Canada before he had to stop near Thunder Bay.",
+"year": 1980,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b3his-020",
+"category": "history",
+"difficulty": "medium",
+"question": "Which Russian tsar founded the city of St. Petersburg?",
+"options": [
+"Ivan the Terrible",
+"Peter the Great",
+"Catherine the Great",
+"Nicholas II"
+],
+"answer": 1,
+"fact": "He founded the city in 1703 as a window to Europe.",
+"year": 1703,
+"sub": null,
+"canada": false,
+"topics": [
+"european history"
+]
 },
 {
 "id": "ezhis-001",
@@ -11693,7 +13514,10 @@
 "fact": "She was the last active ruler of Ptolemaic Egypt; Rome took over Egypt after her death in 30 BC.",
 "year": -51,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "ezhis-004",
@@ -11710,7 +13534,10 @@
 "fact": "The Ides of March was March 15 on the Roman calendar.",
 "year": -44,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "ezhis-005",
@@ -11880,7 +13707,11 @@
 "fact": "They took place at Olympia, home to the giant Statue of Zeus, one of the Seven Wonders.",
 "year": -776,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world",
+"olympics"
+]
 },
 {
 "id": "ezhis-015",
@@ -11999,7 +13830,10 @@
 "fact": "The lunar module that touched down on the Moon was named Eagle.",
 "year": 1969,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "ezhis-022",
@@ -12016,7 +13850,10 @@
 "fact": "D-Day remains the largest seaborne invasion in history.",
 "year": 1944,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"world war ii"
+]
 },
 {
 "id": "ezhis-023",
@@ -12033,7 +13870,10 @@
 "fact": "Britain and France declared war on Germany two days later.",
 "year": 1939,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"world war ii"
+]
 },
 {
 "id": "ezhis-024",
@@ -12050,7 +13890,10 @@
 "fact": "The attack on the Hawaiian naval base brought the United States into WWII.",
 "year": 1941,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"world war ii"
+]
 },
 {
 "id": "ezhis-025",
@@ -12067,7 +13910,10 @@
 "fact": "Champlain is often called the 'Father of New France'.",
 "year": 1608,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezhis-026",
@@ -12084,7 +13930,10 @@
 "fact": "A coast-to-coast railway was the promise that brought British Columbia into Confederation.",
 "year": 1885,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezhis-027",
@@ -12101,7 +13950,10 @@
 "fact": "Laura Secord Chocolates opened in Toronto in 1913, the 100th anniversary of her walk.",
 "year": 1813,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezhis-028",
@@ -12118,7 +13970,10 @@
 "fact": "Expo 67 recorded more than 50 million visits.",
 "year": 1967,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezhis-029",
@@ -12135,7 +13990,10 @@
 "fact": "He ran 5,373 km in 143 days before cancer forced him to stop near Thunder Bay.",
 "year": 1980,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezhis-030",
@@ -12220,7 +14078,10 @@
 "fact": "She was born in Frankfurt; her famous diary was a 13th-birthday present.",
 "year": 1942,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"world war ii"
+]
 },
 {
 "id": "ezhis-035",
@@ -12254,7 +14115,10 @@
 "fact": "An earthquake toppled it only about half a century after it was finished.",
 "year": -280,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "ezhis-037",
@@ -12271,7 +14135,10 @@
 "fact": "The word comes from the Greek 'demos' (people) and 'kratos' (power).",
 "year": -508,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "ezhis-038",
@@ -12339,7 +14206,10 @@
 "fact": "She had married English colonist John Rolfe, and she died in England in 1617.",
 "year": 1616,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"disney"
+]
 },
 {
 "id": "ezhis-042",
@@ -12356,7 +14226,10 @@
 "fact": "He died in Babylon in 323 BC, aged just 32.",
 "year": -336,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "ezhis-043",
@@ -12373,7 +14246,10 @@
 "fact": "He set out from Spain in 218 BC to attack Rome by land.",
 "year": -218,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "ezhis-044",
@@ -12424,7 +14300,10 @@
 "fact": "The fiddle didn't exist yet, and the historian Tacitus says Nero was away at Antium when the fire broke out.",
 "year": 64,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "ezhis-047",
@@ -12475,7 +14354,10 @@
 "fact": "He wrote nothing down; we know his ideas mainly through his student Plato.",
 "year": -399,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"ancient world"
+]
 },
 {
 "id": "ezhis-050",
@@ -12509,7 +14391,10 @@
 "fact": "The name nods to German physicist Werner Heisenberg, famous for the uncertainty principle.",
 "year": 2008,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-002",
@@ -12526,7 +14411,10 @@
 "fact": "Kudrow first played Ursula as a ditzy waitress on Mad About You, then brought her to Friends as Phoebe's twin.",
 "year": 1994,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-003",
@@ -12543,7 +14431,10 @@
 "fact": "George claimed Vandelay Industries made latex products. Kramerica was Kramer's own business idea.",
 "year": 1989,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-004",
@@ -12560,7 +14451,10 @@
 "fact": "The character was inspired by Larry David's real-life neighbour, Kenny Kramer.",
 "year": 1989,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-005",
@@ -12577,7 +14471,10 @@
 "fact": "Stamford, Nashua and Utica are all other branches that appear in the series.",
 "year": 2005,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-006",
@@ -12594,7 +14491,11 @@
 "fact": "The Canadian sitcom was created by real-life father and son Eugene and Dan Levy.",
 "year": 2015,
 "sub": "tv",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
 },
 {
 "id": "pop-007",
@@ -12611,7 +14512,10 @@
 "fact": "His origin story is told in the prequel Better Call Saul; Chuck is his older brother.",
 "year": 2008,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-008",
@@ -12628,7 +14532,10 @@
 "fact": "Jon Snow gave her the slim blade before she left Winterfell. Longclaw is Jon's own sword.",
 "year": 2011,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-009",
@@ -12645,7 +14552,10 @@
 "fact": "Ghost is an albino with red eyes. Summer belongs to Bran, Grey Wind to Robb and Nymeria to Arya.",
 "year": 2011,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-010",
@@ -12662,7 +14572,10 @@
 "fact": "Derek Shepherd, played by Patrick Dempsey, was the original 'McDreamy'.",
 "year": 2005,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-011",
@@ -12679,7 +14592,10 @@
 "fact": "Cartwright went to the audition to read for Lisa, asked to try Bart instead, and was hired on the spot.",
 "year": 1989,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-012",
@@ -12696,7 +14612,10 @@
 "fact": "Wealthy neighbouring Eagleton is Pawnee's snobby rival town.",
 "year": 2009,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-013",
@@ -12713,7 +14632,10 @@
 "fact": "Kelsey Grammer first played psychiatrist Frasier Crane on Cheers in 1984.",
 "year": 1993,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-014",
@@ -12730,7 +14652,10 @@
 "fact": "Fonzie jumped over a shark on water skis while wearing his trademark leather jacket.",
 "year": 1974,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-015",
@@ -12747,7 +14672,10 @@
 "fact": "The show ran for 11 seasons, far longer than the roughly three-year war itself.",
 "year": 1972,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-016",
@@ -12764,7 +14692,10 @@
 "fact": "Kristin was Sue Ellen's scheming sister, played by Mary Crosby, Bing Crosby's daughter. The reveal aired in November 1980.",
 "year": 1978,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-017",
@@ -12781,7 +14712,10 @@
 "fact": "The other three all played US presidents too: in Designated Survivor, 24 and Independence Day.",
 "year": 1999,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-018",
@@ -12798,7 +14732,10 @@
 "fact": "He took the identity of his commanding officer, the real Don Draper, during the Korean War.",
 "year": 2007,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-019",
@@ -12815,7 +14752,10 @@
 "fact": "Ajira Airways Flight 316 later carries several characters back to the island.",
 "year": 2004,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-020",
@@ -12832,7 +14772,10 @@
 "fact": "Patriarch Robert Crawley holds the title Earl of Grantham, which is why 'Grantham' trips people up.",
 "year": 2010,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-021",
@@ -12849,7 +14792,10 @@
 "fact": "Alfonso Ribeiro played Carlton, and the move is widely known simply as 'the Carlton'.",
 "year": 1990,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-022",
@@ -12866,7 +14812,10 @@
 "fact": "Ross gives him to the San Diego Zoo, but he later turns up acting in a movie.",
 "year": 1994,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-023",
@@ -12883,7 +14832,10 @@
 "fact": "Neil Patrick Harris, who played Barney, first found fame as TV's teen doctor Doogie Howser.",
 "year": 2005,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-024",
@@ -12900,7 +14852,10 @@
 "fact": "Paul Hollywood stayed with the show, and Prue Leith joined as the new judge in 2017.",
 "year": 2010,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-025",
@@ -12917,7 +14872,10 @@
 "fact": "Dutch TV producer John de Mol created the format. The UK and US versions both followed in 2000.",
 "year": 1999,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-026",
@@ -12934,7 +14892,10 @@
 "fact": "Phil Keoghan is best known as the host of The Amazing Race.",
 "year": 2000,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-027",
@@ -12951,7 +14912,10 @@
 "fact": "Snuffy debuted in 1971, but the adults didn't finally meet him until 1985.",
 "year": 1969,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-028",
@@ -12968,7 +14932,10 @@
 "fact": "Leonardo wears blue, Donatello purple and Michelangelo orange.",
 "year": 1987,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-029",
@@ -12985,7 +14952,10 @@
 "fact": "Her little sister, Bingo, is a Red Heeler.",
 "year": 2018,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-030",
@@ -13002,7 +14972,10 @@
 "fact": "His full name is Norville Rogers. Casey Kasem first voiced him in 1969.",
 "year": 1969,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pop-031",
@@ -13019,7 +14992,10 @@
 "fact": "'Luke, I am your father' is one of the most widely misquoted lines in movie history.",
 "year": 1980,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-032",
@@ -13036,7 +15012,10 @@
 "fact": "It also needs 1.21 gigawatts of power, first supplied by plutonium.",
 "year": 1985,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-033",
@@ -13053,7 +15032,10 @@
 "fact": "It was filmed on Martha's Vineyard, and the crew nicknamed the mechanical shark 'Bruce'.",
 "year": 1975,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-034",
@@ -13070,7 +15052,10 @@
 "fact": "Brando played the older Vito in The Godfather; De Niro played him as a young man in Part II.",
 "year": 1972,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-035",
@@ -13087,7 +15072,10 @@
 "fact": "Carl Weathers, who played Apollo, was a pro football linebacker, including for the CFL's BC Lions.",
 "year": 1976,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-036",
@@ -13104,7 +15092,10 @@
 "fact": "Mars passed on featuring M&M's, and Reese's Pieces sales soared after the 1982 release.",
 "year": 1982,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-037",
@@ -13121,7 +15112,10 @@
 "fact": "In the sequel the family heads to Miami, while Kevin ends up alone in New York.",
 "year": 1990,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-038",
@@ -13138,7 +15132,10 @@
 "fact": "She was named after Frances Perkins, the first woman in a US presidential cabinet.",
 "year": 1987,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-039",
@@ -13155,7 +15152,10 @@
 "fact": "Vizzini was played by Wallace Shawn, later the voice of Rex the dinosaur in Toy Story.",
 "year": 1987,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-040",
@@ -13172,7 +15172,10 @@
 "fact": "Isla Sorna, the 'Site B' island, is the main setting of the sequel The Lost World.",
 "year": 1993,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-041",
@@ -13189,7 +15192,10 @@
 "fact": "Phoenix won Best Actor for Joker (2019), 11 years after Ledger's posthumous win for The Dark Knight.",
 "year": 2008,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-042",
@@ -13206,7 +15212,11 @@
 "fact": "Reynolds was born and raised in Vancouver.",
 "year": 2011,
 "sub": "film",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"movies"
+]
 },
 {
 "id": "pop-043",
@@ -13223,7 +15233,10 @@
 "fact": "His X-Men co-star Patrick Stewart played Professor X, while Christopher Lee played the wizard Saruman.",
 "year": 2000,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-044",
@@ -13240,7 +15253,11 @@
 "fact": "His meerkat best friend, Timon, was voiced by Nathan Lane.",
 "year": 1994,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "pop-045",
@@ -13257,7 +15274,11 @@
 "fact": "Lumière is the candlestick and Mrs. Potts is the teapot.",
 "year": 1991,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "pop-046",
@@ -13274,7 +15295,10 @@
 "fact": "Corona is Rapunzel's kingdom in Tangled, Agrabah is Aladdin's city and DunBroch is Merida's clan in Brave.",
 "year": 2013,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-047",
@@ -13291,7 +15315,11 @@
 "fact": "The fictional falls were inspired by Venezuela's Angel Falls and the region's flat-topped tepui mountains.",
 "year": 2009,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "pop-048",
@@ -13308,7 +15336,10 @@
 "fact": "John Goodman voiced Sulley, and Steve Buscemi voiced the villain Randall.",
 "year": 2001,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-049",
@@ -13325,7 +15356,10 @@
 "fact": "Shifu is often mistaken for a raccoon. He is voiced by Dustin Hoffman.",
 "year": 2008,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-050",
@@ -13342,7 +15376,10 @@
 "fact": "The category debuted at the 2002 ceremony; Spirited Away won it the following year.",
 "year": 2001,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-051",
@@ -13359,7 +15396,10 @@
 "fact": "It was nominated at the 1992 ceremony but lost to The Silence of the Lambs.",
 "year": 1991,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-052",
@@ -13376,7 +15416,10 @@
 "fact": "The silent First World War aviation drama won at the first Oscars ceremony, held in 1929.",
 "year": 1927,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-053",
@@ -13393,7 +15436,10 @@
 "fact": "She won for Monster's Ball at the 2002 ceremony. The other three all won Supporting Actress Oscars.",
 "year": 2001,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-054",
@@ -13410,7 +15456,10 @@
 "fact": "Bong Joon-ho's film won four Oscars that night, including Best Director.",
 "year": 2019,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pop-055",
@@ -13427,7 +15476,10 @@
 "fact": "Comedian Jimmie Walker played J.J., the eldest of the Evans children.",
 "year": 1974,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "mus-001",
@@ -13461,7 +15513,10 @@
 "fact": "Ringo Starr, the last of the four to join, was actually the oldest Beatle, born in July 1940.",
 "year": 1962,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-003",
@@ -13478,7 +15533,10 @@
 "fact": "Born Farrokh Bulsara in 1946, he went to boarding school in India before his family settled in England.",
 "year": 1970,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-004",
@@ -13495,7 +15553,10 @@
 "fact": "It began as a coding mistake when creator Notch accidentally swapped a pig model's height and length.",
 "year": 2011,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "mus-005",
@@ -13512,7 +15573,10 @@
 "fact": "His nickname came from a black-and-yellow striped sweater that made him look like a bee.",
 "year": 1977,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-006",
@@ -13529,7 +15593,11 @@
 "fact": "Singing in French, she beat the United Kingdom's entry by a single point.",
 "year": 1988,
 "sub": "music",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
 },
 {
 "id": "mus-007",
@@ -13546,7 +15614,10 @@
 "fact": "Grohl played almost every instrument on the first Foo Fighters album himself.",
 "year": 1987,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-008",
@@ -13563,7 +15634,10 @@
 "fact": "Her stage name was inspired by Queen's song 'Radio Ga Ga'.",
 "year": 2008,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-009",
@@ -13580,7 +15654,10 @@
 "fact": "Organizers moved to Max Yasgur's farm in Bethel after the town of Wallkill banned the festival.",
 "year": 1969,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-010",
@@ -13597,7 +15674,10 @@
 "fact": "It traces to a 1902 hunting trip where Roosevelt refused to shoot a bear that had been tied to a tree.",
 "year": 1902,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "mus-011",
@@ -13614,7 +15694,10 @@
 "fact": "The other three are the birth names of Sting, David Bowie and Bono.",
 "year": 1970,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-012",
@@ -13631,7 +15714,10 @@
 "fact": "The contest was held in Brighton, England, and the win launched ABBA internationally.",
 "year": 1974,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-013",
@@ -13648,7 +15734,10 @@
 "fact": "Bob Dylan's 'Like a Rolling Stone' came out in 1965, three years after the band formed.",
 "year": 1962,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-014",
@@ -13665,7 +15754,10 @@
 "fact": "As a kid he was a Mouseketeer on 'The All-New Mickey Mouse Club' alongside Britney Spears.",
 "year": 1995,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-015",
@@ -13682,7 +15774,10 @@
 "fact": "Gordy started the label with an $800 loan from his family.",
 "year": 1959,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-016",
@@ -13699,7 +15794,10 @@
 "fact": "Fittingly, the song was 'Video Killed the Radio Star'.",
 "year": 1981,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-017",
@@ -13716,7 +15814,10 @@
 "fact": "Keith Moon reportedly said the group would go down like a 'lead balloon'; the 'a' was dropped to avoid mispronunciation.",
 "year": 1968,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-018",
@@ -13733,7 +15834,10 @@
 "fact": "The London crossing outside the band's recording studio is now a protected heritage site.",
 "year": 1969,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-019",
@@ -13750,7 +15854,10 @@
 "fact": "He met his future wife, Priscilla Beaulieu, while stationed there.",
 "year": 1956,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-020",
@@ -13767,7 +15874,10 @@
 "fact": "Aretha Franklin's reworked 1967 cover went on to become far more famous than the original.",
 "year": 1965,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-021",
@@ -13784,7 +15894,10 @@
 "fact": "Zelda is the princess of Hyrule; the green-clad hero who sets out to save her is Link.",
 "year": 1986,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "mus-022",
@@ -13801,7 +15914,10 @@
 "fact": "Phil Collins played both shows on the same day by flying across the Atlantic on Concorde.",
 "year": 1985,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-023",
@@ -13818,7 +15934,10 @@
 "fact": "Much of it was recorded with South African musicians, including Ladysmith Black Mambazo.",
 "year": 1986,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-024",
@@ -13835,7 +15954,10 @@
 "fact": "The family later moved to Manchester and then Australia, where the brothers had their first hits.",
 "year": 1967,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-025",
@@ -13852,7 +15974,10 @@
 "fact": "About 73 million Americans watched, a US television record at the time.",
 "year": 1964,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-026",
@@ -13869,7 +15994,10 @@
 "fact": "The floating pig and the burning man appear on Pink Floyd's 'Animals' and 'Wish You Were Here' covers.",
 "year": 1973,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-027",
@@ -13886,7 +16014,10 @@
 "fact": "All seven of its singles reached the US Top 10, a record at the time.",
 "year": 1982,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-028",
@@ -13903,7 +16034,11 @@
 "fact": "Mitchell was born in Fort Macleod, Alberta, and grew up in Saskatchewan.",
 "year": 1971,
 "sub": "music",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
 },
 {
 "id": "mus-029",
@@ -13937,7 +16072,11 @@
 "fact": "Cohen, who grew up in Montreal, released it in 1984; Jeff Buckley's 1994 cover helped make it world-famous.",
 "year": 1984,
 "sub": "music",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
 },
 {
 "id": "mus-031",
@@ -13954,7 +16093,10 @@
 "fact": "Dolly wrote it as a farewell to her mentor and duet partner Porter Wagoner when she left his TV show.",
 "year": 1974,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-032",
@@ -13971,7 +16113,10 @@
 "fact": "His show at Super Bowl XXVII is credited with turning halftime into a showcase for superstar acts.",
 "year": 1993,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-033",
@@ -14005,7 +16150,10 @@
 "fact": "Justin Guarini finished second that year; Carrie Underwood won the fourth season in 2005.",
 "year": 2002,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "mus-035",
@@ -14022,7 +16170,10 @@
 "fact": "Barbie's full name is Barbara Millicent Roberts; Ken was named after creator Ruth Handler's son.",
 "year": 1961,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "mus-036",
@@ -14039,7 +16190,10 @@
 "fact": "Founders Malcolm and Angus Young were born in Glasgow, but the band formed in Sydney in 1973.",
 "year": 1973,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-037",
@@ -14073,7 +16227,10 @@
 "fact": "Fittingly, he closed the set with 'Purple Rain' as the rain poured down.",
 "year": 2007,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-039",
@@ -14107,7 +16264,10 @@
 "fact": "The five auditioned as solo singers, were grouped together by the judges, and finished third.",
 "year": 2010,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-041",
@@ -14124,7 +16284,10 @@
 "fact": "Real echidnas are spiny, egg-laying mammals found in Australia and New Guinea.",
 "year": 1994,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "mus-042",
@@ -14141,7 +16304,10 @@
 "fact": "He was called 'Jumpman' then, and only became a plumber in 1983's Mario Bros.",
 "year": 1981,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "mus-043",
@@ -14158,7 +16324,10 @@
 "fact": "Bassist Gene Simmons was the Demon, famous for breathing fire and his very long tongue.",
 "year": 1973,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-044",
@@ -14175,7 +16344,10 @@
 "fact": "Alexey Pajitnov designed it while working at a computer research centre in Moscow.",
 "year": 1984,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "mus-045",
@@ -14192,7 +16364,10 @@
 "fact": "The company began in Denmark in 1932 making wooden toys before switching to plastic bricks.",
 "year": 1932,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "mus-046",
@@ -14209,7 +16384,10 @@
 "fact": "She first released music as Katy Hudson, then took her mother's maiden name to avoid confusion with Kate Hudson.",
 "year": 2008,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-047",
@@ -14226,7 +16404,10 @@
 "fact": "His 1973 debut album was 'Greetings from Asbury Park, N.J.', named for the Jersey Shore town.",
 "year": 1975,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-048",
@@ -14294,7 +16475,11 @@
 "fact": "He was credited under his real name, Aubrey Graham.",
 "year": 2001,
 "sub": "tv",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
 },
 {
 "id": "mus-052",
@@ -14311,7 +16496,10 @@
 "fact": "He paused his doctorate when Queen took off and finally completed it in 2007.",
 "year": 1970,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-053",
@@ -14328,7 +16516,10 @@
 "fact": "Pichu is Pikachu's pre-evolution; it was added in the second generation of games.",
 "year": 1996,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "mus-054",
@@ -14345,7 +16536,10 @@
 "fact": "The team-up helped revive Aerosmith's career and pushed hip-hop into the mainstream.",
 "year": 1986,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "mus-055",
@@ -14362,7 +16556,10 @@
 "fact": "'21' won the Grammy for Album of the Year in 2012.",
 "year": 2008,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-002",
@@ -14379,7 +16576,10 @@
 "fact": "Puss later headlined his own spin-off films, still voiced by Banderas.",
 "year": 2004,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-003",
@@ -14396,7 +16596,10 @@
 "fact": "Tina Fey wrote the film and also plays the math teacher, Ms. Norbury.",
 "year": 2004,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-004",
@@ -14413,7 +16616,10 @@
 "fact": "Aragorn's anguished scream in that scene was partly real pain, and Peter Jackson used the take.",
 "year": 2002,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-005",
@@ -14430,7 +16636,11 @@
 "fact": "The 95 is a nod to 1995, the year Pixar released Toy Story.",
 "year": 2006,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "pm-006",
@@ -14447,7 +16657,11 @@
 "fact": "Cameron was born in Kapuskasing, Ontario, and moved to California as a teenager.",
 "year": 1984,
 "sub": "film",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"movies"
+]
 },
 {
 "id": "pm-007",
@@ -14464,7 +16678,10 @@
 "fact": "It won every one of the 11 Oscars it was nominated for, including Best Picture.",
 "year": 2003,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-008",
@@ -14481,7 +16698,10 @@
 "fact": "The top originally belonged to his late wife, Mal, played by Marion Cotillard.",
 "year": 2010,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-009",
@@ -14498,7 +16718,10 @@
 "fact": "Bradley Cooper voices Groot's partner, Rocket, the gun-loving raccoon.",
 "year": 2014,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-010",
@@ -14515,7 +16738,10 @@
 "fact": "Presenters Warren Beatty and Faye Dunaway had been handed the Best Actress envelope by mistake.",
 "year": 2017,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-011",
@@ -14532,7 +16758,10 @@
 "fact": "Andy passes the toys on to Bonnie just before he leaves for college.",
 "year": 2010,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-012",
@@ -14549,7 +16778,10 @@
 "fact": "He played Indy's young sidekick, Short Round, and later played gadget-loving Data in The Goonies.",
 "year": 1984,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-013",
@@ -14566,7 +16798,11 @@
 "fact": "Her father turns out to be Héctor, the musician Miguel meets in the Land of the Dead.",
 "year": 2017,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
 },
 {
 "id": "pm-014",
@@ -14583,7 +16819,10 @@
 "fact": "He won Best Actor for playing real-life frontiersman Hugh Glass.",
 "year": 2015,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-015",
@@ -14600,7 +16839,10 @@
 "fact": "Poor Things also won Oscars for costume design, production design, and makeup and hairstyling.",
 "year": 2024,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-016",
@@ -14617,7 +16859,10 @@
 "fact": "Jack Black's Steve yells it when a baby zombie riding a chicken appears, a rare sight in the Minecraft game.",
 "year": 2025,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-017",
@@ -14634,7 +16879,10 @@
 "fact": "The film won two Oscars in 2026: Best Animated Feature and Best Original Song for 'Golden'.",
 "year": 2025,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-018",
@@ -14651,7 +16899,10 @@
 "fact": "Paul Thomas Anderson's film won six Oscars that night, including Best Director.",
 "year": 2026,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pm-019",
@@ -14668,7 +16919,10 @@
 "fact": "Hatch edged out runner-up Kelly Wiglesworth in a close final jury vote.",
 "year": 2000,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-020",
@@ -14685,7 +16939,10 @@
 "fact": "Schrute Farms also doubles as an agritourism bed and breakfast.",
 "year": 2005,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-021",
@@ -14702,7 +16959,10 @@
 "fact": "Holly, the HR rep who shares Michael's goofy sense of humour, is played by Amy Ryan.",
 "year": 2005,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-022",
@@ -14719,7 +16979,10 @@
 "fact": "Penny later quits waitressing to become a pharmaceutical sales rep.",
 "year": 2007,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-023",
@@ -14736,7 +16999,10 @@
 "fact": "Her TV dad, Robby Ray, was played by her real-life dad, Billy Ray Cyrus.",
 "year": 2006,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-024",
@@ -14753,7 +17019,11 @@
 "fact": "Ottawa-born Seeley also co-wrote 'Get'cha Head in the Game' and sang Troy's parts on the concert tour.",
 "year": 2006,
 "sub": "tv",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
 },
 {
 "id": "pm-025",
@@ -14770,7 +17040,10 @@
 "fact": "Fans were copying a scene where Walter angrily hurls a whole pizza onto his own roof.",
 "year": 2008,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-026",
@@ -14787,7 +17060,10 @@
 "fact": "Cranston also had a recurring role on Seinfeld as Tim Whatley, the dentist.",
 "year": 2000,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-027",
@@ -14804,7 +17080,10 @@
 "fact": "He sang by a campfire with Lannister soldiers when Arya Stark stopped to share their meal.",
 "year": 2017,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-028",
@@ -14821,7 +17100,10 @@
 "fact": "HBO later digitally erased the cup from the episode.",
 "year": 2019,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-029",
@@ -14838,7 +17120,11 @@
 "fact": "In 2020, Schitt's Creek swept all seven major comedy categories at the Emmys.",
 "year": 2015,
 "sub": "tv",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
 },
 {
 "id": "pm-030",
@@ -14855,7 +17141,10 @@
 "fact": "Olivia Colman took over for seasons 3 and 4, and Imelda Staunton for the final two.",
 "year": 2016,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-031",
@@ -14872,7 +17161,10 @@
 "fact": "The game is policed by a giant robotic doll that spots anyone who moves.",
 "year": 2021,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-032",
@@ -14889,7 +17181,10 @@
 "fact": "Jason Sudeikis first played Ted in NBC Sports promos for its Premier League coverage.",
 "year": 2020,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-033",
@@ -14906,7 +17201,10 @@
 "fact": "Captain Holt was played by Andre Braugher, beloved for his perfectly deadpan delivery.",
 "year": 2013,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-034",
@@ -14923,7 +17221,10 @@
 "fact": "Shōgun took home 18 Emmys that year, including wins for stars Hiroyuki Sanada and Anna Sawai.",
 "year": 2024,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-035",
@@ -14940,7 +17241,10 @@
 "fact": "Episode 1 used only the second take, while the finale used take 16.",
 "year": 2025,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-036",
@@ -14957,7 +17261,10 @@
 "fact": "Blackpink's Lisa, who is Thai, plays resort employee Mook.",
 "year": 2025,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pm-037",
@@ -14974,7 +17281,10 @@
 "fact": "Mark Ronson and Salaam Remi produced Back to Black.",
 "year": 2006,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-038",
@@ -14991,7 +17301,10 @@
 "fact": "It came from The Love Below, André's half of the double album Speakerboxxx/The Love Below.",
 "year": 2003,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-039",
@@ -15008,7 +17321,10 @@
 "fact": "The Killers formed in Las Vegas.",
 "year": 2004,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-040",
@@ -15025,7 +17341,10 @@
 "fact": "Danger Mouse first made waves with The Grey Album, which mashed up Jay-Z and the Beatles.",
 "year": 2006,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-041",
@@ -15042,7 +17361,10 @@
 "fact": "The song retells Romeo and Juliet, but with a happy ending.",
 "year": 2008,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-042",
@@ -15059,7 +17381,10 @@
 "fact": "Eminem wasn't at the 2003 ceremony; co-writer Luis Resto accepted the award for him.",
 "year": 2002,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-043",
@@ -15076,7 +17401,10 @@
 "fact": "'Umbrella' was the lead single from her third album, Good Girl Gone Bad.",
 "year": 2007,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-044",
@@ -15093,7 +17421,11 @@
 "fact": "So Far Gone was a mixtape, and Take Care became his second studio album.",
 "year": 2010,
 "sub": "music",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
 },
 {
 "id": "pm-045",
@@ -15110,7 +17442,11 @@
 "fact": "Abel Tesfaye grew up in Scarborough, Toronto, and broke out with the mixtape House of Balloons.",
 "year": 2011,
 "sub": "music",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
 },
 {
 "id": "pm-046",
@@ -15127,7 +17463,10 @@
 "fact": "She co-wrote 'Skyfall' with producer Paul Epworth.",
 "year": 2012,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-047",
@@ -15144,7 +17483,10 @@
 "fact": "Finneas is her older brother; they made the album in his small bedroom studio at the family home.",
 "year": 2019,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-048",
@@ -15161,7 +17503,10 @@
 "fact": "Justin Bieber joined a later remix, which helped push the song to No. 1 in the US.",
 "year": 2017,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-049",
@@ -15178,7 +17523,10 @@
 "fact": "Rodgers co-founded the disco band Chic, famous for 'Le Freak'.",
 "year": 2013,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-050",
@@ -15195,7 +17543,10 @@
 "fact": "First released in 1985, it reached No. 1 in the UK for the first time in 2022.",
 "year": 2022,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-051",
@@ -15212,7 +17563,11 @@
 "fact": "It was the tour's 149th show, closing a run that began in Glendale, Arizona, in 2023.",
 "year": 2024,
 "sub": "music",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
 },
 {
 "id": "pm-052",
@@ -15229,7 +17584,10 @@
 "fact": "Brat was Charli XCX's sixth studio album, known for its stark lime-green cover.",
 "year": 2024,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-053",
@@ -15246,7 +17604,10 @@
 "fact": "The winning album, Debí Tirar Más Fotos, celebrates the music and culture of his native Puerto Rico.",
 "year": 2026,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-054",
@@ -15263,7 +17624,10 @@
 "fact": "'Not Like Us' won all five Grammys it was nominated for, including Best Rap Song.",
 "year": 2025,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pm-055",
@@ -15280,7 +17644,10 @@
 "fact": "Miis star in Wii Sports, which came bundled with the console in most regions.",
 "year": 2006,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "pm-056",
@@ -15297,7 +17664,10 @@
 "fact": "Rovio is based in Espoo, just outside Helsinki.",
 "year": 2009,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "pm-057",
@@ -15331,7 +17701,11 @@
 "fact": "It was made by a small studio in Kelowna, B.C., before Disney bought it.",
 "year": 2005,
 "sub": "games",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"video games"
+]
 },
 {
 "id": "pm-059",
@@ -15348,7 +17722,10 @@
 "fact": "More than 12 million players watched the first 'Astronomical' show live, a Fortnite record at the time.",
 "year": 2020,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "pm-060",
@@ -15416,7 +17793,10 @@
 "fact": "The PlayStation 5 platformer by Team Asobi won four awards that night.",
 "year": 2024,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "pm-064",
@@ -15433,7 +17813,10 @@
 "fact": "Labubu first appeared in 2015 in Hong Kong-born artist Kasing Lung's picture-book series The Monsters.",
 "year": 2025,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "pm-065",
@@ -15552,7 +17935,10 @@
 "fact": "Her on-screen husband Ricky was played by Desi Arnaz, Lucille Ball's real-life husband.",
 "year": 1951,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pr-002",
@@ -15569,7 +17955,10 @@
 "fact": "Folding the arms and blinking was Jeannie's move on rival sitcom I Dream of Jeannie.",
 "year": 1964,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pr-003",
@@ -15586,7 +17975,11 @@
 "fact": "Born in Vancouver, he served as a Canadian Army officer on D-Day before becoming TV's most famous Scot.",
 "year": 1966,
 "sub": "tv",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
 },
 {
 "id": "pr-004",
@@ -15603,7 +17996,10 @@
 "fact": "George and Louise Jefferson had been Archie Bunker's next-door neighbours in Queens before they moved on up.",
 "year": 1975,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pr-005",
@@ -15620,7 +18016,10 @@
 "fact": "Florence was the Jeffersons' maid, Hazel had her own sitcom, and Mrs. Garrett kept house on Diff'rent Strokes.",
 "year": 1969,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pr-006",
@@ -15637,7 +18036,10 @@
 "fact": "The other three are also Hepburn roles, from Sabrina, My Fair Lady and Funny Face.",
 "year": 1961,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pr-007",
@@ -15654,7 +18056,10 @@
 "fact": "Buried under old-age makeup as Mr. Dawes Sr., he was credited under a scrambled version of his own name.",
 "year": 1964,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pr-008",
@@ -15671,7 +18076,10 @@
 "fact": "HAL's eerily calm voice belonged to Canadian stage actor Douglas Rain.",
 "year": 1968,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pr-009",
@@ -15688,7 +18096,10 @@
 "fact": "The film changed Sandy's backstory to match Olivia Newton-John's accent; she grew up in Melbourne.",
 "year": 1978,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pr-010",
@@ -15705,7 +18116,10 @@
 "fact": "He got the nickname 'Ringo' from the rings he wore on his fingers.",
 "year": 1962,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pr-011",
@@ -15722,7 +18136,11 @@
 "fact": "Guitarist Randy Bachman quit in 1970 and later co-founded Bachman-Turner Overdrive.",
 "year": 1970,
 "sub": "music",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
 },
 {
 "id": "pr-012",
@@ -15739,7 +18157,10 @@
 "fact": "Both 'A Night at the Opera' and 'A Day at the Races' are named after Marx Brothers films.",
 "year": 1975,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pr-013",
@@ -15756,7 +18177,10 @@
 "fact": "Taito's designer Tomohiro Nishikado built it; Namco's Pac-Man followed two years later.",
 "year": 1978,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "pr-014",
@@ -15790,7 +18214,10 @@
 "fact": "In the 1955 scenes, young Doc owns a different dog named Copernicus.",
 "year": 1985,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pr-016",
@@ -15807,7 +18234,10 @@
 "fact": "Cameron calls it a 1961 Ferrari 250 GT California, but the film actually used replicas built by Modena Design.",
 "year": 1986,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pr-017",
@@ -15824,7 +18254,10 @@
 "fact": "John Hughes went to high school in Northbrook, Illinois, a suburb once called Shermerville.",
 "year": 1985,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pr-018",
@@ -15841,7 +18274,10 @@
 "fact": "Goose was played by Anthony Edwards, who later became Dr. Mark Greene on ER.",
 "year": 1986,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pr-019",
@@ -15858,7 +18294,10 @@
 "fact": "The fictional jewel was inspired by the real Hope Diamond.",
 "year": 1997,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pr-020",
@@ -15875,7 +18314,10 @@
 "fact": "Lucas's Alaskan Malamute, Indiana, also inspired Chewbacca.",
 "year": 1981,
 "sub": "film",
-"canada": false
+"canada": false,
+"topics": [
+"movies"
+]
 },
 {
 "id": "pr-021",
@@ -15892,7 +18334,11 @@
 "fact": "Aykroyd was born on Canada Day, July 1, 1952. Rick Moranis is from Toronto.",
 "year": 1984,
 "sub": "film",
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"movies"
+]
 },
 {
 "id": "pr-022",
@@ -15909,7 +18355,10 @@
 "fact": "Niles was the butler on The Nanny, and Benson got his own spin-off from Soap.",
 "year": 1990,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pr-023",
@@ -15926,7 +18375,10 @@
 "fact": "Buddy, the hoop-shooting star of Air Bud, played Comet in the season 8 episode 'Air Jesse'.",
 "year": 1987,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pr-024",
@@ -15943,7 +18395,10 @@
 "fact": "Lilith was Frasier's ex-wife from Cheers, and Niles eventually marries Daphne.",
 "year": 1993,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pr-025",
@@ -15960,7 +18415,10 @@
 "fact": "His relief-pitcher nickname was 'Mayday' Malone.",
 "year": 1982,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pr-026",
@@ -15977,7 +18435,10 @@
 "fact": "Lucifer is the cat in Disney's Cinderella, and Salem is Sabrina the Teenage Witch's cat.",
 "year": 1981,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pr-027",
@@ -15994,7 +18455,10 @@
 "fact": "KITT stands for Knight Industries Two Thousand; KARR was its evil prototype twin.",
 "year": 1982,
 "sub": "tv",
-"canada": false
+"canada": false,
+"topics": [
+"tv"
+]
 },
 {
 "id": "pr-028",
@@ -16011,7 +18475,10 @@
 "fact": "She was named after her mother, who was also called Madonna.",
 "year": 1983,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pr-029",
@@ -16028,7 +18495,10 @@
 "fact": "It happened on the Motown 25 anniversary special and became one of pop's most famous TV moments.",
 "year": 1983,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pr-030",
@@ -16045,7 +18515,10 @@
 "fact": "Emma was Baby, Mel C was Sporty, Mel B was Scary, and Victoria was Posh.",
 "year": 1996,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pr-031",
@@ -16062,7 +18535,10 @@
 "fact": "Queen and David Bowie were later given songwriting credit. 'Super Freak' was sampled by MC Hammer.",
 "year": 1990,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pr-032",
@@ -16079,7 +18555,10 @@
 "fact": "The warbly sound became nicknamed the 'Cher effect'.",
 "year": 1998,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pr-033",
@@ -16096,7 +18575,10 @@
 "fact": "The dollar bill dangles from a fishhook.",
 "year": 1991,
 "sub": "music",
-"canada": false
+"canada": false,
+"topics": [
+"music"
+]
 },
 {
 "id": "pr-034",
@@ -16113,7 +18595,10 @@
 "fact": "The Ottawa-made sketch show was famous for dumping green slime on its young cast.",
 "year": 1986,
 "sub": "celebs",
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "pr-035",
@@ -16130,7 +18615,10 @@
 "fact": "Blinky chases Pac-Man directly, while pink Pinky tries to ambush him from ahead.",
 "year": 1980,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "pr-036",
@@ -16147,7 +18635,10 @@
 "fact": "The West switched to her Japanese name, Peach, in the 1990s.",
 "year": 1985,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "pr-037",
@@ -16164,7 +18655,10 @@
 "fact": "The pack-in turned the puzzle game into a pocket-sized craze for kids and adults alike.",
 "year": 1989,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "pr-038",
@@ -16181,7 +18675,10 @@
 "fact": "Pikachu, the series mascot, is only No. 025.",
 "year": 1996,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "pr-039",
@@ -16198,7 +18695,10 @@
 "fact": "Demand was so frantic in the 1983 holiday season that shoppers scuffled in stores.",
 "year": 1983,
 "sub": "games",
-"canada": false
+"canada": false,
+"topics": [
+"video games"
+]
 },
 {
 "id": "pr-040",
@@ -16300,7 +18800,10 @@
 "fact": "Its peak is more than twice as high as Mount Everest.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "sci2-005",
@@ -16317,7 +18820,10 @@
 "fact": "It's the largest spacecraft NASA has built for a planetary mission and is due to reach Jupiter in 2030.",
 "year": 2024,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "sci2-006",
@@ -16334,7 +18840,10 @@
 "fact": "Toronto, London and Ottawa lay just north of the path, while Niagara Falls got more than three minutes of totality.",
 "year": 2024,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "sci2-007",
@@ -16351,7 +18860,10 @@
 "fact": "Wombats leave the cubes on rocks and logs to mark their territory.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci2-008",
@@ -16368,7 +18880,10 @@
 "fact": "Special flight muscles drive dozens of wingbeats per second, letting hummingbirds hover in place and even fly in reverse.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci2-009",
@@ -16402,7 +18917,10 @@
 "fact": "Saturn's average density is about 0.7 g/cm³, so in theory it would float in a big enough bathtub.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "sci2-011",
@@ -16470,7 +18988,10 @@
 "fact": "The Martian air is also extremely thin, under 1% of Earth's surface pressure.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "sci2-015",
@@ -16504,7 +19025,10 @@
 "fact": "He shared it with John Hopfield for foundational work on machine learning with artificial neural networks.",
 "year": 2024,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "sci2-017",
@@ -16538,7 +19062,10 @@
 "fact": "Flamingos get their pink colour from pigments in the algae and shrimp they eat.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci2-019",
@@ -16589,7 +19116,10 @@
 "fact": "Each side of the hexagon is wider than Earth.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "sci2-022",
@@ -16606,7 +19136,10 @@
 "fact": "With no blubber, sea otters rely on up to a million hairs per square inch to stay warm.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci2-023",
@@ -16640,7 +19173,10 @@
 "fact": "Fleming also designed Canada's first postage stamp, the Threepenny Beaver of 1851.",
 "year": 1879,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "sci2-025",
@@ -16708,7 +19244,10 @@
 "fact": "Each eye is about 27 cm across, roughly the size of a soccer ball.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci2-029",
@@ -16725,7 +19264,10 @@
 "fact": "In 2007, dried-out tardigrades spent 10 days exposed to open space on the FOTON-M3 mission and survived.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci2-030",
@@ -16776,7 +19318,10 @@
 "fact": "Yeast also makes a little alcohol, which mostly evaporates in the oven.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "b1sci-003",
@@ -16946,7 +19491,10 @@
 "fact": "He and his three NASA crewmates on Artemis II travelled farther from Earth than any humans before them.",
 "year": 2026,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1sci-013",
@@ -16997,7 +19545,11 @@
 "fact": "The pigments come from algae and brine shrimp; flamingo chicks hatch with grey or white fluff.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals",
+"food"
+]
 },
 {
 "id": "b1sci-016",
@@ -17014,7 +19566,10 @@
 "fact": "Their prints evolved separately from ours, a striking case of convergent evolution.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b1sci-017",
@@ -17031,7 +19586,10 @@
 "fact": "The wide slits give grazers a panoramic view for spotting predators, and the eyes rotate to stay level as they graze.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b1sci-018",
@@ -17048,7 +19606,10 @@
 "fact": "Birds descend from theropod dinosaurs, the same group as T. rex, so they are living dinosaurs.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b1sci-019",
@@ -17116,7 +19677,10 @@
 "fact": "Venus also spins backwards, so there the Sun rises in the west.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "b1sci-023",
@@ -17150,7 +19714,10 @@
 "fact": "Fine Martian dust scatters blue light toward the setting Sun; NASA rovers have photographed it.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "b1sci-025",
@@ -17235,7 +19802,10 @@
 "fact": "Nicknamed 'snow eaters', Chinooks can send temperatures soaring within hours in the middle of winter.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1sci-030",
@@ -17286,7 +19856,10 @@
 "fact": "His company's Ski-Doo, launched in 1959, turned snowmobiling into a hugely popular pastime.",
 "year": 1959,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1sci-033",
@@ -17303,7 +19876,10 @@
 "fact": "Its enzyme bromelain breaks down proteins, which is also why fresh pineapple can make your tongue tingle.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "b1sci-034",
@@ -17371,7 +19947,10 @@
 "fact": "Many experts say Romulus, Remus and Khaleesi are really grey wolves with 20 genetic edits.",
 "year": 2025,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b1sci-038",
@@ -17388,7 +19967,10 @@
 "fact": "The nodosaur still has its armour and skin in place and is displayed at the Royal Tyrrell Museum.",
 "year": 2011,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1sci-039",
@@ -17473,7 +20055,10 @@
 "fact": "Cernan also traced his daughter's initials, TDC, in the lunar dust.",
 "year": 1972,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "b1sci-044",
@@ -17490,7 +20075,10 @@
 "fact": "An ostrich lays a far bigger egg, but it's only around 1–2% of the mother's weight.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b1sci-045",
@@ -17524,7 +20112,10 @@
 "fact": "The Sudbury Neutrino Observatory sat 2 km underground and held 1,000 tonnes of heavy water.",
 "year": 2015,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1sci-047",
@@ -17592,7 +20183,10 @@
 "fact": "The first two such interstellar visitors were 'Oumuamua in 2017 and comet Borisov in 2019.",
 "year": 2025,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "b2sci-002",
@@ -17609,7 +20203,10 @@
 "fact": "Blue whales can grow longer than 25 metres.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b2sci-003",
@@ -17626,7 +20223,10 @@
 "fact": "Spiders have eight legs, so they are arachnids, not insects.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b2sci-004",
@@ -17643,7 +20243,10 @@
 "fact": "Andromeda is the nearest large galaxy to ours.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "b2sci-005",
@@ -17677,7 +20280,10 @@
 "fact": "Dolphins breathe air through a blowhole and nurse their young with milk.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b2sci-007",
@@ -17694,7 +20300,10 @@
 "fact": "Cheetahs can reach roughly 100 km/h in short bursts.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b2sci-008",
@@ -17711,7 +20320,10 @@
 "fact": "Neptune is the farthest of the eight from the Sun.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "b2sci-009",
@@ -17728,7 +20340,10 @@
 "fact": "A giraffe has the same number of neck bones as a human: seven.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b2sci-010",
@@ -17762,7 +20377,10 @@
 "fact": "Brown bears eat berries, roots, fish and more.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "b2sci-012",
@@ -17864,7 +20482,10 @@
 "fact": "A year on Mercury lasts about 88 Earth days.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "b2sci-018",
@@ -17881,7 +20502,10 @@
 "fact": "Bondar was also the first neurologist to travel into space.",
 "year": 1992,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b2sci-019",
@@ -17898,7 +20522,10 @@
 "fact": "IMAX grew out of the multi-screen films shown at Montreal's Expo 67.",
 "year": 1967,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b2sci-020",
@@ -17918,6 +20545,368 @@
 "canada": false
 },
 {
+"id": "b3sci-001",
+"category": "science",
+"difficulty": "easy",
+"question": "Which gas do plants take in from the air to make food through photosynthesis?",
+"options": [
+"Oxygen",
+"Nitrogen",
+"Hydrogen",
+"Carbon dioxide"
+],
+"answer": 3,
+"fact": "Plants release oxygen as a by-product of the process.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food",
+"plants"
+]
+},
+{
+"id": "b3sci-002",
+"category": "science",
+"difficulty": "easy",
+"question": "What is the chemical symbol for iron?",
+"options": [
+"Ir",
+"In",
+"I",
+"Fe"
+],
+"answer": 3,
+"fact": "Fe comes from 'ferrum', the Latin word for iron.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"chemistry"
+]
+},
+{
+"id": "b3sci-003",
+"category": "science",
+"difficulty": "easy",
+"question": "The Komodo dragon is the world's largest what?",
+"options": [
+"Lizard",
+"Snake",
+"Crocodile",
+"Turtle"
+],
+"answer": 0,
+"fact": "It lives on a handful of Indonesian islands.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b3sci-005",
+"category": "science",
+"difficulty": "easy",
+"question": "Which planet is famous for its spectacular rings?",
+"options": [
+"Jupiter",
+"Uranus",
+"Saturn",
+"Mars"
+],
+"answer": 2,
+"fact": "Saturn's rings are made mostly of ice chunks.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b3sci-006",
+"category": "science",
+"difficulty": "easy",
+"question": "Which animal is nicknamed the 'ship of the desert'?",
+"options": [
+"Horse",
+"Donkey",
+"Llama",
+"Camel"
+],
+"answer": 3,
+"fact": "Camels can survive many days without drinking.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b3sci-007",
+"category": "science",
+"difficulty": "easy",
+"question": "What do caterpillars transform into during metamorphosis?",
+"options": [
+"Butterflies or moths",
+"Beetles",
+"Flies",
+"Grasshoppers"
+],
+"answer": 0,
+"fact": "They spend the process inside a chrysalis or cocoon.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b3sci-008",
+"category": "science",
+"difficulty": "easy",
+"question": "What do we call scientists who study dinosaurs and other fossils?",
+"options": [
+"Archaeologists",
+"Geologists",
+"Paleontologists",
+"Anthropologists"
+],
+"answer": 2,
+"fact": "Archaeologists study human history instead.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"dinosaurs"
+]
+},
+{
+"id": "b3sci-009",
+"category": "science",
+"difficulty": "easy",
+"question": "Which planet is farthest from the Sun?",
+"options": [
+"Uranus",
+"Saturn",
+"Neptune",
+"Pluto"
+],
+"answer": 2,
+"fact": "Neptune takes about 165 Earth years to orbit once.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b3sci-010",
+"category": "science",
+"difficulty": "easy",
+"question": "Which organs filter your blood and make urine?",
+"options": [
+"Kidneys",
+"Liver",
+"Lungs",
+"Spleen"
+],
+"answer": 0,
+"fact": "Most people have two of them.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b3sci-011",
+"category": "science",
+"difficulty": "easy",
+"question": "Which colour are the Northern Lights most commonly seen in?",
+"options": [
+"Blue",
+"Red",
+"Green",
+"Yellow"
+],
+"answer": 2,
+"fact": "The green glow comes from oxygen high in the atmosphere.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"earth"
+]
+},
+{
+"id": "b3sci-013",
+"category": "science",
+"difficulty": "easy",
+"question": "Which planet is the smallest in our solar system?",
+"options": [
+"Mercury",
+"Mars",
+"Venus",
+"Pluto"
+],
+"answer": 0,
+"fact": "Mercury is only about 40% wider than our Moon.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b3sci-014",
+"category": "science",
+"difficulty": "medium",
+"question": "What is the study of insects called?",
+"options": [
+"Etymology",
+"Entomology",
+"Ornithology",
+"Herpetology"
+],
+"answer": 1,
+"fact": "Etymology is the study of word origins.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"biology"
+]
+},
+{
+"id": "b3sci-015",
+"category": "science",
+"difficulty": "medium",
+"question": "What is a group of kangaroos called?",
+"options": [
+"A pod",
+"A mob",
+"A school",
+"A flock"
+],
+"answer": 1,
+"fact": "Kangaroo groups are usually called mobs, and they can contain ten or more animals.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b3sci-016",
+"category": "science",
+"difficulty": "medium",
+"question": "Which dwarf planet lies in the asteroid belt between Mars and Jupiter?",
+"options": [
+"Eris",
+"Makemake",
+"Haumea",
+"Ceres"
+],
+"answer": 3,
+"fact": "Ceres is the largest object in the asteroid belt.",
+"year": 1801,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b3sci-017",
+"category": "science",
+"difficulty": "medium",
+"question": "Which is the largest muscle in the human body?",
+"options": [
+"Gluteus maximus",
+"Quadriceps",
+"Biceps",
+"Deltoid"
+],
+"answer": 0,
+"fact": "It helps you stand upright and climb.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b3sci-018",
+"category": "science",
+"difficulty": "medium",
+"question": "What is the chemical symbol for silver?",
+"options": [
+"Si",
+"Sr",
+"Ag",
+"Sl"
+],
+"answer": 2,
+"fact": "From the Latin argentum.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"chemistry"
+]
+},
+{
+"id": "b3sci-019",
+"category": "science",
+"difficulty": "medium",
+"question": "Which star is the closest to the Sun?",
+"options": [
+"Sirius",
+"Betelgeuse",
+"Barnard's Star",
+"Proxima Centauri"
+],
+"answer": 3,
+"fact": "It is about 4.2 light-years away.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b3sci-020",
+"category": "science",
+"difficulty": "medium",
+"question": "The James Webb Space Telescope, launched in December 2021, mostly observes which kind of light?",
+"options": [
+"Ultraviolet",
+"Infrared",
+"X-ray",
+"Visible"
+],
+"answer": 1,
+"fact": "Infrared lets it peer through dust clouds and see very distant, early galaxies.",
+"year": 2021,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
 "id": "ezsci-001",
 "category": "science",
 "difficulty": "easy",
@@ -17932,7 +20921,10 @@
 "fact": "Jupiter is so big that more than 1,000 Earths could fit inside it.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "ezsci-002",
@@ -17966,7 +20958,10 @@
 "fact": "Those four moons are still known as the Galilean moons.",
 "year": 1610,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "ezsci-004",
@@ -17983,7 +20978,10 @@
 "fact": "Pluto is actually smaller than Earth's Moon.",
 "year": 2006,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "ezsci-005",
@@ -18000,7 +20998,10 @@
 "fact": "After the Moon, it's the brightest natural object in the night sky.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "ezsci-006",
@@ -18051,7 +21052,10 @@
 "fact": "It last appeared in 1986 and is due back in 2061.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "ezsci-009",
@@ -18068,7 +21072,10 @@
 "fact": "Of the others, Uranus is the only one named after a Greek god rather than a Roman one.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "ezsci-010",
@@ -18170,7 +21177,10 @@
 "fact": "A newborn joey is about the size of a jellybean and crawls into its mother's pouch.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "ezsci-016",
@@ -18187,7 +21197,10 @@
 "fact": "Ostriches also lay the biggest eggs of any living bird.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "ezsci-017",
@@ -18204,7 +21217,10 @@
 "fact": "Their low-energy diet is a big reason koalas sleep around 18 to 22 hours a day.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "ezsci-018",
@@ -18255,7 +21271,10 @@
 "fact": "Many sea stars can regrow a lost arm.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "ezsci-021",
@@ -18289,7 +21308,10 @@
 "fact": "The greenish algae is thought to help camouflage sloths among the leaves.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "ezsci-023",
@@ -18306,7 +21328,10 @@
 "fact": "Its spiralled 'horn' is actually a long tooth that grows out through its upper lip.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "ezsci-024",
@@ -18323,7 +21348,10 @@
 "fact": "Unlike most cats, tigers love water and are strong swimmers.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "ezsci-025",
@@ -18357,7 +21385,10 @@
 "fact": "Born in Scotland in 1996, she was named after singer Dolly Parton.",
 "year": 1996,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "ezsci-027",
@@ -18697,7 +21728,10 @@
 "fact": "In August 1876, Bell made the world's first long-distance phone call, between Brantford and nearby Paris, Ontario.",
 "year": 1876,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezsci-047",
@@ -18714,7 +21748,10 @@
 "fact": "The signal, the Morse code letter 'S', was sent from Cornwall, England.",
 "year": 1901,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezsci-048",
@@ -18731,7 +21768,10 @@
 "fact": "Its successor, Canadarm2, was launched to the International Space Station in 2001.",
 "year": 1981,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "ezsci-049",
@@ -18748,7 +21788,11 @@
 "fact": "The same year, he became the first Canadian to command the International Space Station.",
 "year": 2013,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"space"
+]
 },
 {
 "id": "ezsci-050",
@@ -18765,7 +21809,11 @@
 "fact": "A beaver on a log first appeared on the back of the Canadian nickel in 1937.",
 "year": 1975,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"animals",
+"canada"
+]
 },
 {
 "id": "sci-001",
@@ -18799,7 +21847,10 @@
 "fact": "Murmurations can involve hundreds of thousands of starlings; the swirling is thought to help them dodge predators like falcons.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci-003",
@@ -18816,7 +21867,10 @@
 "fact": "Even the fur isn't truly white: each hair is pigment-free and see-through, and looks white because it scatters light.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci-004",
@@ -18833,7 +21887,10 @@
 "fact": "Peregrines reach those speeds while diving on prey, a move called a 'stoop'.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci-005",
@@ -18850,7 +21907,10 @@
 "fact": "Echidnas and the platypus are the only living egg-laying mammals, a group called monotremes.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci-006",
@@ -18867,7 +21927,10 @@
 "fact": "The female lays her eggs in the male's brood pouch; weeks later he releases fully formed babies.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci-007",
@@ -18884,7 +21947,10 @@
 "fact": "Whale sharks can grow longer than a city bus yet feed mostly on plankton. The blue whale is a mammal, not a fish.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci-008",
@@ -18901,7 +21967,10 @@
 "fact": "A sperm whale's brain weighs around 8 kg, more than five times as much as a human's.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci-009",
@@ -18935,7 +22004,10 @@
 "fact": "Hippos and cetaceans share a common ancestor that lived more than 50 million years ago.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci-011",
@@ -19037,7 +22109,10 @@
 "fact": "Venus's thick carbon dioxide atmosphere traps heat, keeping its surface above 450°C, even though Mercury is closer to the Sun.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "sci-017",
@@ -19054,7 +22129,10 @@
 "fact": "Jupiter's Ganymede is bigger than the planet Mercury and is the only moon known to generate its own magnetic field.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"space"
+]
 },
 {
 "id": "sci-018",
@@ -19513,7 +22591,10 @@
 "fact": "It was recorded on February 3, 1947, at Snag, a remote airfield near the Alaska border.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "sci-046",
@@ -19547,7 +22628,10 @@
 "fact": "In January 1922, Leonard Thompson, a teenage patient at Toronto General Hospital, became the first person treated with insulin.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "sci-048",
@@ -19632,7 +22716,10 @@
 "fact": "Schrödinger meant it to show how absurd quantum ideas look when applied to everyday objects like a cat.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci-053",
@@ -19666,7 +22753,10 @@
 "fact": "Pteranodon was a flying reptile called a pterosaur, while plesiosaurs and mosasaurs were marine reptiles. None were dinosaurs.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"animals"
+]
 },
 {
 "id": "sci-055",
@@ -19700,7 +22790,10 @@
 "fact": "Both lie in the Red Deer River badlands; the Royal Tyrrell Museum is in the town of Drumheller.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "sci-057",
@@ -19734,7 +22827,10 @@
 "fact": "It's a reaction between amino acids and sugars, named after French chemist Louis-Camille Maillard. Caramelization involves sugars alone.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "sci-059",
@@ -19887,7 +22983,10 @@
 "fact": "Each flower yields only three stigmas, so a single kilogram takes well over 100,000 flowers.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "spo2-004",
@@ -19904,7 +23003,10 @@
 "fact": "Canada's Phil Wizard won the men's gold, but breaking is not on the LA 2028 program.",
 "year": 2024,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "spo2-005",
@@ -19921,7 +23023,11 @@
 "fact": "Will Smith's 11th-inning homer won it 5–4, and Yoshinobu Yamamoto, who won three games, was named MVP.",
 "year": 2025,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"baseball",
+"canada"
+]
 },
 {
 "id": "spo2-006",
@@ -19938,7 +23044,11 @@
 "fact": "At 17 she won the 200 m butterfly and both individual medleys, plus silver in the 400 m freestyle.",
 "year": 2024,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"olympics"
+]
 },
 {
 "id": "spo2-007",
@@ -20006,7 +23116,11 @@
 "fact": "The cup was first awarded in 1893, more than two decades before the NHL existed.",
 "year": 1893,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
 },
 {
 "id": "spo2-011",
@@ -20057,7 +23171,10 @@
 "fact": "It mixes white rum, lime, sugar, mint and soda water, and is closely tied to Havana.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "spo2-014",
@@ -20125,7 +23242,10 @@
 "fact": "Only Michael Phelps, Mark Spitz and Kristin Otto had won four individual swimming golds at one Games before him.",
 "year": 2024,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "spo2-018",
@@ -20159,7 +23279,10 @@
 "fact": "Hamilton, Ontario's Shai Gilgeous-Alexander became the first Canadian named NBA Finals MVP.",
 "year": 2025,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"basketball"
+]
 },
 {
 "id": "spo2-020",
@@ -20176,7 +23299,10 @@
 "fact": "Ferran Torres scored in extra time; Spain became the first nation to hold the men's and women's world titles at once.",
 "year": 2026,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "spo2-021",
@@ -20210,7 +23336,10 @@
 "fact": "His parents spotted Kobe beef on a restaurant menu; the beef is named after the Japanese city.",
 "year": 1996,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"basketball"
+]
 },
 {
 "id": "spo2-023",
@@ -20227,7 +23356,10 @@
 "fact": "Frozen rubber glides faster and bounces less, so officials swap pucks out as they warm up.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"hockey"
+]
 },
 {
 "id": "spo2-024",
@@ -20312,7 +23444,10 @@
 "fact": "They beat New England 29–13 in Santa Clara, and running back Kenneth Walker III was named MVP.",
 "year": 2026,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"football"
+]
 },
 {
 "id": "spo2-029",
@@ -20329,7 +23464,10 @@
 "fact": "Samuel German created a sweet baking chocolate for Baker's in the 1850s; the cake recipe using it appeared in a Dallas newspaper in 1957.",
 "year": 1957,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "spo2-030",
@@ -20363,7 +23501,10 @@
 "fact": "Masia means 'farmhouse': young players once lived in an 18th-century farmhouse beside Camp Nou. Real Madrid's academy is La Fábrica.",
 "year": 1979,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-002",
@@ -20380,7 +23521,10 @@
 "fact": "He recruited players through a newspaper ad, and Barça's preseason Joan Gamper Trophy is named in his honour.",
 "year": 1899,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-003",
@@ -20397,7 +23541,10 @@
 "fact": "Barça donated money to UNICEF each year under the deal. Its first paid shirt sponsor, the Qatar Foundation, arrived in 2011.",
 "year": 2006,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-004",
@@ -20414,7 +23561,10 @@
 "fact": "Flick had previously won the Champions League with Bayern Munich in 2020.",
 "year": 2025,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-005",
@@ -20448,7 +23598,10 @@
 "fact": "Liverpool scored three goals in about six minutes, then won the penalty shootout.",
 "year": 2005,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-007",
@@ -20482,7 +23635,10 @@
 "fact": "The title was Liverpool's 20th English top-flight crown, equalling Manchester United's record total.",
 "year": 2025,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-009",
@@ -20516,7 +23672,10 @@
 "fact": "His father, Alf-Inge Haaland, played for Leeds United, then joined Manchester City in 2000, the year Erling was born.",
 "year": 2000,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-011",
@@ -20533,7 +23692,10 @@
 "fact": "That broke the single-season record of 34, set by Andy Cole and Alan Shearer in the old 42-game seasons.",
 "year": 2023,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-012",
@@ -20550,7 +23712,10 @@
 "fact": "Norway won the match 12-0 at the tournament in Poland.",
 "year": 2019,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-013",
@@ -20567,7 +23732,10 @@
 "fact": "Haaland scored 16 goals in qualifying as Norway won all eight of their group games.",
 "year": 2025,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-014",
@@ -20584,7 +23752,10 @@
 "fact": "Florentino Pérez had promised to sign Figo while campaigning to become Real Madrid's president.",
 "year": 2000,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-015",
@@ -20601,7 +23772,10 @@
 "fact": "The referee stopped the match for over ten minutes as Figo tried to take a corner amid a hail of missiles.",
 "year": 2002,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-016",
@@ -20618,7 +23792,10 @@
 "fact": "Zidane finished second. Rivaldo had won in 1999, and Michael Owen would win in 2001.",
 "year": 2000,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-017",
@@ -20635,7 +23812,10 @@
 "fact": "Greece had also beaten Portugal in the tournament's opening match, then won the final 1-0.",
 "year": 2004,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-018",
@@ -20652,7 +23832,10 @@
 "fact": "He was 13. Barça also agreed to pay for the growth-hormone treatment he needed.",
 "year": 2000,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-019",
@@ -20669,7 +23852,10 @@
 "fact": "He played youth football for his hometown club, Newell's Old Boys, before moving to Spain.",
 "year": 1987,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-020",
@@ -20686,7 +23872,10 @@
 "fact": "That beat Gerd Müller's 1972 tally of 85. Seventy-nine of them came for Barcelona.",
 "year": 2012,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-021",
@@ -20703,7 +23892,11 @@
 "fact": "Messi set up two goals in a 3-1 win over a Vancouver side featuring German great Thomas Müller.",
 "year": 2025,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"soccer"
+]
 },
 {
 "id": "b1spo-022",
@@ -20720,7 +23913,10 @@
 "fact": "Yamal's family won a UNICEF raffle in their Mataró neighbourhood, earning a photo shoot at Camp Nou.",
 "year": 2007,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-023",
@@ -20737,7 +23933,10 @@
 "fact": "He was named the tournament's best young player, after a stunning semi-final goal against France.",
 "year": 2024,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-024",
@@ -20754,7 +23953,10 @@
 "fact": "They're the last digits of 08304, the postcode of Rocafonda, the Mataró neighbourhood where he grew up.",
 "year": 2024,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-025",
@@ -20771,7 +23973,10 @@
 "fact": "Yamal won the Kopa Trophy for the best young player for the second year running.",
 "year": 2025,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-026",
@@ -20788,7 +23993,10 @@
 "fact": "He was the last winner before Messi and Cristiano Ronaldo shared the award for the next ten years.",
 "year": 2007,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-027",
@@ -20805,7 +24013,10 @@
 "fact": "As a toddler, his brother couldn't say 'Ricardo'. Kaká's full name is Ricardo Izecson dos Santos Leite.",
 "year": 2002,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-028",
@@ -20822,7 +24033,10 @@
 "fact": "Ronaldo's £80 million move from Manchester United made him the world's most expensive player.",
 "year": 2009,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-029",
@@ -20839,7 +24053,10 @@
 "fact": "He won the 2002 World Cup with Brazil while still at São Paulo, before joining AC Milan in 2003.",
 "year": 2001,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b1spo-030",
@@ -20856,7 +24073,11 @@
 "fact": "In 2024, Edmonton fought back from 3-0 down in the series before losing Game 7.",
 "year": 2024,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
 },
 {
 "id": "b1spo-031",
@@ -20873,7 +24094,10 @@
 "fact": "The final was played in Boston, and teammate Nathan MacKinnon was named tournament MVP.",
 "year": 2025,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "b1spo-032",
@@ -20890,7 +24114,11 @@
 "fact": "Jonathan David scored a hat-trick, six days after Canada drew with Bosnia and Herzegovina in its opening match in Toronto.",
 "year": 2026,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"soccer"
+]
 },
 {
 "id": "b1spo-033",
@@ -20975,7 +24203,11 @@
 "fact": "Greek-born Sam Panopoulos dreamed it up at his restaurant in Chatham, Ontario.",
 "year": 1962,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"food"
+]
 },
 {
 "id": "b1spo-038",
@@ -21009,7 +24241,10 @@
 "fact": "It's named after Charles Grey, the 2nd Earl Grey, who was Britain's prime minister in the 1830s.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "b1spo-040",
@@ -21043,7 +24278,10 @@
 "fact": "The eggplant is charred until soft, then mashed with tahini, lemon juice and garlic.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "b1spo-042",
@@ -21145,7 +24383,10 @@
 "fact": "Day one ends with the 400 m; day two closes with the gruelling 1500 m.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "b1spo-048",
@@ -21213,7 +24454,10 @@
 "fact": "Five skaters plus the goalie is the standard on-ice lineup.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"hockey"
+]
 },
 {
 "id": "b2spo-002",
@@ -21247,7 +24491,10 @@
 "fact": "It was the first Summer Games held in South America.",
 "year": 2016,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "b2spo-004",
@@ -21264,7 +24511,10 @@
 "fact": "Tied games go to extra innings.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"baseball"
+]
 },
 {
 "id": "b2spo-005",
@@ -21298,7 +24548,10 @@
 "fact": "The stadium is nicknamed the Theatre of Dreams.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "b2spo-007",
@@ -21315,7 +24568,11 @@
 "fact": "It was donated in 1909 by Earl Grey, then Canada's governor general.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"football"
+]
 },
 {
 "id": "b2spo-011",
@@ -21349,7 +24606,11 @@
 "fact": "Canada became the first host nation to win no gold medal at its own Summer Games.",
 "year": 1976,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"olympics"
+]
 },
 {
 "id": "b2spo-014",
@@ -21420,6 +24681,288 @@
 "canada": false
 },
 {
+"id": "b3spo-001",
+"category": "sports",
+"difficulty": "easy",
+"question": "In soccer, what is it called when one player scores three goals in a single game?",
+"options": [
+"A triple play",
+"A grand slam",
+"A turkey",
+"A hat-trick"
+],
+"answer": 3,
+"fact": "The term is also used in hockey and other sports.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b3spo-002",
+"category": "sports",
+"difficulty": "easy",
+"question": "In which sport did Michael Phelps win a record 23 Olympic gold medals?",
+"options": [
+"Swimming",
+"Gymnastics",
+"Track and field",
+"Rowing"
+],
+"answer": 0,
+"fact": "Phelps retired after the 2016 Rio Games with 28 medals in total.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b3spo-003",
+"category": "sports",
+"difficulty": "easy",
+"question": "The famous 'All Blacks' represent which country in rugby?",
+"options": [
+"Australia",
+"New Zealand",
+"South Africa",
+"Fiji"
+],
+"answer": 1,
+"fact": "They perform the haka, a traditional Maori dance, before matches.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"rugby"
+]
+},
+{
+"id": "b3spo-006",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which board game has suspects like Colonel Mustard and Miss Scarlett?",
+"options": [
+"Monopoly",
+"Risk",
+"Clue (Cluedo)",
+"Scrabble"
+],
+"answer": 2,
+"fact": "The game's six classic suspects also include Professor Plum and Mrs. Peacock.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"board games"
+]
+},
+{
+"id": "b3spo-007",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which country won the 2022 FIFA World Cup, beating France on penalties?",
+"options": [
+"Argentina",
+"Brazil",
+"Croatia",
+"Morocco"
+],
+"answer": 0,
+"fact": "Lionel Messi captained the team in Qatar.",
+"year": 2022,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b3spo-008",
+"category": "sports",
+"difficulty": "easy",
+"question": "Tofu is made from which bean?",
+"options": [
+"Chickpea",
+"Kidney bean",
+"Black bean",
+"Soybean"
+],
+"answer": 3,
+"fact": "It is made by curdling soy milk.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b3spo-009",
+"category": "sports",
+"difficulty": "easy",
+"question": "In motor racing, what flag is waved to signal the finish of a race?",
+"options": [
+"Red flag",
+"Chequered flag",
+"Green flag",
+"Yellow flag"
+],
+"answer": 1,
+"fact": "It is black and white.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"racing"
+]
+},
+{
+"id": "b3spo-011",
+"category": "sports",
+"difficulty": "easy",
+"question": "In which sport would you find an event called the 'pommel horse'?",
+"options": [
+"Equestrian",
+"Rowing",
+"Weightlifting",
+"Gymnastics"
+],
+"answer": 3,
+"fact": "It is one of the men's artistic gymnastics events.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b3spo-012",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which spirit is the main ingredient in a classic Mojito cocktail?",
+"options": [
+"Tequila",
+"Vodka",
+"Rum",
+"Gin"
+],
+"answer": 2,
+"fact": "A Mojito also has lime, mint, sugar and soda water.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"drinks",
+"food"
+]
+},
+{
+"id": "b3spo-015",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which nut is traditionally used in Italian pesto alla genovese?",
+"options": [
+"Pine nuts",
+"Almonds",
+"Walnuts",
+"Cashews"
+],
+"answer": 0,
+"fact": "Basil, olive oil, garlic and Parmesan make up the rest of the sauce.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b3spo-016",
+"category": "sports",
+"difficulty": "easy",
+"question": "Guinness, the famous Irish beer, is what style?",
+"options": [
+"Lager",
+"Pilsner",
+"Stout",
+"Wheat beer"
+],
+"answer": 2,
+"fact": "Its dark colour comes from roasted barley.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"drinks",
+"food"
+]
+},
+{
+"id": "b3spo-017",
+"category": "sports",
+"difficulty": "medium",
+"question": "Profiteroles and eclairs are both made from which type of pastry?",
+"options": [
+"Puff",
+"Filo",
+"Shortcrust",
+"Choux"
+],
+"answer": 3,
+"fact": "Choux pastry rises thanks to steam trapped inside it as it bakes.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b3spo-019",
+"category": "sports",
+"difficulty": "medium",
+"question": "In which sport is the Calcutta Cup contested between England and Scotland?",
+"options": [
+"Rugby union",
+"Cricket",
+"Field hockey",
+"Soccer"
+],
+"answer": 0,
+"fact": "The cup dates back to 1879.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"rugby"
+]
+},
+{
+"id": "b3spo-020",
+"category": "sports",
+"difficulty": "easy",
+"question": "What does 'RBI' stand for in baseball?",
+"options": [
+"Runners behind infield",
+"Runs batted in",
+"Runs by innings",
+"Rounds before innings"
+],
+"answer": 1,
+"fact": "A batter earns one for driving in a teammate's run.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"baseball"
+]
+},
+{
 "id": "ezspo-001",
 "category": "sports",
 "difficulty": "easy",
@@ -21434,7 +24977,11 @@
 "fact": "No NHL player can wear 'The Great One's' number; the league retired it for every team in 2000.",
 "year": 2000,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
 },
 {
 "id": "ezspo-002",
@@ -21451,7 +24998,11 @@
 "fact": "Disney's 1993 film Cool Runnings turned the underdog sliders into movie legends.",
 "year": 1988,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"olympics"
+]
 },
 {
 "id": "ezspo-003",
@@ -21468,7 +25019,11 @@
 "fact": "The Raptors beat the Golden State Warriors in six games for Canada's first NBA title.",
 "year": 2019,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"basketball",
+"canada"
+]
 },
 {
 "id": "ezspo-004",
@@ -21485,7 +25040,11 @@
 "fact": "It clinched back-to-back titles and was only the second home run ever to end a World Series.",
 "year": 1993,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"baseball",
+"canada"
+]
 },
 {
 "id": "ezspo-005",
@@ -21502,7 +25061,11 @@
 "fact": "The dish emerged in rural Quebec in the 1950s; fresh curds should squeak when you bite them.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"food"
+]
 },
 {
 "id": "ezspo-006",
@@ -21536,7 +25099,10 @@
 "fact": "He was Finals MVP every time, across two 'three-peats': 1991-93 and 1996-98.",
 "year": 1991,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"basketball"
+]
 },
 {
 "id": "ezspo-008",
@@ -21553,7 +25119,10 @@
 "fact": "Pierre de Coubertin designed them in 1913, and the five-ring flag first flew at an Olympic Games in Antwerp in 1920.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "ezspo-009",
@@ -21570,7 +25139,10 @@
 "fact": "It's kindled at ancient Olympia using the Sun's rays and a curved mirror.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "ezspo-010",
@@ -21587,7 +25159,10 @@
 "fact": "Built for the 2008 Summer Games, it also hosted the opening of the 2022 Winter Olympics.",
 "year": 2008,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "ezspo-011",
@@ -21604,7 +25179,10 @@
 "fact": "Teams then try for one extra point with a kick, or two with a conversion play.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"football"
+]
 },
 {
 "id": "ezspo-012",
@@ -21638,7 +25216,10 @@
 "fact": "That's a 'long course' pool; 25-metre pools are known as 'short course'.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "ezspo-014",
@@ -21723,7 +25304,10 @@
 "fact": "He joined Barcelona's youth academy at 13 and became the club's all-time top scorer.",
 "year": 2004,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "ezspo-019",
@@ -21808,7 +25392,10 @@
 "fact": "He won in 1958, 1962 and 1970, and was just 17 at the first.",
 "year": 1958,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "ezspo-024",
@@ -21842,7 +25429,10 @@
 "fact": "That includes the goalkeeper, the only player allowed to handle the ball in open play, and only inside their own penalty area.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "ezspo-026",
@@ -21893,7 +25483,11 @@
 "fact": "The Americans then beat Finland to clinch gold at Lake Placid.",
 "year": 1980,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"hockey",
+"olympics"
+]
 },
 {
 "id": "ezspo-029",
@@ -22165,7 +25759,10 @@
 "fact": "They're often served topped with fried onions and sour cream.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "ezspo-045",
@@ -22182,7 +25779,10 @@
 "fact": "Farmers traditionally brought their cheese to Gouda's market to be weighed and sold.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "ezspo-046",
@@ -22233,7 +25833,10 @@
 "fact": "It comes from the root of a plant in the ginger family.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "ezspo-049",
@@ -22250,7 +25853,10 @@
 "fact": "Under EU rules, only cheese from Greece, made mostly from sheep's milk, can be sold as feta.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "ezspo-050",
@@ -22267,7 +25873,10 @@
 "fact": "Al dente is Italian for 'to the tooth'.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "spo-001",
@@ -22284,7 +25893,11 @@
 "fact": "Despite the name, Howe himself managed only two such games in his long NHL career.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
 },
 {
 "id": "spo-002",
@@ -22301,7 +25914,10 @@
 "fact": "The NBA introduced its shot clock in 1954 to stop teams from stalling with the ball.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"basketball"
+]
 },
 {
 "id": "spo-003",
@@ -22318,7 +25934,10 @@
 "fact": "Uruguay beat neighbours Argentina 4-2 in the final in Montevideo.",
 "year": 1930,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "spo-004",
@@ -22335,7 +25954,11 @@
 "fact": "Conn Smythe's group bought and renamed the St. Pats in February 1927; their green and white gave way to blue and white that autumn.",
 "year": 1927,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
 },
 {
 "id": "spo-005",
@@ -22352,7 +25975,10 @@
 "fact": "Minutes later in the same match he scored a solo run later voted FIFA's 'Goal of the Century'.",
 "year": 1986,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "spo-006",
@@ -22369,7 +25995,10 @@
 "fact": "Boston's next World Series title didn't come until 2004, ending an 86-year drought blamed on the 'Curse of the Bambino'.",
 "year": 1919,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"baseball"
+]
 },
 {
 "id": "spo-007",
@@ -22386,7 +26015,10 @@
 "fact": "The sterling silver trophy is made by Tiffany & Co.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"football"
+]
 },
 {
 "id": "spo-008",
@@ -22471,7 +26103,10 @@
 "fact": "His golds came in the 100m, 200m, long jump and 4x100m relay.",
 "year": 1936,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "spo-013",
@@ -22488,7 +26123,10 @@
 "fact": "Nordic combined, by contrast, pairs cross-country skiing with ski jumping.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "spo-014",
@@ -22573,7 +26211,10 @@
 "fact": "Tiramisu translates roughly as 'pick me up' in Italian.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "spo-020",
@@ -22590,7 +26231,10 @@
 "fact": "The nickname reflected his reliability: he always delivered, mostly for the Utah Jazz.",
 "year": 1985,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"basketball"
+]
 },
 {
 "id": "spo-021",
@@ -22607,7 +26251,11 @@
 "fact": "In 1944-45 he became the first NHL player to score 50 goals in 50 games. His brother Henri was the 'Pocket Rocket'.",
 "year": 1944,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
 },
 {
 "id": "spo-022",
@@ -22624,7 +26272,11 @@
 "fact": "First awarded in 1965 to Jean Béliveau, it is named after the longtime Maple Leafs owner.",
 "year": null,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
 },
 {
 "id": "spo-023",
@@ -22641,7 +26293,10 @@
 "fact": "A no-hitter can still include walks. Don Larsen threw a perfect game for the Yankees in the 1956 World Series.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"baseball"
+]
 },
 {
 "id": "spo-024",
@@ -22658,7 +26313,11 @@
 "fact": "Founded in 1969, the Expos were Major League Baseball's first franchise based outside the United States.",
 "year": 2005,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"baseball",
+"canada"
+]
 },
 {
 "id": "spo-025",
@@ -22743,7 +26402,10 @@
 "fact": "At Montreal 1976 the scoreboard couldn't display a 10, so her score appeared as 1.00.",
 "year": 1976,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "spo-030",
@@ -22760,7 +26422,10 @@
 "fact": "That broke Mark Spitz's record of seven golds at a single Games, set in Munich in 1972.",
 "year": 2008,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "spo-031",
@@ -22862,7 +26527,10 @@
 "fact": "Two Canadian journalists created it in 1979, and Sports & Leisure was one of its six original categories.",
 "year": 1979,
 "sub": null,
-"canada": true
+"canada": true,
+"topics": [
+"canada"
+]
 },
 {
 "id": "spo-037",
@@ -22913,7 +26581,10 @@
 "fact": "By law it must ripen in the natural caves of Roquefort-sur-Soulzon in southern France.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"food"
+]
 },
 {
 "id": "spo-041",
@@ -22947,7 +26618,10 @@
 "fact": "Michelle Akers scored both goals in a 2-1 final win over Norway in Guangzhou, China.",
 "year": 1991,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "spo-044",
@@ -22964,7 +26638,10 @@
 "fact": "Czechoslovakia's Antonín Panenka chipped one softly down the middle to win the 1976 European Championship final shootout.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"soccer"
+]
 },
 {
 "id": "spo-045",
@@ -23015,7 +26692,10 @@
 "fact": "Green Bay beat Kansas City 35-10 in what was then called the AFL-NFL World Championship Game.",
 "year": 1967,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"football"
+]
 },
 {
 "id": "spo-048",
@@ -23117,7 +26797,10 @@
 "fact": "It was billed as an 'International Winter Sports Week' and only later recognized as the first Winter Games.",
 "year": 1924,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"olympics"
+]
 },
 {
 "id": "spo-054",
