@@ -510,6 +510,720 @@
 "canada": false
 },
 {
+"id": "b1art-001",
+"category": "arts",
+"difficulty": "easy",
+"question": "Marvel's X-Men hero Wolverine comes from which country?",
+"options": [
+"United States",
+"Canada",
+"Japan",
+"Australia"
+],
+"answer": 1,
+"fact": "He debuted in a 1974 Hulk comic as an agent working for the Canadian government.",
+"year": 1974,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1art-002",
+"category": "arts",
+"difficulty": "easy",
+"question": "The Brothers Grimm, who collected 'Hansel and Gretel' and 'Rapunzel', came from which country?",
+"options": [
+"Germany",
+"Denmark",
+"Netherlands",
+"Austria"
+],
+"answer": 0,
+"fact": "Their first volume of tales appeared in 1812. Fellow fairy-tale great Hans Christian Andersen was the Dane.",
+"year": 1812,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-003",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which Shakespeare play features Prospero, a magician stranded on an island with his daughter Miranda?",
+"options": [
+"Twelfth Night",
+"The Winter's Tale",
+"Pericles",
+"The Tempest"
+],
+"answer": 3,
+"fact": "It's widely thought to be the last play Shakespeare wrote on his own, around 1610–11.",
+"year": 1611,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-004",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which composer wrote 'Eine kleine Nachtmusik'?",
+"options": [
+"Wolfgang Amadeus Mozart",
+"Joseph Haydn",
+"Johann Sebastian Bach",
+"Ludwig van Beethoven"
+],
+"answer": 0,
+"fact": "The title means 'a little night music'. It wasn't published until 1827, decades after Mozart died.",
+"year": 1787,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-005",
+"category": "arts",
+"difficulty": "easy",
+"question": "In the comic strip 'Calvin and Hobbes', what kind of animal is Hobbes?",
+"options": [
+"A lion",
+"A tiger",
+"A bear",
+"A raccoon"
+],
+"answer": 1,
+"fact": "The pair are named after the theologian John Calvin and the philosopher Thomas Hobbes.",
+"year": 1985,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-006",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'The Gruffalo', which small animal invents a monster to scare off predators, then meets the real thing?",
+"options": [
+"A squirrel",
+"A rabbit",
+"A mouse",
+"A hedgehog"
+],
+"answer": 2,
+"fact": "Julia Donaldson's picture book, illustrated by Axel Scheffler, came out in 1999.",
+"year": 1999,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-007",
+"category": "arts",
+"difficulty": "easy",
+"question": "What is the name of the boy in Maurice Sendak's 'Where the Wild Things Are'?",
+"options": [
+"Milo",
+"Sam",
+"Leo",
+"Max"
+],
+"answer": 3,
+"fact": "Sent to bed without supper for making mischief in his wolf suit, he sails off to where the Wild Things are.",
+"year": 1963,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-008",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'The Hitchhiker's Guide to the Galaxy', what number does the supercomputer Deep Thought give as the answer to life, the universe and everything?",
+"options": [
+"7",
+"13",
+"42",
+"101"
+],
+"answer": 2,
+"fact": "Deep Thought needs seven and a half million years to work it out.",
+"year": 1979,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-009",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which Egyptian god, linked with mummification, has the head of a jackal?",
+"options": [
+"Anubis",
+"Horus",
+"Thoth",
+"Osiris"
+],
+"answer": 0,
+"fact": "He was said to weigh the hearts of the dead against a feather to judge them.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-010",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which composer wrote the famous 'Hallelujah' chorus?",
+"options": [
+"Johann Sebastian Bach",
+"Joseph Haydn",
+"Antonio Vivaldi",
+"George Frideric Handel"
+],
+"answer": 3,
+"fact": "It's from 'Messiah', which Handel composed in about 24 days in 1741.",
+"year": 1742,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-011",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Cervantes' 'Don Quixote', what does the deluded knight attack, believing them to be giants?",
+"options": [
+"Haystacks",
+"Windmills",
+"Scarecrows",
+"Church towers"
+],
+"answer": 1,
+"fact": "The scene gave English the phrase 'tilting at windmills'.",
+"year": 1605,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-012",
+"category": "arts",
+"difficulty": "easy",
+"question": "The Parthenon in Athens was built as a temple to which goddess?",
+"options": [
+"Hera",
+"Aphrodite",
+"Athena",
+"Artemis"
+],
+"answer": 2,
+"fact": "It later served as a church and a mosque, and was wrecked in 1687 when gunpowder stored inside exploded.",
+"year": -447,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-013",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Ray Bradbury's 'Fahrenheit 451', what is the job of a 'fireman'?",
+"options": [
+"Burning books",
+"Putting out fires",
+"Censoring TV shows",
+"Hunting runaway robots"
+],
+"answer": 0,
+"fact": "Bradbury typed an early version on a rented library typewriter that cost 10 cents per half hour.",
+"year": 1953,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-014",
+"category": "arts",
+"difficulty": "easy",
+"question": "Who wrote 'The Picture of Dorian Gray', about a man whose portrait ages while he stays young?",
+"options": [
+"Robert Louis Stevenson",
+"Bram Stoker",
+"Oscar Wilde",
+"H. G. Wells"
+],
+"answer": 2,
+"fact": "It was Wilde's only novel, and it first appeared in a magazine in 1890.",
+"year": 1890,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-015",
+"category": "arts",
+"difficulty": "easy",
+"question": "Asterix's village in ancient Gaul lies in which present-day country?",
+"options": [
+"Belgium",
+"Italy",
+"Switzerland",
+"France"
+],
+"answer": 3,
+"fact": "The village is in Armorica, today's Brittany, and its warriors get superhuman strength from a magic potion.",
+"year": 1959,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-016",
+"category": "arts",
+"difficulty": "medium",
+"question": "In the earliest Greek telling of the myth, what did Pandora open to release evils into the world?",
+"options": [
+"A box",
+"A jar",
+"A chest",
+"A locked door"
+],
+"answer": 1,
+"fact": "The 'box' comes from a 16th-century mistranslation by the scholar Erasmus.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-017",
+"category": "arts",
+"difficulty": "medium",
+"question": "In 1613, Shakespeare's Globe Theatre burned down. What started the fire?",
+"options": [
+"A lightning strike",
+"A cannon fired during a play",
+"A dropped candle",
+"A fire in a nearby kitchen"
+],
+"answer": 1,
+"fact": "It happened during 'Henry VIII'. No one died, though one man's burning breeches were put out with ale.",
+"year": 1613,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-018",
+"category": "arts",
+"difficulty": "medium",
+"question": "The Leaning Tower of Pisa was built to serve as what?",
+"options": [
+"A bell tower",
+"A lighthouse",
+"A watchtower",
+"A city gate"
+],
+"answer": 0,
+"fact": "It began tilting during construction in the 1170s because the soft ground beneath one side gave way.",
+"year": 1173,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-019",
+"category": "arts",
+"difficulty": "medium",
+"question": "The hit musical 'Come From Away' is set in which Newfoundland town?",
+"options": [
+"Corner Brook",
+"Twillingate",
+"Grand Falls",
+"Gander"
+],
+"answer": 3,
+"fact": "Canadian writers Irene Sankoff and David Hein based it on how the town hosted thousands of stranded air passengers after 9/11.",
+"year": 2015,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1art-020",
+"category": "arts",
+"difficulty": "medium",
+"question": "Lewis Carroll, author of 'Alice's Adventures in Wonderland', taught which subject at Oxford?",
+"options": [
+"Classics",
+"Theology",
+"Mathematics",
+"English literature"
+],
+"answer": 2,
+"fact": "His real name was Charles Lutwidge Dodgson, and he also wrote books on logic and geometry.",
+"year": 1865,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-021",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which American poet wrote 'The Road Not Taken'?",
+"options": [
+"Robert Frost",
+"Walt Whitman",
+"Emily Dickinson",
+"Carl Sandburg"
+],
+"answer": 0,
+"fact": "Frost said he wrote it partly to tease his indecisive friend, the poet Edward Thomas.",
+"year": 1915,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-022",
+"category": "arts",
+"difficulty": "medium",
+"question": "Pop artist Roy Lichtenstein made huge paintings copying the look of what, right down to the printed dots?",
+"options": [
+"Stained-glass windows",
+"Comic books",
+"Postage stamps",
+"Road maps"
+],
+"answer": 1,
+"fact": "His famous 1963 painting 'Whaam!' was based on art from a DC war comic.",
+"year": 1961,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-023",
+"category": "arts",
+"difficulty": "medium",
+"question": "Michelangelo's 'Pietà' in St. Peter's Basilica is the only one of his works that he did what?",
+"options": [
+"Cast in bronze",
+"Left unfinished",
+"Signed",
+"Carved from wood"
+],
+"answer": 2,
+"fact": "He reportedly carved his name on Mary's sash after hearing visitors credit another sculptor.",
+"year": 1499,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-024",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which artist, largely confined to a wheelchair late in life, made bold artworks by 'painting with scissors'?",
+"options": [
+"Joan Miró",
+"Marc Chagall",
+"Wassily Kandinsky",
+"Henri Matisse"
+],
+"answer": 3,
+"fact": "His paper cut-outs, like 'The Snail', used sheets that assistants had painted with gouache.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-025",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Toronto-born pianist, famous for humming as he played, made a legendary 1955 recording of Bach's Goldberg Variations?",
+"options": [
+"Glenn Gould",
+"Oscar Peterson",
+"Angela Hewitt",
+"Marc-André Hamelin"
+],
+"answer": 0,
+"fact": "He quit live concerts in 1964, aged just 31, to focus on studio recording.",
+"year": 1955,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1art-026",
+"category": "arts",
+"difficulty": "medium",
+"question": "Bizet's opera 'Carmen' is set in which Spanish city?",
+"options": [
+"Madrid",
+"Seville",
+"Barcelona",
+"Granada"
+],
+"answer": 1,
+"fact": "Bizet died three months after its lukewarm 1875 premiere, before it became a worldwide hit.",
+"year": 1875,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-027",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who wrote the play 'Death of a Salesman', about the struggling Willy Loman?",
+"options": [
+"Tennessee Williams",
+"Eugene O'Neill",
+"Arthur Miller",
+"Edward Albee"
+],
+"answer": 2,
+"fact": "A 2026 Broadway revival won six Tonys, including Best Revival of a Play.",
+"year": 1949,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-028",
+"category": "arts",
+"difficulty": "medium",
+"question": "In Greek myth, the golden apple that sparked the Trojan War was inscribed with what words?",
+"options": [
+"\"For the bravest\"",
+"\"For the wisest\"",
+"\"For the queen\"",
+"\"For the fairest\""
+],
+"answer": 3,
+"fact": "Paris gave it to Aphrodite, who rewarded him with Helen, and the war followed.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-029",
+"category": "arts",
+"difficulty": "medium",
+"question": "The 'DC' in DC Comics originally stood for what?",
+"options": [
+"Dynamic Comics",
+"Daily Comics",
+"Detective Comics",
+"Dime Comics"
+],
+"answer": 2,
+"fact": "Batman made his debut in Detective Comics #27 in 1939.",
+"year": 1937,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-030",
+"category": "arts",
+"difficulty": "medium",
+"question": "Paris's Musée d'Orsay, home to famous Impressionist paintings, was originally what?",
+"options": [
+"A royal palace",
+"A railway station",
+"A prison",
+"A department store"
+],
+"answer": 1,
+"fact": "Built as the Gare d'Orsay for the 1900 World's Fair, it reopened as a museum in 1986.",
+"year": 1986,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-031",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which James Bond author also wrote the children's book 'Chitty-Chitty-Bang-Bang'?",
+"options": [
+"Ian Fleming",
+"Roald Dahl",
+"John le Carré",
+"Graham Greene"
+],
+"answer": 0,
+"fact": "Roald Dahl co-wrote the 1968 film's screenplay, but the story was Fleming's, written for his son.",
+"year": 1964,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-032",
+"category": "arts",
+"difficulty": "medium",
+"question": "In Jules Verne's 'Twenty Thousand Leagues Under the Seas', what do the 20,000 leagues measure?",
+"options": [
+"Depth reached",
+"Width of the ocean",
+"Area explored",
+"Distance travelled"
+],
+"answer": 3,
+"fact": "That's about 80,000 km, roughly twice around the Earth, so it could never have been a depth.",
+"year": 1870,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-033",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which composer wrote 'Ride of the Valkyries'?",
+"options": [
+"Giuseppe Verdi",
+"Richard Strauss",
+"Richard Wagner",
+"Gustav Mahler"
+],
+"answer": 2,
+"fact": "It opens Act 3 of his opera 'Die Walküre' and blares from helicopters in the film 'Apocalypse Now'.",
+"year": 1870,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-034",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which is the longest of Shakespeare's plays?",
+"options": [
+"Richard III",
+"King Lear",
+"Othello",
+"Hamlet"
+],
+"answer": 3,
+"fact": "Uncut, it runs about four hours, and Hamlet has more lines than any other Shakespeare character.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-039",
+"category": "arts",
+"difficulty": "hard",
+"question": "J.R.R. Tolkien and C.S. Lewis belonged to which Oxford writers' circle?",
+"options": [
+"The Inklings",
+"The Bloomsbury Group",
+"The Apostles",
+"The Lost Generation"
+],
+"answer": 0,
+"fact": "They often met at an Oxford pub, The Eagle and Child, nicknamed 'the Bird and Baby'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-040",
+"category": "arts",
+"difficulty": "hard",
+"question": "Which English composer wrote 'The Planets' suite?",
+"options": [
+"Edward Elgar",
+"Ralph Vaughan Williams",
+"Benjamin Britten",
+"Gustav Holst"
+],
+"answer": 3,
+"fact": "It has seven movements: Earth is left out, and Pluto hadn't been discovered yet.",
+"year": 1918,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-041",
+"category": "arts",
+"difficulty": "hard",
+"question": "Stan Lee co-created Spider-Man in 1962 with which artist?",
+"options": [
+"Steve Ditko",
+"Jack Kirby",
+"John Romita Sr.",
+"Todd McFarlane"
+],
+"answer": 0,
+"fact": "Spider-Man debuted in 'Amazing Fantasy' #15, which was meant to be that series' last issue.",
+"year": 1962,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-042",
+"category": "arts",
+"difficulty": "hard",
+"question": "Modernist architect Le Corbusier was born in which country?",
+"options": [
+"France",
+"Belgium",
+"Germany",
+"Switzerland"
+],
+"answer": 3,
+"fact": "Born Charles-Édouard Jeanneret, he became a French citizen in 1930.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-043",
+"category": "arts",
+"difficulty": "hard",
+"question": "In 'The Canterbury Tales', the pilgrims are travelling to the shrine of which saint?",
+"options": [
+"St. George",
+"Thomas Becket",
+"St. Augustine",
+"St. Swithun"
+],
+"answer": 1,
+"fact": "Chaucer planned around 120 tales, but only 24 were written, and a few of those are unfinished.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-044",
+"category": "arts",
+"difficulty": "hard",
+"question": "In Norse myth, which god was the mother of Odin's horse Sleipnir?",
+"options": [
+"Freyja",
+"Frigg",
+"Loki",
+"Skadi"
+],
+"answer": 2,
+"fact": "The shape-shifting Loki became a mare to lure away a giant builder's stallion, and later gave birth to the foal.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-048",
+"category": "arts",
+"difficulty": "hard",
+"question": "Who painted 'Las Meninas', in which the artist includes himself at work behind a giant canvas?",
+"options": [
+"Diego Velázquez",
+"Francisco Goya",
+"El Greco",
+"Bartolomé Murillo"
+],
+"answer": 0,
+"fact": "Painted in 1656, it shows the young Spanish princess Margarita surrounded by her attendants.",
+"year": 1656,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-049",
+"category": "arts",
+"difficulty": "hard",
+"question": "Which ancient Greek playwright wrote 'Oedipus Rex'?",
+"options": [
+"Euripides",
+"Aeschylus",
+"Sophocles",
+"Aristophanes"
+],
+"answer": 2,
+"fact": "Sigmund Freud borrowed its story for his idea of the 'Oedipus complex'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
 "id": "ezart-001",
 "category": "arts",
 "difficulty": "easy",
@@ -14241,6 +14955,720 @@
 ],
 "answer": 0,
 "fact": "Blood vessels would cloud your vision, so the cornea gets oxygen from the air and nutrients from tears and eye fluid.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-001",
+"category": "science",
+"difficulty": "easy",
+"question": "What makes a popcorn kernel pop?",
+"options": [
+"Air pockets expanding",
+"Oil inside catching fire",
+"Sugar inside caramelizing",
+"Water inside turning to steam"
+],
+"answer": 3,
+"fact": "Pressure builds inside the tough hull until it bursts, and the starch puffs out into a foam.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-002",
+"category": "science",
+"difficulty": "easy",
+"question": "Which gas, given off by yeast, makes bread dough rise?",
+"options": [
+"Carbon dioxide",
+"Oxygen",
+"Nitrogen",
+"Hydrogen"
+],
+"answer": 0,
+"fact": "Yeast also makes a little alcohol, which mostly evaporates in the oven.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-003",
+"category": "science",
+"difficulty": "easy",
+"question": "What is the 'lead' in an ordinary pencil actually made of?",
+"options": [
+"Lead metal",
+"Charcoal",
+"Tin",
+"Graphite mixed with clay"
+],
+"answer": 3,
+"fact": "Graphite is a form of carbon, the same element that makes up diamond.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-004",
+"category": "science",
+"difficulty": "easy",
+"question": "The heat of chili peppers is measured on which scale?",
+"options": [
+"Scoville",
+"Mohs",
+"Beaufort",
+"Richter"
+],
+"answer": 0,
+"fact": "Birds don't feel the burn of capsaicin, so they happily eat chilies and spread the seeds.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-005",
+"category": "science",
+"difficulty": "easy",
+"question": "Snowflakes almost always have how many sides or arms?",
+"options": [
+"4",
+"5",
+"6",
+"8"
+],
+"answer": 2,
+"fact": "Vermont farmer Wilson 'Snowflake' Bentley photographed more than 5,000 of them.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-006",
+"category": "science",
+"difficulty": "easy",
+"question": "What is the weather usually like in the eye of a hurricane?",
+"options": [
+"The fiercest winds",
+"Calm and often clear",
+"Heavy hail",
+"Thick fog"
+],
+"answer": 1,
+"fact": "The strongest winds whirl in the eyewall, the ring of storms surrounding the eye.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-007",
+"category": "science",
+"difficulty": "easy",
+"question": "Which human organ can regrow to nearly full size after part of it is removed?",
+"options": [
+"Heart",
+"Kidney",
+"Pancreas",
+"Liver"
+],
+"answer": 3,
+"fact": "That's why living donors can give part of theirs: both pieces grow back.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-008",
+"category": "science",
+"difficulty": "easy",
+"question": "Hiccups are caused by sudden spasms of which muscle?",
+"options": [
+"Esophagus",
+"Abdominal muscles",
+"Diaphragm",
+"Tongue"
+],
+"answer": 2,
+"fact": "The 'hic' sound comes from your vocal cords snapping shut right after each spasm.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-009",
+"category": "science",
+"difficulty": "easy",
+"question": "What colour is the blood inside your veins?",
+"options": [
+"Dark red",
+"Blue",
+"Purple",
+"Brown"
+],
+"answer": 0,
+"fact": "Veins only look blue through skin because of the way light is absorbed and scattered.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-010",
+"category": "science",
+"difficulty": "easy",
+"question": "Standing on the Moon in full daylight, what colour is the sky?",
+"options": [
+"Black",
+"Blue",
+"Grey",
+"Orange"
+],
+"answer": 0,
+"fact": "With no atmosphere to scatter sunlight, the lunar sky stays black even at midday.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-011",
+"category": "science",
+"difficulty": "easy",
+"question": "The word 'dinosaur', coined in 1842, means what?",
+"options": [
+"Thunder lizard",
+"Ancient beast",
+"Terrible lizard",
+"Giant reptile"
+],
+"answer": 2,
+"fact": "British anatomist Richard Owen coined it. 'Brontosaurus' is the one that means 'thunder lizard'.",
+"year": 1842,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-013",
+"category": "science",
+"difficulty": "easy",
+"question": "Which colour is always on the outside edge of a single rainbow?",
+"options": [
+"Violet",
+"Red",
+"Blue",
+"Yellow"
+],
+"answer": 1,
+"fact": "In a double rainbow, the fainter second bow has its colours in reverse order.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-014",
+"category": "science",
+"difficulty": "easy",
+"question": "The first vaccine, developed by Edward Jenner in 1796, protected against which disease?",
+"options": [
+"Smallpox",
+"Polio",
+"Rabies",
+"Measles"
+],
+"answer": 0,
+"fact": "'Vaccine' comes from 'vacca', Latin for cow, because Jenner used material from cowpox.",
+"year": 1796,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-015",
+"category": "science",
+"difficulty": "easy",
+"question": "Why are flamingos pink?",
+"options": [
+"Too much sun",
+"Blood showing through skin",
+"A gene they're born with",
+"Pigments in their food"
+],
+"answer": 3,
+"fact": "The pigments come from algae and brine shrimp; flamingo chicks hatch with grey or white fluff.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-016",
+"category": "science",
+"difficulty": "medium",
+"question": "Which marsupial has fingerprints so human-like they could confuse a crime-scene investigator?",
+"options": [
+"Kangaroo",
+"Koala",
+"Wombat",
+"Tasmanian devil"
+],
+"answer": 1,
+"fact": "Their prints evolved separately from ours, a striking case of convergent evolution.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-017",
+"category": "science",
+"difficulty": "medium",
+"question": "Which animal has rectangular, horizontal pupils?",
+"options": [
+"Cat",
+"Owl",
+"Goat",
+"Crocodile"
+],
+"answer": 2,
+"fact": "The wide slits give grazers a panoramic view for spotting predators, and the eyes rotate to stay level as they graze.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-018",
+"category": "science",
+"difficulty": "medium",
+"question": "Which group of living animals are the closest relatives of Tyrannosaurus rex?",
+"options": [
+"Crocodiles",
+"Lizards",
+"Turtles",
+"Birds"
+],
+"answer": 3,
+"fact": "Birds descend from theropod dinosaurs, the same group as T. rex, so they are living dinosaurs.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-019",
+"category": "science",
+"difficulty": "medium",
+"question": "Real Velociraptors, unlike the 'Jurassic Park' versions, were roughly the size of what?",
+"options": [
+"A horse",
+"An adult human",
+"A turkey",
+"A lion"
+],
+"answer": 2,
+"fact": "They were feathered too; the film's raptors were modelled on the much bigger Deinonychus.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-020",
+"category": "science",
+"difficulty": "medium",
+"question": "Your brain is about 2% of your body weight. Roughly what share of your body's oxygen does it use?",
+"options": [
+"2%",
+"5%",
+"20%",
+"50%"
+],
+"answer": 2,
+"fact": "Even at rest, the brain burns about a fifth of your body's energy.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-021",
+"category": "science",
+"difficulty": "medium",
+"question": "Roughly how many times does an adult human heart beat in a day?",
+"options": [
+"10,000",
+"100,000",
+"1 million",
+"10 million"
+],
+"answer": 1,
+"fact": "That adds up to around 3 billion beats over an 80-year life.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-022",
+"category": "science",
+"difficulty": "medium",
+"question": "Which planet takes longer to spin once on its axis than to orbit the Sun?",
+"options": [
+"Venus",
+"Mercury",
+"Mars",
+"Neptune"
+],
+"answer": 0,
+"fact": "Venus also spins backwards, so there the Sun rises in the west.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-023",
+"category": "science",
+"difficulty": "medium",
+"question": "An ambulance siren drops in pitch as it races past you. What is this called?",
+"options": [
+"The Coriolis effect",
+"The Doppler effect",
+"The Bernoulli effect",
+"The Tyndall effect"
+],
+"answer": 1,
+"fact": "Astronomers use the same effect with light to tell how fast stars and galaxies are moving.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-024",
+"category": "science",
+"difficulty": "medium",
+"question": "What colour do sunsets look on Mars?",
+"options": [
+"Blue",
+"Red",
+"Green",
+"Purple"
+],
+"answer": 0,
+"fact": "Fine Martian dust scatters blue light toward the setting Sun; NASA rovers have photographed it.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-025",
+"category": "science",
+"difficulty": "medium",
+"question": "Which element makes up the largest share of the human body by mass?",
+"options": [
+"Carbon",
+"Oxygen",
+"Hydrogen",
+"Nitrogen"
+],
+"answer": 1,
+"fact": "Oxygen is about 65% of your mass, mostly locked up in water.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-026",
+"category": "science",
+"difficulty": "medium",
+"question": "Which metal is the best conductor of electricity?",
+"options": [
+"Copper",
+"Gold",
+"Silver",
+"Aluminum"
+],
+"answer": 2,
+"fact": "Wires use copper because it's nearly as good and far cheaper.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-027",
+"category": "science",
+"difficulty": "medium",
+"question": "When counting the seconds between lightning and thunder, about how many seconds equal 1 km?",
+"options": [
+"1",
+"3",
+"5",
+"10"
+],
+"answer": 1,
+"fact": "Sound travels about 343 m per second, so the old '5 seconds' rule is for miles.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-028",
+"category": "science",
+"difficulty": "medium",
+"question": "Why does the Moon look bigger when it's near the horizon?",
+"options": [
+"The air magnifies it",
+"It's closer to Earth then",
+"Dust makes it glow wider",
+"It's an illusion in your brain"
+],
+"answer": 3,
+"fact": "In photos it measures the same size, or even a touch smaller, since it's slightly farther away.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-029",
+"category": "science",
+"difficulty": "medium",
+"question": "In southern Alberta, what is a 'Chinook'?",
+"options": [
+"A sudden blizzard",
+"A warm, dry winter wind",
+"A summer hailstorm",
+"A thick valley fog"
+],
+"answer": 1,
+"fact": "Nicknamed 'snow eaters', Chinooks can send temperatures soaring within hours in the middle of winter.",
+"year": null,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1sci-030",
+"category": "science",
+"difficulty": "medium",
+"question": "What's the difference between a hurricane and a typhoon?",
+"options": [
+"Its wind speed",
+"Its size",
+"How much rain it brings",
+"Only where it forms"
+],
+"answer": 3,
+"fact": "Northwest Pacific storms are typhoons; Atlantic and northeast Pacific ones are hurricanes; elsewhere they're cyclones.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-031",
+"category": "science",
+"difficulty": "medium",
+"question": "The glue on Post-it Notes came from a failed attempt to make what?",
+"options": [
+"A super-strong adhesive",
+"A non-stick coating",
+"A waterproof paint",
+"A rubber cement"
+],
+"answer": 0,
+"fact": "3M chemist Spencer Silver made the weak glue in 1968; colleague Art Fry used it for hymn-book bookmarks.",
+"year": 1980,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-032",
+"category": "science",
+"difficulty": "medium",
+"question": "Quebec inventor Joseph-Armand Bombardier is famous for inventing what?",
+"options": [
+"The snowblower",
+"The chairlift",
+"The snowmobile",
+"The ice resurfacer"
+],
+"answer": 2,
+"fact": "His company's Ski-Doo, launched in 1959, turned snowmobiling into a hugely popular pastime.",
+"year": 1959,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1sci-033",
+"category": "science",
+"difficulty": "medium",
+"question": "Fresh juice from which fruit stops gelatin desserts from setting?",
+"options": [
+"Banana",
+"Apple",
+"Pineapple",
+"Strawberry"
+],
+"answer": 2,
+"fact": "Its enzyme bromelain breaks down proteins, which is also why fresh pineapple can make your tongue tingle.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-038",
+"category": "science",
+"difficulty": "medium",
+"question": "In 2011, an Alberta oil sands worker uncovered an astonishingly well-preserved fossil of what?",
+"options": [
+"A woolly mammoth",
+"An armoured dinosaur",
+"A sabre-toothed cat",
+"A giant sea turtle"
+],
+"answer": 1,
+"fact": "The nodosaur still has its armour and skin in place and is displayed at the Royal Tyrrell Museum.",
+"year": 2011,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1sci-039",
+"category": "science",
+"difficulty": "hard",
+"question": "Hippos ooze a natural sunscreen from their skin. What colour is it?",
+"options": [
+"Reddish-orange",
+"Blue",
+"Green",
+"Milky white"
+],
+"answer": 0,
+"fact": "Once mistaken for 'blood sweat', it's neither blood nor sweat, and it may also fight germs.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-040",
+"category": "science",
+"difficulty": "hard",
+"question": "Which was the first dinosaur ever given a scientific name, in 1824?",
+"options": [
+"Iguanodon",
+"Tyrannosaurus",
+"Brontosaurus",
+"Megalosaurus"
+],
+"answer": 3,
+"fact": "Geologist William Buckland named it from bones found near Oxford; Iguanodon followed a year later.",
+"year": 1824,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-041",
+"category": "science",
+"difficulty": "hard",
+"question": "Which element's name comes from the Greek word for 'stench'?",
+"options": [
+"Sulfur",
+"Chlorine",
+"Fluorine",
+"Bromine"
+],
+"answer": 3,
+"fact": "It's one of only two elements that are liquid at room temperature; the other is mercury.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-042",
+"category": "science",
+"difficulty": "hard",
+"question": "Which element gives fireworks their green colour?",
+"options": [
+"Strontium",
+"Sodium",
+"Barium",
+"Lithium"
+],
+"answer": 2,
+"fact": "Strontium and lithium make reds, sodium makes yellow, and copper compounds make blue.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-043",
+"category": "science",
+"difficulty": "hard",
+"question": "Who was the last Apollo astronaut to walk on the Moon, in December 1972?",
+"options": [
+"Harrison Schmitt",
+"Gene Cernan",
+"Buzz Aldrin",
+"Alan Shepard"
+],
+"answer": 1,
+"fact": "Cernan also traced his daughter's initials, TDC, in the lunar dust.",
+"year": 1972,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-044",
+"category": "science",
+"difficulty": "hard",
+"question": "Which bird lays an egg that can weigh about 20% of the mother's body weight?",
+"options": [
+"Kiwi",
+"Ostrich",
+"Emu",
+"Emperor penguin"
+],
+"answer": 0,
+"fact": "An ostrich lays a far bigger egg, but it's only around 1–2% of the mother's weight.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-045",
+"category": "science",
+"difficulty": "hard",
+"question": "In 1974, what was the first product ever scanned with a barcode at a supermarket checkout?",
+"options": [
+"A pack of chewing gum",
+"A can of soup",
+"A box of cereal",
+"A bottle of cola"
+],
+"answer": 0,
+"fact": "The 10-pack of Wrigley's Juicy Fruit, scanned in Troy, Ohio, now belongs to the Smithsonian.",
+"year": 1974,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-046",
+"category": "science",
+"difficulty": "hard",
+"question": "Canadian Arthur McDonald shared the 2015 Nobel Prize in Physics for a neutrino detector deep in a mine near which city?",
+"options": [
+"Timmins",
+"Thunder Bay",
+"Yellowknife",
+"Sudbury"
+],
+"answer": 3,
+"fact": "The Sudbury Neutrino Observatory sat 2 km underground and held 1,000 tonnes of heavy water.",
+"year": 2015,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1sci-047",
+"category": "science",
+"difficulty": "hard",
+"question": "Which of these dinosaurs lived closer in time to us than to Stegosaurus?",
+"options": [
+"Allosaurus",
+"Diplodocus",
+"Tyrannosaurus rex",
+"Brachiosaurus"
+],
+"answer": 2,
+"fact": "Roughly 80 million years separate Stegosaurus from T. rex, more than the 66 million between T. rex and us.",
 "year": null,
 "sub": null,
 "canada": false
