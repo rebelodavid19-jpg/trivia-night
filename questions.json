@@ -4720,7 +4720,7 @@
 "Montreal"
 ],
 "answer": 2,
-"fact": "At about 405 hectares, it's roughly a fifth bigger than New York's Central Park.",
+"fact": "At about 405 hectares, it's bigger than New York's Central Park (about 340 hectares).",
 "year": null,
 "sub": null,
 "canada": true
@@ -5043,7 +5043,7 @@
 "Riyadh"
 ],
 "answer": 0,
-"fact": "Opened in 2010 and about 828 m tall, it was named after Abu Dhabi's ruler, Sheikh Khalifa.",
+"fact": "Opened in 2010 and about 828 m tall, it was named after Sheikh Khalifa, then ruler of Abu Dhabi and president of the UAE.",
 "year": null,
 "sub": null,
 "canada": false
@@ -5060,7 +5060,7 @@
 "Indonesia"
 ],
 "answer": 3,
-"fact": "Indonesia is made up of more than 17,000 islands.",
+"fact": "Unlike the rest of mostly Muslim Indonesia, Bali's population is mainly Hindu.",
 "year": null,
 "sub": null,
 "canada": false
@@ -7083,7 +7083,7 @@
 "Maya Angelou"
 ],
 "answer": 0,
-"fact": "The Montgomery bus boycott that followed lasted 381 days.",
+"fact": "The Montgomery bus boycott that followed lasted more than a year, until the city's buses were desegregated.",
 "year": 1955,
 "sub": null,
 "canada": false
@@ -7117,7 +7117,7 @@
 "Tony Blair"
 ],
 "answer": 2,
-"fact": "A Soviet army newspaper coined the nickname in 1976, and she happily embraced it.",
+"fact": "A Soviet army newspaper coined the nickname as an insult in 1976, but she soon embraced it.",
 "year": 1979,
 "sub": null,
 "canada": false
@@ -7253,7 +7253,7 @@
 "John Glenn"
 ],
 "answer": 2,
-"fact": "His Vostok 1 spacecraft circled Earth once in about 108 minutes.",
+"fact": "His Vostok 1 flight made one orbit of Earth and lasted 108 minutes from launch to landing.",
 "year": 1961,
 "sub": null,
 "canada": false
@@ -7457,7 +7457,7 @@
 "Silk Road"
 ],
 "answer": 3,
-"fact": "The name 'Silk Road' was coined by a German geographer in 1877.",
+"fact": "The name is modern: ancient merchants never used it. A 19th-century German geographer, Ferdinand von Richthofen, helped popularise it.",
 "year": null,
 "sub": null,
 "canada": false
@@ -7610,7 +7610,7 @@
 "Spain"
 ],
 "answer": 2,
-"fact": "It cost $7.2 million, and critics mocked the deal as 'Seward's Folly'.",
+"fact": "The $7.2 million price worked out to roughly two cents an acre.",
 "year": 1867,
 "sub": null,
 "canada": false
