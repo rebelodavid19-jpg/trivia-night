@@ -1360,6 +1360,346 @@
 "canada": false
 },
 {
+"id": "b2art-001",
+"category": "arts",
+"difficulty": "easy",
+"question": "Who wrote the novel 'Little Women'?",
+"options": [
+"Jane Austen",
+"Louisa May Alcott",
+"Charlotte Brontë",
+"L. M. Montgomery"
+],
+"answer": 1,
+"fact": "The story draws on Alcott's own childhood with her three sisters.",
+"year": 1868,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-002",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'The Lion, the Witch and the Wardrobe', what is the name of the great lion?",
+"options": [
+"Mufasa",
+"Simba",
+"Elsa",
+"Aslan"
+],
+"answer": 3,
+"fact": "Aslan rules the land of Narnia.",
+"year": 1950,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-003",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'Winnie-the-Pooh', which gloomy friend is a donkey who famously loses his tail?",
+"options": [
+"Kanga",
+"Eeyore",
+"Owl",
+"Tigger"
+],
+"answer": 1,
+"fact": "In the book, Owl was using Eeyore's lost tail as a bell-pull until Pooh spotted it.",
+"year": 1926,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-004",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Dr. Seuss's 1957 book, which grumpy green creature tries to steal Christmas?",
+"options": [
+"The Lorax",
+"Horton",
+"The Grinch",
+"Yertle"
+],
+"answer": 2,
+"fact": "His heart famously grows three sizes by the end of the story.",
+"year": 1957,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-005",
+"category": "arts",
+"difficulty": "easy",
+"question": "Who wrote 'The Lord of the Rings'?",
+"options": [
+"C. S. Lewis",
+"J. R. R. Tolkien",
+"Terry Pratchett",
+"George R. R. Martin"
+],
+"answer": 1,
+"fact": "Tolkien was a professor at Oxford and a close friend of C. S. Lewis.",
+"year": 1954,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-006",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Roman myth, which god is the king of the gods and the equivalent of the Greek Zeus?",
+"options": [
+"Mars",
+"Neptune",
+"Jupiter",
+"Apollo"
+],
+"answer": 2,
+"fact": "The largest planet in our solar system is named after him.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-007",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which Greek god rules the sea and carries a trident?",
+"options": [
+"Zeus",
+"Poseidon",
+"Hades",
+"Apollo"
+],
+"answer": 1,
+"fact": "His Roman counterpart is Neptune.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-008",
+"category": "arts",
+"difficulty": "easy",
+"question": "How many keys does a standard modern piano have?",
+"options": [
+"76",
+"92",
+"100",
+"88"
+],
+"answer": 3,
+"fact": "Fifty-two white keys and thirty-six black keys make up the 88.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-009",
+"category": "arts",
+"difficulty": "easy",
+"question": "Who is Sherlock Holmes's loyal friend and chronicler?",
+"options": [
+"Dr. John Watson",
+"Inspector Lestrade",
+"Professor Moriarty",
+"Mycroft Holmes"
+],
+"answer": 0,
+"fact": "Watson narrates most of Arthur Conan Doyle's Holmes stories.",
+"year": 1887,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-010",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'Peter Pan', what is the name of the fairy who flies alongside Peter?",
+"options": [
+"Tinker Bell",
+"Tiger Lily",
+"Titania",
+"Wendy"
+],
+"answer": 0,
+"fact": "She first appeared in J. M. Barrie's 1904 stage play.",
+"year": 1904,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-011",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which short Japanese poem form is traditionally written in three lines of 5, 7 and 5 sound units?",
+"options": [
+"Limerick",
+"Ballad",
+"Haiku",
+"Ode"
+],
+"answer": 2,
+"fact": "Haiku often refer to nature or a particular season.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-012",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who wrote the opera 'The Magic Flute'?",
+"options": [
+"Wolfgang Amadeus Mozart",
+"Giuseppe Verdi",
+"Joseph Haydn",
+"Gioachino Rossini"
+],
+"answer": 0,
+"fact": "It premiered in Vienna in 1791, just months before Mozart died.",
+"year": 1791,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-013",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who wrote 'Lord of the Flies', about schoolboys stranded on an island?",
+"options": [
+"George Orwell",
+"Aldous Huxley",
+"William Golding",
+"Graham Greene"
+],
+"answer": 2,
+"fact": "Golding won the Nobel Prize in Literature in 1983.",
+"year": 1954,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-014",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who wrote 'Of Mice and Men'?",
+"options": [
+"John Steinbeck",
+"Ernest Hemingway",
+"William Faulkner",
+"Sinclair Lewis"
+],
+"answer": 0,
+"fact": "The title comes from a line in a Robert Burns poem.",
+"year": 1937,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-015",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which city is home to the Prado Museum, one of the world's great art galleries?",
+"options": [
+"Barcelona",
+"Seville",
+"Lisbon",
+"Madrid"
+],
+"answer": 3,
+"fact": "The Prado is known for its collection of Spanish masters such as Goya and Velázquez.",
+"year": 1819,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-016",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Canadian short-story writer won the 2013 Nobel Prize in Literature?",
+"options": [
+"Margaret Atwood",
+"Carol Shields",
+"Mavis Gallant",
+"Alice Munro"
+],
+"answer": 3,
+"fact": "Many of her stories are set in small-town southwestern Ontario.",
+"year": 2013,
+"sub": null,
+"canada": true
+},
+{
+"id": "b2art-017",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Canadian author wrote the novel 'The English Patient'?",
+"options": [
+"Michael Ondaatje",
+"Margaret Atwood",
+"Mordecai Richler",
+"Robertson Davies"
+],
+"answer": 0,
+"fact": "It shared the 1992 Booker Prize and became a 1996 film that won Best Picture.",
+"year": 1992,
+"sub": null,
+"canada": true
+},
+{
+"id": "b2art-018",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who wrote 'The Little Prince'?",
+"options": [
+"Victor Hugo",
+"Jules Verne",
+"Albert Camus",
+"Antoine de Saint-Exupéry"
+],
+"answer": 3,
+"fact": "The author was also a pilot, and the book is among the most translated ever published.",
+"year": 1943,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-019",
+"category": "arts",
+"difficulty": "medium",
+"question": "To which instrument family does the saxophone belong?",
+"options": [
+"Brass",
+"Percussion",
+"Woodwind",
+"Strings"
+],
+"answer": 2,
+"fact": "It is made of brass but plays with a single reed, and was invented by Adolphe Sax.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2art-020",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Surrealist painted 'The Son of Man', with a green apple hiding the man's face?",
+"options": [
+"Salvador Dalí",
+"René Magritte",
+"Max Ernst",
+"Joan Miró"
+],
+"answer": 1,
+"fact": "Magritte was Belgian and famous for his bowler-hatted men.",
+"year": 1964,
+"sub": null,
+"canada": false
+},
+{
 "id": "ezart-001",
 "category": "arts",
 "difficulty": "easy",
@@ -3125,6 +3465,414 @@
 "fact": "Her identity was leaked in 2013, a few months after 'The Cuckoo's Calling' came out.",
 "year": null,
 "sub": null,
+"canada": false
+},
+{
+"id": "dis-001",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In DuckTales, which tightfisted duck is the great-uncle of Huey, Dewey and Louie?",
+"options": [
+"Scrooge McDuck",
+"Donald Duck",
+"Gyro Gearloose",
+"Launchpad McQuack"
+],
+"answer": 0,
+"fact": "Donald is their uncle, and Scrooge is Donald's uncle.",
+"year": 1987,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "dis-002",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In which city was Walt Disney born in 1901?",
+"options": [
+"Kansas City",
+"Chicago",
+"Marceline",
+"Los Angeles"
+],
+"answer": 1,
+"fact": "Marceline, Missouri, where he spent part of his childhood, is said to have inspired Main Street, U.S.A.",
+"year": 1901,
+"sub": "celebs",
+"canada": false
+},
+{
+"id": "dis-003",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "The 2003 film Pirates of the Caribbean: The Curse of the Black Pearl was inspired by what?",
+"options": [
+"A Disney comic strip",
+"A Robert Louis Stevenson novel",
+"A Disney theme park ride",
+"A 1950s TV series"
+],
+"answer": 2,
+"fact": "The ride opened at Disneyland in 1967.",
+"year": 2003,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-004",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which singer's name did John Travolta famously mangle when introducing 'Let It Go' at the 2014 Oscars?",
+"options": [
+"Kristen Bell",
+"Adele",
+"Kelly Clarkson",
+"Idina Menzel"
+],
+"answer": 3,
+"fact": "He called her 'Adele Dazeem'; the song won Best Original Song that night.",
+"year": 2014,
+"sub": "music",
+"canada": false
+},
+{
+"id": "dis-006",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which character did Walt Disney create in 1927 before Mickey, only for Disney to regain the rights in 2006?",
+"options": [
+"Felix the Cat",
+"Oswald the Lucky Rabbit",
+"Krazy Kat",
+"Mortimer Mouse"
+],
+"answer": 1,
+"fact": "Disney got him back in a deal that sent sportscaster Al Michaels to NBC.",
+"year": 1927,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-007",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What is the name of the rat who dreams of being a chef in Pixar's Ratatouille?",
+"options": [
+"Linguini",
+"Emile",
+"Remy",
+"Skinner"
+],
+"answer": 2,
+"fact": "Linguini is the human kitchen worker he teams up with.",
+"year": 2007,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-008",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Disney's first theme park outside the United States, opened in 1983, is in which country?",
+"options": [
+"France",
+"China",
+"United Kingdom",
+"Japan"
+],
+"answer": 3,
+"fact": "Euro Disney in France followed in 1992.",
+"year": 1983,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-009",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Zootopia, which slow-moving animals work at the DMV?",
+"options": [
+"Sloths",
+"Tortoises",
+"Koalas",
+"Manatees"
+],
+"answer": 0,
+"fact": "One of them is named Flash, a joke built on his sluggishness.",
+"year": 2016,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-010",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Pixar's Turning Red, about teen Mei Lee and her red panda transformation, is set in which Canadian city?",
+"options": [
+"Vancouver",
+"Toronto",
+"Montreal",
+"Ottawa"
+],
+"answer": 1,
+"fact": "Director Domee Shi grew up in Toronto.",
+"year": 2022,
+"sub": "film",
+"canada": true
+},
+{
+"id": "dis-011",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Mickey Mouse's official birthday, November 18, 1928, marks the premiere of which cartoon?",
+"options": [
+"Plane Crazy",
+"The Gallopin' Gaucho",
+"Steamboat Willie",
+"The Karnival Kid"
+],
+"answer": 2,
+"fact": "Plane Crazy was made earlier but reached general release afterwards.",
+"year": 1928,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-012",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What is the name of Kristoff's reindeer companion in Frozen?",
+"options": [
+"Rudolph",
+"Maximus",
+"Bullseye",
+"Sven"
+],
+"answer": 3,
+"fact": "Kristoff often speaks for Sven in a goofy voice, a running gag in the film.",
+"year": 2013,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-013",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "How many 'happy haunts' does Disney's Haunted Mansion claim to house?",
+"options": [
+"999",
+"666",
+"777",
+"1,001"
+],
+"answer": 0,
+"fact": "The ride's spiel says there is room for a thousand; Disneyland's opened in 1969.",
+"year": 1969,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-014",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who voiced the demigod Maui in Disney's Moana?",
+"options": [
+"Jason Momoa",
+"Dwayne Johnson",
+"Taika Waititi",
+"Chris Hemsworth"
+],
+"answer": 1,
+"fact": "Maui's big song in the film is 'You're Welcome'.",
+"year": 2016,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-015",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which singer-songwriter wrote 'You've Got a Friend in Me' for Toy Story?",
+"options": [
+"Phil Collins",
+"Elton John",
+"Randy Newman",
+"Alan Menken"
+],
+"answer": 2,
+"fact": "Newman also scored Monsters, Inc. and won an Oscar for 'If I Didn't Have You'.",
+"year": 1995,
+"sub": "music",
+"canada": false
+},
+{
+"id": "dis-016",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Encanto (2021) is set in which country?",
+"options": [
+"Mexico",
+"Brazil",
+"Peru",
+"Colombia"
+],
+"answer": 3,
+"fact": "Mexico is the setting of Pixar's Coco, not Encanto.",
+"year": 2021,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-017",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actor played basketball star Troy Bolton in High School Musical?",
+"options": [
+"Zac Efron",
+"Corbin Bleu",
+"Lucas Grabeel",
+"Cole Sprouse"
+],
+"answer": 0,
+"fact": "The 2006 TV movie led to two sequels, the last released in cinemas in 2008.",
+"year": 2006,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "dis-018",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who played Miley's dad, Robby Ray Stewart, on Hannah Montana?",
+"options": [
+"Kenny Rogers",
+"Billy Ray Cyrus",
+"Tim McGraw",
+"Brad Paisley"
+],
+"answer": 1,
+"fact": "He is Miley Cyrus's real-life father and had a 1992 hit with 'Achy Breaky Heart'.",
+"year": 2006,
+"sub": "tv",
+"canada": false
+},
+{
+"id": "dis-019",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which park was the first to open at Walt Disney World, in 1971?",
+"options": [
+"Epcot",
+"Hollywood Studios",
+"Magic Kingdom",
+"Animal Kingdom"
+],
+"answer": 2,
+"fact": "Epcot followed in 1982.",
+"year": 1971,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-020",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Sleeping Beauty (1959), what does Maleficent turn into for the final battle?",
+"options": [
+"A raven",
+"A giant serpent",
+"A wolf",
+"A dragon"
+],
+"answer": 3,
+"fact": "Prince Phillip slays the dragon with the Sword of Truth, enchanted by the three good fairies.",
+"year": 1959,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-021",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who voiced the Genie in Disney's 1992 film Aladdin?",
+"options": [
+"Robin Williams",
+"Jim Carrey",
+"Eddie Murphy",
+"Mike Myers"
+],
+"answer": 0,
+"fact": "Williams also voiced the Peddler who tells the story at the very start of the film.",
+"year": 1992,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-022",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which 1989 film is usually credited with launching the 'Disney Renaissance'?",
+"options": [
+"Oliver & Company",
+"The Little Mermaid",
+"Beauty and the Beast",
+"The Rescuers Down Under"
+],
+"answer": 1,
+"fact": "Beauty and the Beast followed in 1991.",
+"year": 1989,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-023",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actress played Mary Poppins in Disney's 1964 film?",
+"options": [
+"Audrey Hepburn",
+"Maggie Smith",
+"Julie Andrews",
+"Emily Blunt"
+],
+"answer": 2,
+"fact": "She won the Best Actress Oscar for the role.",
+"year": 1964,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-024",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which princess's castle stands at the centre of the Magic Kingdom at Walt Disney World?",
+"options": [
+"Sleeping Beauty",
+"Belle",
+"Snow White",
+"Cinderella"
+],
+"answer": 3,
+"fact": "Sleeping Beauty Castle is the one at Disneyland in California.",
+"year": 1971,
+"sub": "film",
+"canada": false
+},
+{
+"id": "dis-025",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actress starred as the title character in the Disney Channel series Lizzie McGuire?",
+"options": [
+"Hilary Duff",
+"Lindsay Lohan",
+"Selena Gomez",
+"Amanda Bynes"
+],
+"answer": 0,
+"fact": "The show premiered in 2001 and led to a 2003 movie.",
+"year": 2001,
+"sub": "tv",
 "canada": false
 },
 {
@@ -7310,6 +8058,278 @@
 "canada": false
 },
 {
+"id": "b2geo-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which US state is officially nicknamed 'The Sunshine State'?",
+"options": [
+"Florida",
+"California",
+"Hawaii",
+"Arizona"
+],
+"answer": 0,
+"fact": "Florida's legislature made 'The Sunshine State' its official nickname in 1970.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2geo-002",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the capital of Saskatchewan?",
+"options": [
+"Saskatoon",
+"Moose Jaw",
+"Winnipeg",
+"Regina"
+],
+"answer": 3,
+"fact": "Regina is Latin for 'queen' and was named in honour of Queen Victoria.",
+"year": null,
+"sub": null,
+"canada": true
+},
+{
+"id": "b2geo-003",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital of Kenya?",
+"options": [
+"Mombasa",
+"Nairobi",
+"Kampala",
+"Dar es Salaam"
+],
+"answer": 1,
+"fact": "Nairobi National Park sits right next to the city, so lions roam within sight of skyscrapers.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2geo-004",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the capital of Nigeria?",
+"options": [
+"Lagos",
+"Abuja",
+"Kano",
+"Accra"
+],
+"answer": 1,
+"fact": "Abuja replaced the much bigger Lagos as the capital in 1991.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2geo-005",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which is the smallest of the world's five oceans?",
+"options": [
+"Arctic Ocean",
+"Southern Ocean",
+"Indian Ocean",
+"Atlantic Ocean"
+],
+"answer": 0,
+"fact": "Much of the Arctic Ocean is covered by sea ice.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2geo-006",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country is the largest in the world by area?",
+"options": [
+"Canada",
+"China",
+"United States",
+"Russia"
+],
+"answer": 3,
+"fact": "Russia spans 11 time zones.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2geo-007",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which river flows through the city of Rome?",
+"options": [
+"Arno",
+"Po",
+"Tiber",
+"Danube"
+],
+"answer": 2,
+"fact": "According to legend, Rome was founded on the banks of the Tiber.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2geo-008",
+"category": "geography",
+"difficulty": "easy",
+"question": "Halifax is the capital of which Canadian province?",
+"options": [
+"New Brunswick",
+"Newfoundland and Labrador",
+"Prince Edward Island",
+"Nova Scotia"
+],
+"answer": 3,
+"fact": "Nova Scotia is Latin for 'New Scotland'.",
+"year": null,
+"sub": null,
+"canada": true
+},
+{
+"id": "b2geo-009",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Kalahari Desert covers most of which country?",
+"options": [
+"Botswana",
+"Namibia",
+"Angola",
+"Zambia"
+],
+"answer": 0,
+"fact": "About 70% of Botswana is Kalahari, which is mostly semi-arid sandy savanna rather than bare dunes.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2geo-010",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which mighty river flows through New Orleans on its way to the Gulf of Mexico?",
+"options": [
+"Missouri",
+"Ohio",
+"Mississippi",
+"Colorado"
+],
+"answer": 2,
+"fact": "Its name comes from an Ojibwe phrase meaning 'great river'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2geo-011",
+"category": "geography",
+"difficulty": "medium",
+"question": "Mount Fuji sits on which of Japan's four main islands?",
+"options": [
+"Hokkaido",
+"Kyushu",
+"Shikoku",
+"Honshu"
+],
+"answer": 3,
+"fact": "Honshu is Japan's largest island and is home to Tokyo.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2geo-015",
+"category": "geography",
+"difficulty": "easy",
+"question": "The island nation of the Maldives lies in which ocean?",
+"options": [
+"Pacific Ocean",
+"Indian Ocean",
+"Atlantic Ocean",
+"Arctic Ocean"
+],
+"answer": 1,
+"fact": "The Maldives is one of the lowest-lying countries on Earth.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2geo-016",
+"category": "geography",
+"difficulty": "easy",
+"question": "Yosemite, Joshua Tree and Sequoia national parks are all in which US state?",
+"options": [
+"Arizona",
+"Utah",
+"California",
+"Colorado"
+],
+"answer": 2,
+"fact": "Sequoia's General Sherman is the world's largest tree by volume.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2geo-018",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which of these South American countries has no coastline at all?",
+"options": [
+"Peru",
+"Bolivia",
+"Chile",
+"Ecuador"
+],
+"answer": 1,
+"fact": "Bolivia lost its Pacific coastline to Chile in the War of the Pacific (1879-1884).",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2geo-019",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which Great Lake lies entirely within the United States?",
+"options": [
+"Lake Michigan",
+"Lake Superior",
+"Lake Huron",
+"Lake Erie"
+],
+"answer": 0,
+"fact": "The other four Great Lakes are shared with Canada.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2geo-020",
+"category": "geography",
+"difficulty": "easy",
+"question": "In which German city is the famous Oktoberfest held every year?",
+"options": [
+"Berlin",
+"Hamburg",
+"Munich",
+"Frankfurt"
+],
+"answer": 2,
+"fact": "Despite its name, Oktoberfest begins in September and ends in early October.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
 "id": "ezgeo-001",
 "category": "geography",
 "difficulty": "easy",
@@ -10332,6 +11352,295 @@
 "answer": 0,
 "fact": "He took the oath on the balcony of Federal Hall on Wall Street.",
 "year": 1789,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-001",
+"category": "history",
+"difficulty": "easy",
+"question": "Many people escaping slavery on the Underground Railroad found freedom in which country?",
+"options": [
+"Canada",
+"Jamaica",
+"Brazil",
+"Cuba"
+],
+"answer": 0,
+"fact": "Thousands settled in southern Ontario, where Harriet Tubman lived for a time in St. Catharines.",
+"year": null,
+"sub": null,
+"canada": true
+},
+{
+"id": "b2his-002",
+"category": "history",
+"difficulty": "easy",
+"question": "The US banned the sale of alcohol nationwide, an era called Prohibition, beginning in which decade?",
+"options": [
+"1900s",
+"1910s",
+"1930s",
+"1920s"
+],
+"answer": 3,
+"fact": "The 21st Amendment repealed Prohibition in 1933.",
+"year": 1920,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-003",
+"category": "history",
+"difficulty": "easy",
+"question": "Which British queen reigned from 1837 to 1901 and gave her name to an era?",
+"options": [
+"Elizabeth I",
+"Anne",
+"Victoria",
+"Mary I"
+],
+"answer": 2,
+"fact": "Her nine children married into royal families across Europe, earning her the nickname 'grandmother of Europe'.",
+"year": 1837,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-004",
+"category": "history",
+"difficulty": "easy",
+"question": "Which leader proclaimed the People's Republic of China in 1949?",
+"options": [
+"Sun Yat-sen",
+"Chiang Kai-shek",
+"Deng Xiaoping",
+"Mao Zedong"
+],
+"answer": 3,
+"fact": "Chiang Kai-shek's defeated forces retreated to the island of Taiwan.",
+"year": 1949,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-005",
+"category": "history",
+"difficulty": "easy",
+"question": "In 1789, Fletcher Christian led a famous mutiny against Captain William Bligh aboard which ship?",
+"options": [
+"HMS Bounty",
+"HMS Beagle",
+"HMS Victory",
+"HMS Endeavour"
+],
+"answer": 0,
+"fact": "Bligh and 18 loyal men were set adrift; he steered their open boat about 6,700 km to Timor.",
+"year": 1789,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-006",
+"category": "history",
+"difficulty": "easy",
+"question": "The Battle of Gettysburg in 1863 was fought during which war?",
+"options": [
+"American Revolution",
+"War of 1812",
+"Spanish-American War",
+"American Civil War"
+],
+"answer": 3,
+"fact": "Abraham Lincoln delivered his Gettysburg Address there a few months later.",
+"year": 1863,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-007",
+"category": "history",
+"difficulty": "easy",
+"question": "Who led the Soviet Union during World War II?",
+"options": [
+"Vladimir Lenin",
+"Nikita Khrushchev",
+"Joseph Stalin",
+"Leon Trotsky"
+],
+"answer": 2,
+"fact": "Stalin led the USSR from the 1920s until his death in 1953.",
+"year": 1941,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-008",
+"category": "history",
+"difficulty": "easy",
+"question": "Which ancient Greek city-state was famed for its tough warriors and strict military training?",
+"options": [
+"Athens",
+"Corinth",
+"Sparta",
+"Thebes"
+],
+"answer": 2,
+"fact": "Spartan boys began military training at around age seven.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-010",
+"category": "history",
+"difficulty": "easy",
+"question": "Henry VIII belonged to which English royal house?",
+"options": [
+"Stuart",
+"Tudor",
+"Plantagenet",
+"Windsor"
+],
+"answer": 1,
+"fact": "His children Edward VI, Mary I and Elizabeth I all ruled after him.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-011",
+"category": "history",
+"difficulty": "easy",
+"question": "Who was US president for most of World War II?",
+"options": [
+"Harry Truman",
+"Franklin D. Roosevelt",
+"Herbert Hoover",
+"Dwight Eisenhower"
+],
+"answer": 1,
+"fact": "Roosevelt died in April 1945, just weeks before Germany surrendered.",
+"year": 1941,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-012",
+"category": "history",
+"difficulty": "medium",
+"question": "Who was the last Tsar of Russia, forced to abdicate in 1917?",
+"options": [
+"Alexander III",
+"Nicholas I",
+"Nicholas II",
+"Peter the Great"
+],
+"answer": 2,
+"fact": "His abdication ended more than 300 years of Romanov rule.",
+"year": 1917,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-013",
+"category": "history",
+"difficulty": "medium",
+"question": "Which British king abdicated in 1936 so he could marry American Wallis Simpson?",
+"options": [
+"Edward VIII",
+"George V",
+"George VI",
+"Edward VII"
+],
+"answer": 0,
+"fact": "His younger brother became King George VI.",
+"year": 1936,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-014",
+"category": "history",
+"difficulty": "medium",
+"question": "Which king ruled Britain when the American Revolution began in 1775?",
+"options": [
+"George III",
+"George II",
+"George IV",
+"William IV"
+],
+"answer": 0,
+"fact": "The Declaration of Independence never names him; it attacks 'the present King of Great Britain'.",
+"year": 1775,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-015",
+"category": "history",
+"difficulty": "medium",
+"question": "Which ancient Mesopotamian civilization developed cuneiform, one of the earliest writing systems?",
+"options": [
+"Babylonians",
+"Hittites",
+"Sumerians",
+"Phoenicians"
+],
+"answer": 2,
+"fact": "Cuneiform was pressed into wet clay tablets using a reed stylus.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-016",
+"category": "history",
+"difficulty": "medium",
+"question": "Which city is nicknamed the 'Birthplace of Confederation' for hosting a key 1864 conference?",
+"options": [
+"Ottawa",
+"Charlottetown",
+"Quebec City",
+"Halifax"
+],
+"answer": 1,
+"fact": "Charlottetown is the capital of Prince Edward Island.",
+"year": 1864,
+"sub": null,
+"canada": true
+},
+{
+"id": "b2his-017",
+"category": "history",
+"difficulty": "medium",
+"question": "Which US president completed the 1803 Louisiana Purchase?",
+"options": [
+"John Adams",
+"Thomas Jefferson",
+"James Madison",
+"James Monroe"
+],
+"answer": 1,
+"fact": "The deal roughly doubled the size of the United States.",
+"year": 1803,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2his-018",
+"category": "history",
+"difficulty": "medium",
+"question": "Which English king was executed in 1649 after losing the Civil War?",
+"options": [
+"Charles II",
+"James I",
+"Richard III",
+"Charles I"
+],
+"answer": 3,
+"fact": "England then spent about eleven years without a monarch.",
+"year": 1649,
 "sub": null,
 "canada": false
 },
@@ -16286,6 +17595,329 @@
 "canada": false
 },
 {
+"id": "b2sci-002",
+"category": "science",
+"difficulty": "easy",
+"question": "What is the largest animal alive today?",
+"options": [
+"African elephant",
+"Whale shark",
+"Blue whale",
+"Giraffe"
+],
+"answer": 2,
+"fact": "Blue whales can grow longer than 25 metres.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-003",
+"category": "science",
+"difficulty": "easy",
+"question": "How many legs does an adult insect have?",
+"options": [
+"4",
+"8",
+"6",
+"10"
+],
+"answer": 2,
+"fact": "Spiders have eight legs, so they are arachnids, not insects.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-004",
+"category": "science",
+"difficulty": "easy",
+"question": "What is the name of the galaxy that contains our solar system?",
+"options": [
+"Andromeda",
+"Triangulum",
+"Milky Way",
+"Whirlpool"
+],
+"answer": 2,
+"fact": "Andromeda is the nearest large galaxy to ours.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-005",
+"category": "science",
+"difficulty": "easy",
+"question": "What is the name for the change a caterpillar goes through to become a butterfly?",
+"options": [
+"Mutation",
+"Migration",
+"Hibernation",
+"Metamorphosis"
+],
+"answer": 3,
+"fact": "The caterpillar spends the change inside a chrysalis.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-006",
+"category": "science",
+"difficulty": "easy",
+"question": "Which of these sea creatures is a mammal?",
+"options": [
+"Shark",
+"Seahorse",
+"Stingray",
+"Dolphin"
+],
+"answer": 3,
+"fact": "Dolphins breathe air through a blowhole and nurse their young with milk.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-007",
+"category": "science",
+"difficulty": "easy",
+"question": "Which is the fastest land animal?",
+"options": [
+"Lion",
+"Pronghorn",
+"Ostrich",
+"Cheetah"
+],
+"answer": 3,
+"fact": "Cheetahs can reach roughly 100 km/h in short bursts.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-008",
+"category": "science",
+"difficulty": "easy",
+"question": "How many planets are in our solar system?",
+"options": [
+"8",
+"7",
+"9",
+"10"
+],
+"answer": 0,
+"fact": "Neptune is the farthest of the eight from the Sun.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-009",
+"category": "science",
+"difficulty": "easy",
+"question": "Which animal is the tallest on land?",
+"options": [
+"Elephant",
+"Giraffe",
+"Camel",
+"Moose"
+],
+"answer": 1,
+"fact": "A giraffe has the same number of neck bones as a human: seven.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-010",
+"category": "science",
+"difficulty": "easy",
+"question": "A group of lions is called a what?",
+"options": [
+"Pack",
+"Herd",
+"Pride",
+"Troop"
+],
+"answer": 2,
+"fact": "A pride is usually built around related females.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-011",
+"category": "science",
+"difficulty": "easy",
+"question": "Which of these animals is an omnivore?",
+"options": [
+"Cow",
+"Bear",
+"Lion",
+"Koala"
+],
+"answer": 1,
+"fact": "Brown bears eat berries, roots, fish and more.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-012",
+"category": "science",
+"difficulty": "medium",
+"question": "What is the chemical symbol for sodium?",
+"options": [
+"Na",
+"So",
+"S",
+"Sn"
+],
+"answer": 0,
+"fact": "The symbol comes from natrium, the Latin name for sodium.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-013",
+"category": "science",
+"difficulty": "medium",
+"question": "Which blood vessels carry blood away from the heart?",
+"options": [
+"Veins",
+"Capillaries",
+"Venules",
+"Arteries"
+],
+"answer": 3,
+"fact": "Veins carry blood back toward the heart.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-014",
+"category": "science",
+"difficulty": "medium",
+"question": "How many teeth does a full adult human set have, including wisdom teeth?",
+"options": [
+"28",
+"30",
+"32",
+"36"
+],
+"answer": 2,
+"fact": "Many people have their wisdom teeth removed, so they end up with fewer.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-015",
+"category": "science",
+"difficulty": "medium",
+"question": "What is a baby swan called?",
+"options": [
+"Gosling",
+"Cygnet",
+"Cub",
+"Squab"
+],
+"answer": 1,
+"fact": "Young mute swans are grey-brown before turning white.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-016",
+"category": "science",
+"difficulty": "medium",
+"question": "Who developed the first widely used polio vaccine, announced in 1955?",
+"options": [
+"Jonas Salk",
+"Albert Sabin",
+"Louis Pasteur",
+"Alexander Fleming"
+],
+"answer": 0,
+"fact": "The vaccine was never patented; Salk famously asked, 'Could you patent the sun?'",
+"year": 1955,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-017",
+"category": "science",
+"difficulty": "medium",
+"question": "Which planet takes the least time to orbit the Sun?",
+"options": [
+"Mercury",
+"Venus",
+"Mars",
+"Earth"
+],
+"answer": 0,
+"fact": "A year on Mercury lasts about 88 Earth days.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2sci-018",
+"category": "science",
+"difficulty": "medium",
+"question": "Who was the first Canadian woman in space, flying aboard the shuttle in 1992?",
+"options": [
+"Julie Payette",
+"Roberta Bondar",
+"Sally Ride",
+"Kathryn Sullivan"
+],
+"answer": 1,
+"fact": "Bondar was also the first neurologist to travel into space.",
+"year": 1992,
+"sub": null,
+"canada": true
+},
+{
+"id": "b2sci-019",
+"category": "science",
+"difficulty": "medium",
+"question": "The giant-screen IMAX film format was invented in which country?",
+"options": [
+"United States",
+"Canada",
+"Japan",
+"United Kingdom"
+],
+"answer": 1,
+"fact": "IMAX grew out of the multi-screen films shown at Montreal's Expo 67.",
+"year": 1967,
+"sub": null,
+"canada": true
+},
+{
+"id": "b2sci-020",
+"category": "science",
+"difficulty": "medium",
+"question": "What is the pH of pure water at room temperature?",
+"options": [
+"7",
+"0",
+"5",
+"14"
+],
+"answer": 0,
+"fact": "Below 7 is acidic and above 7 is alkaline.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
 "id": "ezsci-001",
 "category": "science",
 "difficulty": "easy",
@@ -19562,6 +21194,227 @@
 ],
 "answer": 1,
 "fact": "The outer bull ring scores 25, while a single dart in the treble 20 scores even more, at 60.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2spo-001",
+"category": "sports",
+"difficulty": "easy",
+"question": "How many players does each hockey team have on the ice at full strength, including the goalie?",
+"options": [
+"5",
+"7",
+"8",
+"6"
+],
+"answer": 3,
+"fact": "Five skaters plus the goalie is the standard on-ice lineup.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2spo-002",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which racquet sport is played with a shuttlecock?",
+"options": [
+"Squash",
+"Tennis",
+"Badminton",
+"Pickleball"
+],
+"answer": 2,
+"fact": "The sport is named after Badminton House, an English country estate.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2spo-003",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which city hosted the 2016 Summer Olympics?",
+"options": [
+"London",
+"Beijing",
+"Rio de Janeiro",
+"Tokyo"
+],
+"answer": 2,
+"fact": "It was the first Summer Games held in South America.",
+"year": 2016,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2spo-004",
+"category": "sports",
+"difficulty": "easy",
+"question": "How many innings are in a standard regulation baseball game?",
+"options": [
+"9",
+"7",
+"8",
+"10"
+],
+"answer": 0,
+"fact": "Tied games go to extra innings.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2spo-005",
+"category": "sports",
+"difficulty": "easy",
+"question": "A 'purl' stitch is used in which craft?",
+"options": [
+"Knitting",
+"Crochet",
+"Embroidery",
+"Weaving"
+],
+"answer": 0,
+"fact": "Knit and purl are the two basic knitting stitches.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2spo-006",
+"category": "sports",
+"difficulty": "easy",
+"question": "Old Trafford is the home stadium of which English football club?",
+"options": [
+"Manchester United",
+"Manchester City",
+"Liverpool",
+"Chelsea"
+],
+"answer": 0,
+"fact": "The stadium is nicknamed the Theatre of Dreams.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2spo-007",
+"category": "sports",
+"difficulty": "easy",
+"question": "The Grey Cup is awarded for winning the championship of which sport in Canada?",
+"options": [
+"Hockey",
+"Curling",
+"Lacrosse",
+"Canadian football"
+],
+"answer": 3,
+"fact": "It was donated in 1909 by Earl Grey, then Canada's governor general.",
+"year": null,
+"sub": null,
+"canada": true
+},
+{
+"id": "b2spo-011",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which Grand Slam tennis tournament is played on grass?",
+"options": [
+"US Open",
+"French Open",
+"Wimbledon",
+"Australian Open"
+],
+"answer": 2,
+"fact": "Wimbledon is the only one of the four Grand Slam events still played on grass.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2spo-012",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which Canadian city hosted the 1976 Summer Olympics?",
+"options": [
+"Toronto",
+"Montreal",
+"Vancouver",
+"Calgary"
+],
+"answer": 1,
+"fact": "Canada became the first host nation to win no gold medal at its own Summer Games.",
+"year": 1976,
+"sub": null,
+"canada": true
+},
+{
+"id": "b2spo-014",
+"category": "sports",
+"difficulty": "medium",
+"question": "The name of the martial art karate means what in Japanese?",
+"options": [
+"Empty hand",
+"Fighting spirit",
+"Iron fist",
+"Way of the sword"
+],
+"answer": 0,
+"fact": "Karate developed on Okinawa, and its name was once written as 'Chinese hand' before the 'empty hand' characters took over.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2spo-017",
+"category": "sports",
+"difficulty": "medium",
+"question": "Tequila is distilled from which plant?",
+"options": [
+"Sugar cane",
+"Blue agave",
+"Prickly pear",
+"Corn"
+],
+"answer": 1,
+"fact": "Agave is a succulent, not a cactus.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2spo-018",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which tabletop game is famous for its 20-sided dice?",
+"options": [
+"Risk",
+"Catan",
+"Clue",
+"Dungeons & Dragons"
+],
+"answer": 3,
+"fact": "The game was first published in 1974.",
+"year": 1974,
+"sub": null,
+"canada": false
+},
+{
+"id": "b2spo-020",
+"category": "sports",
+"difficulty": "medium",
+"question": "To win a men's Grand Slam singles match, a player must win how many sets?",
+"options": [
+"2",
+"3",
+"4",
+"5"
+],
+"answer": 1,
+"fact": "Matches are best of five sets for men, while women's matches are best of three.",
 "year": null,
 "sub": null,
 "canada": false
