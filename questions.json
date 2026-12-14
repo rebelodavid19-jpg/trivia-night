@@ -1088,6 +1088,74 @@
 "canada": false
 },
 {
+"id": "b1art-035",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Toronto-born poet and classicist won the 2026 Nobel Prize in Literature?",
+"options": [
+"Anne Carson",
+"Margaret Atwood",
+"Michael Ondaatje",
+"Dionne Brand"
+],
+"answer": 0,
+"fact": "The Swedish Academy praised her 'playful dialogue with the classical tradition'; she has translated Sappho.",
+"year": 2026,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1art-036",
+"category": "arts",
+"difficulty": "medium",
+"question": "In 2026, John Lithgow won a Tony playing which famous children's author in the play 'Giant'?",
+"options": [
+"Dr. Seuss",
+"Roald Dahl",
+"A. A. Milne",
+"Maurice Sendak"
+],
+"answer": 1,
+"fact": "It was his third Tony; he won his first 53 years earlier, for his Broadway debut.",
+"year": 2026,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-037",
+"category": "arts",
+"difficulty": "medium",
+"question": "'Maybe Happy Ending', the 2025 Tony winner for Best Musical, is a love story between two what?",
+"options": [
+"Ghosts",
+"Robots",
+"Vampires",
+"Puppets"
+],
+"answer": 1,
+"fact": "Set in near-future Seoul, it began as a Korean musical in 2016 and won six Tonys.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-038",
+"category": "arts",
+"difficulty": "medium",
+"question": "Percival Everett's Pulitzer-winning novel 'James' retells which classic from the enslaved Jim's point of view?",
+"options": [
+"The Adventures of Tom Sawyer",
+"Uncle Tom's Cabin",
+"Adventures of Huckleberry Finn",
+"The Color Purple"
+],
+"answer": 2,
+"fact": "It won the 2025 Pulitzer Prize for Fiction after already taking the National Book Award.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
 "id": "b1art-039",
 "category": "arts",
 "difficulty": "hard",
@@ -1190,6 +1258,57 @@
 "canada": false
 },
 {
+"id": "b1art-045",
+"category": "arts",
+"difficulty": "hard",
+"question": "In 2026, 81-year-old M. John Harrison became the oldest Booker Prize winner. Whose age record did he beat?",
+"options": [
+"Hilary Mantel",
+"Julian Barnes",
+"Kazuo Ishiguro",
+"Margaret Atwood"
+],
+"answer": 3,
+"fact": "Atwood was 79 when she shared the 2019 prize for 'The Testaments' with Bernardine Evaristo.",
+"year": 2026,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1art-046",
+"category": "arts",
+"difficulty": "hard",
+"question": "David Szalay won the 2025 Booker Prize with a novel of which one-word title?",
+"options": [
+"Bone",
+"Flesh",
+"Blood",
+"Skin"
+],
+"answer": 1,
+"fact": "Szalay, who was born in Canada and grew up in London, is the first Hungarian-British author to win it.",
+"year": 2025,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1art-047",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which musical, adapted from an Apple TV+ series spoofing Golden Age musicals, won the 2026 Tony for Best Musical?",
+"options": [
+"The Lost Boys",
+"Titaníque",
+"Schmigadoon!",
+"Two Strangers"
+],
+"answer": 2,
+"fact": "It also won Tonys for its book and score, both by Cinco Paul.",
+"year": 2026,
+"sub": null,
+"canada": false
+},
+{
 "id": "b1art-048",
 "category": "arts",
 "difficulty": "hard",
@@ -1220,6 +1339,23 @@
 "answer": 2,
 "fact": "Sigmund Freud borrowed its story for his idea of the 'Oedipus complex'.",
 "year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1art-050",
+"category": "arts",
+"difficulty": "hard",
+"question": "In 2025, a portrait by which painter sold for $236.4 million, a record for modern art at auction?",
+"options": [
+"Pablo Picasso",
+"Gustav Klimt",
+"Amedeo Modigliani",
+"Egon Schiele"
+],
+"answer": 1,
+"fact": "'Portrait of Elisabeth Lederer' was once on loan to the National Gallery of Canada; only 'Salvator Mundi' had fetched more at auction.",
+"year": 2025,
 "sub": null,
 "canada": false
 },
@@ -3145,6 +3281,23 @@
 "canada": true
 },
 {
+"id": "b1ent-010",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Which Beatles song won the 2025 Grammy for Best Rock Performance?",
+"options": [
+"Free as a Bird",
+"Now and Then",
+"Let It Be",
+"Real Love"
+],
+"answer": 1,
+"fact": "Built from an old John Lennon demo with AI-assisted audio tools, it was accepted by his son Sean Ono Lennon.",
+"year": 2025,
+"sub": "music",
+"canada": false
+},
+{
 "id": "b1ent-011",
 "category": "entertainment",
 "difficulty": "easy",
@@ -3383,6 +3536,23 @@
 "canada": false
 },
 {
+"id": "b1ent-025",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Which Severance actor won the 2025 Emmy for Outstanding Supporting Actor in a Drama Series?",
+"options": [
+"Christopher Walken",
+"Tramell Tillman",
+"John Turturro",
+"Zach Cherry"
+],
+"answer": 1,
+"fact": "Playing Mr. Milchick, he became the first Black actor to win that category.",
+"year": 2025,
+"sub": "tv",
+"canada": false
+},
+{
 "id": "b1ent-026",
 "category": "entertainment",
 "difficulty": "easy",
@@ -3466,6 +3636,125 @@
 "year": 2011,
 "sub": "tv",
 "canada": false
+},
+{
+"id": "b1ent-031",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which film won Best Picture at the 2025 Oscars?",
+"options": [
+"The Brutalist",
+"Wicked",
+"Conclave",
+"Anora"
+],
+"answer": 3,
+"fact": "Director Sean Baker won four Oscars that night, tying Walt Disney's record for one ceremony.",
+"year": 2025,
+"sub": "film",
+"canada": false
+},
+{
+"id": "b1ent-032",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Pixar's Inside Out 2 (2024), which new orange emotion rushes into Riley's head?",
+"options": [
+"Guilt",
+"Panic",
+"Jealousy",
+"Anxiety"
+],
+"answer": 3,
+"fact": "Maya Hawke voices her, and she arrives with fellow newcomers Envy, Ennui and Embarrassment.",
+"year": 2024,
+"sub": "film",
+"canada": false
+},
+{
+"id": "b1ent-033",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Mario Kart World launched in June 2025 alongside which console?",
+"options": [
+"Wii U",
+"Nintendo Switch Lite",
+"Nintendo Switch 2",
+"Nintendo Switch OLED"
+],
+"answer": 2,
+"fact": "It was the first Mario Kart to pack 24 racers into a single race.",
+"year": 2025,
+"sub": "games",
+"canada": false
+},
+{
+"id": "b1ent-034",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which game won Game of the Year at The Game Awards 2025?",
+"options": [
+"Death Stranding 2",
+"Hades II",
+"Clair Obscur: Expedition 33",
+"Hollow Knight: Silksong"
+],
+"answer": 2,
+"fact": "It was the debut game from French studio Sandfall Interactive.",
+"year": 2025,
+"sub": "games",
+"canada": false
+},
+{
+"id": "b1ent-035",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which phrase did Oxford University Press name its 2024 Word of the Year?",
+"options": [
+"Brain rot",
+"Demure",
+"Rizz",
+"Brat"
+],
+"answer": 0,
+"fact": "Oxford traced its first recorded use to Henry David Thoreau's Walden, back in 1854.",
+"year": 2024,
+"sub": "internet",
+"canada": false
+},
+{
+"id": "b1ent-036",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Beyoncé finally won the Grammy for Album of the Year in 2025 with which album?",
+"options": [
+"Renaissance",
+"Lemonade",
+"Cowboy Carter",
+"I Am... Sasha Fierce"
+],
+"answer": 2,
+"fact": "It also won Best Country Album that night.",
+"year": 2025,
+"sub": "music",
+"canada": false
+},
+{
+"id": "b1ent-037",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Seth Rogen series won Outstanding Comedy Series at the 2025 Emmys?",
+"options": [
+"Abbott Elementary",
+"The Studio",
+"Hacks",
+"The Bear"
+],
+"answer": 1,
+"fact": "Vancouver-born Rogen also won Lead Actor, and the show set a record for most Emmy wins by a comedy in one season.",
+"year": 2025,
+"sub": "tv",
+"canada": true
 },
 {
 "id": "b1ent-038",
@@ -6545,6 +6834,91 @@
 "canada": false
 },
 {
+"id": "b1geo-023",
+"category": "geography",
+"difficulty": "medium",
+"question": "In 2024, scientists found what they called the world's largest coral, so big it's visible from space, near which Pacific nation?",
+"options": [
+"Fiji",
+"Solomon Islands",
+"Papua New Guinea",
+"Vanuatu"
+],
+"answer": 1,
+"fact": "The colony is thought to be at least 300 years old and is longer than a blue whale.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-024",
+"category": "geography",
+"difficulty": "hard",
+"question": "In March 2025, A23a, then the world's biggest iceberg, ran aground off which remote British island known for penguins and seals?",
+"options": [
+"Falkland Islands",
+"Tristan da Cunha",
+"South Georgia",
+"Saint Helena"
+],
+"answer": 2,
+"fact": "The berg broke off Antarctica back in 1986 and was about twice the size of Greater London.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-025",
+"category": "geography",
+"difficulty": "medium",
+"question": "Lençóis Maranhenses, white dunes dotted with blue rainwater lagoons, became a UNESCO World Heritage Site in 2024. Which country is it in?",
+"options": [
+"Namibia",
+"Chile",
+"Brazil",
+"Peru"
+],
+"answer": 2,
+"fact": "'Lençóis' means 'bedsheets' in Portuguese, after the rumpled look of the dunes.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-026",
+"category": "geography",
+"difficulty": "medium",
+"question": "The hoiho, crowned New Zealand's Bird of the Year in 2024, is a rare species of what?",
+"options": [
+"Penguin",
+"Parrot",
+"Owl",
+"Pigeon"
+],
+"answer": 0,
+"fact": "Thought to be the world's rarest penguin, its Māori name means 'noise shouter'.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-027",
+"category": "geography",
+"difficulty": "easy",
+"question": "Volcanic eruptions repeatedly forced the evacuation of Grindavík, a fishing town, during 2024. Which country is it in?",
+"options": [
+"Iceland",
+"Norway",
+"Denmark",
+"Sweden"
+],
+"answer": 0,
+"fact": "The nearby Blue Lagoon spa was evacuated too. The peninsula's volcanoes had been quiet for about 800 years before waking in 2021.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
 "id": "b1geo-028",
 "category": "geography",
 "difficulty": "medium",
@@ -6830,6 +7204,40 @@
 "answer": 2,
 "fact": "Brazil is bigger, but the equator runs through its north.",
 "year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1geo-045",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which two Canadian cities hosted matches at the 2026 FIFA World Cup?",
+"options": [
+"Toronto and Montreal",
+"Montreal and Vancouver",
+"Edmonton and Vancouver",
+"Toronto and Vancouver"
+],
+"answer": 3,
+"fact": "Canada hosted 13 games: seven at Vancouver's BC Place and six at Toronto's BMO Field.",
+"year": 2026,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1geo-046",
+"category": "geography",
+"difficulty": "easy",
+"question": "The path of totality of the 12 August 2026 solar eclipse crossed Greenland and Iceland before reaching which other European country?",
+"options": [
+"France",
+"Italy",
+"United Kingdom",
+"Spain"
+],
+"answer": 3,
+"fact": "Bilbao, Zaragoza and Valencia were in the path of totality, but Madrid and Barcelona were just outside it.",
+"year": 2026,
 "sub": null,
 "canada": false
 },
@@ -9618,6 +10026,74 @@
 "answer": 0,
 "fact": "Collins counted over 250,000 uses of 'lockdown' in 2020, up from about 4,000 the year before.",
 "year": 2020,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-023",
+"category": "history",
+"difficulty": "medium",
+"question": "In 2024, the wreck of Quest, the ship on which Ernest Shackleton died, was found off which part of Canada?",
+"options": [
+"Labrador",
+"Vancouver Island",
+"Nova Scotia",
+"Baffin Island"
+],
+"answer": 0,
+"fact": "Shackleton died aboard in 1922; Quest sank in 1962 and was found 390 metres down.",
+"year": 2024,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1his-024",
+"category": "history",
+"difficulty": "hard",
+"question": "In 2024, AI helped students read a charred ancient scroll from a buried villa in which Roman town?",
+"options": [
+"Ostia",
+"Paestum",
+"Herculaneum",
+"Pompeii"
+],
+"answer": 2,
+"fact": "Three students shared a $700,000 prize; the text, probably by Philodemus, discusses music, food and life's pleasures.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-025",
+"category": "history",
+"difficulty": "hard",
+"question": "In 2024, the Stone of Destiny, used in British coronations, went on display at a new museum in which Scottish city?",
+"options": [
+"Edinburgh",
+"Stirling",
+"Perth",
+"Glasgow"
+],
+"answer": 2,
+"fact": "It had been on show at Edinburgh Castle since 1996, and returns to Westminster Abbey for coronations.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1his-026",
+"category": "history",
+"difficulty": "hard",
+"question": "In 2025, Barcelona's Sagrada Família became the world's tallest church, overtaking which German church?",
+"options": [
+"Aachen Cathedral",
+"Ulm Minster",
+"Berlin Cathedral",
+"Cologne Cathedral"
+],
+"answer": 1,
+"fact": "In February 2026, completing the cross atop its central Tower of Jesus Christ brought it to 172.5 metres.",
+"year": 2025,
 "sub": null,
 "canada": false
 },
@@ -15147,6 +15623,23 @@
 "canada": false
 },
 {
+"id": "b1sci-012",
+"category": "science",
+"difficulty": "easy",
+"question": "In April 2026, Jeremy Hansen became the first Canadian to do what?",
+"options": [
+"Walk in space",
+"Command the ISS",
+"Walk on the Moon",
+"Travel around the Moon"
+],
+"answer": 3,
+"fact": "He and his three NASA crewmates on Artemis II travelled farther from Earth than any humans before them.",
+"year": 2026,
+"sub": null,
+"canada": true
+},
+{
 "id": "b1sci-013",
 "category": "science",
 "difficulty": "easy",
@@ -15504,6 +15997,74 @@
 "canada": false
 },
 {
+"id": "b1sci-034",
+"category": "science",
+"difficulty": "medium",
+"question": "In June 2024, which country brought back the first rock samples from the far side of the Moon?",
+"options": [
+"United States",
+"China",
+"India",
+"Japan"
+],
+"answer": 1,
+"fact": "Chang'e-6 landed in the South Pole–Aitken basin, a gigantic ancient crater, and returned about 2 kg of material.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-035",
+"category": "science",
+"difficulty": "medium",
+"question": "Butch Wilmore and Suni Williams flew Boeing's Starliner in 2024 on an 8-day mission. How long did they end up in space?",
+"options": [
+"About 9 months",
+"About 3 weeks",
+"About 2 months",
+"About 18 months"
+],
+"answer": 0,
+"fact": "Starliner problems stranded them on the ISS; they came home on a SpaceX capsule in March 2025, after 286 days.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-036",
+"category": "science",
+"difficulty": "medium",
+"question": "In October 2024, SpaceX caught a returning Super Heavy rocket booster using what?",
+"options": [
+"A giant net",
+"A drone ship at sea",
+"Parachutes and a crane",
+"Mechanical arms on its launch tower"
+],
+"answer": 3,
+"fact": "The tower's arms are nicknamed 'chopsticks', and the catch worked on the very first try.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-037",
+"category": "science",
+"difficulty": "medium",
+"question": "In 2025, Colossal Biosciences unveiled gene-edited pups it said revived which extinct animal?",
+"options": [
+"Woolly mammoth",
+"Dodo",
+"Dire wolf",
+"Tasmanian tiger"
+],
+"answer": 2,
+"fact": "Many experts say Romulus, Remus and Khaleesi are really grey wolves with 20 genetic edits.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
 "id": "b1sci-038",
 "category": "science",
 "difficulty": "medium",
@@ -15566,7 +16127,7 @@
 "Bromine"
 ],
 "answer": 3,
-"fact": "It's one of only two elements that are liquid at room temperature; the other is mercury.",
+"fact": "From Greek 'brômos'. It's a dense, reddish-brown liquid at room temperature that gives off choking, foul-smelling fumes.",
 "year": null,
 "sub": null,
 "canada": false
@@ -15670,6 +16231,57 @@
 "answer": 2,
 "fact": "Roughly 80 million years separate Stegosaurus from T. rex, more than the 66 million between T. rex and us.",
 "year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-048",
+"category": "science",
+"difficulty": "hard",
+"question": "The 2026 Nobel Prize in Physics honoured a giant neutrino detector built where?",
+"options": [
+"In a mine in Japan",
+"In the ice at the South Pole",
+"In Lake Baikal",
+"On the Mediterranean seabed"
+],
+"answer": 1,
+"fact": "Francis Halzen's IceCube fills a cubic kilometre of Antarctic ice with light sensors to catch neutrinos from deep space.",
+"year": 2026,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-049",
+"category": "science",
+"difficulty": "hard",
+"question": "The Nobel committee compared 2025's prize-winning 'metal-organic frameworks' to which magical object?",
+"options": [
+"Mary Poppins's carpet bag",
+"Hermione's handbag",
+"Doctor Who's TARDIS",
+"Aladdin's lamp"
+],
+"answer": 1,
+"fact": "Like her charmed bag, they're small outside but huge inside, able to store gases or pull water from desert air.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1sci-050",
+"category": "science",
+"difficulty": "hard",
+"question": "Comet 3I/ATLAS, spotted in July 2025, made news as only the third known object to come from where?",
+"options": [
+"The Oort Cloud",
+"The Kuiper Belt",
+"The asteroid belt",
+"Outside our solar system"
+],
+"answer": 3,
+"fact": "The first two such interstellar visitors were 'Oumuamua in 2017 and comet Borisov in 2019.",
+"year": 2025,
 "sub": null,
 "canada": false
 },
@@ -18156,6 +18768,23 @@
 "canada": false
 },
 {
+"id": "b1spo-004",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which German coach led Barcelona to a domestic treble of La Liga, Copa del Rey and Spanish Super Cup in 2024-25, his first season?",
+"options": [
+"Jürgen Klopp",
+"Hansi Flick",
+"Thomas Tuchel",
+"Julian Nagelsmann"
+],
+"answer": 1,
+"fact": "Flick had previously won the Champions League with Bayern Munich in 2020.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
 "id": "b1spo-005",
 "category": "sports",
 "difficulty": "hard",
@@ -18207,6 +18836,40 @@
 "canada": false
 },
 {
+"id": "b1spo-008",
+"category": "sports",
+"difficulty": "medium",
+"question": "Arne Slot won the Premier League in his first season as Liverpool manager, 2024-25. Which country is he from?",
+"options": [
+"Germany",
+"Belgium",
+"Netherlands",
+"Denmark"
+],
+"answer": 2,
+"fact": "The title was Liverpool's 20th English top-flight crown, equalling Manchester United's record total.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-009",
+"category": "sports",
+"difficulty": "medium",
+"question": "On deadline day in September 2025, Liverpool broke the British transfer record to sign which striker from Newcastle?",
+"options": [
+"Florian Wirtz",
+"Hugo Ekitike",
+"Victor Osimhen",
+"Alexander Isak"
+],
+"answer": 3,
+"fact": "The fee was £125 million. That same summer Liverpool also signed Florian Wirtz from Bayer Leverkusen for up to £116 million.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
 "id": "b1spo-010",
 "category": "sports",
 "difficulty": "medium",
@@ -18254,6 +18917,23 @@
 "answer": 3,
 "fact": "Norway won the match 12-0 at the tournament in Poland.",
 "year": 2019,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-013",
+"category": "sports",
+"difficulty": "medium",
+"question": "In November 2025, Haaland scored twice in a 4-1 win over Italy to seal Norway's place at its first men's World Cup since which year?",
+"options": [
+"1994",
+"1998",
+"2002",
+"2006"
+],
+"answer": 1,
+"fact": "Haaland scored 16 goals in qualifying as Norway won all eight of their group games.",
+"year": 2025,
 "sub": null,
 "canada": false
 },
@@ -18377,6 +19057,23 @@
 "canada": false
 },
 {
+"id": "b1spo-021",
+"category": "sports",
+"difficulty": "medium",
+"question": "In December 2025, Messi's Inter Miami won their first MLS Cup by beating which team in the final?",
+"options": [
+"LA Galaxy",
+"Vancouver Whitecaps",
+"Columbus Crew",
+"Toronto FC"
+],
+"answer": 1,
+"fact": "Messi set up two goals in a 3-1 win over a Vancouver side featuring German great Thomas Müller.",
+"year": 2025,
+"sub": null,
+"canada": true
+},
+{
 "id": "b1spo-022",
 "category": "sports",
 "difficulty": "easy",
@@ -18390,6 +19087,57 @@
 "answer": 3,
 "fact": "Yamal's family won a UNICEF raffle in their Mataró neighbourhood, earning a photo shoot at Camp Nou.",
 "year": 2007,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-023",
+"category": "sports",
+"difficulty": "easy",
+"question": "Lamine Yamal turned 17 the day before the Euro 2024 final, which Spain won 2-1 against which team?",
+"options": [
+"England",
+"France",
+"Germany",
+"Italy"
+],
+"answer": 0,
+"fact": "He was named the tournament's best young player, after a stunning semi-final goal against France.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-024",
+"category": "sports",
+"difficulty": "medium",
+"question": "Lamine Yamal's goal celebration, forming the numbers 3-0-4 with his fingers, refers to what?",
+"options": [
+"His debut date",
+"His family's flat number",
+"His neighbourhood's postcode",
+"A bus route to training"
+],
+"answer": 2,
+"fact": "They're the last digits of 08304, the postcode of Rocafonda, the Mataró neighbourhood where he grew up.",
+"year": 2024,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-025",
+"category": "sports",
+"difficulty": "medium",
+"question": "Lamine Yamal finished second in the 2025 Ballon d'Or voting. Who won it?",
+"options": [
+"Kylian Mbappé",
+"Raphinha",
+"Mohamed Salah",
+"Ousmane Dembélé"
+],
+"answer": 3,
+"fact": "Yamal won the Kopa Trophy for the best young player for the second year running.",
+"year": 2025,
 "sub": null,
 "canada": false
 },
@@ -18458,6 +19206,108 @@
 "answer": 0,
 "fact": "He won the 2002 World Cup with Brazil while still at São Paulo, before joining AC Milan in 2003.",
 "year": 2001,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-030",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which team beat the Edmonton Oilers in both the 2024 and 2025 Stanley Cup Finals?",
+"options": [
+"Florida Panthers",
+"Dallas Stars",
+"Tampa Bay Lightning",
+"Vegas Golden Knights"
+],
+"answer": 0,
+"fact": "In 2024, Edmonton fought back from 3-0 down in the series before losing Game 7.",
+"year": 2024,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1spo-031",
+"category": "sports",
+"difficulty": "easy",
+"question": "Who scored in overtime as Canada beat the USA 3-2 in the 2025 4 Nations Face-Off final?",
+"options": [
+"Sidney Crosby",
+"Nathan MacKinnon",
+"Mitch Marner",
+"Connor McDavid"
+],
+"answer": 3,
+"fact": "The final was played in Boston, and teammate Nathan MacKinnon was named tournament MVP.",
+"year": 2025,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1spo-032",
+"category": "sports",
+"difficulty": "medium",
+"question": "Canada won its first-ever men's World Cup match in June 2026, thrashing which team 6-0 in Vancouver?",
+"options": [
+"Bosnia and Herzegovina",
+"Belgium",
+"Qatar",
+"Morocco"
+],
+"answer": 2,
+"fact": "Jonathan David scored a hat-trick, six days after Canada drew with Bosnia and Herzegovina in its opening match in Toronto.",
+"year": 2026,
+"sub": null,
+"canada": true
+},
+{
+"id": "b1spo-033",
+"category": "sports",
+"difficulty": "medium",
+"question": "Who won the 2025 Formula One drivers' championship, finishing just two points ahead of Max Verstappen?",
+"options": [
+"Lando Norris",
+"Oscar Piastri",
+"Charles Leclerc",
+"George Russell"
+],
+"answer": 0,
+"fact": "He sealed it by finishing third at the Abu Dhabi finale, giving McLaren its first drivers' title since 2008.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-034",
+"category": "sports",
+"difficulty": "easy",
+"question": "In April 2025, which golfer completed the career Grand Slam by winning the Masters in a playoff?",
+"options": [
+"Jordan Spieth",
+"Phil Mickelson",
+"Rory McIlroy",
+"Brooks Koepka"
+],
+"answer": 2,
+"fact": "He beat Justin Rose on the first playoff hole, becoming only the sixth man to win all four majors.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
+"id": "b1spo-035",
+"category": "sports",
+"difficulty": "hard",
+"question": "In December 2024, 18-year-old Gukesh Dommaraju became the youngest undisputed world chess champion by beating whom?",
+"options": [
+"Magnus Carlsen",
+"Ding Liren",
+"Hikaru Nakamura",
+"Ian Nepomniachtchi"
+],
+"answer": 1,
+"fact": "Gukesh, from India, earned his title shot by winning the 2024 Candidates Tournament in Toronto.",
+"year": 2024,
 "sub": null,
 "canada": false
 },
