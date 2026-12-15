@@ -11107,6 +11107,1242 @@
 ]
 },
 {
+"id": "b5geo-001",
+"category": "geography",
+"difficulty": "medium",
+"question": "Most travellers heading to Machu Picchu start from which Peruvian city, the old Inca capital?",
+"options": [
+"Lima",
+"Cusco",
+"Arequipa",
+"Quito"
+],
+"answer": 1,
+"fact": "Cusco sits high in the Andes at about 3,400 metres, so many visitors rest a day to adjust to the altitude.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-002",
+"category": "geography",
+"difficulty": "easy",
+"question": "The giant Hollywood Sign looks down on which city?",
+"options": [
+"San Francisco",
+"Las Vegas",
+"San Diego",
+"Los Angeles"
+],
+"answer": 3,
+"fact": "It originally read 'Hollywoodland' in 1923, as an advertisement for a housing development.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b5geo-003",
+"category": "geography",
+"difficulty": "easy",
+"question": "Las Vegas, famous for its casinos, is in which US state?",
+"options": [
+"Nevada",
+"Arizona",
+"California",
+"Utah"
+],
+"answer": 0,
+"fact": "The famous Strip is mostly outside the city limits, in the unincorporated town of Paradise.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-004",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Alamo, a mission turned battle site, is a landmark of which Texas city?",
+"options": [
+"Houston",
+"Austin",
+"San Antonio",
+"Dallas"
+],
+"answer": 2,
+"fact": "'Remember the Alamo!' became a rallying cry after the 1836 siege during the Texas Revolution.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b5geo-005",
+"category": "geography",
+"difficulty": "easy",
+"question": "The dramatic Cliffs of Moher, rising from the Atlantic, are in which country?",
+"options": [
+"Scotland",
+"Iceland",
+"Ireland",
+"Wales"
+],
+"answer": 2,
+"fact": "They rise up to about 214 metres above the ocean in County Clare.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b5geo-006",
+"category": "geography",
+"difficulty": "hard",
+"question": "The Orloj, a medieval astronomical clock from 1410, still ticks in the Old Town Square of which city?",
+"options": [
+"Prague",
+"Vienna",
+"Budapest",
+"Kraków"
+],
+"answer": 0,
+"fact": "It is one of the oldest astronomical clocks still working, and crowds gather hourly to watch its figures.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b5geo-007",
+"category": "geography",
+"difficulty": "medium",
+"question": "Ha Long Bay, dotted with thousands of limestone islands, is in which country?",
+"options": [
+"Thailand",
+"Philippines",
+"China",
+"Vietnam"
+],
+"answer": 3,
+"fact": "Its name is usually translated as 'descending dragon'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5geo-008",
+"category": "geography",
+"difficulty": "medium",
+"question": "Cappadocia, famous for 'fairy chimneys' and sunrise hot-air balloon rides, is in which country?",
+"options": [
+"Greece",
+"Turkey",
+"Jordan",
+"Iran"
+],
+"answer": 1,
+"fact": "Wind and rain carved its soft volcanic rock into towering chimney-shaped spires.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b5geo-009",
+"category": "geography",
+"difficulty": "medium",
+"question": "Iguazú Falls, a vast curtain of waterfalls, lies on the border of Brazil and which other country?",
+"options": [
+"Paraguay",
+"Argentina",
+"Uruguay",
+"Bolivia"
+],
+"answer": 1,
+"fact": "Its most dramatic cascade, a U-shaped chasm called the Devil's Throat, sits right on the border.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5geo-010",
+"category": "geography",
+"difficulty": "hard",
+"question": "The Øresund Bridge-Tunnel links Copenhagen, Denmark, with which Swedish city?",
+"options": [
+"Stockholm",
+"Gothenburg",
+"Uppsala",
+"Malmö"
+],
+"answer": 3,
+"fact": "The road and rail link opened in 2000, joining Denmark and Sweden.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b5geo-011",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is 'Big Ben', strictly speaking?",
+"options": [
+"The great bell",
+"The clock tower",
+"The clock face",
+"The Houses of Parliament"
+],
+"answer": 0,
+"fact": "The tower itself was renamed Elizabeth Tower in 2012 for the Queen's Diamond Jubilee.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b5geo-012",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which famous London bridge has two grand towers and opens in the middle to let ships pass?",
+"options": [
+"London Bridge",
+"Westminster Bridge",
+"Tower Bridge",
+"Waterloo Bridge"
+],
+"answer": 2,
+"fact": "Many visitors mistake it for London Bridge, a much plainer bridge a little upstream.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b5geo-013",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which city is nicknamed 'The Big Apple'?",
+"options": [
+"Chicago",
+"Los Angeles",
+"New York City",
+"Boston"
+],
+"answer": 2,
+"fact": "The name was popularized in the 1920s by a horse-racing columnist.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-014",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which city is nicknamed 'The City of Light'?",
+"options": [
+"Paris",
+"Rome",
+"London",
+"Vienna"
+],
+"answer": 0,
+"fact": "Paris earned the name as a centre of Enlightenment learning and for early street lighting.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-015",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which US city is nicknamed 'Music City'?",
+"options": [
+"Memphis",
+"Austin",
+"New Orleans",
+"Nashville"
+],
+"answer": 3,
+"fact": "It is home to the Grand Ole Opry and is the capital of country music.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b5geo-016",
+"category": "geography",
+"difficulty": "medium",
+"question": "The 'running of the bulls' takes place every July in which Spanish city?",
+"options": [
+"Madrid",
+"Pamplona",
+"Seville",
+"Barcelona"
+],
+"answer": 1,
+"fact": "It's part of the San Fermín festival, which runs for about nine days.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-017",
+"category": "geography",
+"difficulty": "hard",
+"question": "Naypyidaw, a purpose-built city, is the capital of which country?",
+"options": [
+"Thailand",
+"Myanmar",
+"Laos",
+"Cambodia"
+],
+"answer": 1,
+"fact": "It replaced Yangon as the capital in the mid-2000s.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-018",
+"category": "geography",
+"difficulty": "hard",
+"question": "What is the official capital of Tanzania?",
+"options": [
+"Dar es Salaam",
+"Arusha",
+"Nairobi",
+"Dodoma"
+],
+"answer": 3,
+"fact": "Dar es Salaam is bigger and better known, but Dodoma is the official capital.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-019",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which city is the official capital of Côte d'Ivoire (Ivory Coast)?",
+"options": [
+"Yamoussoukro",
+"Abidjan",
+"Bouaké",
+"Accra"
+],
+"answer": 0,
+"fact": "Abidjan is the largest city and economic hub, but Yamoussoukro has been the capital since 1983.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-020",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which city is home to the headquarters of the African Union?",
+"options": [
+"Nairobi",
+"Cairo",
+"Addis Ababa",
+"Johannesburg"
+],
+"answer": 2,
+"fact": "Addis Ababa also hosts the UN Economic Commission for Africa.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-021",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the capital of Florida?",
+"options": [
+"Miami",
+"Orlando",
+"Tallahassee",
+"Jacksonville"
+],
+"answer": 2,
+"fact": "It was chosen in 1824 as a midway point between the old cities of St. Augustine and Pensacola.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-022",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital of Texas?",
+"options": [
+"Austin",
+"Houston",
+"Dallas",
+"San Antonio"
+],
+"answer": 0,
+"fact": "Houston and Dallas are bigger, but Austin has been the capital since 1839.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-023",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the capital of the United Arab Emirates?",
+"options": [
+"Dubai",
+"Sharjah",
+"Doha",
+"Abu Dhabi"
+],
+"answer": 3,
+"fact": "Dubai is the best-known city, but Abu Dhabi is the capital.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-025",
+"category": "geography",
+"difficulty": "hard",
+"question": "What is the capital of Nunavut?",
+"options": [
+"Yellowknife",
+"Iqaluit",
+"Whitehorse",
+"Rankin Inlet"
+],
+"answer": 1,
+"fact": "Iqaluit was called Frobisher Bay until 1987.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b5geo-027",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which Canadian lake is the deepest in North America, plunging to about 614 metres?",
+"options": [
+"Great Slave Lake",
+"Lake Superior",
+"Great Bear Lake",
+"Lake Winnipeg"
+],
+"answer": 0,
+"fact": "Its deepest spot is in Christie Bay, and it lies in the Northwest Territories.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"nature"
+]
+},
+{
+"id": "b5geo-028",
+"category": "geography",
+"difficulty": "medium",
+"question": "The scenic Cabot Trail loops around the highlands of Cape Breton Island in which province?",
+"options": [
+"New Brunswick",
+"Prince Edward Island",
+"Nova Scotia",
+"Newfoundland and Labrador"
+],
+"answer": 2,
+"fact": "The loop is roughly 300 kilometres long.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b5geo-029",
+"category": "geography",
+"difficulty": "medium",
+"question": "How many points does the maple leaf on Canada's flag have?",
+"options": [
+"9",
+"13",
+"11",
+"15"
+],
+"answer": 2,
+"fact": "The leaf was originally drawn with 13 points, then simplified to 11 so it reads clearly from afar or in wind.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"flags"
+]
+},
+{
+"id": "b5geo-030",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country produces roughly three-quarters of the world's maple syrup?",
+"options": [
+"Canada",
+"United States",
+"Russia",
+"Finland"
+],
+"answer": 0,
+"fact": "Quebec alone produces about 90 percent of Canada's maple syrup.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"food"
+]
+},
+{
+"id": "b5geo-031",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which Canadian city hosts the Stampede, billed as 'The Greatest Outdoor Show on Earth'?",
+"options": [
+"Edmonton",
+"Regina",
+"Winnipeg",
+"Calgary"
+],
+"answer": 3,
+"fact": "The rodeo and festival take over the city every July.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b5geo-032",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country's flag is a red circle on a plain white background?",
+"options": [
+"South Korea",
+"Japan",
+"Bangladesh",
+"Palau"
+],
+"answer": 1,
+"fact": "Its Japanese name, Hinomaru, means 'circle of the sun'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b5geo-033",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country's flag shows an eagle perched on a cactus, holding a snake?",
+"options": [
+"Egypt",
+"Mexico",
+"Albania",
+"Peru"
+],
+"answer": 1,
+"fact": "The scene echoes an Aztec legend about the founding of Tenochtitlan.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"flags"
+]
+},
+{
+"id": "b5geo-034",
+"category": "geography",
+"difficulty": "medium",
+"question": "A green cedar tree sits in the middle of the flag of which country?",
+"options": [
+"Syria",
+"Cyprus",
+"Jordan",
+"Lebanon"
+],
+"answer": 3,
+"fact": "Cedars of Lebanon are a national symbol, and the trees are mentioned many times in the Bible.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b5geo-035",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which country's flag has sky-blue and white horizontal stripes with a golden sun in the middle?",
+"options": [
+"Argentina",
+"Uruguay",
+"Guatemala",
+"Honduras"
+],
+"answer": 0,
+"fact": "The sun, called the Sun of May, also appears in the corner of Uruguay's flag.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b5geo-036",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which UK nation's flag features a red dragon?",
+"options": [
+"Scotland",
+"Northern Ireland",
+"Wales",
+"England"
+],
+"answer": 2,
+"fact": "Wales is the one UK nation not represented on the Union Jack.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b5geo-037",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country's flag is a yellow cross on a blue background?",
+"options": [
+"Norway",
+"Finland",
+"Sweden",
+"Ukraine"
+],
+"answer": 2,
+"fact": "Its off-centre cross design inspired the flags of its Nordic neighbours.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b5geo-038",
+"category": "geography",
+"difficulty": "easy",
+"question": "How many stripes are on the flag of the United States?",
+"options": [
+"13",
+"10",
+"15",
+"50"
+],
+"answer": 0,
+"fact": "The stripes stand for the original thirteen colonies; the 50 stars stand for the states.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b5geo-039",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country's flag is made of vertical blue, white and red stripes?",
+"options": [
+"Netherlands",
+"Russia",
+"Luxembourg",
+"France"
+],
+"answer": 3,
+"fact": "The Netherlands, Russia and Luxembourg use similar colours, but in horizontal stripes.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b5geo-040",
+"category": "geography",
+"difficulty": "easy",
+"question": "In which direction does the Nile flow?",
+"options": [
+"South",
+"North",
+"East",
+"West"
+],
+"answer": 1,
+"fact": "It rises in East Africa and empties into the Mediterranean Sea after crossing Egypt.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5geo-041",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which is the world's largest freshwater lake by surface area?",
+"options": [
+"Lake Victoria",
+"Lake Superior",
+"Lake Baikal",
+"Lake Huron"
+],
+"answer": 1,
+"fact": "Shared by Canada and the US, it is the biggest Great Lake by area, volume and depth.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5geo-042",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which desert along Namibia's Atlantic coast is home to some of the tallest sand dunes on Earth?",
+"options": [
+"Kalahari Desert",
+"Sahara Desert",
+"Gobi Desert",
+"Namib Desert"
+],
+"answer": 3,
+"fact": "Its name means 'vast place', and it is thought to be among the world's oldest deserts.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5geo-043",
+"category": "geography",
+"difficulty": "easy",
+"question": "Greenland, the huge Arctic island, belongs to which country?",
+"options": [
+"Denmark",
+"Norway",
+"Iceland",
+"Canada"
+],
+"answer": 0,
+"fact": "Greenland governs most of its own affairs but remains part of the Kingdom of Denmark.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-044",
+"category": "geography",
+"difficulty": "medium",
+"question": "Zanzibar, the 'Spice Island' off East Africa, is part of which country?",
+"options": [
+"Kenya",
+"Mozambique",
+"Tanzania",
+"Somalia"
+],
+"answer": 2,
+"fact": "It joined mainland Tanganyika in 1964 to form Tanzania.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5geo-046",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Great Salt Lake, much saltier than the ocean, is in which US state?",
+"options": [
+"Utah",
+"Nevada",
+"Idaho",
+"Colorado"
+],
+"answer": 0,
+"fact": "Its salinity is far higher than the ocean's, and its size varies with rainfall and snowmelt.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5geo-047",
+"category": "geography",
+"difficulty": "medium",
+"question": "Clear, blue Lake Tahoe straddles the border between which two US states?",
+"options": [
+"California and Oregon",
+"Nevada and Utah",
+"Oregon and Washington",
+"California and Nevada"
+],
+"answer": 3,
+"fact": "It is famous for its exceptionally clear water and for nearby ski resorts.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5geo-048",
+"category": "geography",
+"difficulty": "easy",
+"question": "Mount Everest is part of which mountain range?",
+"options": [
+"Karakoram",
+"Himalayas",
+"Andes",
+"Alps"
+],
+"answer": 1,
+"fact": "'Himalaya' comes from Sanskrit words meaning 'abode of snow'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5geo-049",
+"category": "geography",
+"difficulty": "easy",
+"question": "Death Valley, one of the hottest places on Earth, is mostly in which US state?",
+"options": [
+"Nevada",
+"California",
+"Arizona",
+"Utah"
+],
+"answer": 1,
+"fact": "Its Badwater Basin, about 86 metres below sea level, is the lowest point in North America.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5geo-050",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which Pacific island nation's territory straddles both the equator and the 180th meridian, placing it in all four hemispheres?",
+"options": [
+"Fiji",
+"Tonga",
+"Papua New Guinea",
+"Kiribati"
+],
+"answer": 3,
+"fact": "Its 33 islands are scattered across the equator and the 180th meridian, so it has land in the north, south, east and west.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-051",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which country is famous for being long and skinny, stretching about 4,300 km north to south?",
+"options": [
+"Chile",
+"Argentina",
+"Norway",
+"Italy"
+],
+"answer": 0,
+"fact": "It averages only about 175 km wide.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-052",
+"category": "geography",
+"difficulty": "hard",
+"question": "By its official national count, which country has the most islands in the world?",
+"options": [
+"Indonesia",
+"Philippines",
+"Sweden",
+"Canada"
+],
+"answer": 2,
+"fact": "Statistics Sweden counted about 267,570 islands, though fewer than 1,000 are inhabited; counting methods vary by country.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-054",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country is most famous for its dramatic fjords, such as Geirangerfjord?",
+"options": [
+"Norway",
+"Sweden",
+"Denmark",
+"Finland"
+],
+"answer": 0,
+"fact": "The word 'fjord' itself comes from Norwegian.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5geo-055",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which island country was called Ceylon until 1972?",
+"options": [
+"Maldives",
+"Madagascar",
+"Indonesia",
+"Sri Lanka"
+],
+"answer": 3,
+"fact": "Its tea is still sold around the world as 'Ceylon tea'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-056",
+"category": "geography",
+"difficulty": "medium",
+"question": "The African kingdom of Eswatini was known by what name until 2018?",
+"options": [
+"Basutoland",
+"Swaziland",
+"Bechuanaland",
+"Rhodesia"
+],
+"answer": 1,
+"fact": "King Mswati III announced the change as the country marked 50 years of independence.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-057",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which US state is nicknamed the 'Peach State'?",
+"options": [
+"South Carolina",
+"Georgia",
+"Florida",
+"Alabama"
+],
+"answer": 1,
+"fact": "Georgia's license plates have long featured a peach.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5geo-058",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which country is home to the world's largest population of feral camels, descended from escaped pack animals?",
+"options": [
+"Saudi Arabia",
+"Egypt",
+"Mongolia",
+"Australia"
+],
+"answer": 3,
+"fact": "Camels were imported in the 1800s to haul goods across the outback; escaped animals went feral.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
+"id": "b5geo-059",
+"category": "geography",
+"difficulty": "medium",
+"question": "Old Faithful geyser, in Yellowstone National Park, is in which US state?",
+"options": [
+"Wyoming",
+"Montana",
+"Idaho",
+"Colorado"
+],
+"answer": 0,
+"fact": "Yellowstone spills into Montana and Idaho and is widely called the world's first national park (1872).",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5geo-060",
+"category": "geography",
+"difficulty": "medium",
+"question": "Each year, huge herds of wildebeest cross the Mara River in the Maasai Mara reserve. In which country is it?",
+"options": [
+"Tanzania",
+"Uganda",
+"Kenya",
+"Botswana"
+],
+"answer": 2,
+"fact": "The herds usually cross between roughly July and October.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
+"id": "b5geo-061",
+"category": "geography",
+"difficulty": "medium",
+"question": "Kruger National Park, a top safari spot for the 'Big Five', is in which country?",
+"options": [
+"Namibia",
+"Zimbabwe",
+"South Africa",
+"Zambia"
+],
+"answer": 2,
+"fact": "The Big Five are the lion, leopard, elephant, rhino and buffalo.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
+"id": "b5geo-062",
+"category": "geography",
+"difficulty": "hard",
+"question": "Svalbard, an Arctic archipelago with plenty of polar bears and a famous seed vault, belongs to which country?",
+"options": [
+"Norway",
+"Russia",
+"Denmark",
+"Iceland"
+],
+"answer": 0,
+"fact": "Its main town, Longyearbyen, is one of the world's northernmost settlements.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
+"id": "b5geo-063",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which British Overseas Territory is home to Europe's only wild monkeys, the Barbary macaques?",
+"options": [
+"Bermuda",
+"Falkland Islands",
+"Cayman Islands",
+"Gibraltar"
+],
+"answer": 3,
+"fact": "Local legend says the Rock will stay British as long as the macaques live there.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
+"id": "b5geo-064",
+"category": "geography",
+"difficulty": "hard",
+"question": "The Sundarbans mangrove forest, a famous home of Bengal tigers, spans India and which other country?",
+"options": [
+"Myanmar",
+"Bangladesh",
+"Sri Lanka",
+"Nepal"
+],
+"answer": 1,
+"fact": "It sits where the Ganges delta meets the Bay of Bengal, and is a UNESCO World Heritage Site.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
+"id": "b5geo-065",
+"category": "geography",
+"difficulty": "easy",
+"question": "The mighty Amazon River empties into which ocean?",
+"options": [
+"Pacific Ocean",
+"Atlantic Ocean",
+"Indian Ocean",
+"Arctic Ocean"
+],
+"answer": 1,
+"fact": "It carries more water than any other river on Earth.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5geo-067",
+"category": "geography",
+"difficulty": "easy",
+"question": "The flightless kiwi bird is native to which country?",
+"options": [
+"New Zealand",
+"Australia",
+"Madagascar",
+"Papua New Guinea"
+],
+"answer": 0,
+"fact": "New Zealanders are nicknamed 'Kiwis' after the bird.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
+"id": "b5geo-068",
+"category": "geography",
+"difficulty": "hard",
+"question": "Bwindi Impenetrable Forest, a top spot for trekking to see mountain gorillas, is in which country?",
+"options": [
+"Rwanda",
+"Kenya",
+"Uganda",
+"Gabon"
+],
+"answer": 2,
+"fact": "Bwindi is home to roughly half of the world's mountain gorillas.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
+"id": "b5geo-070",
+"category": "geography",
+"difficulty": "easy",
+"question": "Where in the world do wild polar bears live?",
+"options": [
+"Only in the Arctic",
+"Only in Antarctica",
+"At both poles",
+"Only in Greenland"
+],
+"answer": 0,
+"fact": "Penguins live in the south, so wild polar bears and penguins never meet.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
 "id": "ezgeo-001",
 "category": "geography",
 "difficulty": "easy",
