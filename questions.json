@@ -2116,6 +2116,1262 @@
 ]
 },
 {
+"id": "b5art-001",
+"category": "arts",
+"difficulty": "easy",
+"question": "What is the name of Bruce Wayne's loyal butler?",
+"options": [
+"Jarvis",
+"Niles",
+"Geoffrey",
+"Alfred Pennyworth"
+],
+"answer": 3,
+"fact": "Alfred first appeared in the comics in 1943.",
+"year": 1943,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5art-002",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which American painter is known for giant close-up flowers and New Mexico desert scenes?",
+"options": [
+"Mary Cassatt",
+"Georgia O'Keeffe",
+"Grandma Moses",
+"Frida Kahlo"
+],
+"answer": 1,
+"fact": "She settled in New Mexico and painted its hills, skies and sun-bleached animal skulls.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b5art-003",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Carlo Collodi's story, what happens to Pinocchio's nose when he tells a lie?",
+"options": [
+"It grows longer",
+"It shrinks",
+"It splits in two",
+"It turns red"
+],
+"answer": 0,
+"fact": "The tale first appeared in 1881 as a magazine serial in Italy.",
+"year": 1881,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b5art-004",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'Romeo and Juliet', which family does Romeo belong to?",
+"options": [
+"The Medicis",
+"The Borgias",
+"The Montagues",
+"The Capulets"
+],
+"answer": 2,
+"fact": "Their bitter feud with Juliet's family sets the star-crossed tragedy in motion.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5art-005",
+"category": "arts",
+"difficulty": "easy",
+"question": "Batman protects which fictional city?",
+"options": [
+"Star City",
+"Gotham City",
+"Central City",
+"Metropolis"
+],
+"answer": 1,
+"fact": "Batman first appeared in Detective Comics in 1939.",
+"year": 1939,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5art-006",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which mythical bird is said to burst into flames and be reborn from its own ashes?",
+"options": [
+"The roc",
+"The griffin",
+"The phoenix",
+"The harpy"
+],
+"answer": 2,
+"fact": "Arizona's capital city is named after the legendary bird.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-008",
+"category": "arts",
+"difficulty": "medium",
+"question": "What was Sisyphus condemned to do for eternity in Greek myth?",
+"options": [
+"Roll a boulder uphill",
+"Fill a leaking jar with water",
+"Carry the sky",
+"Steal fire from the gods"
+],
+"answer": 0,
+"fact": "Each time he neared the top, the boulder rolled back down.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-009",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which musical, set in 1920s Chicago, follows murderess Roxie Hart and her rival Velma Kelly?",
+"options": [
+"Cabaret",
+"Chicago",
+"Annie",
+"Guys and Dolls"
+],
+"answer": 1,
+"fact": "Bob Fosse directed and choreographed the original 1975 Broadway production.",
+"year": 1975,
+"sub": null,
+"canada": false,
+"topics": [
+"musicals"
+]
+},
+{
+"id": "b5art-010",
+"category": "arts",
+"difficulty": "hard",
+"question": "Toronto's modernist New City Hall, with its two curved towers, was designed by an architect from which country?",
+"options": [
+"Finland",
+"Italy",
+"Germany",
+"Denmark"
+],
+"answer": 0,
+"fact": "Viljo Revell won an international competition for the design, and the building opened in 1965.",
+"year": 1965,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"landmarks"
+]
+},
+{
+"id": "b5art-011",
+"category": "arts",
+"difficulty": "medium",
+"question": "The Lascaux cave, famous for prehistoric paintings of bulls and horses, is in which country?",
+"options": [
+"Spain",
+"Portugal",
+"Italy",
+"France"
+],
+"answer": 3,
+"fact": "Teenagers discovered it in 1940.",
+"year": 1940,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b5art-012",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Mughal emperor built the Taj Mahal as a tomb for his wife Mumtaz Mahal?",
+"options": [
+"Akbar",
+"Babur",
+"Shah Jahan",
+"Aurangzeb"
+],
+"answer": 2,
+"fact": "Work began around 1632, and Shah Jahan himself is buried there too.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b5art-013",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which French composer wrote 'Boléro', a piece built on one melody repeated with ever-growing volume?",
+"options": [
+"Erik Satie",
+"Camille Saint-Saëns",
+"Claude Debussy",
+"Maurice Ravel"
+],
+"answer": 3,
+"fact": "Ravel wrote it in 1928 as music for a ballet.",
+"year": 1928,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b5art-014",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Shakespeare comedy contains the 'All the world's a stage' speech?",
+"options": [
+"Twelfth Night",
+"The Tempest",
+"As You Like It",
+"Much Ado About Nothing"
+],
+"answer": 2,
+"fact": "The speech is delivered by the melancholy Jaques and lists the seven ages of man.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5art-015",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Norwegian composer wrote 'In the Hall of the Mountain King'?",
+"options": [
+"Edvard Grieg",
+"Jean Sibelius",
+"Antonín Dvořák",
+"Carl Nielsen"
+],
+"answer": 0,
+"fact": "It comes from his music for Ibsen's play 'Peer Gynt'.",
+"year": 1875,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b5art-016",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which fruit did Persephone eat in the underworld, obliging her to return there for part of each year?",
+"options": [
+"A grape",
+"A pomegranate",
+"A fig",
+"An apple"
+],
+"answer": 1,
+"fact": "The ancient Greeks used the myth to explain the changing seasons.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-017",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which American composer wrote 'Rhapsody in Blue', which opens with a swooping clarinet glissando?",
+"options": [
+"Aaron Copland",
+"Cole Porter",
+"George Gershwin",
+"Leonard Bernstein"
+],
+"answer": 2,
+"fact": "It premiered in 1924 with Gershwin himself at the piano.",
+"year": 1924,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b5art-018",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Greek myth, what happened to everything King Midas touched?",
+"options": [
+"It turned to gold",
+"It turned to stone",
+"It turned to glass",
+"It turned to silver"
+],
+"answer": 0,
+"fact": "His wish became a curse when even his food turned to gold.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-021",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which day of the week is named after the Norse god Thor?",
+"options": [
+"Friday",
+"Wednesday",
+"Thursday",
+"Tuesday"
+],
+"answer": 2,
+"fact": "Wednesday is named for Odin, known to the Anglo-Saxons as Woden.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-022",
+"category": "arts",
+"difficulty": "hard",
+"question": "Which Norse god sacrificed his hand so that the monstrous wolf Fenrir could be bound?",
+"options": [
+"Heimdall",
+"Baldr",
+"Freyr",
+"Tyr"
+],
+"answer": 3,
+"fact": "Tyr placed his hand in Fenrir's jaws as a pledge, and the wolf bit it off.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-024",
+"category": "arts",
+"difficulty": "medium",
+"question": "In 'Fiddler on the Roof', what is Tevye's job?",
+"options": [
+"Tailor",
+"Milkman",
+"Blacksmith",
+"Butcher"
+],
+"answer": 1,
+"fact": "The musical, set in the Russian village of Anatevka, opened on Broadway in 1964.",
+"year": 1964,
+"sub": null,
+"canada": false,
+"topics": [
+"musicals"
+]
+},
+{
+"id": "b5art-025",
+"category": "arts",
+"difficulty": "easy",
+"question": "Pointed arches, flying buttresses and gargoyles are hallmarks of which architectural style, seen in Notre-Dame?",
+"options": [
+"Baroque",
+"Gothic",
+"Romanesque",
+"Neoclassical"
+],
+"answer": 1,
+"fact": "The Gothic style emerged in 12th-century France.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b5art-026",
+"category": "arts",
+"difficulty": "easy",
+"question": "Who wrote 'Charlotte's Web', the tale of a pig saved by a clever spider?",
+"options": [
+"Roald Dahl",
+"A. A. Milne",
+"Beatrix Potter",
+"E. B. White"
+],
+"answer": 3,
+"fact": "E. B. White also co-wrote the famous writing guide 'The Elements of Style'.",
+"year": 1952,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b5art-027",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which Swedish pop group's songs power the hit musical 'Mamma Mia!'?",
+"options": [
+"Europe",
+"Ace of Base",
+"ABBA",
+"Roxette"
+],
+"answer": 2,
+"fact": "The stage show premiered in London's West End in 1999.",
+"year": 1999,
+"sub": null,
+"canada": false,
+"topics": [
+"music",
+"musicals"
+]
+},
+{
+"id": "b5art-028",
+"category": "arts",
+"difficulty": "medium",
+"question": "In 'Twelfth Night', which shipwrecked heroine disguises herself as a young man named Cesario?",
+"options": [
+"Viola",
+"Rosalind",
+"Portia",
+"Hermia"
+],
+"answer": 0,
+"fact": "Viola's twin brother Sebastian is believed lost at sea.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5art-029",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which Disney animated hit became a Broadway musical in 1997, famous for its giant animal puppets?",
+"options": [
+"Beauty and the Beast",
+"Aladdin",
+"Tarzan",
+"The Lion King"
+],
+"answer": 3,
+"fact": "Julie Taymor directed it and won a Tony Award for her direction.",
+"year": 1997,
+"sub": null,
+"canada": false,
+"topics": [
+"disney",
+"musicals"
+]
+},
+{
+"id": "b5art-030",
+"category": "arts",
+"difficulty": "hard",
+"question": "Which Anishinaabe artist, founder of the Woodland School, was nicknamed 'the Picasso of the North'?",
+"options": [
+"Norval Morrisseau",
+"Bill Reid",
+"Kenojuak Ashevak",
+"Emily Carr"
+],
+"answer": 0,
+"fact": "His bold, black-outlined paintings blend Ojibwe stories with vivid colour.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"art",
+"canada"
+]
+},
+{
+"id": "b5art-031",
+"category": "arts",
+"difficulty": "medium",
+"question": "Wonder Woman is a princess from which hidden island of Amazons?",
+"options": [
+"Asgard",
+"Atlantis",
+"Themyscira",
+"Krypton"
+],
+"answer": 2,
+"fact": "William Moulton Marston created her, and she debuted in 1941.",
+"year": 1941,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5art-032",
+"category": "arts",
+"difficulty": "easy",
+"question": "In the musical 'Annie', what is the name of the orphan's scruffy stray dog?",
+"options": [
+"Lassie",
+"Sandy",
+"Spot",
+"Toto"
+],
+"answer": 1,
+"fact": "The musical opened on Broadway in 1977.",
+"year": 1977,
+"sub": null,
+"canada": false,
+"topics": [
+"musicals"
+]
+},
+{
+"id": "b5art-033",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'The Wonderful Wizard of Oz', which companion does Dorothy meet first on the yellow brick road?",
+"options": [
+"The Tin Woodman",
+"The Scarecrow",
+"The Wizard",
+"The Cowardly Lion"
+],
+"answer": 1,
+"fact": "The Scarecrow wishes for a brain.",
+"year": 1900,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b5art-034",
+"category": "arts",
+"difficulty": "easy",
+"question": "Who wrote 'Twilight', the vampire romance about Bella Swan and Edward Cullen?",
+"options": [
+"Suzanne Collins",
+"Cassandra Clare",
+"Stephenie Meyer",
+"Veronica Roth"
+],
+"answer": 2,
+"fact": "Meyer has said the story came to her in a vivid dream in 2003.",
+"year": 2005,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b5art-035",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Andrew Lloyd Webber and Tim Rice musical tells the story of Argentina's Eva Perón?",
+"options": [
+"Evita",
+"Jesus Christ Superstar",
+"Sunset Boulevard",
+"Cats"
+],
+"answer": 0,
+"fact": "It began as a 1976 concept album before reaching the West End in 1978.",
+"year": 1978,
+"sub": null,
+"canada": false,
+"topics": [
+"musicals"
+]
+},
+{
+"id": "b5art-037",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'Hamlet', Hamlet is the prince of which country?",
+"options": [
+"Norway",
+"Denmark",
+"Sweden",
+"Scotland"
+],
+"answer": 1,
+"fact": "Much of the play is set at Elsinore castle.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5art-038",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which Greek goddess is in charge of love and beauty?",
+"options": [
+"Artemis",
+"Athena",
+"Hera",
+"Aphrodite"
+],
+"answer": 3,
+"fact": "Her Roman counterpart is Venus.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-039",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Vancouver-based author's 1991 debut novel helped popularise the label 'Generation X'?",
+"options": [
+"Mordecai Richler",
+"William Gibson",
+"Douglas Coupland",
+"Robert Munsch"
+],
+"answer": 2,
+"fact": "The phrase existed earlier, but his novel made it a label for a whole generation.",
+"year": 1991,
+"sub": null,
+"canada": true,
+"topics": [
+"books",
+"canada"
+]
+},
+{
+"id": "b5art-040",
+"category": "arts",
+"difficulty": "easy",
+"question": "In the fairy tale 'Cinderella', what does the fairy godmother magically turn into a coach?",
+"options": [
+"A pumpkin",
+"A cabbage",
+"A giant turnip",
+"A watermelon"
+],
+"answer": 0,
+"fact": "Charles Perrault's 1697 version gave Cinderella her pumpkin coach.",
+"year": 1697,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b5art-041",
+"category": "arts",
+"difficulty": "medium",
+"question": "In Norse myth, who feasts in Odin's great hall, Valhalla?",
+"options": [
+"Fallen giants",
+"Kings who died of old age",
+"Sailors lost at sea",
+"Warriors slain in battle"
+],
+"answer": 3,
+"fact": "Valkyries choose which fallen warriors are brought there.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-042",
+"category": "arts",
+"difficulty": "medium",
+"question": "On which desert planet is Frank Herbert's novel 'Dune' mainly set?",
+"options": [
+"Arrakis",
+"Tatooine",
+"Trantor",
+"Caladan"
+],
+"answer": 0,
+"fact": "Arrakis is the only source of the valuable 'spice' melange.",
+"year": 1965,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b5art-043",
+"category": "arts",
+"difficulty": "hard",
+"question": "Which architect founded the Bauhaus school in Weimar in 1919?",
+"options": [
+"Le Corbusier",
+"Walter Gropius",
+"Mies van der Rohe",
+"Frank Lloyd Wright"
+],
+"answer": 1,
+"fact": "The school moved to Dessau in 1925 and was shut down in 1933.",
+"year": 1919,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b5art-044",
+"category": "arts",
+"difficulty": "easy",
+"question": "The Group of Seven, who formed in Toronto in 1920, became famous for painting what?",
+"options": [
+"Royal portraits",
+"Hockey scenes",
+"Wild Canadian landscapes",
+"City skyscrapers"
+],
+"answer": 2,
+"fact": "They sketched in places like Algonquin Park and the shores of Lake Superior.",
+"year": 1920,
+"sub": null,
+"canada": true,
+"topics": [
+"art",
+"canada"
+]
+},
+{
+"id": "b5art-045",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Canadian author wrote 'Never Cry Wolf', about his time studying wolves in the Arctic?",
+"options": [
+"Robertson Davies",
+"Pierre Berton",
+"Mordecai Richler",
+"Farley Mowat"
+],
+"answer": 3,
+"fact": "The 1963 book was adapted into a 1983 Disney film.",
+"year": 1963,
+"sub": null,
+"canada": true,
+"topics": [
+"books",
+"canada"
+]
+},
+{
+"id": "b5art-046",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'The Lord of the Rings', who is Frodo's loyal gardener and travelling companion?",
+"options": [
+"Gimli",
+"Samwise Gamgee",
+"Merry Brandybuck",
+"Pippin Took"
+],
+"answer": 1,
+"fact": "Sam stays at Frodo's side all the way to Mount Doom.",
+"year": 1954,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b5art-047",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which beautiful youth in Greek myth fell in love with his own reflection in a pool?",
+"options": [
+"Endymion",
+"Hyacinthus",
+"Narcissus",
+"Adonis"
+],
+"answer": 2,
+"fact": "His story gave us the word 'narcissism'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-048",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which winged horse sprang from Medusa's body when Perseus beheaded her?",
+"options": [
+"Pegasus",
+"Bucephalus",
+"Sleipnir",
+"Shadowfax"
+],
+"answer": 0,
+"fact": "Pegasus later carried the hero Bellerophon into battle against the Chimera.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-049",
+"category": "arts",
+"difficulty": "hard",
+"question": "'Whistler's Mother', the stern profile of a seated woman in grey and black, hangs in which museum?",
+"options": [
+"The Metropolitan Museum of Art",
+"The Louvre",
+"The National Gallery, London",
+"Musée d'Orsay"
+],
+"answer": 3,
+"fact": "James McNeill Whistler painted it in 1871 and gave it a formal title about colour harmony.",
+"year": 1871,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b5art-050",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which architect designed the new St Paul's Cathedral in London after the Great Fire of 1666?",
+"options": [
+"John Nash",
+"Nicholas Hawksmoor",
+"Christopher Wren",
+"Inigo Jones"
+],
+"answer": 2,
+"fact": "Wren also designed dozens of other City of London churches after the fire.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b5art-051",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Roald Dahl's 'The BFG', what does BFG stand for?",
+"options": [
+"Big Friendly Giant",
+"Bold Friendly Giant",
+"Big Fierce Giant",
+"Big Funny Giant"
+],
+"answer": 0,
+"fact": "The 1982 story's giant catches dreams and blows them into children's bedrooms.",
+"year": 1982,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b5art-052",
+"category": "arts",
+"difficulty": "hard",
+"question": "Which Canadian cartoonist created the graphic-novel series 'Scott Pilgrim'?",
+"options": [
+"Jeff Lemire",
+"Bryan Lee O'Malley",
+"Chester Brown",
+"Seth"
+],
+"answer": 1,
+"fact": "The series is set in Toronto, and its first volume came out in 2004.",
+"year": 2004,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b5art-053",
+"category": "arts",
+"difficulty": "hard",
+"question": "In which Russian novel does the Devil visit Soviet-era Moscow with a huge talking cat named Behemoth?",
+"options": [
+"Eugene Onegin",
+"The Master and Margarita",
+"Dead Souls",
+"Fathers and Sons"
+],
+"answer": 1,
+"fact": "Mikhail Bulgakov worked on it until his death in 1940; it was published in the 1960s.",
+"year": 1967,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b5art-054",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which 'Peanuts' character is rarely seen without his security blanket?",
+"options": [
+"Franklin",
+"Pig-Pen",
+"Schroeder",
+"Linus"
+],
+"answer": 3,
+"fact": "Linus also sucks his thumb and waits each Halloween for the Great Pumpkin.",
+"year": 1952,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5art-055",
+"category": "arts",
+"difficulty": "easy",
+"question": "Salvador Dalí and René Magritte are leading figures in which art movement?",
+"options": [
+"Surrealism",
+"Cubism",
+"Pop Art",
+"Impressionism"
+],
+"answer": 0,
+"fact": "Surrealists explored dreams and the unconscious; the movement took off in 1920s Paris.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b5art-056",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Baroque composer wrote the six Brandenburg Concertos?",
+"options": [
+"Georg Philipp Telemann",
+"Antonio Vivaldi",
+"Johann Sebastian Bach",
+"George Frideric Handel"
+],
+"answer": 2,
+"fact": "He sent them to the Margrave of Brandenburg in 1721.",
+"year": 1721,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b5art-057",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Agatha Christie whodunit opened in London's West End in 1952 and became famous for its very long run?",
+"options": [
+"Witness for the Prosecution",
+"The Mousetrap",
+"Murder at the Vicarage",
+"The Hollow"
+],
+"answer": 1,
+"fact": "Audiences are traditionally asked not to reveal who did it.",
+"year": 1952,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5art-058",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which Greek god rules the sky and hurls thunderbolts from Mount Olympus?",
+"options": [
+"Ares",
+"Hades",
+"Apollo",
+"Zeus"
+],
+"answer": 3,
+"fact": "Zeus overthrew his father Cronus to become king of the gods.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-059",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which novel begins with its narrator noting that his mother died today, or maybe yesterday?",
+"options": [
+"The Fall",
+"Nausea",
+"The Stranger",
+"The Plague"
+],
+"answer": 2,
+"fact": "Albert Camus's 1942 novel follows Meursault in French Algeria.",
+"year": 1942,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b5art-060",
+"category": "arts",
+"difficulty": "easy",
+"question": "What is the name of the three-headed dog that guards the entrance to the Greek underworld?",
+"options": [
+"Cerberus",
+"Orthrus",
+"Argus",
+"Fenrir"
+],
+"answer": 0,
+"fact": "In the myths, Cerberus lets the dead in but never lets them out.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-061",
+"category": "arts",
+"difficulty": "easy",
+"question": "Percy Jackson, hero of Rick Riordan's fantasy series, is the son of which Greek god?",
+"options": [
+"Poseidon",
+"Apollo",
+"Hades",
+"Zeus"
+],
+"answer": 0,
+"fact": "The series begins with 'The Lightning Thief' and brings Greek myths to modern America.",
+"year": 2005,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"mythology"
+]
+},
+{
+"id": "b5art-062",
+"category": "arts",
+"difficulty": "hard",
+"question": "Which fat, boastful knight and drinking buddy of Prince Hal appears in 'Henry IV' and 'The Merry Wives of Windsor'?",
+"options": [
+"Malvolio",
+"Sir John Falstaff",
+"Polonius",
+"Sir Toby Belch"
+],
+"answer": 1,
+"fact": "He is one of Shakespeare's best-loved comic creations.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5art-063",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'Alice's Adventures in Wonderland', what does Alice chase just before she tumbles down the rabbit hole?",
+"options": [
+"A dormouse",
+"A Cheshire Cat",
+"A White Rabbit",
+"A caterpillar"
+],
+"answer": 2,
+"fact": "The rabbit is worried about being late and checks a pocket watch.",
+"year": 1865,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b5art-064",
+"category": "arts",
+"difficulty": "hard",
+"question": "What do Odin's two ravens, Huginn and Muninn, represent?",
+"options": [
+"War and peace",
+"Day and night",
+"Past and future",
+"Thought and memory"
+],
+"answer": 3,
+"fact": "They fly across the world each day and report back to Odin.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-066",
+"category": "arts",
+"difficulty": "hard",
+"question": "Which architect designed Habitat 67, the stacked-box housing complex built for Montreal's Expo 67?",
+"options": [
+"Frank Gehry",
+"Arthur Erickson",
+"Phyllis Lambert",
+"Moshe Safdie"
+],
+"answer": 3,
+"fact": "He developed the idea from his architecture thesis at McGill University.",
+"year": 1967,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"landmarks"
+]
+},
+{
+"id": "b5art-067",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which French Impressionist is famous for paintings and sculpture of ballet dancers?",
+"options": [
+"Édouard Manet",
+"Edgar Degas",
+"Claude Monet",
+"Pierre-Auguste Renoir"
+],
+"answer": 1,
+"fact": "His 'Little Dancer Aged Fourteen' was a wax figure dressed in a real tutu.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b5art-068",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which musical, later a hit film with John Travolta, is set at Rydell High School?",
+"options": [
+"Fame",
+"Hairspray",
+"Grease",
+"Footloose"
+],
+"answer": 2,
+"fact": "The stage show reached Broadway in 1972; the film came out in 1978.",
+"year": 1972,
+"sub": null,
+"canada": false,
+"topics": [
+"musicals"
+]
+},
+{
+"id": "b5art-069",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Greek myth, Hades is the god of what?",
+"options": [
+"The sea",
+"The harvest",
+"War",
+"The underworld"
+],
+"answer": 3,
+"fact": "He is a brother of Zeus and Poseidon.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+]
+},
+{
+"id": "b5art-070",
+"category": "arts",
+"difficulty": "easy",
+"question": "What is the name of Garfield's hapless owner in the comic strip?",
+"options": [
+"Jon Arbuckle",
+"Bill Arbuckle",
+"Jon Garfield",
+"Jim Davis"
+],
+"answer": 0,
+"fact": "Cartoonist Jim Davis launched the strip in 1978.",
+"year": 1978,
+"sub": null,
+"canada": false
+},
+{
 "id": "ezart-001",
 "category": "arts",
 "difficulty": "easy",
@@ -13466,6 +14722,1275 @@
 ]
 },
 {
+"id": "b5his-001",
+"category": "history",
+"difficulty": "easy",
+"question": "The Great Sphinx of Giza has the head of a human and the body of which animal?",
+"options": [
+"A lion",
+"A bull",
+"A falcon",
+"A jackal"
+],
+"answer": 0,
+"fact": "The Sphinx was carved from limestone bedrock, probably during the reign of Khafre about 4,500 years ago.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b5his-002",
+"category": "history",
+"difficulty": "easy",
+"question": "Which ancient Greek thinker is said to have jumped from his bath shouting 'Eureka!'?",
+"options": [
+"Pythagoras",
+"Euclid",
+"Archimedes",
+"Aristotle"
+],
+"answer": 2,
+"fact": "The story goes that he realised how to measure an object's volume by how much water it displaced.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b5his-003",
+"category": "history",
+"difficulty": "easy",
+"question": "Which ancient Chinese general and strategist is credited with writing 'The Art of War'?",
+"options": [
+"Sun Tzu",
+"Confucius",
+"Lao Tzu",
+"Qin Shi Huang"
+],
+"answer": 0,
+"fact": "The book is still read by business leaders and military students more than 2,000 years later.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b5his-004",
+"category": "history",
+"difficulty": "easy",
+"question": "The marathon race is named after a 490 BC battle in which Athens defeated which empire?",
+"options": [
+"The Roman Empire",
+"The Egyptian Empire",
+"The Macedonian Empire",
+"The Persian Empire"
+],
+"answer": 3,
+"fact": "Legend says a messenger ran from Marathon to Athens with news of the win. The distance later became the race.",
+"year": -490,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b5his-005",
+"category": "history",
+"difficulty": "easy",
+"question": "Which of these was one of ancient China's 'Four Great Inventions'?",
+"options": [
+"Gunpowder",
+"The telescope",
+"The windmill",
+"The steam engine"
+],
+"answer": 0,
+"fact": "The other three were papermaking, printing and the compass.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world",
+"inventions"
+]
+},
+{
+"id": "b5his-006",
+"category": "history",
+"difficulty": "easy",
+"question": "Which ancient Greek physician is traditionally called the 'Father of Medicine'?",
+"options": [
+"Hippocrates",
+"Galen",
+"Aristotle",
+"Plato"
+],
+"answer": 0,
+"fact": "Doctors have long taken an oath named after him, though the modern versions are quite different.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b5his-007",
+"category": "history",
+"difficulty": "medium",
+"question": "Which ancient Greek writer is often called the 'Father of History' for his account of the Persian Wars?",
+"options": [
+"Thucydides",
+"Herodotus",
+"Plutarch",
+"Homer"
+],
+"answer": 1,
+"fact": "His book 'The Histories' mixes solid reporting with entertaining tall tales from across the known world.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b5his-008",
+"category": "history",
+"difficulty": "medium",
+"question": "Tutankhamun became pharaoh of Egypt at about what age?",
+"options": [
+"About 9",
+"About 19",
+"About 29",
+"About 39"
+],
+"answer": 0,
+"fact": "He died around age 18 or 19 after roughly ten years on the throne.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b5his-009",
+"category": "history",
+"difficulty": "medium",
+"question": "Which Roman emperor helped end the persecution of Christians with the Edict of Milan in AD 313?",
+"options": [
+"Constantine",
+"Nero",
+"Diocletian",
+"Hadrian"
+],
+"answer": 0,
+"fact": "Constantine also moved the imperial capital east to the city later named Constantinople.",
+"year": 313,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b5his-010",
+"category": "history",
+"difficulty": "medium",
+"question": "The traditional date for the fall of the Western Roman Empire is which year?",
+"options": [
+"AD 476",
+"AD 410",
+"AD 800",
+"AD 1066"
+],
+"answer": 0,
+"fact": "In 476 the Germanic leader Odoacer removed the teenage emperor Romulus Augustulus.",
+"year": 476,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b5his-011",
+"category": "history",
+"difficulty": "hard",
+"question": "Which Athenian leader masterminded the naval victory over Persia at Salamis in 480 BC?",
+"options": [
+"Pericles",
+"Solon",
+"Themistocles",
+"Cleisthenes"
+],
+"answer": 2,
+"fact": "He persuaded Athens to build a huge fleet of triremes before the Persians invaded.",
+"year": -480,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b5his-012",
+"category": "history",
+"difficulty": "medium",
+"question": "What did the ancient Romans call the Mediterranean Sea, which they came to surround?",
+"options": [
+"Mare Magnum",
+"Mare Imperium",
+"Mare Nostrum",
+"Mare Antiquum"
+],
+"answer": 2,
+"fact": "The Latin phrase means 'Our Sea'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b5his-013",
+"category": "history",
+"difficulty": "medium",
+"question": "The Step Pyramid at Saqqara, usually regarded as Egypt's first pyramid, was built for which pharaoh?",
+"options": [
+"Khufu",
+"Ramses II",
+"Akhenaten",
+"Djoser"
+],
+"answer": 3,
+"fact": "Its architect Imhotep was later worshipped as a god of wisdom and medicine.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b5his-014",
+"category": "history",
+"difficulty": "easy",
+"question": "The Crusades were a series of medieval wars fought mainly over control of which city?",
+"options": [
+"Constantinople",
+"Rome",
+"Mecca",
+"Jerusalem"
+],
+"answer": 3,
+"fact": "The First Crusade began in 1096, and Crusaders took Jerusalem in 1099.",
+"year": 1096,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-015",
+"category": "history",
+"difficulty": "easy",
+"question": "Which English king, nicknamed 'the Lionheart', led the Third Crusade and spent most of his reign abroad?",
+"options": [
+"King John",
+"Richard I",
+"Henry V",
+"Edward I"
+],
+"answer": 1,
+"fact": "He spent only a few months of his ten-year reign in England.",
+"year": 1189,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+]
+},
+{
+"id": "b5his-016",
+"category": "history",
+"difficulty": "easy",
+"question": "Which Italian astronomer was put on trial by the Inquisition in 1633 for supporting a Sun-centred universe?",
+"options": [
+"Giordano Bruno",
+"Galileo Galilei",
+"Leonardo da Vinci",
+"Johannes Kepler"
+],
+"answer": 1,
+"fact": "He was forced to recant and spent his last years under house arrest near Florence.",
+"year": 1633,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-017",
+"category": "history",
+"difficulty": "easy",
+"question": "Which two Spanish monarchs financed Christopher Columbus's 1492 voyage?",
+"options": [
+"Philip and Mary",
+"Charles and Joanna",
+"Alfonso and Eleanor",
+"Ferdinand and Isabella"
+],
+"answer": 3,
+"fact": "Their 1469 marriage joined the crowns of Aragon and Castile.",
+"year": 1492,
+"sub": null,
+"canada": false,
+"topics": [
+"explorers",
+"royalty"
+]
+},
+{
+"id": "b5his-018",
+"category": "history",
+"difficulty": "easy",
+"question": "Which powerful banking family ruled Renaissance Florence and sponsored artists such as Michelangelo?",
+"options": [
+"The Borgia",
+"The Sforza",
+"The Visconti",
+"The Medici"
+],
+"answer": 3,
+"fact": "Medici money helped fuel the Italian Renaissance, and the family also produced popes and queens.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b5his-019",
+"category": "history",
+"difficulty": "medium",
+"question": "Which Florentine diplomat wrote 'The Prince', a famously ruthless guide to political power?",
+"options": [
+"Dante Alighieri",
+"Cesare Borgia",
+"Lorenzo de' Medici",
+"Niccolo Machiavelli"
+],
+"answer": 3,
+"fact": "The term 'Machiavellian' now means cunning and scheming.",
+"year": 1513,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b5his-020",
+"category": "history",
+"difficulty": "medium",
+"question": "In which year did Martin Luther post his '95 Theses', kicking off the Protestant Reformation?",
+"options": [
+"1492",
+"1558",
+"1517",
+"1603"
+],
+"answer": 2,
+"fact": "Printing presses spread his ideas across Europe with surprising speed.",
+"year": 1517,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-021",
+"category": "history",
+"difficulty": "medium",
+"question": "Which book, ordered by William the Conqueror in 1085, recorded who owned what across England?",
+"options": [
+"The Domesday Book",
+"The Magna Carta",
+"The Doomsday Scroll",
+"The Bayeux Ledger"
+],
+"answer": 0,
+"fact": "Surveyors counted land, mills, livestock and people, and the work was largely finished in 1086.",
+"year": 1086,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-022",
+"category": "history",
+"difficulty": "hard",
+"question": "Which English king, who fought long wars against Scotland, was nicknamed the 'Hammer of the Scots'?",
+"options": [
+"Edward III",
+"Henry II",
+"Edward I",
+"Richard I"
+],
+"answer": 2,
+"fact": "He also built a ring of castles in Wales, including Caernarfon and Conwy.",
+"year": 1296,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+]
+},
+{
+"id": "b5his-023",
+"category": "history",
+"difficulty": "easy",
+"question": "Which Shoshone woman guided Lewis and Clark's expedition across western North America?",
+"options": [
+"Sacagawea",
+"Pocahontas",
+"Tecumseh",
+"Hiawatha"
+],
+"answer": 0,
+"fact": "She travelled with her infant son during the expedition from 1804 to 1806.",
+"year": 1805,
+"sub": null,
+"canada": false,
+"topics": [
+"explorers"
+]
+},
+{
+"id": "b5his-024",
+"category": "history",
+"difficulty": "easy",
+"question": "Which British captain charted the east coast of Australia in 1770?",
+"options": [
+"Abel Tasman",
+"James Cook",
+"Matthew Flinders",
+"William Dampier"
+],
+"answer": 1,
+"fact": "He landed at Botany Bay and claimed the coast for Britain.",
+"year": 1770,
+"sub": null,
+"canada": false,
+"topics": [
+"explorers"
+]
+},
+{
+"id": "b5his-025",
+"category": "history",
+"difficulty": "medium",
+"question": "The name 'Canada' likely comes from an Iroquoian word, 'kanata', meaning what?",
+"options": [
+"Big river",
+"Land of ice",
+"Beautiful country",
+"Village or settlement"
+],
+"answer": 3,
+"fact": "Jacques Cartier's 1535 account recorded the word after Indigenous guides pointed toward their village.",
+"year": 1535,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"explorers"
+]
+},
+{
+"id": "b5his-026",
+"category": "history",
+"difficulty": "hard",
+"question": "Sailing for England in 1497, which Italian-born explorer reached the North American coast, possibly Newfoundland?",
+"options": [
+"Giovanni da Verrazzano",
+"John Cabot",
+"Henry Hudson",
+"Martin Frobisher"
+],
+"answer": 1,
+"fact": "His exact landfall is debated, with Newfoundland, Labrador and Cape Breton all proposed. His Italian name was Giovanni Caboto.",
+"year": 1497,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"explorers"
+]
+},
+{
+"id": "b5his-027",
+"category": "history",
+"difficulty": "hard",
+"question": "Who became the first European known to cross North America north of Mexico, reaching the Pacific in 1793?",
+"options": [
+"Simon Fraser",
+"David Thompson",
+"Alexander Mackenzie",
+"Samuel Hearne"
+],
+"answer": 2,
+"fact": "He left a message painted in red on a rock near Bella Coola, British Columbia.",
+"year": 1793,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"explorers"
+]
+},
+{
+"id": "b5his-028",
+"category": "history",
+"difficulty": "hard",
+"question": "Which Portuguese navigator first rounded the southern tip of Africa in 1488, ten years before da Gama reached India?",
+"options": [
+"Pedro Cabral",
+"Henry the Navigator",
+"Ferdinand Magellan",
+"Bartolomeu Dias"
+],
+"answer": 3,
+"fact": "He called it the Cape of Storms, but the king renamed it the Cape of Good Hope.",
+"year": 1488,
+"sub": null,
+"canada": false,
+"topics": [
+"explorers"
+]
+},
+{
+"id": "b5his-029",
+"category": "history",
+"difficulty": "hard",
+"question": "Ferdinand Magellan, who led Spain's first voyage around the world, was born in which country?",
+"options": [
+"Spain",
+"Portugal",
+"Italy",
+"France"
+],
+"answer": 1,
+"fact": "He sailed for Spain after the Portuguese king declined to back his plan.",
+"year": 1519,
+"sub": null,
+"canada": false,
+"topics": [
+"explorers"
+]
+},
+{
+"id": "b5his-030",
+"category": "history",
+"difficulty": "hard",
+"question": "Admiral Zheng He's giant 'treasure fleets' sailed to India and East Africa under which Chinese dynasty?",
+"options": [
+"Tang",
+"Qing",
+"Han",
+"Ming"
+],
+"answer": 3,
+"fact": "The voyages took place between 1405 and 1433, decades before Columbus.",
+"year": 1405,
+"sub": null,
+"canada": false,
+"topics": [
+"explorers"
+]
+},
+{
+"id": "b5his-031",
+"category": "history",
+"difficulty": "medium",
+"question": "Which British naval officer led the Terra Nova Expedition to the South Pole, 1910 to 1913?",
+"options": [
+"Ernest Shackleton",
+"Robert Falcon Scott",
+"John Franklin",
+"Robert Peary"
+],
+"answer": 1,
+"fact": "Scott's party reached the Pole but did not survive the return journey.",
+"year": 1910,
+"sub": null,
+"canada": false,
+"topics": [
+"explorers"
+]
+},
+{
+"id": "b5his-033",
+"category": "history",
+"difficulty": "easy",
+"question": "Which American inventor, nicknamed the 'Wizard of Menlo Park', perfected a long-lasting light bulb in 1879?",
+"options": [
+"Nikola Tesla",
+"George Westinghouse",
+"Thomas Edison",
+"Henry Ford"
+],
+"answer": 2,
+"fact": "Britain's Joseph Swan was developing bulbs at the same time, and the two later joined forces.",
+"year": 1879,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b5his-034",
+"category": "history",
+"difficulty": "medium",
+"question": "Which Swiss businessman, shocked by the Battle of Solferino, founded the Red Cross movement?",
+"options": [
+"Louis Pasteur",
+"Florence Nightingale",
+"Henri Dunant",
+"Alfred Nobel"
+],
+"answer": 2,
+"fact": "In 1901 he shared the very first Nobel Peace Prize.",
+"year": 1863,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-035",
+"category": "history",
+"difficulty": "easy",
+"question": "Who developed the electric telegraph and a famous dot-and-dash code in the 1830s and 1840s?",
+"options": [
+"Samuel Morse",
+"Alexander Bell",
+"Guglielmo Marconi",
+"Thomas Edison"
+],
+"answer": 0,
+"fact": "His first long-distance telegraph message was sent between Washington and Baltimore in 1844.",
+"year": 1844,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b5his-037",
+"category": "history",
+"difficulty": "medium",
+"question": "Which two French brothers held one of the first public movie screenings, in Paris in December 1895?",
+"options": [
+"The Pathe brothers",
+"The Lumiere brothers",
+"The Montgolfier brothers",
+"The Michelin brothers"
+],
+"answer": 1,
+"fact": "Their 'Cinematographe' camera also doubled as a projector.",
+"year": 1895,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions",
+"movies"
+]
+},
+{
+"id": "b5his-038",
+"category": "history",
+"difficulty": "hard",
+"question": "Which 19th-century mathematician designed the 'Analytical Engine', a forerunner of the computer?",
+"options": [
+"Ada Lovelace",
+"Charles Babbage",
+"Alan Turing",
+"George Boole"
+],
+"answer": 1,
+"fact": "Lovelace wrote notes on the machine that are often called the first computer program.",
+"year": 1837,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b5his-039",
+"category": "history",
+"difficulty": "hard",
+"question": "Which German engineer patented the first practical petrol-powered automobile in 1886?",
+"options": [
+"Henry Ford",
+"Karl Benz",
+"Rudolf Diesel",
+"Ferdinand Porsche"
+],
+"answer": 1,
+"fact": "His wife Bertha made the first long-distance car trip in 1888 to prove it worked.",
+"year": 1886,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b5his-040",
+"category": "history",
+"difficulty": "medium",
+"question": "Which of Henry VIII's six wives was his sixth and last?",
+"options": [
+"Jane Seymour",
+"Anne of Cleves",
+"Catherine Parr",
+"Catherine Howard"
+],
+"answer": 2,
+"fact": "She outlived the king and later married again.",
+"year": 1543,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+]
+},
+{
+"id": "b5his-041",
+"category": "history",
+"difficulty": "hard",
+"question": "Mary, Queen of Scots, was held captive in England by her cousin Elizabeth I for roughly how many years?",
+"options": [
+"About 5",
+"About 9",
+"About 29",
+"About 19"
+],
+"answer": 3,
+"fact": "She was imprisoned in 1568 and held until her death in 1587.",
+"year": 1568,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+]
+},
+{
+"id": "b5his-042",
+"category": "history",
+"difficulty": "easy",
+"question": "Which French king, husband of Marie Antoinette, was executed in 1793?",
+"options": [
+"Louis XVI",
+"Louis XIV",
+"Louis XV",
+"Charles X"
+],
+"answer": 0,
+"fact": "He was the last king of France before the monarchy was abolished in 1792.",
+"year": 1793,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+]
+},
+{
+"id": "b5his-043",
+"category": "history",
+"difficulty": "easy",
+"question": "Which Russian ruler, the first to be crowned tsar, is remembered by the nickname 'the Terrible'?",
+"options": [
+"Peter the Great",
+"Nicholas II",
+"Ivan IV",
+"Boris Godunov"
+],
+"answer": 2,
+"fact": "His Russian nickname 'Grozny' is closer to 'formidable' or 'awe-inspiring'.",
+"year": 1547,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+]
+},
+{
+"id": "b5his-044",
+"category": "history",
+"difficulty": "medium",
+"question": "Who was the last emperor of China, who gave up the throne as a child in 1912?",
+"options": [
+"Puyi",
+"Guangxu",
+"Kublai Khan",
+"Sun Yat-sen"
+],
+"answer": 0,
+"fact": "His life inspired the 1987 film 'The Last Emperor'.",
+"year": 1912,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+]
+},
+{
+"id": "b5his-045",
+"category": "history",
+"difficulty": "medium",
+"question": "Prince Charles married Lady Diana Spencer in 1981 at which London cathedral?",
+"options": [
+"St Paul's Cathedral",
+"Westminster Abbey",
+"Canterbury Cathedral",
+"Westminster Cathedral"
+],
+"answer": 0,
+"fact": "An estimated 750 million people worldwide watched on television.",
+"year": 1981,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+]
+},
+{
+"id": "b5his-046",
+"category": "history",
+"difficulty": "easy",
+"question": "Prince Harry and Meghan Markle were married in 2018 at which castle?",
+"options": [
+"Balmoral Castle",
+"Edinburgh Castle",
+"Windsor Castle",
+"Buckingham Palace"
+],
+"answer": 2,
+"fact": "The ceremony took place in St George's Chapel, the same venue as several earlier royal weddings.",
+"year": 2018,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+]
+},
+{
+"id": "b5his-047",
+"category": "history",
+"difficulty": "medium",
+"question": "In what year was Queen Elizabeth II crowned?",
+"options": [
+"1947",
+"1952",
+"1960",
+"1953"
+],
+"answer": 3,
+"fact": "She became queen in 1952, and the coronation the next June was among the first widely televised.",
+"year": 1953,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+]
+},
+{
+"id": "b5his-048",
+"category": "history",
+"difficulty": "medium",
+"question": "In which year did East Germany begin building the Berlin Wall?",
+"options": [
+"1961",
+"1949",
+"1953",
+"1968"
+],
+"answer": 0,
+"fact": "It went up in August 1961 to stop East Germans fleeing to the West.",
+"year": 1961,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-049",
+"category": "history",
+"difficulty": "medium",
+"question": "The Titanic left on its maiden voyage in April 1912 from which English port?",
+"options": [
+"Liverpool",
+"Southampton",
+"Plymouth",
+"Dover"
+],
+"answer": 1,
+"fact": "The ship was built in Belfast, but its voyage started in Southampton and was bound for New York.",
+"year": 1912,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-050",
+"category": "history",
+"difficulty": "easy",
+"question": "The 1929 Wall Street Crash helped trigger which long economic downturn?",
+"options": [
+"The Gilded Age",
+"The Dust Bowl",
+"The Long Recession",
+"The Great Depression"
+],
+"answer": 3,
+"fact": "Unemployment in the United States rose to roughly a quarter of workers.",
+"year": 1929,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-051",
+"category": "history",
+"difficulty": "medium",
+"question": "During the 1914 Christmas Truce, soldiers on the Western Front are famously said to have played which game in no man's land?",
+"options": [
+"Rugby",
+"Cricket",
+"Football",
+"Baseball"
+],
+"answer": 2,
+"fact": "Accounts of kickabouts exist, though historians debate how organised any matches were. Troops also swapped gifts and sang carols.",
+"year": 1914,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-052",
+"category": "history",
+"difficulty": "easy",
+"question": "Which revolutionary led the Bolsheviks to power in Russia in 1917?",
+"options": [
+"Vladimir Lenin",
+"Joseph Stalin",
+"Leon Trotsky",
+"Karl Marx"
+],
+"answer": 0,
+"fact": "He became the first head of the Soviet government.",
+"year": 1917,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-053",
+"category": "history",
+"difficulty": "medium",
+"question": "The Panama Canal, linking the Atlantic and Pacific oceans, opened to ships in which year?",
+"options": [
+"1889",
+"1903",
+"1925",
+"1914"
+],
+"answer": 3,
+"fact": "Construction took about ten years after the US took over the project from France's failed attempt.",
+"year": 1914,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-054",
+"category": "history",
+"difficulty": "medium",
+"question": "The Channel Tunnel linking England and France opened to the public in which year?",
+"options": [
+"1994",
+"1984",
+"1989",
+"2001"
+],
+"answer": 0,
+"fact": "The rail tunnel runs about 50 km, most of it under the sea.",
+"year": 1994,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-055",
+"category": "history",
+"difficulty": "medium",
+"question": "The Soviet Union officially dissolved in which year?",
+"options": [
+"1985",
+"1989",
+"1991",
+"1993"
+],
+"answer": 2,
+"fact": "It split into fifteen independent countries, including Russia and Ukraine.",
+"year": 1991,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-057",
+"category": "history",
+"difficulty": "medium",
+"question": "Which province was the most recent to join Canada, in 1949?",
+"options": [
+"Nunavut",
+"Newfoundland",
+"Manitoba",
+"Alberta"
+],
+"answer": 1,
+"fact": "It was a separate dominion before joining, and its name later became Newfoundland and Labrador.",
+"year": 1949,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b5his-058",
+"category": "history",
+"difficulty": "medium",
+"question": "Which 1759 battle, fought outside Quebec City, helped decide the fate of New France?",
+"options": [
+"Louisbourg",
+"Queenston Heights",
+"Plains of Abraham",
+"Vimy Ridge"
+],
+"answer": 2,
+"fact": "Both commanders, Wolfe and Montcalm, died of wounds from the fighting.",
+"year": 1759,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b5his-059",
+"category": "history",
+"difficulty": "hard",
+"question": "Louis Riel led the Red River Resistance of 1869 and 1870, which led to the creation of which province?",
+"options": [
+"Saskatchewan",
+"Manitoba",
+"Alberta",
+"Ontario"
+],
+"answer": 1,
+"fact": "Manitoba joined Confederation in 1870.",
+"year": 1870,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b5his-060",
+"category": "history",
+"difficulty": "hard",
+"question": "In 1929 the 'Famous Five' won a ruling that women were legally 'persons' under Canadian law. Which body made it?",
+"options": [
+"The Privy Council in London",
+"The Supreme Court of Canada",
+"The House of Commons",
+"The Senate"
+],
+"answer": 0,
+"fact": "The Supreme Court had ruled the other way, so the case was appealed to Britain.",
+"year": 1929,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b5his-061",
+"category": "history",
+"difficulty": "easy",
+"question": "The Hudson's Bay Company, founded in 1670, made its fortune trading which animal's pelts?",
+"options": [
+"Mink",
+"Otter",
+"Beaver",
+"Bear"
+],
+"answer": 2,
+"fact": "Beaver felt was fashionable for hats in Europe, driving the fur trade across Canada.",
+"year": 1670,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b5his-062",
+"category": "history",
+"difficulty": "easy",
+"question": "What was the 'Y2K bug' feared to affect as the clock struck midnight in 1999?",
+"options": [
+"Airplanes",
+"Weather satellites",
+"Power lines only",
+"Computers"
+],
+"answer": 3,
+"fact": "Many systems stored years as two digits, so 2000 might be read as 1900. Fixes cost billions.",
+"year": 1999,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-063",
+"category": "history",
+"difficulty": "easy",
+"question": "In 1997, Britain handed Hong Kong back to which country?",
+"options": [
+"Japan",
+"China",
+"Taiwan",
+"Portugal"
+],
+"answer": 1,
+"fact": "The handover on July 1 ended about 156 years of British rule.",
+"year": 1997,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-064",
+"category": "history",
+"difficulty": "easy",
+"question": "Apple's first iPhone went on sale in which year?",
+"options": [
+"2004",
+"2005",
+"2007",
+"2009"
+],
+"answer": 2,
+"fact": "Steve Jobs unveiled it in January 2007, and it reached stores that June.",
+"year": 2007,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b5his-065",
+"category": "history",
+"difficulty": "medium",
+"question": "The Pope elected in 2013 who took the name Francis came from which country?",
+"options": [
+"Argentina",
+"Italy",
+"Brazil",
+"Mexico"
+],
+"answer": 0,
+"fact": "He was the first pope from the Americas.",
+"year": 2013,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-066",
+"category": "history",
+"difficulty": "medium",
+"question": "How many Chilean miners were rescued in 2010 after spending 69 days trapped underground?",
+"options": [
+"13",
+"33",
+"23",
+"43"
+],
+"answer": 1,
+"fact": "A narrow rescue capsule brought them up one at a time, watched live around the world.",
+"year": 2010,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-067",
+"category": "history",
+"difficulty": "medium",
+"question": "Euro banknotes and coins entered everyday circulation in which year?",
+"options": [
+"1999",
+"2000",
+"2002",
+"2004"
+],
+"answer": 2,
+"fact": "The euro had existed for accounting since 1999, but the cash arrived in January 2002.",
+"year": 2002,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5his-068",
+"category": "history",
+"difficulty": "easy",
+"question": "In which year was Wikipedia launched?",
+"options": [
+"1997",
+"1999",
+"2001",
+"2004"
+],
+"answer": 2,
+"fact": "It started as a side project of the expert-written Nupedia.",
+"year": 2001,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b5his-069",
+"category": "history",
+"difficulty": "medium",
+"question": "How many years did Nelson Mandela spend in prison before his release in 1990?",
+"options": [
+"17",
+"22",
+"35",
+"27"
+],
+"answer": 3,
+"fact": "He became South Africa's president four years after his release.",
+"year": 1990,
+"sub": null,
+"canada": false
+},
+{
 "id": "ezhis-001",
 "category": "history",
 "difficulty": "easy",
@@ -21533,6 +24058,1328 @@
 ]
 },
 {
+"id": "b5sci-001",
+"category": "science",
+"difficulty": "medium",
+"question": "A giraffe's neck is famously long. How many neck vertebrae does it have?",
+"options": [
+"Seven",
+"Fourteen",
+"Nine",
+"Twenty"
+],
+"answer": 0,
+"fact": "That's the same number humans have. Each giraffe vertebra is just hugely stretched out.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-002",
+"category": "science",
+"difficulty": "easy",
+"question": "Which Mexican salamander, nicknamed the 'walking fish', can regrow lost limbs?",
+"options": [
+"Cane toad",
+"Axolotl",
+"Bearded dragon",
+"Poison dart frog"
+],
+"answer": 1,
+"fact": "Axolotls can even regenerate parts of their heart and spinal cord.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-003",
+"category": "science",
+"difficulty": "easy",
+"question": "Which duck-billed, egg-laying mammal has males with venomous spurs on their hind legs?",
+"options": [
+"Beaver",
+"Echidna",
+"Platypus",
+"Otter"
+],
+"answer": 2,
+"fact": "Platypus venom is painful enough that the agony can last for weeks.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-004",
+"category": "science",
+"difficulty": "medium",
+"question": "Owls can't spin their heads a full circle, but about how many degrees can they rotate them?",
+"options": [
+"About 90 degrees",
+"About 180 degrees",
+"A full 360 degrees",
+"About 270 degrees"
+],
+"answer": 3,
+"fact": "Extra neck vertebrae and special blood-vessel adaptations let owls twist without cutting off blood flow.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-005",
+"category": "science",
+"difficulty": "easy",
+"question": "Sharks have no true bones. What is their skeleton made of?",
+"options": [
+"Cartilage",
+"Chitin",
+"Keratin",
+"Calcite"
+],
+"answer": 0,
+"fact": "It's the same flexible tissue that shapes your nose and ears.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-006",
+"category": "science",
+"difficulty": "medium",
+"question": "Why do dolphins sleep with only half of their brain at a time?",
+"options": [
+"So they can digest food",
+"So they can keep surfacing to breathe",
+"So they can stay warm",
+"So they can grow faster"
+],
+"answer": 1,
+"fact": "Dolphins must consciously control each breath, so half the brain stays awake to surface for air and watch for danger.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-007",
+"category": "science",
+"difficulty": "medium",
+"question": "Which animal is the longest-lived vertebrate known to science?",
+"options": [
+"Galapagos tortoise",
+"Bowhead whale",
+"Greenland shark",
+"Koi carp"
+],
+"answer": 2,
+"fact": "A 2016 study of eye-lens radiocarbon found they live at least 272 years, possibly 400 or more.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-008",
+"category": "science",
+"difficulty": "medium",
+"question": "Which small, colourful sea creature throws one of the fastest punches in the animal kingdom?",
+"options": [
+"Seahorse",
+"Hermit crab",
+"Sea star",
+"Mantis shrimp"
+],
+"answer": 3,
+"fact": "Its club-like claws strike so fast they can crack shells and even aquarium glass.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-009",
+"category": "science",
+"difficulty": "easy",
+"question": "Spiders belong to which group of animals?",
+"options": [
+"Arachnids",
+"Insects",
+"Crustaceans",
+"Myriapods"
+],
+"answer": 0,
+"fact": "Arachnids have eight legs and two main body sections, unlike six-legged insects.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-010",
+"category": "science",
+"difficulty": "easy",
+"question": "Which penguin dad balances an egg on his feet through the Antarctic winter?",
+"options": [
+"Adelie penguin",
+"Emperor penguin",
+"Little blue penguin",
+"Macaroni penguin"
+],
+"answer": 1,
+"fact": "Males huddle together and go without food for months, guarding the egg while the females feed at sea.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-011",
+"category": "science",
+"difficulty": "easy",
+"question": "How do honeybees tell hive-mates where to find flowers?",
+"options": [
+"With a high-pitched song",
+"By dropping scent marks along the whole route",
+"With a waggle dance",
+"By following the queen"
+],
+"answer": 2,
+"fact": "The angle and length of the waggle encode the flowers' direction and distance.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-012",
+"category": "science",
+"difficulty": "medium",
+"question": "Which unusual mammal is the only one covered in true scales?",
+"options": [
+"Armadillo",
+"Anteater",
+"Porcupine",
+"Pangolin"
+],
+"answer": 3,
+"fact": "Pangolin scales are made of keratin, the same material as your fingernails.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-013",
+"category": "science",
+"difficulty": "easy",
+"question": "What colour are a beaver's front teeth, thanks to iron in the enamel?",
+"options": [
+"Orange",
+"Pure white",
+"Blue-grey",
+"Pink"
+],
+"answer": 0,
+"fact": "The iron-rich enamel makes the teeth harder and helps them stay sharp.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-014",
+"category": "science",
+"difficulty": "hard",
+"question": "What is a baby echidna or baby platypus called?",
+"options": [
+"A joey",
+"A puggle",
+"A pup",
+"A kit"
+],
+"answer": 1,
+"fact": "Both are egg-laying mammals, and their young hatch from leathery eggs.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-015",
+"category": "science",
+"difficulty": "easy",
+"question": "Which of these big cats lives in social groups rather than alone?",
+"options": [
+"Tiger",
+"Leopard",
+"Lion",
+"Jaguar"
+],
+"answer": 2,
+"fact": "Lions are the only big cats that form prides, with related females doing most of the hunting.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-016",
+"category": "science",
+"difficulty": "hard",
+"question": "Which group of animals has the most known species?",
+"options": [
+"Ants",
+"Butterflies and moths",
+"Birds",
+"Beetles"
+],
+"answer": 3,
+"fact": "Beetles make up roughly a quarter of all known animal species.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-017",
+"category": "science",
+"difficulty": "medium",
+"question": "A group of owls is called a what?",
+"options": [
+"Parliament",
+"Senate",
+"Council",
+"Cabinet"
+],
+"answer": 0,
+"fact": "The name is thought to come from owls' wise, solemn look.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-018",
+"category": "science",
+"difficulty": "medium",
+"question": "Which big cat of Asia's high mountains is nicknamed the 'ghost of the mountains'?",
+"options": [
+"Clouded leopard",
+"Snow leopard",
+"Cougar",
+"Lynx"
+],
+"answer": 1,
+"fact": "Its thick fur and pale spotted coat make it extremely hard to spot.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-019",
+"category": "science",
+"difficulty": "medium",
+"question": "What do scientists say chameleons mainly use colour changes for?",
+"options": [
+"Blending into any background",
+"Scaring off insects",
+"Signalling and managing body temperature",
+"Attracting rain"
+],
+"answer": 2,
+"fact": "Chameleons can camouflage too, but their dramatic colour shifts mostly serve communication and temperature control.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b5sci-020",
+"category": "science",
+"difficulty": "medium",
+"question": "How many chromosomes are in most human body cells?",
+"options": [
+"23",
+"44",
+"48",
+"46"
+],
+"answer": 3,
+"fact": "They come in 23 pairs, with one chromosome in each pair from each parent.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b5sci-021",
+"category": "science",
+"difficulty": "easy",
+"question": "In which part of the body are red blood cells made?",
+"options": [
+"Bone marrow",
+"Liver",
+"Spleen",
+"Heart"
+],
+"answer": 0,
+"fact": "Your bone marrow produces millions of new red blood cells every second.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b5sci-022",
+"category": "science",
+"difficulty": "easy",
+"question": "Roughly how much of an adult human body is water?",
+"options": [
+"About 10%",
+"About 60%",
+"About 35%",
+"About 85%"
+],
+"answer": 1,
+"fact": "The exact share varies with age, sex and body composition.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b5sci-023",
+"category": "science",
+"difficulty": "medium",
+"question": "Which vitamin helps your blood clot?",
+"options": [
+"Vitamin A",
+"Vitamin B12",
+"Vitamin K",
+"Vitamin E"
+],
+"answer": 2,
+"fact": "The K comes from the German word 'Koagulation'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b5sci-024",
+"category": "science",
+"difficulty": "easy",
+"question": "Which pea-sized gland at the base of the brain is nicknamed the 'master gland'?",
+"options": [
+"Thyroid gland",
+"Adrenal gland",
+"Salivary gland",
+"Pituitary gland"
+],
+"answer": 3,
+"fact": "It directs other glands to release hormones that control growth, metabolism and more.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b5sci-025",
+"category": "science",
+"difficulty": "easy",
+"question": "Which metal in hemoglobin gives blood its red colour?",
+"options": [
+"Iron",
+"Copper",
+"Zinc",
+"Magnesium"
+],
+"answer": 0,
+"fact": "Iron binds oxygen in your blood, which is why low iron can cause anemia.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b5sci-026",
+"category": "science",
+"difficulty": "medium",
+"question": "Which is the largest part of the human brain?",
+"options": [
+"Cerebellum",
+"Cerebrum",
+"Brain stem",
+"Hypothalamus"
+],
+"answer": 1,
+"fact": "The cerebrum handles thinking, memory, movement and senses.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b5sci-027",
+"category": "science",
+"difficulty": "easy",
+"question": "Rods and cones, the cells that detect light and colour, are found in which part of the eye?",
+"options": [
+"Cornea",
+"Iris",
+"Retina",
+"Pupil"
+],
+"answer": 2,
+"fact": "Rods work in dim light while cones detect colour.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b5sci-028",
+"category": "science",
+"difficulty": "hard",
+"question": "Which long-necked dinosaur was long dismissed as a scientific mistake, then declared valid again in 2015?",
+"options": [
+"Diplodocus",
+"Brachiosaurus",
+"Camarasaurus",
+"Brontosaurus"
+],
+"answer": 3,
+"fact": "A big 2015 study of sauropod fossils concluded Brontosaurus was a distinct genus after all.",
+"year": 2015,
+"sub": null,
+"canada": false,
+"topics": [
+"dinosaurs"
+]
+},
+{
+"id": "b5sci-029",
+"category": "science",
+"difficulty": "medium",
+"question": "The asteroid impact linked to the dinosaurs' extinction left which crater?",
+"options": [
+"Chicxulub",
+"Sudbury",
+"Vredefort",
+"Barringer"
+],
+"answer": 0,
+"fact": "It's buried under Mexico's Yucatan Peninsula and dates to about 66 million years ago.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"dinosaurs",
+"space"
+]
+},
+{
+"id": "b5sci-030",
+"category": "science",
+"difficulty": "medium",
+"question": "Which geological period came right before the Jurassic?",
+"options": [
+"Cretaceous",
+"Triassic",
+"Permian",
+"Cambrian"
+],
+"answer": 1,
+"fact": "The first dinosaurs appeared in the Triassic, roughly 230 million years ago.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"dinosaurs"
+]
+},
+{
+"id": "b5sci-031",
+"category": "science",
+"difficulty": "easy",
+"question": "'Sue', the famous fossil star of Chicago's Field Museum, is which dinosaur?",
+"options": [
+"Triceratops",
+"Stegosaurus",
+"Tyrannosaurus rex",
+"Brachiosaurus"
+],
+"answer": 2,
+"fact": "Sue is one of the largest and most complete T. rex skeletons ever found.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"dinosaurs"
+]
+},
+{
+"id": "b5sci-032",
+"category": "science",
+"difficulty": "easy",
+"question": "Which armoured dinosaur swung a heavy bony club on the end of its tail?",
+"options": [
+"Stegosaurus",
+"Triceratops",
+"Brachiosaurus",
+"Ankylosaurus"
+],
+"answer": 3,
+"fact": "Its tail club could have broken the bones of an attacker.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"dinosaurs"
+]
+},
+{
+"id": "b5sci-033",
+"category": "science",
+"difficulty": "hard",
+"question": "Which dinosaur's name means 'egg thief'?",
+"options": [
+"Oviraptor",
+"Velociraptor",
+"Utahraptor",
+"Deinonychus"
+],
+"answer": 0,
+"fact": "It got the unfair name because it was found near eggs, which later turned out to be its own.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"dinosaurs"
+]
+},
+{
+"id": "b5sci-034",
+"category": "science",
+"difficulty": "medium",
+"question": "Which metal is the least dense of all and is used in rechargeable phone batteries?",
+"options": [
+"Aluminum",
+"Lithium",
+"Sodium",
+"Magnesium"
+],
+"answer": 1,
+"fact": "Lithium is so light that it floats on water, though it reacts with it.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-035",
+"category": "science",
+"difficulty": "easy",
+"question": "Which noble gas glows reddish-orange inside classic 'neon' signs?",
+"options": [
+"Argon",
+"Helium",
+"Neon",
+"Xenon"
+],
+"answer": 2,
+"fact": "Other colours in signs come from different gases or from coatings inside the tube.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-036",
+"category": "science",
+"difficulty": "easy",
+"question": "Rust forms when iron is exposed to water and which gas?",
+"options": [
+"Hydrogen",
+"Nitrogen",
+"Helium",
+"Oxygen"
+],
+"answer": 3,
+"fact": "Rust is iron oxide, which is why it crumbles away and weakens steel.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-037",
+"category": "science",
+"difficulty": "easy",
+"question": "Diamonds are crystals of which element?",
+"options": [
+"Carbon",
+"Silicon",
+"Calcium",
+"Sulfur"
+],
+"answer": 0,
+"fact": "Graphite is also pure carbon, just with its atoms arranged differently.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-038",
+"category": "science",
+"difficulty": "medium",
+"question": "Brass is an alloy of copper and which other metal?",
+"options": [
+"Tin",
+"Zinc",
+"Nickel",
+"Lead"
+],
+"answer": 1,
+"fact": "Copper mixed with tin makes bronze instead.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-039",
+"category": "science",
+"difficulty": "medium",
+"question": "Besides solid, liquid and gas, which state of matter makes up the Sun?",
+"options": [
+"Gel",
+"Bose-Einstein condensate",
+"Plasma",
+"Foam"
+],
+"answer": 2,
+"fact": "Plasma is a gas so hot that its atoms are stripped of electrons.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-040",
+"category": "science",
+"difficulty": "hard",
+"question": "Which metal is the most abundant in Earth's crust?",
+"options": [
+"Iron",
+"Copper",
+"Calcium",
+"Aluminum"
+],
+"answer": 3,
+"fact": "Iron dominates Earth overall, but most of it sits deep in the core.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-041",
+"category": "science",
+"difficulty": "medium",
+"question": "How many elements are on the modern periodic table?",
+"options": [
+"118",
+"92",
+"108",
+"126"
+],
+"answer": 0,
+"fact": "Elements beyond uranium (number 92) are mostly made in laboratories.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-042",
+"category": "science",
+"difficulty": "easy",
+"question": "Why does ice float on liquid water?",
+"options": [
+"It is full of trapped air",
+"It is less dense than liquid water",
+"It is colder than the water",
+"Salt in the ice holds it up"
+],
+"answer": 1,
+"fact": "Water expands as it freezes, which is why pipes can burst in winter.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-043",
+"category": "science",
+"difficulty": "medium",
+"question": "'Objects in mirror are closer than they appear' is printed on car mirrors with what shape?",
+"options": [
+"Concave (curved inward)",
+"Perfectly flat",
+"Convex (curved outward)",
+"Prism-shaped"
+],
+"answer": 2,
+"fact": "A convex mirror gives a wider field of view but shrinks the image.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-044",
+"category": "science",
+"difficulty": "easy",
+"question": "A balloon rubbed on your hair can stick to a wall because of what?",
+"options": [
+"Magnetism",
+"Gravity",
+"Air pressure",
+"Static electricity"
+],
+"answer": 3,
+"fact": "Rubbing transfers electrons, leaving the balloon with a charge that attracts the wall.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-045",
+"category": "science",
+"difficulty": "medium",
+"question": "In 1971, an Apollo 15 astronaut dropped a hammer and a feather on the Moon. What happened?",
+"options": [
+"They landed at the same time",
+"The hammer landed far ahead",
+"The feather floated away",
+"Both floated upward"
+],
+"answer": 0,
+"fact": "With no air to slow the feather, both fell at the same rate.",
+"year": 1971,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b5sci-046",
+"category": "science",
+"difficulty": "medium",
+"question": "At the top of its first big hill, a roller coaster car has the most of which kind of energy?",
+"options": [
+"Kinetic energy",
+"Potential energy",
+"Thermal energy",
+"Sound energy"
+],
+"answer": 1,
+"fact": "That stored height energy turns into speed on the way down.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-047",
+"category": "science",
+"difficulty": "medium",
+"question": "Electrical resistance is measured in which unit?",
+"options": [
+"Watts",
+"Volts",
+"Ohms",
+"Amps"
+],
+"answer": 2,
+"fact": "The unit honours German physicist Georg Ohm.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-048",
+"category": "science",
+"difficulty": "easy",
+"question": "A metal spoon left in a hot pot of soup gets hot by which process?",
+"options": [
+"Convection",
+"Radiation",
+"Evaporation",
+"Conduction"
+],
+"answer": 3,
+"fact": "Heat travels directly through the metal from particle to particle.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5sci-049",
+"category": "science",
+"difficulty": "medium",
+"question": "Noise-cancelling headphones work by making sound waves that do what to outside noise?",
+"options": [
+"Cancel it out",
+"Speed it up",
+"Amplify it",
+"Convert it to electricity"
+],
+"answer": 0,
+"fact": "They play an inverted copy of the noise, so the two waves cancel each other.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b5sci-050",
+"category": "science",
+"difficulty": "medium",
+"question": "Which Italian scientist invented the first true electric battery, around 1800?",
+"options": [
+"Luigi Galvani",
+"Alessandro Volta",
+"Enrico Fermi",
+"Galileo Galilei"
+],
+"answer": 1,
+"fact": "His stack of metal discs is called the voltaic pile, and the volt is named for him.",
+"year": 1800,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b5sci-052",
+"category": "science",
+"difficulty": "medium",
+"question": "Canadian engineer John Hopps helped create which heart device, successfully tested in 1950?",
+"options": [
+"The stethoscope",
+"The heart-lung machine",
+"The blood pressure cuff",
+"The pacemaker"
+],
+"answer": 3,
+"fact": "The first one was an external box that sent electrical pulses to the heart.",
+"year": 1950,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"inventions"
+]
+},
+{
+"id": "b5sci-053",
+"category": "science",
+"difficulty": "easy",
+"question": "Robertson screws, a Canadian invention, are recognized by what shape of socket?",
+"options": [
+"Square",
+"Cross",
+"Star",
+"Hexagon"
+],
+"answer": 0,
+"fact": "P.L. Robertson of Milton, Ontario, began making them in 1908.",
+"year": 1908,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"inventions"
+]
+},
+{
+"id": "b5sci-054",
+"category": "science",
+"difficulty": "medium",
+"question": "Which Canadian bay, between New Brunswick and Nova Scotia, is famous for some of the highest tides in the world?",
+"options": [
+"Hudson Bay",
+"Bay of Fundy",
+"Georgian Bay",
+"Bay of Quinte"
+],
+"answer": 1,
+"fact": "Its tides can rise and fall about 16 metres, roughly the height of a five-storey building.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"nature"
+]
+},
+{
+"id": "b5sci-056",
+"category": "science",
+"difficulty": "easy",
+"question": "Earthquake strength has traditionally been reported on which scale?",
+"options": [
+"Mohs scale",
+"Beaufort scale",
+"Kelvin scale",
+"Richter scale"
+],
+"answer": 3,
+"fact": "Modern scientists now mostly use the moment magnitude scale, which keeps the same style of numbers.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5sci-057",
+"category": "science",
+"difficulty": "easy",
+"question": "What is molten rock called while it is still underground?",
+"options": [
+"Magma",
+"Lava",
+"Basalt",
+"Obsidian"
+],
+"answer": 0,
+"fact": "Once it erupts onto the surface, it's renamed lava.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5sci-058",
+"category": "science",
+"difficulty": "hard",
+"question": "The 1883 eruption of which Indonesian volcano was heard thousands of kilometres away?",
+"options": [
+"Tambora",
+"Krakatoa",
+"Merapi",
+"Pinatubo"
+],
+"answer": 1,
+"fact": "Its blast was reportedly heard nearly 5,000 km away and triggered deadly tsunamis.",
+"year": 1883,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5sci-059",
+"category": "science",
+"difficulty": "easy",
+"question": "What usually triggers a tsunami?",
+"options": [
+"Strong winds",
+"A full moon",
+"An undersea earthquake",
+"Heavy rain"
+],
+"answer": 2,
+"fact": "The sudden seafloor movement shoves a huge column of water upward.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5sci-060",
+"category": "science",
+"difficulty": "medium",
+"question": "Earth's inner core is made mostly of which two metals?",
+"options": [
+"Copper and zinc",
+"Gold and silver",
+"Lead and tin",
+"Iron and nickel"
+],
+"answer": 3,
+"fact": "It stays solid despite temperatures like the Sun's surface because of immense pressure.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5sci-061",
+"category": "science",
+"difficulty": "medium",
+"question": "In which layer of the atmosphere does nearly all our weather happen?",
+"options": [
+"Troposphere",
+"Stratosphere",
+"Mesosphere",
+"Thermosphere"
+],
+"answer": 0,
+"fact": "Passenger jets usually cruise just above it, in the lower stratosphere.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5sci-062",
+"category": "science",
+"difficulty": "easy",
+"question": "Fog is basically what?",
+"options": [
+"Very fine rain",
+"A cloud at ground level",
+"Smoke and dust",
+"Frozen dew"
+],
+"answer": 1,
+"fact": "It forms when air cools to the point where water vapour condenses into tiny droplets.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5sci-063",
+"category": "science",
+"difficulty": "medium",
+"question": "Earth's tectonic plates move at roughly the speed of what?",
+"options": [
+"A walking person",
+"A garden snail",
+"Growing fingernails",
+"A running cheetah"
+],
+"answer": 2,
+"fact": "Plates shift a few centimetres a year.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5sci-064",
+"category": "science",
+"difficulty": "medium",
+"question": "What do young sunflowers do during the day?",
+"options": [
+"Face away from the Sun",
+"Spin in slow circles",
+"Close up like a clam",
+"Track the Sun across the sky"
+],
+"answer": 3,
+"fact": "This is called heliotropism, and mature sunflowers mostly stop and face east.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5sci-065",
+"category": "science",
+"difficulty": "easy",
+"question": "Bamboo, one of the fastest-growing plants, is actually a type of what?",
+"options": [
+"Grass",
+"Tree",
+"Palm",
+"Shrub"
+],
+"answer": 0,
+"fact": "Some bamboo species can grow nearly a metre in a single day.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5sci-066",
+"category": "science",
+"difficulty": "medium",
+"question": "Why do leaves lose their green in autumn?",
+"options": [
+"The trees run out of water",
+"The green chlorophyll breaks down",
+"Frost paints them",
+"Insects eat the green"
+],
+"answer": 1,
+"fact": "Yellow and orange pigments were there all along, hidden by the chlorophyll.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5sci-067",
+"category": "science",
+"difficulty": "easy",
+"question": "Chocolate is made from the seeds of which tree?",
+"options": [
+"Cashew",
+"Coffee",
+"Cacao",
+"Cola"
+],
+"answer": 2,
+"fact": "The seeds are fermented, dried and roasted before becoming chocolate.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5sci-068",
+"category": "science",
+"difficulty": "medium",
+"question": "Coffee 'beans' are actually the seeds of what?",
+"options": [
+"A flower bud",
+"A root",
+"A pine cone",
+"A cherry-like fruit"
+],
+"answer": 3,
+"fact": "Coffee cherries are picked, and the seeds inside are dried and roasted.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5sci-069",
+"category": "science",
+"difficulty": "easy",
+"question": "Mushrooms belong to which biological kingdom?",
+"options": [
+"Fungi",
+"Plants",
+"Animals",
+"Bacteria"
+],
+"answer": 0,
+"fact": "Fungi are actually more closely related to animals than to plants.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b5sci-070",
+"category": "science",
+"difficulty": "medium",
+"question": "Why do we only ever see one side of the Moon from Earth?",
+"options": [
+"It doesn't spin at all",
+"It spins exactly once per orbit",
+"Earth's gravity holds it still",
+"The far side is always dark"
+],
+"answer": 1,
+"fact": "This is called tidal locking, and the 'far side' gets just as much sunlight.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
 "id": "ezsci-001",
 "category": "science",
 "difficulty": "easy",
@@ -25888,6 +29735,1394 @@
 "canada": false,
 "topics": [
 "baseball"
+]
+},
+{
+"id": "b5spo-001",
+"category": "sports",
+"difficulty": "easy",
+"question": "How many men's FIFA World Cups has Brazil won, more than any other nation?",
+"options": [
+"4",
+"5",
+"6",
+"3"
+],
+"answer": 1,
+"fact": "Brazil lifted the trophy in 1958, 1962, 1970, 1994 and 2002.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-002",
+"category": "sports",
+"difficulty": "easy",
+"question": "In the 2006 World Cup final, Zinedine Zidane was sent off for headbutting which Italian defender?",
+"options": [
+"Gennaro Gattuso",
+"Fabio Cannavaro",
+"Marco Materazzi",
+"Andrea Pirlo"
+],
+"answer": 2,
+"fact": "Italy went on to win the final on penalties after a 1-1 draw.",
+"year": 2006,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-003",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which country hosted the 2010 World Cup, the first held on the African continent?",
+"options": [
+"Nigeria",
+"Egypt",
+"South Africa",
+"Morocco"
+],
+"answer": 2,
+"fact": "The tournament was famous for its buzzing vuvuzela horns, and Spain won it.",
+"year": 2010,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-004",
+"category": "sports",
+"difficulty": "easy",
+"question": "Host Brazil suffered a stunning semi-final defeat at the 2014 World Cup by what score against Germany?",
+"options": [
+"3-0",
+"7-1",
+"5-2",
+"4-1"
+],
+"answer": 1,
+"fact": "Germany scored five goals in the first 29 minutes in Belo Horizonte.",
+"year": 2014,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-005",
+"category": "sports",
+"difficulty": "medium",
+"question": "England's Harry Kane won the Golden Boot at the 2018 World Cup with how many goals?",
+"options": [
+"4",
+"8",
+"6",
+"5"
+],
+"answer": 2,
+"fact": "Kane's tally included a hat-trick against Panama in the group stage.",
+"year": 2018,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-006",
+"category": "sports",
+"difficulty": "medium",
+"question": "Diego Maradona's greatest club success came at which Italian team, which won Serie A titles with him in 1987 and 1990?",
+"options": [
+"Juventus",
+"Napoli",
+"AC Milan",
+"Roma"
+],
+"answer": 1,
+"fact": "Napoli fans still treat Maradona as a saint, and the stadium bears his name.",
+"year": 1987,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-007",
+"category": "sports",
+"difficulty": "medium",
+"question": "Cristiano Ronaldo was born on which Portuguese island?",
+"options": [
+"Madeira",
+"Azores",
+"Majorca",
+"Porto Santo"
+],
+"answer": 0,
+"fact": "Born in Funchal, Madeira, Ronaldo's home airport is now named after him.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-008",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which team stunned the football world by winning the 2015-16 Premier League at odds of 5000-1?",
+"options": [
+"Tottenham Hotspur",
+"West Ham United",
+"Everton",
+"Leicester City"
+],
+"answer": 3,
+"fact": "Claudio Ranieri's Leicester, led by Jamie Vardy, took the title by 10 points.",
+"year": 2016,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-009",
+"category": "sports",
+"difficulty": "medium",
+"question": "In 2003-04, which club went through an entire 38-game Premier League season unbeaten?",
+"options": [
+"Manchester United",
+"Chelsea",
+"Arsenal",
+"Liverpool"
+],
+"answer": 2,
+"fact": "Arsenal's 'Invincibles' won 26 and drew 12 under Arsene Wenger.",
+"year": 2004,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-010",
+"category": "sports",
+"difficulty": "medium",
+"question": "Canada's women's team won Olympic soccer gold at Tokyo by beating which country in a penalty shootout?",
+"options": [
+"Sweden",
+"United States",
+"Brazil",
+"Germany"
+],
+"answer": 0,
+"fact": "The final ended 1-1 after extra time, and goalkeeper Stephanie Labbe saved two penalties in the shootout.",
+"year": 2021,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"olympics",
+"soccer"
+]
+},
+{
+"id": "b5spo-011",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which club has won the most European Cup and Champions League titles?",
+"options": [
+"FC Barcelona",
+"AC Milan",
+"Bayern Munich",
+"Real Madrid"
+],
+"answer": 3,
+"fact": "Real Madrid won the first five European Cups, from 1956 to 1960.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-012",
+"category": "sports",
+"difficulty": "easy",
+"question": "In soccer, what does the abbreviation VAR stand for?",
+"options": [
+"Video Assistant Referee",
+"Verified Action Review",
+"Visual Assistant Rule",
+"Video Appeal Request"
+],
+"answer": 0,
+"fact": "VAR was used at the World Cup for the first time in 2018.",
+"year": 2018,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-013",
+"category": "sports",
+"difficulty": "hard",
+"question": "Before Kylian Mbappe in 2022, which Englishman was the only player to score a hat-trick in a men's World Cup final?",
+"options": [
+"Gary Lineker",
+"Geoff Hurst",
+"Bobby Charlton",
+"Alan Shearer"
+],
+"answer": 1,
+"fact": "Hurst did it in England's 4-2 extra-time win over West Germany in 1966.",
+"year": 1966,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-014",
+"category": "sports",
+"difficulty": "easy",
+"question": "England's only men's World Cup win came in which year?",
+"options": [
+"1970",
+"1990",
+"1966",
+"1996"
+],
+"answer": 2,
+"fact": "England beat West Germany 4-2 after extra time at Wembley.",
+"year": 1966,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-015",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which Dutch superstar gave his name to a famous turn in which he drags the ball behind his standing leg?",
+"options": [
+"Marco van Basten",
+"Dennis Bergkamp",
+"Ruud Gullit",
+"Johan Cruyff"
+],
+"answer": 3,
+"fact": "Cruyff unveiled the move at the 1974 World Cup against Sweden.",
+"year": 1974,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-016",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which NBA legend scored 100 points in a single game in 1962?",
+"options": [
+"Wilt Chamberlain",
+"Michael Jordan",
+"Kareem Abdul-Jabbar",
+"Bill Russell"
+],
+"answer": 0,
+"fact": "Chamberlain's 100-point night for Philadelphia against the Knicks has never been matched.",
+"year": 1962,
+"sub": null,
+"canada": false,
+"topics": [
+"basketball"
+]
+},
+{
+"id": "b5spo-017",
+"category": "sports",
+"difficulty": "easy",
+"question": "Magic Johnson spent his entire NBA career with which team?",
+"options": [
+"Boston Celtics",
+"Chicago Bulls",
+"Detroit Pistons",
+"Los Angeles Lakers"
+],
+"answer": 3,
+"fact": "Magic led the 'Showtime' Lakers to five NBA titles in the 1980s.",
+"year": 1979,
+"sub": null,
+"canada": false,
+"topics": [
+"basketball"
+]
+},
+{
+"id": "b5spo-018",
+"category": "sports",
+"difficulty": "medium",
+"question": "Who won 11 NBA championships as a player, the most in league history?",
+"options": [
+"Michael Jordan",
+"Bill Russell",
+"Kobe Bryant",
+"Larry Bird"
+],
+"answer": 1,
+"fact": "Russell won them all with the Boston Celtics between 1957 and 1969.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"basketball"
+]
+},
+{
+"id": "b5spo-019",
+"category": "sports",
+"difficulty": "easy",
+"question": "Giannis Antetokounmpo is known by which nickname?",
+"options": [
+"The Greek Freak",
+"The Big Fundamental",
+"The Black Mamba",
+"The Answer"
+],
+"answer": 0,
+"fact": "Born in Athens to Nigerian parents, he rose to NBA stardom with the Milwaukee Bucks.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"basketball"
+]
+},
+{
+"id": "b5spo-020",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which jersey number is retired across all of Major League Baseball in honour of Jackie Robinson?",
+"options": [
+"24",
+"42",
+"7",
+"21"
+],
+"answer": 1,
+"fact": "Robinson broke baseball's colour barrier with the Brooklyn Dodgers in 1947.",
+"year": 1947,
+"sub": null,
+"canada": false,
+"topics": [
+"baseball"
+]
+},
+{
+"id": "b5spo-021",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which slugger broke Babe Ruth's career home run record in 1974?",
+"options": [
+"Willie Mays",
+"Mickey Mantle",
+"Hank Aaron",
+"Reggie Jackson"
+],
+"answer": 2,
+"fact": "Hank Aaron hit number 715 on April 8, 1974, and finished with 755.",
+"year": 1974,
+"sub": null,
+"canada": false,
+"topics": [
+"baseball"
+]
+},
+{
+"id": "b5spo-022",
+"category": "sports",
+"difficulty": "medium",
+"question": "In 1992, which team became the first from outside the United States to win the World Series?",
+"options": [
+"Montreal Expos",
+"Toronto Blue Jays",
+"Seattle Mariners",
+"Atlanta Braves"
+],
+"answer": 1,
+"fact": "The Jays beat the Atlanta Braves in six games to take the title.",
+"year": 1992,
+"sub": null,
+"canada": true,
+"topics": [
+"baseball",
+"canada"
+]
+},
+{
+"id": "b5spo-023",
+"category": "sports",
+"difficulty": "easy",
+"question": "In baseball, what is a 'grand slam'?",
+"options": [
+"Four strikeouts in an inning",
+"A home run with the bases loaded",
+"Four hits in a game",
+"A home run in each of four games"
+],
+"answer": 1,
+"fact": "A grand slam scores four runs at once, the most any single swing can produce.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"baseball"
+]
+},
+{
+"id": "b5spo-024",
+"category": "sports",
+"difficulty": "medium",
+"question": "Tom Brady's Patriots overcame a 28-3 deficit in Super Bowl LI to beat which team?",
+"options": [
+"Atlanta Falcons",
+"Carolina Panthers",
+"Seattle Seahawks",
+"Philadelphia Eagles"
+],
+"answer": 0,
+"fact": "It was the first Super Bowl decided in overtime.",
+"year": 2017,
+"sub": null,
+"canada": false,
+"topics": [
+"football"
+]
+},
+{
+"id": "b5spo-025",
+"category": "sports",
+"difficulty": "medium",
+"question": "Quarterback Joe Montana was a perfect 4-0 in Super Bowls with which team?",
+"options": [
+"Dallas Cowboys",
+"Kansas City Chiefs",
+"San Francisco 49ers",
+"Green Bay Packers"
+],
+"answer": 2,
+"fact": "Montana was nicknamed 'Joe Cool' for his calm under pressure.",
+"year": 1989,
+"sub": null,
+"canada": false,
+"topics": [
+"football"
+]
+},
+{
+"id": "b5spo-026",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which team went 17-0 in 1972 to complete the NFL's only perfect season, playoffs included?",
+"options": [
+"Chicago Bears",
+"New England Patriots",
+"Pittsburgh Steelers",
+"Miami Dolphins"
+],
+"answer": 3,
+"fact": "The 1972 Dolphins capped the perfect season with a win in Super Bowl VII.",
+"year": 1972,
+"sub": null,
+"canada": false,
+"topics": [
+"football"
+]
+},
+{
+"id": "b5spo-027",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which NFL fans wave a 'Terrible Towel' as their rallying symbol?",
+"options": [
+"Pittsburgh Steelers",
+"Cleveland Browns",
+"Denver Broncos",
+"Baltimore Ravens"
+],
+"answer": 0,
+"fact": "Steelers broadcaster Myron Cope introduced the yellow towel in 1975.",
+"year": 1975,
+"sub": null,
+"canada": false,
+"topics": [
+"football"
+]
+},
+{
+"id": "b5spo-028",
+"category": "sports",
+"difficulty": "easy",
+"question": "How many French Open singles titles did Rafael Nadal win?",
+"options": [
+"12",
+"14",
+"16",
+"10"
+],
+"answer": 1,
+"fact": "Nadal's 14 Roland Garros crowns earned him the 'King of Clay' title.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"tennis"
+]
+},
+{
+"id": "b5spo-029",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which Canadian teenager beat Serena Williams in the 2019 US Open final?",
+"options": [
+"Eugenie Bouchard",
+"Leylah Fernandez",
+"Bianca Andreescu",
+"Aliaksandra Sasnovich"
+],
+"answer": 2,
+"fact": "Bianca Andreescu, from Mississauga, Ontario, was the first Canadian to win a Grand Slam singles title.",
+"year": 2019,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"tennis"
+]
+},
+{
+"id": "b5spo-030",
+"category": "sports",
+"difficulty": "easy",
+"question": "Wimbledon requires players to dress almost entirely in which colour?",
+"options": [
+"Cream",
+"Green",
+"Black",
+"White"
+],
+"answer": 3,
+"fact": "Wimbledon limits any colour on kit to a thin trim, about one centimetre wide.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"tennis"
+]
+},
+{
+"id": "b5spo-031",
+"category": "sports",
+"difficulty": "medium",
+"question": "In 1973's 'Battle of the Sexes', Billie Jean King beat which former champion?",
+"options": [
+"Jimmy Connors",
+"Bobby Riggs",
+"Arthur Ashe",
+"John McEnroe"
+],
+"answer": 1,
+"fact": "King won in straight sets before roughly 30,000 fans in the Houston Astrodome.",
+"year": 1973,
+"sub": null,
+"canada": false,
+"topics": [
+"tennis"
+]
+},
+{
+"id": "b5spo-032",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which Ontario-born golfer became the first Canadian man to win a men's major, at the 2003 Masters?",
+"options": [
+"Mike Weir",
+"Nick Taylor",
+"Graham DeLaet",
+"Adam Hadwin"
+],
+"answer": 0,
+"fact": "The left-handed Mike Weir beat Len Mattiace in a playoff.",
+"year": 2003,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"golf"
+]
+},
+{
+"id": "b5spo-033",
+"category": "sports",
+"difficulty": "medium",
+"question": "In golf, a score of three under par on a single hole is called what?",
+"options": [
+"Eagle",
+"Condor",
+"Albatross",
+"Falcon"
+],
+"answer": 2,
+"fact": "Two under par is an eagle and four under is a condor; in the US an albatross is a 'double eagle'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"golf"
+]
+},
+{
+"id": "b5spo-034",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which trophy goes to the winner of golf's oldest major, the Open Championship?",
+"options": [
+"Green Jacket",
+"Wanamaker Trophy",
+"Claret Jug",
+"Ryder Cup"
+],
+"answer": 2,
+"fact": "The Open has been played since 1860, and the Claret Jug is its famed prize.",
+"year": 1860,
+"sub": null,
+"canada": false,
+"topics": [
+"golf"
+]
+},
+{
+"id": "b5spo-035",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which Canadian driver won the Formula One world championship in 1997?",
+"options": [
+"Gilles Villeneuve",
+"Patrick Carpentier",
+"Lance Stroll",
+"Jacques Villeneuve"
+],
+"answer": 3,
+"fact": "Jacques is the son of Ferrari legend Gilles Villeneuve; he won the title with Williams.",
+"year": 1997,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"racing"
+]
+},
+{
+"id": "b5spo-036",
+"category": "sports",
+"difficulty": "hard",
+"question": "Which Grand Prix forms the 'Triple Crown of Motorsport' with the Indianapolis 500 and the 24 Hours of Le Mans?",
+"options": [
+"Monaco",
+"Italian",
+"British",
+"Belgian"
+],
+"answer": 0,
+"fact": "Only Graham Hill has won all three of the Triple Crown races.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"racing"
+]
+},
+{
+"id": "b5spo-037",
+"category": "sports",
+"difficulty": "easy",
+"question": "NASCAR's biggest race, nicknamed 'The Great American Race', is held at which Florida track?",
+"options": [
+"Daytona",
+"Talladega",
+"Sebring",
+"Miami"
+],
+"answer": 0,
+"fact": "The Daytona 500 opens the NASCAR Cup season each February.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"racing"
+]
+},
+{
+"id": "b5spo-038",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which Canadian city hosted the 2010 Winter Olympics?",
+"options": [
+"Calgary",
+"Toronto",
+"Montreal",
+"Vancouver"
+],
+"answer": 3,
+"fact": "Whistler hosted the alpine events, and Canada finished with a then-record 14 golds.",
+"year": 2010,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"olympics"
+]
+},
+{
+"id": "b5spo-039",
+"category": "sports",
+"difficulty": "medium",
+"question": "In 2012, which city became the first to host the Summer Olympics three times?",
+"options": [
+"Paris",
+"Los Angeles",
+"London",
+"Athens"
+],
+"answer": 2,
+"fact": "London previously hosted in 1908 and 1948.",
+"year": 2012,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b5spo-040",
+"category": "sports",
+"difficulty": "hard",
+"question": "Swimmer Eric 'the Eel' Moussambani became a Sydney 2000 crowd favourite despite a very slow race. Which country did he represent?",
+"options": [
+"Equatorial Guinea",
+"Gambia",
+"Ghana",
+"Eritrea"
+],
+"answer": 0,
+"fact": "He had only learned to swim months earlier and had never seen a 50 m pool before Sydney.",
+"year": 2000,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b5spo-041",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which Australian sprinter lit the cauldron at the Sydney 2000 opening ceremony and later won the 400 m gold?",
+"options": [
+"Debbie Flintoff-King",
+"Sally Pearson",
+"Raelene Boyle",
+"Cathy Freeman"
+],
+"answer": 3,
+"fact": "Freeman wore a full-body suit and ran in the final at the same Games.",
+"year": 2000,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b5spo-042",
+"category": "sports",
+"difficulty": "medium",
+"question": "The Olympic motto 'Citius, Altius, Fortius' is written in which language?",
+"options": [
+"Greek",
+"French",
+"Italian",
+"Latin"
+],
+"answer": 3,
+"fact": "It means 'Faster, Higher, Stronger'.",
+"year": 1894,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b5spo-043",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which colour is NOT one of the five colours of the Olympic rings?",
+"options": [
+"Purple",
+"Yellow",
+"Red",
+"Green"
+],
+"answer": 0,
+"fact": "The rings are blue, yellow, black, green and red, on a white background.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b5spo-044",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which Spanish city hosted the 1992 Olympics, where the NBA 'Dream Team' made its debut?",
+"options": [
+"Madrid",
+"Seville",
+"Valencia",
+"Barcelona"
+],
+"answer": 3,
+"fact": "Michael Jordan, Magic Johnson and Larry Bird led the team to gold.",
+"year": 1992,
+"sub": null,
+"canada": false,
+"topics": [
+"basketball",
+"olympics",
+"soccer"
+]
+},
+{
+"id": "b5spo-045",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which country hosted the 2022 World Cup, played in November and December to avoid the summer heat?",
+"options": [
+"UAE",
+"Saudi Arabia",
+"Bahrain",
+"Qatar"
+],
+"answer": 3,
+"fact": "It was the first men's World Cup held in the Middle East.",
+"year": 2022,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b5spo-046",
+"category": "sports",
+"difficulty": "medium",
+"question": "The Nanaimo bar, a no-bake chocolate, custard and coconut treat, is named after a city in which province?",
+"options": [
+"Ontario",
+"Nova Scotia",
+"British Columbia",
+"Alberta"
+],
+"answer": 2,
+"fact": "Nanaimo sits on Vancouver Island, and the bar is a Canadian dessert classic.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"food"
+]
+},
+{
+"id": "b5spo-047",
+"category": "sports",
+"difficulty": "easy",
+"question": "Pizza Margherita, topped with tomato, mozzarella and basil, is said to come from which Italian city?",
+"options": [
+"Rome",
+"Naples",
+"Milan",
+"Florence"
+],
+"answer": 1,
+"fact": "Its red, white and green toppings echo the Italian flag.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5spo-048",
+"category": "sports",
+"difficulty": "easy",
+"question": "Sake, the Japanese alcoholic drink, is brewed from fermented what?",
+"options": [
+"Rice",
+"Barley",
+"Potatoes",
+"Wheat"
+],
+"answer": 0,
+"fact": "Sake is brewed in a process closer to making beer than to making wine.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5spo-049",
+"category": "sports",
+"difficulty": "medium",
+"question": "Feijoada, a rich stew of black beans and pork, is considered the national dish of which country?",
+"options": [
+"Portugal",
+"Mexico",
+"Colombia",
+"Brazil"
+],
+"answer": 3,
+"fact": "Feijoada is traditionally served with rice, greens and orange slices.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5spo-050",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which country grows more coffee than any other?",
+"options": [
+"Colombia",
+"Brazil",
+"Vietnam",
+"Ethiopia"
+],
+"answer": 1,
+"fact": "Brazil has led world coffee production for well over a century.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5spo-051",
+"category": "sports",
+"difficulty": "easy",
+"question": "Pho, a fragrant noodle soup, is the signature dish of which country?",
+"options": [
+"Thailand",
+"Vietnam",
+"Cambodia",
+"Laos"
+],
+"answer": 1,
+"fact": "Pho is traditionally made with a long-simmered broth and rice noodles.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5spo-052",
+"category": "sports",
+"difficulty": "easy",
+"question": "Haggis, Scotland's famous dish, is traditionally made using the organs of which animal?",
+"options": [
+"Pig",
+"Cow",
+"Goat",
+"Sheep"
+],
+"answer": 3,
+"fact": "It is served with 'neeps and tatties' and toasted on Burns Night.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5spo-053",
+"category": "sports",
+"difficulty": "medium",
+"question": "Bubble tea, with its chewy tapioca pearls, was invented in which place?",
+"options": [
+"Taiwan",
+"Hong Kong",
+"Japan",
+"Thailand"
+],
+"answer": 0,
+"fact": "It appeared in Taiwanese tea shops in the 1980s.",
+"year": 1980,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5spo-054",
+"category": "sports",
+"difficulty": "medium",
+"question": "Ceviche, a dish of raw fish 'cooked' in citrus juice, is most closely linked with which country?",
+"options": [
+"Chile",
+"Spain",
+"Peru",
+"Argentina"
+],
+"answer": 2,
+"fact": "The acid in lime or lemon juice firms up the fish without any heat.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5spo-055",
+"category": "sports",
+"difficulty": "easy",
+"question": "Kimchi, spicy fermented cabbage, is a staple of which country's cuisine?",
+"options": [
+"China",
+"South Korea",
+"Japan",
+"Vietnam"
+],
+"answer": 1,
+"fact": "Koreans traditionally make huge batches each autumn in a ritual called kimjang.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5spo-056",
+"category": "sports",
+"difficulty": "medium",
+"question": "Brazil's national cocktail, the caipirinha, is made with limes, sugar and which spirit?",
+"options": [
+"Rum",
+"Tequila",
+"Vodka",
+"Cachaca"
+],
+"answer": 3,
+"fact": "Cachaca is distilled from fresh sugarcane juice.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5spo-057",
+"category": "sports",
+"difficulty": "easy",
+"question": "Prosecco, the bubbly wine often used in spritzes, comes from which country?",
+"options": [
+"Italy",
+"Spain",
+"France",
+"Portugal"
+],
+"answer": 0,
+"fact": "It is made mainly from Glera grapes in northeastern Italy.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b5spo-058",
+"category": "sports",
+"difficulty": "easy",
+"question": "In chess, which piece moves straight ahead but captures diagonally?",
+"options": [
+"Bishop",
+"Rook",
+"Pawn",
+"Knight"
+],
+"answer": 2,
+"fact": "A pawn that reaches the far side of the board can be promoted to any other piece.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5spo-059",
+"category": "sports",
+"difficulty": "easy",
+"question": "How many letter tiles does each player hold at a time in Scrabble?",
+"options": [
+"7",
+"8",
+"6",
+"9"
+],
+"answer": 0,
+"fact": "A player draws back up to seven tiles after each turn.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5spo-060",
+"category": "sports",
+"difficulty": "hard",
+"question": "In 2013, a fan vote led Hasbro to replace which Monopoly token with a cat?",
+"options": [
+"Top hat",
+"Thimble",
+"Iron",
+"Wheelbarrow"
+],
+"answer": 2,
+"fact": "Fans voted online, and the cat beat out options such as a guitar and a robot.",
+"year": 2013,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5spo-061",
+"category": "sports",
+"difficulty": "easy",
+"question": "In Texas Hold'em poker, how many private 'hole cards' is each player dealt?",
+"options": [
+"3",
+"4",
+"1",
+"2"
+],
+"answer": 3,
+"fact": "Players combine them with five shared community cards.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5spo-062",
+"category": "sports",
+"difficulty": "hard",
+"question": "The first jigsaw puzzles, sold in 1760s London, were made by cutting up what?",
+"options": [
+"Maps",
+"Paintings",
+"Playing cards",
+"Newspapers"
+],
+"answer": 0,
+"fact": "Mapmaker John Spilsbury used them to teach geography.",
+"year": 1767,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5spo-063",
+"category": "sports",
+"difficulty": "medium",
+"question": "Ikebana is the Japanese art of what?",
+"options": [
+"Paper folding",
+"Flower arranging",
+"Tea ceremony",
+"Miniature trees"
+],
+"answer": 1,
+"fact": "Unlike many Western bouquets, ikebana emphasizes line, balance and empty space.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5spo-064",
+"category": "sports",
+"difficulty": "medium",
+"question": "The tile game mahjong comes from which country?",
+"options": [
+"Japan",
+"Korea",
+"China",
+"Thailand"
+],
+"answer": 2,
+"fact": "Mahjong spread to the West in the 1920s, becoming a fad in the US.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5spo-065",
+"category": "sports",
+"difficulty": "easy",
+"question": "Philately is the hobby of collecting what?",
+"options": [
+"Coins",
+"Postage stamps",
+"Butterflies",
+"Antiques"
+],
+"answer": 1,
+"fact": "Collecting began soon after the first adhesive stamp, the Penny Black, appeared in 1840.",
+"year": 1840,
+"sub": null,
+"canada": false
+},
+{
+"id": "b5spo-066",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which NHL trophy is awarded to the league's most valuable player during the regular season?",
+"options": [
+"Vezina Trophy",
+"Art Ross Trophy",
+"Calder Trophy",
+"Hart Trophy"
+],
+"answer": 3,
+"fact": "The Hart Trophy is voted on by members of the Professional Hockey Writers' Association.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b5spo-067",
+"category": "sports",
+"difficulty": "easy",
+"question": "How long is each period in a regulation NHL game?",
+"options": [
+"15 minutes",
+"25 minutes",
+"20 minutes",
+"30 minutes"
+],
+"answer": 2,
+"fact": "There are three periods, with intermissions in between.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b5spo-068",
+"category": "sports",
+"difficulty": "medium",
+"question": "The Winnipeg Jets that returned to the NHL in 2011 moved from which city, where they had been the Thrashers?",
+"options": [
+"Atlanta",
+"Phoenix",
+"Hartford",
+"Quebec City"
+],
+"answer": 0,
+"fact": "The original Jets had left Winnipeg for Phoenix in 1996.",
+"year": 2011,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b5spo-069",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which trophy is awarded each year to the NHL's top goaltender?",
+"options": [
+"Norris Trophy",
+"Vezina Trophy",
+"Lady Byng Trophy",
+"Selke Trophy"
+],
+"answer": 1,
+"fact": "Teams' general managers vote on it.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b5spo-070",
+"category": "sports",
+"difficulty": "easy",
+"question": "The Montreal Canadiens play their home games at which arena?",
+"options": [
+"Scotiabank Arena",
+"Bell Centre",
+"Place Bell",
+"Canadian Tire Centre"
+],
+"answer": 1,
+"fact": "The Bell Centre, opened in 1996, is one of the NHL's largest arenas with about 21,000 seats.",
+"year": 1996,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
 ]
 },
 {
