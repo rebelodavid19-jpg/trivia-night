@@ -20924,6 +20924,83 @@
 ]
 },
 {
+"id": "b9ice-009",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which English word comes from the name of a famous hot spring in Iceland?",
+"options": [
+"Spa",
+"Geyser",
+"Lagoon",
+"Fjord"
+],
+"answer": 1,
+"fact": "Geysir's name comes from an Old Norse verb meaning 'to gush'. The word 'spa' comes from a town in Belgium.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b9ice-010",
+"category": "sports",
+"difficulty": "medium",
+"question": "At Euro 2016, tiny Iceland knocked which football giant out in the round of 16?",
+"options": [
+"France",
+"Portugal",
+"England",
+"Germany"
+],
+"answer": 2,
+"fact": "Iceland won 2-1 in Nice, and its fans' booming 'Huh!' Viking thunderclap became famous.",
+"year": 2016,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b9ice-011",
+"category": "geography",
+"difficulty": "easy",
+"question": "Iceland is home to huge colonies of which seabird, known for its colourful striped beak?",
+"options": [
+"Toucan",
+"Kingfisher",
+"Penguin",
+"Atlantic puffin"
+],
+"answer": 3,
+"fact": "The Westman Islands, off Iceland's south coast, hold the country's biggest puffin colony.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b9ice-012",
+"category": "history",
+"difficulty": "hard",
+"question": "Iceland's parliament, one of the oldest in the world, is known by what name?",
+"options": [
+"The Althing",
+"The Storting",
+"The Riksdag",
+"The Folketing"
+],
+"answer": 0,
+"fact": "It first gathered around AD 930 at Þingvellir, an open-air site in a rift valley between two tectonic plates.",
+"year": 930,
+"sub": null,
+"canada": false
+},
+{
 "id": "pop-001",
 "category": "entertainment",
 "difficulty": "easy",
