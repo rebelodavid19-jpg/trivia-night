@@ -22110,6 +22110,1029 @@
 "canada": false
 },
 {
+"id": "b14mil-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital of Thailand?",
+"options": [
+"Bangkok",
+"Phuket",
+"Chiang Mai",
+"Hanoi"
+],
+"answer": 0,
+"fact": "Bangkok's full ceremonial name is one of the longest place names in the world.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-002",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the main language spoken in Brazil?",
+"options": [
+"Spanish",
+"Italian",
+"English",
+"Portuguese"
+],
+"answer": 3,
+"fact": "Brazil was colonised by Portugal, which is why it is the largest Portuguese-speaking country in the world.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-003",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the currency of Japan?",
+"options": [
+"Won",
+"Yuan",
+"Yen",
+"Baht"
+],
+"answer": 2,
+"fact": "The yen has been Japan's money since 1871.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-004",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which city is the capital of the Netherlands?",
+"options": [
+"Rotterdam",
+"Amsterdam",
+"The Hague",
+"Utrecht"
+],
+"answer": 1,
+"fact": "The Dutch government and parliament sit in The Hague, but Amsterdam is the constitutional capital.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-005",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which river forms much of the border between Texas and Mexico?",
+"options": [
+"Colorado River",
+"Rio Grande",
+"Mississippi River",
+"Missouri River"
+],
+"answer": 1,
+"fact": "Mexicans call it the Río Bravo; it runs roughly 3,000 km to the Gulf of Mexico.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-006",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the tallest mountain in North America?",
+"options": [
+"Denali",
+"Mount Logan",
+"Mount Whitney",
+"Mount Rainier"
+],
+"answer": 0,
+"fact": "Denali, in Alaska, stands about 6,190 metres tall.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-007",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which continent is the driest on Earth?",
+"options": [
+"Africa",
+"Australia",
+"Asia",
+"Antarctica"
+],
+"answer": 3,
+"fact": "Despite all its ice, Antarctica gets very little precipitation, and its Dry Valleys are among the driest places on the planet.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b14mil-008",
+"category": "geography",
+"difficulty": "medium",
+"question": "In which US state is Mount Rushmore?",
+"options": [
+"Wyoming",
+"Montana",
+"South Dakota",
+"Colorado"
+],
+"answer": 2,
+"fact": "The giant carving sits in the Black Hills and was finished in 1941.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b14mil-009",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which is the largest lake that lies entirely within Canada?",
+"options": [
+"Great Slave Lake",
+"Lake Winnipeg",
+"Great Bear Lake",
+"Lake Athabasca"
+],
+"answer": 2,
+"fact": "Great Bear Lake, in the Northwest Territories, ranks among the ten biggest lakes in the world by area.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b14mil-010",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which of these African countries does the Prime Meridian pass through?",
+"options": [
+"Nigeria",
+"Ghana",
+"Senegal",
+"Kenya"
+],
+"answer": 1,
+"fact": "The 0° line crosses eight countries in all, and runs right through Ghana's port city of Tema.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-011",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In The Wizard of Oz, what does the Tin Man hope the Wizard will give him?",
+"options": [
+"A brain",
+"A heart",
+"Courage",
+"A way home"
+],
+"answer": 1,
+"fact": "The Scarecrow wants a brain, the Lion wants courage, and Dorothy just wants to go home.",
+"year": 1939,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b14mil-012",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What is Homer Simpson's famous cry of frustration?",
+"options": [
+"D'oh!",
+"Ay, caramba!",
+"Eat my shorts!",
+"Excellent!"
+],
+"answer": 0,
+"fact": "In 2001, 'doh' was added to the Oxford English Dictionary.",
+"year": 1989,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b14mil-013",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which singer is known as the 'King of Pop'?",
+"options": [
+"Prince",
+"Elvis Presley",
+"Justin Timberlake",
+"Michael Jackson"
+],
+"answer": 3,
+"fact": "Thriller is one of the best-selling albums of all time.",
+"year": 1982,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b14mil-014",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Toy Story, what is Buzz Lightyear's famous catchphrase?",
+"options": [
+"Reach for the sky!",
+"Space ranger, ready!",
+"To infinity and beyond!",
+"There's a snake in my boot!"
+],
+"answer": 2,
+"fact": "'Reach for the sky!' and 'There's a snake in my boot!' are catchphrases of Woody the cowboy, not Buzz.",
+"year": 1995,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b14mil-015",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In The Lion King, what does the phrase 'Hakuna Matata' mean?",
+"options": [
+"Circle of life",
+"Long live the king",
+"No worries",
+"Be prepared"
+],
+"answer": 2,
+"fact": "It is a genuine East African phrase that Disney's song made famous around the world.",
+"year": 1994,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b14mil-017",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In the film Jaws, what is the name of Quint's fishing boat?",
+"options": [
+"The Orca",
+"The Pequod",
+"The Black Pearl",
+"The Hispaniola"
+],
+"answer": 0,
+"fact": "Quint, Brody and Hooper set out on the Orca to hunt the great white shark.",
+"year": 1975,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b14mil-018",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which classic sitcom was famously described as 'a show about nothing'?",
+"options": [
+"Friends",
+"Cheers",
+"Frasier",
+"Seinfeld"
+],
+"answer": 3,
+"fact": "The joke began in an episode where Jerry and George pitch a TV show about nothing to NBC.",
+"year": 1989,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b14mil-019",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which band released the 1991 grunge anthem 'Smells Like Teen Spirit'?",
+"options": [
+"Pearl Jam",
+"Soundgarden",
+"Alice in Chains",
+"Nirvana"
+],
+"answer": 3,
+"fact": "The title came from graffiti reading 'Kurt smells like Teen Spirit', a deodorant brand Cobain didn't realise was a real product.",
+"year": 1991,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b14mil-020",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The video game Tetris takes its name from the Greek prefix 'tetra' and which sport?",
+"options": [
+"Badminton",
+"Basketball",
+"Tennis",
+"Table tennis"
+],
+"answer": 2,
+"fact": "'Tetra' means four, for the four squares in every piece, and the creator loved tennis.",
+"year": 1984,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b14mil-021",
+"category": "history",
+"difficulty": "easy",
+"question": "The Cold War was a decades-long rivalry between the United States and which other superpower?",
+"options": [
+"China",
+"Germany",
+"Soviet Union",
+"Japan"
+],
+"answer": 2,
+"fact": "It was called 'cold' because the two sides never fought each other directly in open war.",
+"year": 1947,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-022",
+"category": "history",
+"difficulty": "easy",
+"question": "The ancient philosopher Confucius lived in which country?",
+"options": [
+"Japan",
+"China",
+"India",
+"Korea"
+],
+"answer": 1,
+"fact": "His sayings, gathered in the Analects, shaped East Asian culture for over two thousand years.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-023",
+"category": "history",
+"difficulty": "easy",
+"question": "Which former prison island in San Francisco Bay is nicknamed 'The Rock'?",
+"options": [
+"Alcatraz",
+"Ellis Island",
+"Robben Island",
+"Devil's Island"
+],
+"answer": 0,
+"fact": "It was a federal penitentiary from 1934 until 1963 and once held Al Capone.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b14mil-025",
+"category": "history",
+"difficulty": "medium",
+"question": "Which Roman leader is famous for reporting 'Veni, vidi, vici' ('I came, I saw, I conquered')?",
+"options": [
+"Augustus",
+"Nero",
+"Mark Antony",
+"Julius Caesar"
+],
+"answer": 3,
+"fact": "Caesar reportedly used the phrase to describe a lightning-fast victory in 47 BC.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b14mil-026",
+"category": "history",
+"difficulty": "medium",
+"question": "In which year was the armistice that halted fighting in the First World War signed?",
+"options": [
+"1917",
+"1919",
+"1918",
+"1920"
+],
+"answer": 2,
+"fact": "Fighting stopped at 11 a.m. on 11 November 1918; the Treaty of Versailles followed in 1919.",
+"year": 1918,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-027",
+"category": "history",
+"difficulty": "medium",
+"question": "Which Tudor monarch is remembered as 'Bloody Mary'?",
+"options": [
+"Elizabeth I",
+"Mary I",
+"Lady Jane Grey",
+"Mary, Queen of Scots"
+],
+"answer": 1,
+"fact": "Mary I was Henry VIII's eldest daughter and reigned from 1553 to 1558.",
+"year": 1553,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+]
+},
+{
+"id": "b14mil-028",
+"category": "history",
+"difficulty": "medium",
+"question": "In early 19th-century England, the Luddites were known for smashing what?",
+"options": [
+"Textile machines",
+"Church bells",
+"Railway tracks",
+"Printing presses"
+],
+"answer": 0,
+"fact": "Textile workers feared the new machines would take their jobs; today 'Luddite' means someone wary of new technology.",
+"year": 1811,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-029",
+"category": "history",
+"difficulty": "medium",
+"question": "Which Soviet leader faced off with John F. Kennedy during the Cuban Missile Crisis?",
+"options": [
+"Nikita Khrushchev",
+"Joseph Stalin",
+"Leonid Brezhnev",
+"Vladimir Lenin"
+],
+"answer": 0,
+"fact": "After a tense 13-day standoff, Khrushchev agreed to remove the missiles from Cuba.",
+"year": 1962,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-030",
+"category": "history",
+"difficulty": "hard",
+"question": "Which US president was the first to live in the White House?",
+"options": [
+"George Washington",
+"Thomas Jefferson",
+"James Madison",
+"John Adams"
+],
+"answer": 3,
+"fact": "Adams moved into the unfinished building in November 1800; Washington chose the site but never lived there.",
+"year": 1800,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-031",
+"category": "arts",
+"difficulty": "easy",
+"question": "What does the Latin phrase 'carpe diem' mean?",
+"options": [
+"Time flies",
+"Live and let live",
+"Practice makes perfect",
+"Seize the day"
+],
+"answer": 3,
+"fact": "It comes from a poem by the Roman poet Horace.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-032",
+"category": "arts",
+"difficulty": "easy",
+"question": "If you 'let the cat out of the bag', what have you done?",
+"options": [
+"Lost something valuable",
+"Caused a mess",
+"Revealed a secret",
+"Made a mistake"
+],
+"answer": 2,
+"fact": "The phrase appears in print by 1760; the popular story about market sellers swapping piglets for cats is unproven.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-033",
+"category": "arts",
+"difficulty": "easy",
+"question": "What do actors traditionally say to wish each other luck before a show?",
+"options": [
+"Knock on wood",
+"Break a leg",
+"Fingers crossed",
+"Good riddance"
+],
+"answer": 1,
+"fact": "Actors avoid saying 'good luck' in the theatre; where 'break a leg' really comes from is disputed.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-034",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which of these words is a palindrome, reading the same backwards as forwards?",
+"options": [
+"Kayak",
+"Garage",
+"Window",
+"Pencil"
+],
+"answer": 0,
+"fact": "Other palindromes include 'level', 'radar' and 'civic'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-036",
+"category": "arts",
+"difficulty": "medium",
+"question": "In music, what does 'crescendo' tell the performer to do?",
+"options": [
+"Get gradually softer",
+"Play faster",
+"Pause",
+"Get gradually louder"
+],
+"answer": 3,
+"fact": "Italian for 'growing', it is the opposite of diminuendo.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b14mil-037",
+"category": "arts",
+"difficulty": "medium",
+"question": "What is the term for words like 'buzz', 'sizzle' and 'bang' that imitate the sounds they describe?",
+"options": [
+"Alliteration",
+"Metaphor",
+"Onomatopoeia",
+"Hyperbole"
+],
+"answer": 2,
+"fact": "The word comes from Greek and means roughly 'name-making'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-039",
+"category": "arts",
+"difficulty": "medium",
+"question": "The word 'quarantine' comes from an Italian phrase for a period of how many days?",
+"options": [
+"14",
+"40",
+"30",
+"60"
+],
+"answer": 1,
+"fact": "Ships from plague-hit ports were made to wait about forty days; Italian 'quaranta' means forty.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-040",
+"category": "arts",
+"difficulty": "medium",
+"question": "The word 'robot' comes from a Czech word meaning what?",
+"options": [
+"Forced labour",
+"Machine",
+"Metal man",
+"Clockwork"
+],
+"answer": 0,
+"fact": "Karel Čapek popularised it in his 1920 play R.U.R., and credited his brother Josef with the word.",
+"year": 1920,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-041",
+"category": "science",
+"difficulty": "easy",
+"question": "What happens if you push the north poles of two magnets toward each other?",
+"options": [
+"They repel each other",
+"They attract each other",
+"They lose their magnetism",
+"Nothing happens"
+],
+"answer": 0,
+"fact": "Opposite poles attract, while matching poles push apart.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-042",
+"category": "science",
+"difficulty": "easy",
+"question": "Which gas, lighter than air, makes party balloons float?",
+"options": [
+"Oxygen",
+"Nitrogen",
+"Carbon dioxide",
+"Helium"
+],
+"answer": 3,
+"fact": "Helium is the second-lightest element, after hydrogen.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-043",
+"category": "science",
+"difficulty": "easy",
+"question": "Which of these animals is a reptile?",
+"options": [
+"Frog",
+"Toad",
+"Crocodile",
+"Salamander"
+],
+"answer": 2,
+"fact": "Frogs, toads and salamanders are amphibians, while reptiles have dry, scaly skin.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b14mil-044",
+"category": "science",
+"difficulty": "medium",
+"question": "What actually causes the sound of thunder?",
+"options": [
+"Clouds crashing together",
+"Lightning rapidly heating the air",
+"Raindrops hitting the ground",
+"Wind blowing through clouds"
+],
+"answer": 1,
+"fact": "Air in a bolt's path heats so fast that it explodes outward, creating the shock wave we hear.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b14mil-045",
+"category": "science",
+"difficulty": "easy",
+"question": "How do most bats find their way and catch insects in the dark?",
+"options": [
+"Night vision",
+"Echolocation",
+"Their sense of smell",
+"Sensing body heat"
+],
+"answer": 1,
+"fact": "They send out high-pitched calls and listen for the echoes bouncing back.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b14mil-046",
+"category": "science",
+"difficulty": "medium",
+"question": "Which acid gives vinegar its sharp taste and smell?",
+"options": [
+"Acetic acid",
+"Citric acid",
+"Sulfuric acid",
+"Lactic acid"
+],
+"answer": 0,
+"fact": "Household white vinegar is usually around 5% acetic acid.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b14mil-047",
+"category": "science",
+"difficulty": "medium",
+"question": "Compared with an adult's skeleton, how many bones does a newborn baby have?",
+"options": [
+"Fewer, around 150",
+"The same, 206",
+"Fewer, around 100",
+"More, around 270 to 300"
+],
+"answer": 3,
+"fact": "Many of a baby's small bones fuse together as they grow, leaving most adults with 206.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b14mil-048",
+"category": "science",
+"difficulty": "medium",
+"question": "Which common material is the main ingredient in glass?",
+"options": [
+"Salt",
+"Clay",
+"Sand",
+"Limestone"
+],
+"answer": 2,
+"fact": "Glass is made by melting silica sand with other ingredients such as soda ash and limestone.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-049",
+"category": "science",
+"difficulty": "medium",
+"question": "Horses are traditionally measured in which unit of height?",
+"options": [
+"Spans",
+"Palms",
+"Hands",
+"Cubits"
+],
+"answer": 2,
+"fact": "One hand equals 4 inches, so a 15-hand horse stands 60 inches tall at the withers.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b14mil-050",
+"category": "science",
+"difficulty": "medium",
+"question": "Which element has the chemical symbol Sn?",
+"options": [
+"Silicon",
+"Tin",
+"Strontium",
+"Sulfur"
+],
+"answer": 1,
+"fact": "Sn comes from 'stannum', the Latin name for tin.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-051",
+"category": "sports",
+"difficulty": "easy",
+"question": "In soccer, what colour card means a player is sent off the pitch?",
+"options": [
+"Yellow",
+"Red",
+"Green",
+"Blue"
+],
+"answer": 1,
+"fact": "Referees first used yellow and red cards at the 1970 World Cup.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b14mil-052",
+"category": "science",
+"difficulty": "easy",
+"question": "Prunes are dried versions of which fruit?",
+"options": [
+"Plums",
+"Grapes",
+"Figs",
+"Apricots"
+],
+"answer": 0,
+"fact": "Raisins come from dried grapes, while prunes come from dried plums.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b14mil-053",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the game Connect Four, how many discs of your colour must you line up to win?",
+"options": [
+"Three",
+"Five",
+"Six",
+"Four"
+],
+"answer": 3,
+"fact": "The line can run horizontally, vertically or diagonally.",
+"year": 1974,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b14mil-054",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which of these is NOT one of tennis's four Grand Slam tournaments?",
+"options": [
+"Wimbledon",
+"The French Open",
+"The Davis Cup",
+"The US Open"
+],
+"answer": 2,
+"fact": "The Davis Cup is a team competition; the four Slams are the Australian Open, French Open, Wimbledon and US Open.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"tennis"
+]
+},
+{
+"id": "b14mil-055",
+"category": "sports",
+"difficulty": "easy",
+"question": "How many players from one team are on the court at the same time in basketball?",
+"options": [
+"Six",
+"Seven",
+"Five",
+"Four"
+],
+"answer": 2,
+"fact": "Each side fields five players: usually two guards, two forwards and a centre.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"basketball"
+]
+},
+{
+"id": "b14mil-057",
+"category": "science",
+"difficulty": "medium",
+"question": "On a standard six-sided die, the numbers on opposite faces always add up to what?",
+"options": [
+"Seven",
+"Six",
+"Eight",
+"Nine"
+],
+"answer": 0,
+"fact": "So 1 sits opposite 6, 2 opposite 5, and 3 opposite 4.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-058",
+"category": "science",
+"difficulty": "medium",
+"question": "Cork, used to seal wine bottles, comes from the bark of which tree?",
+"options": [
+"Pine",
+"Beech",
+"Birch",
+"Cork oak"
+],
+"answer": 3,
+"fact": "Bark can be stripped from a mature tree roughly every nine to twelve years without killing it.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b14mil-059",
+"category": "sports",
+"difficulty": "medium",
+"question": "In cricket, what is it called when a batter is dismissed without scoring any runs?",
+"options": [
+"A maiden",
+"A wide",
+"A century",
+"A duck"
+],
+"answer": 3,
+"fact": "The name is thought to come from the shape of a zero, like a duck's egg.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b14mil-060",
+"category": "sports",
+"difficulty": "hard",
+"question": "The Axel jump is named after a skater from which country?",
+"options": [
+"Sweden",
+"Austria",
+"Norway",
+"Russia"
+],
+"answer": 2,
+"fact": "Axel Paulsen first performed it in 1882; the Salchow is named for a Swede and the Lutz for an Austrian.",
+"year": 1882,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
 "id": "pop-001",
 "category": "entertainment",
 "difficulty": "easy",
