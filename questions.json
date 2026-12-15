@@ -28869,6 +28869,950 @@
 ]
 },
 {
+"id": "b13hp-001",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which spell, a Harry Potter favourite, knocks an opponent's wand out of their hand?",
+"options": [
+"Expelliarmus",
+"Stupefy",
+"Alohomora",
+"Lumos"
+],
+"answer": 0,
+"fact": "Known as the Disarming Charm, it is Harry's signature spell and plays a key role in the final showdown.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-002",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which spell makes a faraway object fly to the caster's hand?",
+"options": [
+"Reparo",
+"Accio",
+"Alohomora",
+"Wingardium Leviosa"
+],
+"answer": 1,
+"fact": "Accio is Latin for 'I summon', and it is also how Harry fetches his broom in the Triwizard Tournament.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-003",
+"category": "arts",
+"difficulty": "easy",
+"question": "Who is the headmaster of Hogwarts when Harry first arrives?",
+"options": [
+"Minerva McGonagall",
+"Severus Snape",
+"Albus Dumbledore",
+"Filius Flitwick"
+],
+"answer": 2,
+"fact": "His full name is Albus Percival Wulfric Brian Dumbledore.",
+"year": 1997,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-004",
+"category": "arts",
+"difficulty": "easy",
+"question": "What is the name of the wizarding bank run by goblins in Diagon Alley?",
+"options": [
+"Ollivanders",
+"Honeydukes",
+"Borgin and Burkes",
+"Gringotts"
+],
+"answer": 3,
+"fact": "Run by goblins, it stores wizards' fortunes in vaults deep underground, reached by a rattling cart.",
+"year": 1997,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-005",
+"category": "arts",
+"difficulty": "easy",
+"question": "What was Lord Voldemort's name before he took that title?",
+"options": [
+"Tom Riddle",
+"Tom Gaunt",
+"Gellert Grindelwald",
+"Barty Crouch"
+],
+"answer": 0,
+"fact": "'I am Lord Voldemort' is an anagram of his birth name, Tom Marvolo Riddle.",
+"year": 1998,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-006",
+"category": "arts",
+"difficulty": "easy",
+"question": "US editions retitled the first book with which word in place of 'Philosopher's'?",
+"options": [
+"Wizard's",
+"Sorcerer's",
+"Magician's",
+"Warlock's"
+],
+"answer": 1,
+"fact": "The US publisher feared 'philosopher' sounded too dull for young readers.",
+"year": 1997,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-007",
+"category": "arts",
+"difficulty": "easy",
+"question": "What do wizards call ordinary people with no magic who live outside the wizarding world?",
+"options": [
+"Goblins",
+"Half-Bloods",
+"Muggles",
+"Hags"
+],
+"answer": 2,
+"fact": "The word was coined by Rowling and has since made its way into real dictionaries.",
+"year": 1997,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-008",
+"category": "arts",
+"difficulty": "easy",
+"question": "What is the surname of the family Harry lives with before going to Hogwarts?",
+"options": [
+"Weasley",
+"Longbottom",
+"Figg",
+"Dursley"
+],
+"answer": 3,
+"fact": "Harry's aunt Petunia, uncle Vernon and cousin Dudley keep him in a cupboard under the stairs.",
+"year": 1997,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-009",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which Hogwarts house is Harry Potter sorted into?",
+"options": [
+"Gryffindor",
+"Slytherin",
+"Ravenclaw",
+"Hufflepuff"
+],
+"answer": 0,
+"fact": "The Sorting Hat considered Slytherin, but Harry asked it not to put him there.",
+"year": 1997,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-010",
+"category": "arts",
+"difficulty": "medium",
+"question": "What shape does Harry's Patronus take?",
+"options": [
+"A doe",
+"A stag",
+"An otter",
+"A hare"
+],
+"answer": 1,
+"fact": "His father James's Animagus form was also a stag, nicknamed Prongs.",
+"year": 1999,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-011",
+"category": "arts",
+"difficulty": "easy",
+"question": "Hagrid is half human and half what?",
+"options": [
+"Goblin",
+"Centaur",
+"Giant",
+"Troll"
+],
+"answer": 2,
+"fact": "His mother was the giantess Fridwulfa, and his half-brother is Grawp.",
+"year": 1997,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-012",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which potion, first brewed in Chamber of Secrets, lets a drinker look like someone else?",
+"options": [
+"Felix Felicis",
+"Veritaserum",
+"Amortentia",
+"Polyjuice Potion"
+],
+"answer": 3,
+"fact": "It takes a month to brew and needs a bit of the person you want to become.",
+"year": 1998,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-013",
+"category": "arts",
+"difficulty": "medium",
+"question": "Buckbeak the hippogriff is part horse and part which animal?",
+"options": [
+"Eagle",
+"Lion",
+"Falcon",
+"Owl"
+],
+"answer": 0,
+"fact": "Buckbeak stars in the third book and film, and Harry rides him to rescue Sirius.",
+"year": 1999,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-014",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which is the longest book in the Harry Potter series?",
+"options": [
+"Goblet of Fire",
+"Order of the Phoenix",
+"Half-Blood Prince",
+"Prisoner of Azkaban"
+],
+"answer": 1,
+"fact": "The fifth book runs to 766 pages in its first UK edition, the longest of the seven.",
+"year": 2003,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-015",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Hogwarts house does Cedric Diggory belong to?",
+"options": [
+"Gryffindor",
+"Ravenclaw",
+"Hufflepuff",
+"Slytherin"
+],
+"answer": 2,
+"fact": "He is chosen as Hogwarts champion in the Triwizard Tournament.",
+"year": 2000,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-016",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actor played Harry Potter in all eight films?",
+"options": [
+"Elijah Wood",
+"Tom Felton",
+"Rupert Grint",
+"Daniel Radcliffe"
+],
+"answer": 3,
+"fact": "He was 11 when cast in the first film, released in 2001.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-017",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which actor played Ron Weasley in the Harry Potter films?",
+"options": [
+"Rupert Grint",
+"Matthew Lewis",
+"Tom Felton",
+"Daniel Radcliffe"
+],
+"answer": 0,
+"fact": "Grint was cast as Harry's best friend after sending in a rap application video.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-018",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which British actor played Professor Snape in the Harry Potter films?",
+"options": [
+"Gary Oldman",
+"Alan Rickman",
+"Michael Gambon",
+"Ian McKellen"
+],
+"answer": 1,
+"fact": "Before Snape, he was famous as the villain Hans Gruber in Die Hard.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-019",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "At the Wizarding World theme parks, which frothy drink is the must-try treat?",
+"options": [
+"Gillywater",
+"Firewhisky",
+"Butterbeer",
+"Elderflower wine"
+],
+"answer": 2,
+"fact": "Fans can try it cold, frozen or hot at Universal's parks.",
+"year": 2010,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-020",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "How many Harry Potter films were made from the seven books?",
+"options": [
+"7",
+"9",
+"10",
+"8"
+],
+"answer": 3,
+"fact": "The final book was split into two films, released in 2010 and 2011.",
+"year": 2011,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-021",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which actor played the dark wizard Lord Voldemort in the films?",
+"options": [
+"Ralph Fiennes",
+"Jude Law",
+"Gary Oldman",
+"Colin Firth"
+],
+"answer": 0,
+"fact": "Fiennes first appears as Voldemort in Goblet of Fire.",
+"year": 2005,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-022",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which actor played Draco Malfoy in the Harry Potter films?",
+"options": [
+"Matthew Lewis",
+"Tom Felton",
+"Jamie Campbell Bower",
+"Rupert Grint"
+],
+"answer": 1,
+"fact": "Felton originally auditioned for the roles of Harry and Ron.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-023",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which late Scottish actor played the gentle giant Hagrid?",
+"options": [
+"Brian Cox",
+"Brendan Gleeson",
+"Robbie Coltrane",
+"Billy Connolly"
+],
+"answer": 2,
+"fact": "He was reportedly Rowling's first choice for the role.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-024",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which composer wrote the famous main theme of the Harry Potter films and scored the first three of them?",
+"options": [
+"Hans Zimmer",
+"Howard Shore",
+"Alexandre Desplat",
+"John Williams"
+],
+"answer": 3,
+"fact": "Williams scored films one to three; Alexandre Desplat later scored both Deathly Hallows films, Parts 1 and 2.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-025",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Oscar-winning actor plays Newt Scamander in the Fantastic Beasts films?",
+"options": [
+"Eddie Redmayne",
+"Benedict Cumberbatch",
+"Tom Hiddleston",
+"Dev Patel"
+],
+"answer": 0,
+"fact": "The first Fantastic Beasts film, set in 1926 New York, came out in 2016.",
+"year": 2016,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-026",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In which city did the stage play Harry Potter and the Cursed Child premiere in 2016?",
+"options": [
+"New York",
+"London",
+"Toronto",
+"Edinburgh"
+],
+"answer": 1,
+"fact": "It opened at the Palace Theatre in the West End and won a record nine Olivier Awards in 2017.",
+"year": 2016,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-027",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In which year was the first Harry Potter film released?",
+"options": [
+"1999",
+"2000",
+"2001",
+"2002"
+],
+"answer": 2,
+"fact": "Philosopher's Stone (Sorcerer's Stone in North America) arrived in November 2001.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-028",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which actress played Professor McGonagall in the Harry Potter films?",
+"options": [
+"Judi Dench",
+"Emma Thompson",
+"Helena Bonham Carter",
+"Maggie Smith"
+],
+"answer": 3,
+"fact": "Smith appeared in all eight films, and later played the Dowager Countess in Downton Abbey.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-029",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which director made the third film, Prisoner of Azkaban (2004)?",
+"options": [
+"Alfonso Cuarón",
+"Chris Columbus",
+"Mike Newell",
+"David Yates"
+],
+"answer": 0,
+"fact": "He gave the series a darker, moodier look, and Columbus and Newell directed other entries.",
+"year": 2004,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-030",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Which actor played the vain Professor Gilderoy Lockhart in the film Harry Potter and the Chamber of Secrets?",
+"options": [
+"Hugh Grant",
+"Kenneth Branagh",
+"Jim Broadbent",
+"Hugh Laurie"
+],
+"answer": 1,
+"fact": "Branagh is also known for directing and starring in Shakespeare adaptations like Henry V.",
+"year": 2002,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b13hp-031",
+"category": "geography",
+"difficulty": "hard",
+"question": "Leadenhall Market, used as the Leaky Cauldron entrance in the first film, is in which city?",
+"options": [
+"Edinburgh",
+"Oxford",
+"London",
+"Bath"
+],
+"answer": 2,
+"fact": "An empty shop on nearby Bull's Head Passage, now an optician, was painted black for the Leaky Cauldron door.",
+"year": 2001,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter",
+"landmarks"
+]
+},
+{
+"id": "b13hp-032",
+"category": "geography",
+"difficulty": "hard",
+"question": "Alnwick Castle, where Harry had his first flying lesson on film, is in which English county?",
+"options": [
+"Cornwall",
+"Yorkshire",
+"Kent",
+"Northumberland"
+],
+"answer": 3,
+"fact": "It stood in for Hogwarts in the first two films, and now offers broomstick training.",
+"year": 2001,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter",
+"landmarks"
+]
+},
+{
+"id": "b13hp-033",
+"category": "geography",
+"difficulty": "medium",
+"question": "The first Wizarding World of Harry Potter area opened in 2010 in which US state?",
+"options": [
+"Florida",
+"California",
+"Nevada",
+"New York"
+],
+"answer": 0,
+"fact": "It debuted at Universal's Islands of Adventure in Orlando.",
+"year": 2010,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter",
+"landmarks"
+]
+},
+{
+"id": "b13hp-034",
+"category": "geography",
+"difficulty": "medium",
+"question": "Universal Studios Japan, which opened its Wizarding World area in 2014, is in which city?",
+"options": [
+"Tokyo",
+"Osaka",
+"Kyoto",
+"Nagoya"
+],
+"answer": 1,
+"fact": "Osaka's version was the second Wizarding World park area to open anywhere.",
+"year": 2014,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter",
+"landmarks"
+]
+},
+{
+"id": "b13hp-035",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which Oxford college's grand dining hall is said to have inspired Hogwarts' Great Hall in the films?",
+"options": [
+"Magdalen",
+"Balliol",
+"Christ Church",
+"Trinity"
+],
+"answer": 2,
+"fact": "Its staircase also appears in the first film, though the Great Hall was filmed on a studio set.",
+"year": 2001,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter",
+"landmarks"
+]
+},
+{
+"id": "b13hp-036",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which London building's marble interior was used to film the goblin bank in the first film?",
+"options": [
+"Somerset House",
+"Royal Albert Hall",
+"The Tower of London",
+"Australia House"
+],
+"answer": 3,
+"fact": "It is on the Strand and houses Australia's High Commission.",
+"year": 2001,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter",
+"landmarks"
+]
+},
+{
+"id": "b13hp-037",
+"category": "science",
+"difficulty": "hard",
+"question": "The real mandrake plant, famed for its human-shaped root, belongs to which plant family?",
+"options": [
+"Nightshade",
+"Carrot",
+"Mint",
+"Daisy"
+],
+"answer": 0,
+"fact": "Real mandrakes are poisonous but do not scream when pulled, unlike in Herbology class.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter",
+"nature"
+]
+},
+{
+"id": "b13hp-038",
+"category": "science",
+"difficulty": "hard",
+"question": "The real-life basilisk lizard, a tropical American reptile, is famous for doing what?",
+"options": [
+"Changing colour",
+"Running across water",
+"Gliding between trees",
+"Spitting venom"
+],
+"answer": 1,
+"fact": "Flaps on its toes and fast foot strokes keep it on top of the water for about 4.5 metres.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"harry potter"
+]
+},
+{
+"id": "b13hp-039",
+"category": "science",
+"difficulty": "hard",
+"question": "In real life, what is a bezoar, the stone Potions class says can save you from poison?",
+"options": [
+"A rare blue gemstone",
+"A volcanic mineral",
+"A hard mass of indigestible matter in an animal's gut",
+"A fossilised tree resin"
+],
+"answer": 2,
+"fact": "Bezoars were once genuinely believed to be antidotes to poison.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"harry potter",
+"nature"
+]
+},
+{
+"id": "b13hp-040",
+"category": "science",
+"difficulty": "hard",
+"question": "Though Harry's owl is female in the books, the snowy owls that played her on screen were all what, since they're whiter?",
+"options": [
+"Female",
+"Newly hatched chicks",
+"Albino",
+"Male"
+],
+"answer": 3,
+"fact": "Adult male snowy owls turn nearly pure white, while females keep dark barring.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"harry potter"
+]
+},
+{
+"id": "b13hp-041",
+"category": "history",
+"difficulty": "medium",
+"question": "In what year was Harry Potter and the Philosopher's Stone first published?",
+"options": [
+"1997",
+"1995",
+"1999",
+"2001"
+],
+"answer": 0,
+"fact": "Bloomsbury released it in the UK in June 1997 with a small first print run.",
+"year": 1997,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-042",
+"category": "history",
+"difficulty": "medium",
+"question": "Rowling wrote much of the first book in cafés in which city?",
+"options": [
+"London",
+"Edinburgh",
+"Oxford",
+"Dublin"
+],
+"answer": 1,
+"fact": "She was a single mother living there on benefits while she drafted the story.",
+"year": 1997,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-043",
+"category": "history",
+"difficulty": "hard",
+"question": "In 1990, Rowling got the idea for Harry Potter on a delayed train from which city to London?",
+"options": [
+"Bristol",
+"Edinburgh",
+"Manchester",
+"Exeter"
+],
+"answer": 2,
+"fact": "By the time the train reached King's Cross, she said, many of the characters had taken shape.",
+"year": 1990,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b13hp-044",
+"category": "sports",
+"difficulty": "easy",
+"question": "In Quidditch, which tiny winged ball ends the game when caught?",
+"options": [
+"The Quaffle",
+"The Bludger",
+"The Golden Egg",
+"The Golden Snitch"
+],
+"answer": 3,
+"fact": "Catching it earns 150 points for the Seeker's team.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter"
+]
+},
+{
+"id": "b13hp-045",
+"category": "sports",
+"difficulty": "hard",
+"question": "In 2022, real-life Quidditch leagues rebranded the sport under which name?",
+"options": [
+"Quadball",
+"Broomball",
+"Snitchball",
+"Wizball"
+],
+"answer": 0,
+"fact": "The sport began at Middlebury College in Vermont in 2005.",
+"year": 2022,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter"
+]
+},
+{
 "id": "sci2-001",
 "category": "science",
 "difficulty": "easy",
