@@ -37966,5 +37966,587 @@
 "topics": [
 "world war ii"
 ]
+},
+{
+"id": "b10yr-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which city hosted the opening match of the 2026 FIFA World Cup, played at the historic Estadio Azteca?",
+"options": [
+"Guadalajara",
+"Mexico City",
+"Monterrey",
+"Los Angeles"
+],
+"answer": 1,
+"fact": "Azteca became the first stadium ever to host matches at three different World Cups: 1970, 1986 and 2026.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks",
+"soccer"
+]
+},
+{
+"id": "b10yr-002",
+"category": "geography",
+"difficulty": "medium",
+"question": "The opening ceremony of the 2026 Winter Olympics was a Games first, staged across how many separate sites?",
+"options": [
+"2",
+"3",
+"4",
+"5"
+],
+"answer": 2,
+"fact": "Milan's San Siro hosted the main show, joined by Cortina, Livigno and Predazzo, where athletes paraded locally.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b10yr-003",
+"category": "geography",
+"difficulty": "medium",
+"question": "The 2026 World Cup was shared by Canada, Mexico and the USA across how many host cities?",
+"options": [
+"16",
+"12",
+"20",
+"24"
+],
+"answer": 0,
+"fact": "It was the biggest World Cup ever, with 48 teams playing 104 matches.",
+"year": 2026,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"soccer"
+]
+},
+{
+"id": "b10yr-004",
+"category": "geography",
+"difficulty": "medium",
+"question": "Eurovision 2026, the contest's 70th edition, was staged in which city?",
+"options": [
+"Malmö",
+"Liverpool",
+"Vienna",
+"Basel"
+],
+"answer": 2,
+"fact": "Austria hosted at Vienna's Wiener Stadthalle after JJ won the 2025 contest for the country.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b10yr-006",
+"category": "science",
+"difficulty": "easy",
+"question": "The total lunar eclipse on 3 March 2026 turned the Moon a coppery red. What nickname does that give it?",
+"options": [
+"Harvest Moon",
+"Blood Moon",
+"Blue Moon",
+"Supermoon"
+],
+"answer": 1,
+"fact": "Earth's atmosphere bends reddish sunlight onto the Moon during totality, which lasted about 58 minutes.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b10yr-007",
+"category": "science",
+"difficulty": "medium",
+"question": "The 2026 Nobel Prize in Physiology or Medicine honoured optogenetics, which switches nerve cells on and off using what?",
+"options": [
+"Magnets",
+"Sound waves",
+"Light",
+"Heat"
+],
+"answer": 2,
+"fact": "The method relies on a light-sensitive protein, channelrhodopsin, first discovered in a single-celled alga.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b10yr-008",
+"category": "science",
+"difficulty": "medium",
+"question": "Chiral molecules, the focus of the 2026 Nobel Prize in Chemistry, take their name from the Greek word for which body part?",
+"options": [
+"Eye",
+"Heart",
+"Tongue",
+"Hand"
+],
+"answer": 3,
+"fact": "Henri Kagan and Kenso Soai were honoured for showing how reactions can favour just one mirror-image form.",
+"year": 2026,
+"sub": null,
+"canada": false
+},
+{
+"id": "b10yr-009",
+"category": "science",
+"difficulty": "medium",
+"question": "At their farthest point in April 2026, about how far from Earth did the Artemis II astronauts travel, a human record?",
+"options": [
+"About 250,000 miles",
+"About 25,000 miles",
+"About 100,000 miles",
+"About 1 million miles"
+],
+"answer": 0,
+"fact": "NASA measured 252,756 miles (406,771 km), beating a distance record that had stood since 1970.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b10yr-010",
+"category": "science",
+"difficulty": "easy",
+"question": "In April 2026, the Artemis II crew returned to Earth with a splashdown in which ocean?",
+"options": [
+"Atlantic",
+"Indian",
+"Pacific",
+"Arctic"
+],
+"answer": 2,
+"fact": "Orion splashed down off the coast of San Diego, California, after a trip of nearly ten days.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b10yr-011",
+"category": "history",
+"difficulty": "medium",
+"question": "Apple turned 50 on 1 April 2026. Which Steve co-founded it with Steve Jobs in 1976?",
+"options": [
+"Steve Wozniak",
+"Steve Ballmer",
+"Steve Case",
+"Steve Forbes"
+],
+"answer": 0,
+"fact": "Jobs sold his VW bus and Wozniak his calculator for start-up cash. A third founder, Ronald Wayne, left within weeks.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b10yr-012",
+"category": "history",
+"difficulty": "medium",
+"question": "Route 66 turned 100 in 2026. From which US city does the famous highway start its journey west?",
+"options": [
+"St. Louis",
+"New York City",
+"Detroit",
+"Chicago"
+],
+"answer": 3,
+"fact": "Designated in November 1926, the Mother Road runs about 2,400 miles through eight states.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b10yr-013",
+"category": "history",
+"difficulty": "medium",
+"question": "Who spoke at the 2026 Winter Olympics opening ceremony as the first woman to lead the International Olympic Committee?",
+"options": [
+"Nawal El Moutawakel",
+"Kirsty Coventry",
+"Anita DeFrantz",
+"Nadia Comaneci"
+],
+"answer": 1,
+"fact": "Coventry is a former Olympic swimmer from Zimbabwe and the first African to lead the IOC.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b10yr-014",
+"category": "history",
+"difficulty": "medium",
+"question": "Which sport made its Olympic debut at the 2026 Winter Games in Italy?",
+"options": [
+"Snowshoe racing",
+"Ski mountaineering",
+"Ice climbing",
+"Skijoring"
+],
+"answer": 1,
+"fact": "'Skimo' mixes uphill climbs, on-foot sections and downhill racing. Its races were held in Bormio.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b10yr-015",
+"category": "history",
+"difficulty": "medium",
+"question": "Team USA won a record 12 golds at the 2026 Winter Olympics, beating its old best of 10 set in which host city?",
+"options": [
+"Lake Placid",
+"Vancouver",
+"Sochi",
+"Salt Lake City"
+],
+"answer": 3,
+"fact": "The Americans also took 33 medals in total, finishing second in the standings.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b10yr-016",
+"category": "arts",
+"difficulty": "medium",
+"question": "The Guggenheim Abu Dhabi opened in December 2026. Which architect, also behind the Guggenheim in Bilbao, designed it?",
+"options": [
+"Frank Gehry",
+"Zaha Hadid",
+"Norman Foster",
+"Renzo Piano"
+],
+"answer": 0,
+"fact": "It opened on 11 December on Saadiyat Island and is the largest museum in the Guggenheim network.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"art",
+"landmarks"
+]
+},
+{
+"id": "b10yr-017",
+"category": "arts",
+"difficulty": "easy",
+"question": "Winnie-the-Pooh turned 100 in 2026. Who wrote the original 1926 book?",
+"options": [
+"Beatrix Potter",
+"Lewis Carroll",
+"A. A. Milne",
+"Kenneth Grahame"
+],
+"answer": 2,
+"fact": "Published on 14 October 1926 and illustrated by E. H. Shepard, it was inspired by his son's stuffed animals.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b10yr-018",
+"category": "arts",
+"difficulty": "hard",
+"question": "Daniel Kraus won the 2026 Pulitzer Prize for Fiction with 'Angel Down', a First World War novel with what unusual feature?",
+"options": [
+"It is told in one long sentence",
+"It is written entirely in verse",
+"It is narrated by a horse",
+"It is told in reverse order"
+],
+"answer": 0,
+"fact": "The Pulitzer board praised the book as a stylistic tour de force blending allegory, magical realism and science fiction.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b10yr-019",
+"category": "arts",
+"difficulty": "hard",
+"question": "Nicholas Herring won the 2026 Giller Prize for which novel?",
+"options": [
+"Good People",
+"Pick a Colour",
+"Your Breath in Charcoal",
+"Held"
+],
+"answer": 2,
+"fact": "For the first time, the C$100,000 prize was decided by a jury of independent booksellers. The Toronto gala was on 16 November.",
+"year": 2026,
+"sub": null,
+"canada": true,
+"topics": [
+"books",
+"canada"
+]
+},
+{
+"id": "b10yr-020",
+"category": "arts",
+"difficulty": "medium",
+"question": "The 2026 Oscars handed out which brand-new award category for the very first time?",
+"options": [
+"Best Stunt Design",
+"Best Trailer",
+"Best Title Design",
+"Best Casting"
+],
+"answer": 3,
+"fact": "The new prize recognises the casting directors who assemble a film's actors.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b10yr-021",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Michael B. Jordan won his first Oscar in 2026, for Best Actor, in which vampire film?",
+"options": [
+"Nosferatu",
+"Sinners",
+"Weapons",
+"Frankenstein"
+],
+"answer": 1,
+"fact": "The film entered Oscar night with a record 16 nominations.",
+"year": 2026,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b10yr-022",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which hospital drama won Outstanding Drama Series at the 2026 Emmys for a second year in a row?",
+"options": [
+"Grey's Anatomy",
+"Chicago Med",
+"The Pitt",
+"New Amsterdam"
+],
+"answer": 2,
+"fact": "Its lead, Noah Wyle, also won Outstanding Lead Actor in a Drama for the second straight year.",
+"year": 2026,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b10yr-023",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Billie Eilish song, written with her brother Finneas, won Song of the Year at the 2026 Grammys?",
+"options": [
+"What Was I Made For?",
+"Birds of a Feather",
+"Lunch",
+"Wildflower"
+],
+"answer": 3,
+"fact": "It beat tracks by Sabrina Carpenter and Kendrick Lamar and SZA in the category.",
+"year": 2026,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b10yr-024",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Grand Theft Auto VI launched in November 2026, returning to which fictional, Miami-inspired city?",
+"options": [
+"Vice City",
+"Liberty City",
+"Los Santos",
+"San Fierro"
+],
+"answer": 0,
+"fact": "It is the first new GTA in 13 years, and Rockstar estimated a record $3.79 billion in day-one retail sales.",
+"year": 2026,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b10yr-025",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which comedian and late-night host hosted the 2026 Oscars, his second year in a row?",
+"options": [
+"Jimmy Kimmel",
+"Jon Stewart",
+"Conan O'Brien",
+"Seth Meyers"
+],
+"answer": 2,
+"fact": "The 98th Academy Awards took place on 15 March 2026 at the Dolby Theatre in Los Angeles.",
+"year": 2026,
+"sub": "celebs",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b10yr-026",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which team won the 2026 NBA championship, its first title since 1973?",
+"options": [
+"New York Knicks",
+"San Antonio Spurs",
+"Oklahoma City Thunder",
+"Boston Celtics"
+],
+"answer": 0,
+"fact": "The series ended 4-1, and point guard Jalen Brunson was named Finals MVP.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"basketball"
+]
+},
+{
+"id": "b10yr-027",
+"category": "sports",
+"difficulty": "medium",
+"question": "Who won the 2026 Wimbledon men's singles title, successfully defending his crown?",
+"options": [
+"Carlos Alcaraz",
+"Jannik Sinner",
+"Novak Djokovic",
+"Alexander Zverev"
+],
+"answer": 1,
+"fact": "He beat Zverev 6-7, 7-6, 6-3, 6-4 in the final for his fifth Grand Slam title.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"tennis"
+]
+},
+{
+"id": "b10yr-028",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which team won the 2026 Stanley Cup, the second title in its franchise history?",
+"options": [
+"Vegas Golden Knights",
+"Montreal Canadiens",
+"Colorado Avalanche",
+"Carolina Hurricanes"
+],
+"answer": 3,
+"fact": "They beat Vegas in six games, and captain Jordan Staal won the Conn Smythe Trophy as playoff MVP.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b10yr-029",
+"category": "sports",
+"difficulty": "medium",
+"question": "Who won the 2026 World Cup Golden Boot with 10 goals, becoming the first player to win it twice?",
+"options": [
+"Lionel Messi",
+"Kylian Mbappé",
+"Erling Haaland",
+"Harry Kane"
+],
+"answer": 1,
+"fact": "Messi finished second with eight. Ten goals was the most at a World Cup since 1970.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b10yr-030",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which American forward scored the overtime golden goal that beat Canada in the 2026 Olympic men's hockey final?",
+"options": [
+"Jack Hughes",
+"Auston Matthews",
+"Connor McDavid",
+"Brady Tkachuk"
+],
+"answer": 0,
+"fact": "Hughes scored 1:41 into overtime in the 2-1 win, the US's first men's Olympic hockey gold since 1980.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey",
+"olympics"
+]
 }
 ]
