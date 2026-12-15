@@ -119,7 +119,10 @@
 "fact": "Fluffy guards the trapdoor leading to the Stone and falls asleep whenever music plays.",
 "year": 1997,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"harry potter"
+]
 },
 {
 "id": "art2-008",
@@ -3573,7 +3576,10 @@
 "fact": "Hagrid buys her for Harry as an 11th birthday present.",
 "year": 1997,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"harry potter"
+]
 },
 {
 "id": "ezart-014",
@@ -3590,7 +3596,10 @@
 "fact": "The real King's Cross has a Platform 9¾ sign with a luggage trolley vanishing into the wall.",
 "year": 1997,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"harry potter"
+]
 },
 {
 "id": "ezart-015",
@@ -8430,6 +8439,7 @@
 "sub": "film",
 "canada": false,
 "topics": [
+"harry potter",
 "movies"
 ]
 },
@@ -27667,6 +27677,1198 @@
 "canada": false
 },
 {
+"id": "b12pz-001",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which 2020 Netflix docuseries about big-cat owner Joe Exotic became a lockdown obsession?",
+"options": [
+"Making a Murderer",
+"Tiger King",
+"Cheer",
+"Wild Wild Country"
+],
+"answer": 1,
+"fact": "It dropped in March 2020, just as lockdowns began, and spawned endless memes.",
+"year": 2020,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b12pz-002",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Canadian singer from British Columbia had the 2012 summer smash 'Call Me Maybe'?",
+"options": [
+"Avril Lavigne",
+"Alessia Cara",
+"Carly Rae Jepsen",
+"Nelly Furtado"
+],
+"answer": 2,
+"fact": "Justin Bieber tweeted his love for the song, helping it explode worldwide.",
+"year": 2012,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b12pz-003",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Drake's 2016 album 'Views' shows him sitting on top of which Toronto landmark?",
+"options": [
+"Rogers Centre",
+"CN Tower",
+"Casa Loma",
+"Toronto City Hall"
+],
+"answer": 1,
+"fact": "Released in April 2016, the album topped the charts and was one of the year's biggest sellers.",
+"year": 2016,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b12pz-004",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In 2013-14, which mobile game with green pipes and brutal difficulty was pulled by its creator at the height of its fame?",
+"options": [
+"Temple Run",
+"Fruit Ninja",
+"Flappy Bird",
+"Doodle Jump"
+],
+"answer": 2,
+"fact": "Creator Dong Nguyen removed it in February 2014, saying it had become too addictive.",
+"year": 2013,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b12pz-005",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "The Hangover (2009) follows a chaotic bachelor-party weekend in which city?",
+"options": [
+"Miami",
+"New Orleans",
+"Atlantic City",
+"Las Vegas"
+],
+"answer": 3,
+"fact": "Mike Tyson famously cameos in the film, and it spawned two sequels.",
+"year": 2009,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b12pz-006",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which 2007 puzzle game starring the sinister AI GLaDOS gave the internet the meme 'the cake is a lie'?",
+"options": [
+"Portal",
+"Half-Life 2",
+"BioShock",
+"Mass Effect"
+],
+"answer": 0,
+"fact": "Portal shipped inside Valve's 2007 bundle The Orange Box.",
+"year": 2007,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b12pz-007",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Facebook bought which photo-sharing app for about $1 billion in 2012?",
+"options": [
+"Snapchat",
+"Pinterest",
+"Flickr",
+"Instagram"
+],
+"answer": 3,
+"fact": "The app had launched only about 18 months earlier, in October 2010.",
+"year": 2012,
+"sub": "internet",
+"canada": false
+},
+{
+"id": "b12pz-008",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Canadian actor Ryan Reynolds and Rob McElhenney bought which Welsh soccer club in 2021?",
+"options": [
+"Cardiff City",
+"Swansea City",
+"Wrexham AFC",
+"Newport County"
+],
+"answer": 2,
+"fact": "The pair completed the takeover in February 2021 and later starred in the docuseries 'Welcome to Wrexham'.",
+"year": 2021,
+"sub": "celebs",
+"canada": true,
+"topics": [
+"canada",
+"soccer",
+"tv"
+]
+},
+{
+"id": "b12pz-009",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Who voiced the anonymous narrator of the teen drama Gossip Girl, signing off with 'XOXO'?",
+"options": [
+"Blake Lively",
+"Kristen Bell",
+"Leighton Meester",
+"Taylor Momsen"
+],
+"answer": 1,
+"fact": "Bell only appeared on screen as herself in the 2012 series finale.",
+"year": 2007,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b12pz-010",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Which Canadian band shocked the 2011 Grammys by winning Album of the Year for 'The Suburbs' over Eminem and Lady Gaga?",
+"options": [
+"Arcade Fire",
+"Metric",
+"Broken Social Scene",
+"The Tragically Hip"
+],
+"answer": 0,
+"fact": "The Montreal indie band's album was the only nominee released on an independent label.",
+"year": 2011,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b12pz-011",
+"category": "sports",
+"difficulty": "medium",
+"question": "Jose Bautista's epic 2015 bat flip, after a go-ahead home run, came in a playoff series against which team?",
+"options": [
+"Kansas City Royals",
+"Houston Astros",
+"Texas Rangers",
+"New York Yankees"
+],
+"answer": 2,
+"fact": "His three-run homer in the 7th inning of ALDS Game 5 lifted the Jays to a 6-3 win.",
+"year": 2015,
+"sub": null,
+"canada": true,
+"topics": [
+"baseball",
+"canada"
+]
+},
+{
+"id": "b12pz-012",
+"category": "sports",
+"difficulty": "easy",
+"question": "Kawhi Leonard's 2019 Game 7 buzzer-beater, which bounced on the rim four times before dropping, eliminated which team?",
+"options": [
+"Boston Celtics",
+"Milwaukee Bucks",
+"Golden State Warriors",
+"Philadelphia 76ers"
+],
+"answer": 3,
+"fact": "Toronto went on to win its first NBA title that June.",
+"year": 2019,
+"sub": null,
+"canada": true,
+"topics": [
+"basketball",
+"canada"
+]
+},
+{
+"id": "b12pz-013",
+"category": "sports",
+"difficulty": "easy",
+"question": "In 2016, LeBron James led the Cavaliers to the NBA title after trailing which team 3-1 in the Finals?",
+"options": [
+"San Antonio Spurs",
+"Miami Heat",
+"Golden State Warriors",
+"Oklahoma City Thunder"
+],
+"answer": 2,
+"fact": "No team had ever come back from 3-1 down in the Finals before, and it was Cleveland's first major pro title in 52 years.",
+"year": 2016,
+"sub": null,
+"canada": false,
+"topics": [
+"basketball"
+]
+},
+{
+"id": "b12pz-014",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which team beat host Brazil 7-1 in a stunning 2014 World Cup semi-final?",
+"options": [
+"Argentina",
+"Netherlands",
+"Germany",
+"Spain"
+],
+"answer": 2,
+"fact": "The Belo Horizonte thrashing shocked the world, and Germany went on to win the tournament.",
+"year": 2014,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b12pz-015",
+"category": "sports",
+"difficulty": "medium",
+"question": "Usain Bolt set his 9.58-second 100 m world record at the 2009 World Championships in which city?",
+"options": [
+"London",
+"Berlin",
+"Beijing",
+"Rio de Janeiro"
+],
+"answer": 1,
+"fact": "He had run 9.69 at the Beijing Olympics a year earlier.",
+"year": 2009,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b12pz-016",
+"category": "sports",
+"difficulty": "medium",
+"question": "In 2016, the Chicago Cubs ended a World Series drought of how many years?",
+"options": [
+"86",
+"95",
+"108",
+"118"
+],
+"answer": 2,
+"fact": "They beat Cleveland in seven games, winning Game 7 in extra innings.",
+"year": 2016,
+"sub": null,
+"canada": false,
+"topics": [
+"baseball"
+]
+},
+{
+"id": "b12pz-017",
+"category": "sports",
+"difficulty": "medium",
+"question": "At the 2000 Sydney Olympics, Vince Carter's famous dunk soared over a 7-foot-2 center from which country?",
+"options": [
+"Spain",
+"France",
+"Australia",
+"Lithuania"
+],
+"answer": 1,
+"fact": "The French press nicknamed it 'le dunk de la mort'.",
+"year": 2000,
+"sub": null,
+"canada": true,
+"topics": [
+"basketball",
+"canada",
+"olympics"
+]
+},
+{
+"id": "b12pz-018",
+"category": "sports",
+"difficulty": "medium",
+"question": "Tiger Woods completed his 2019 comeback by winning which major, his first in 11 years?",
+"options": [
+"The Masters",
+"The US Open",
+"The Open Championship",
+"The PGA Championship"
+],
+"answer": 0,
+"fact": "It was his fifth green jacket, after years of back surgeries.",
+"year": 2019,
+"sub": null,
+"canada": false,
+"topics": [
+"golf"
+]
+},
+{
+"id": "b12pz-020",
+"category": "sports",
+"difficulty": "hard",
+"question": "In 2019, Eliud Kipchoge ran a marathon distance in under two hours in a specially staged event in which city?",
+"options": [
+"Berlin",
+"London",
+"Monza",
+"Vienna"
+],
+"answer": 3,
+"fact": "His 1:59:40 in Vienna did not count as an official world record because of the staged conditions.",
+"year": 2019,
+"sub": null,
+"canada": false
+},
+{
+"id": "b12pz-021",
+"category": "science",
+"difficulty": "easy",
+"question": "ChatGPT, the chatbot that went viral in late 2022, was created by which company?",
+"options": [
+"Google",
+"Meta",
+"Apple",
+"OpenAI"
+],
+"answer": 3,
+"fact": "It launched on 30 November 2022 and quickly became a household name.",
+"year": 2022,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b12pz-022",
+"category": "science",
+"difficulty": "easy",
+"question": "Which cryptocurrency was created by the pseudonymous inventor Satoshi Nakamoto?",
+"options": [
+"Ethereum",
+"Dogecoin",
+"Bitcoin",
+"Litecoin"
+],
+"answer": 2,
+"fact": "Nobody has been definitively proven to be Nakamoto; the network went live in January 2009.",
+"year": 2009,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b12pz-023",
+"category": "science",
+"difficulty": "easy",
+"question": "Who unveiled the very first iPhone on stage in January 2007?",
+"options": [
+"Tim Cook",
+"Steve Jobs",
+"Bill Gates",
+"Steve Wozniak"
+],
+"answer": 1,
+"fact": "He showed it at the Macworld conference in San Francisco.",
+"year": 2007,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b12pz-024",
+"category": "science",
+"difficulty": "easy",
+"question": "In 2018, which billionaire's rocket launched his own Tesla Roadster into space with a mannequin named Starman at the wheel?",
+"options": [
+"Elon Musk",
+"Jeff Bezos",
+"Richard Branson",
+"Bill Gates"
+],
+"answer": 0,
+"fact": "A 'Don't Panic' message was displayed on the car's dashboard screen.",
+"year": 2018,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions",
+"space"
+]
+},
+{
+"id": "b12pz-025",
+"category": "science",
+"difficulty": "medium",
+"question": "In 2012, scientists at CERN announced they had found which particle, nicknamed the 'God particle'?",
+"options": [
+"The graviton",
+"The neutrino",
+"The Higgs boson",
+"The tachyon"
+],
+"answer": 2,
+"fact": "Its existence had been predicted in the 1960s; Peter Higgs and Francois Englert won the 2013 Nobel Prize.",
+"year": 2012,
+"sub": null,
+"canada": false
+},
+{
+"id": "b12pz-026",
+"category": "science",
+"difficulty": "medium",
+"question": "The first-ever photo of a black hole, released in 2019, famously looked like what?",
+"options": [
+"A swirling blue spiral",
+"A bright white dot",
+"A dark purple sphere",
+"A fuzzy glowing orange ring"
+],
+"answer": 3,
+"fact": "The Event Horizon Telescope imaged the black hole at the centre of galaxy M87.",
+"year": 2019,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b12pz-027",
+"category": "science",
+"difficulty": "medium",
+"question": "BlackBerry phones, famous for their tiny keyboards, were made by a company from which Ontario city?",
+"options": [
+"Waterloo",
+"Ottawa",
+"Toronto",
+"Mississauga"
+],
+"answer": 0,
+"fact": "The company was originally called Research In Motion.",
+"year": 2002,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"inventions"
+]
+},
+{
+"id": "b12pz-028",
+"category": "science",
+"difficulty": "medium",
+"question": "Which car-sized NASA rover landed on Mars in 2012 using a dramatic 'sky crane' descent?",
+"options": [
+"Opportunity",
+"Curiosity",
+"Spirit",
+"Sojourner"
+],
+"answer": 1,
+"fact": "It touched down in Gale Crater in August 2012.",
+"year": 2012,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b12pz-029",
+"category": "science",
+"difficulty": "medium",
+"question": "Apple's 2001 iPod famously promised to put how many songs in your pocket?",
+"options": [
+"100",
+"500",
+"1,000",
+"10,000"
+],
+"answer": 2,
+"fact": "Its signature feature was a mechanical scroll wheel on the front.",
+"year": 2001,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions",
+"music"
+]
+},
+{
+"id": "b12pz-030",
+"category": "science",
+"difficulty": "hard",
+"question": "Which historic aircraft's wing fabric flew to Mars aboard NASA's Ingenuity helicopter?",
+"options": [
+"The Wright Flyer",
+"The Spirit of St. Louis",
+"The Bell X-1",
+"The Boeing 747 prototype"
+],
+"answer": 0,
+"fact": "Ingenuity made the first powered, controlled flight on another planet in April 2021.",
+"year": 2021,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions",
+"space"
+]
+},
+{
+"id": "b12pz-031",
+"category": "history",
+"difficulty": "easy",
+"question": "Prince William married Catherine Middleton in 2011 at which London church?",
+"options": [
+"St Paul's Cathedral",
+"Westminster Cathedral",
+"Westminster Abbey",
+"Southwark Cathedral"
+],
+"answer": 2,
+"fact": "Kate's lace dress was designed by Sarah Burton of Alexander McQueen.",
+"year": 2011,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+]
+},
+{
+"id": "b12pz-032",
+"category": "history",
+"difficulty": "easy",
+"question": "During the spring 2020 lockdowns, many home bakers nurtured a bubbly 'starter' to make which trendy bread?",
+"options": [
+"Banana bread",
+"Soda bread",
+"Focaccia",
+"Sourdough"
+],
+"answer": 3,
+"fact": "Flour and yeast shelves were famously emptied in many grocery stores.",
+"year": 2020,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b12pz-033",
+"category": "history",
+"difficulty": "easy",
+"question": "In 2020, which video-call app saw usage skyrocket as people worked, studied and held trivia nights from home?",
+"options": [
+"Zoom",
+"Skype",
+"FaceTime",
+"Slack"
+],
+"answer": 0,
+"fact": "Zoom said its daily meeting participants rose from about 10 million in December 2019 to over 300 million by April 2020.",
+"year": 2020,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b12pz-034",
+"category": "history",
+"difficulty": "easy",
+"question": "Which hand-held toy spun on a central bearing and took over classrooms in 2017?",
+"options": [
+"Loom bands",
+"Fidget spinner",
+"Tamagotchi",
+"Yo-yo"
+],
+"answer": 1,
+"fact": "Schools banned them in droves because kids couldn't stop spinning them.",
+"year": 2017,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b12pz-035",
+"category": "history",
+"difficulty": "medium",
+"question": "In the opening ceremony of London 2012, the Queen appeared in a short film with which actor playing James Bond?",
+"options": [
+"Pierce Brosnan",
+"Roger Moore",
+"Sean Connery",
+"Daniel Craig"
+],
+"answer": 3,
+"fact": "Her 'parachute' entrance into the stadium was performed by a stunt double.",
+"year": 2012,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics",
+"royalty"
+]
+},
+{
+"id": "b12pz-036",
+"category": "history",
+"difficulty": "medium",
+"question": "Which energy drink brand sponsored Felix Baumgartner's 2012 freefall skydive from the edge of space?",
+"options": [
+"Monster",
+"Gatorade",
+"Red Bull",
+"Rockstar"
+],
+"answer": 2,
+"fact": "He jumped from a balloon capsule roughly 39 km up and broke the sound barrier in freefall.",
+"year": 2012,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b12pz-037",
+"category": "history",
+"difficulty": "medium",
+"question": "Which hockey legend lit the outdoor cauldron at the 2010 Vancouver Winter Olympics?",
+"options": [
+"Sidney Crosby",
+"Wayne Gretzky",
+"Mario Lemieux",
+"Jarome Iginla"
+],
+"answer": 1,
+"fact": "He was driven by pickup truck through the streets to the waterfront to light the outdoor cauldron.",
+"year": 2010,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey",
+"olympics"
+]
+},
+{
+"id": "b12pz-038",
+"category": "history",
+"difficulty": "medium",
+"question": "In 2009, Susan Boyle became a viral sensation on Britain's Got Talent by singing a song from which musical?",
+"options": [
+"Cats",
+"Les Miserables",
+"Evita",
+"The Phantom of the Opera"
+],
+"answer": 1,
+"fact": "Her song was 'I Dreamed a Dream', and the audition video passed 100 million YouTube views within about two weeks.",
+"year": 2009,
+"sub": null,
+"canada": false,
+"topics": [
+"musicals",
+"tv"
+]
+},
+{
+"id": "b12pz-039",
+"category": "history",
+"difficulty": "medium",
+"question": "In the 2013 Harlem Shake meme videos, the clip typically starts with one person doing what while everyone else ignores them?",
+"options": [
+"Reading a book",
+"Doing push-ups",
+"Playing guitar",
+"Dancing alone"
+],
+"answer": 3,
+"fact": "When the bass dropped, the whole room suddenly joined in, often in costumes.",
+"year": 2013,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b12pz-040",
+"category": "history",
+"difficulty": "hard",
+"question": "In January 2002, euro banknotes and coins replaced national currencies in how many countries?",
+"options": [
+"8",
+"10",
+"12",
+"15"
+],
+"answer": 2,
+"fact": "Germany's deutsche mark and France's franc were among the currencies retired.",
+"year": 2002,
+"sub": null,
+"canada": false
+},
+{
+"id": "b12pz-041",
+"category": "geography",
+"difficulty": "easy",
+"question": "Dubai's Palm Jumeirah, built in the 2000s, is an artificial island shaped like what?",
+"options": [
+"A crescent moon",
+"A palm tree",
+"A falcon",
+"A sailing ship"
+],
+"answer": 1,
+"fact": "Construction began in 2001, using reclaimed sand and rock, and the first residents moved in around 2007.",
+"year": 2001,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b12pz-042",
+"category": "geography",
+"difficulty": "easy",
+"question": "In 2010, ash from a volcano in which country grounded flights across Europe?",
+"options": [
+"Italy",
+"Iceland",
+"Norway",
+"Greenland"
+],
+"answer": 1,
+"fact": "The volcano was Eyjafjallajokull, whose name stumped news anchors everywhere.",
+"year": 2010,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b12pz-043",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Shire from The Lord of the Rings was filmed on a real farm near Matamata in which country?",
+"options": [
+"Ireland",
+"Scotland",
+"Canada",
+"New Zealand"
+],
+"answer": 3,
+"fact": "The set was rebuilt permanently for The Hobbit films and is now a major tourist attraction.",
+"year": 2001,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks",
+"movies"
+]
+},
+{
+"id": "b12pz-044",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Shard, a glass skyscraper unveiled in 2012, soars over the skyline of which city?",
+"options": [
+"Paris",
+"Dubai",
+"London",
+"New York"
+],
+"answer": 2,
+"fact": "It was designed by Italian architect Renzo Piano.",
+"year": 2012,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b12pz-045",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which Canadian city hosted the 2015 Pan American Games?",
+"options": [
+"Montreal",
+"Vancouver",
+"Calgary",
+"Toronto"
+],
+"answer": 3,
+"fact": "The athletes' village later became the Canary District neighbourhood.",
+"year": 2015,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b12pz-046",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Glenfinnan Viaduct, where the Hogwarts Express crosses in the Harry Potter films, is in which country?",
+"options": [
+"England",
+"Wales",
+"Scotland",
+"Ireland"
+],
+"answer": 2,
+"fact": "A real steam train, the Jacobite, still crosses it in summer.",
+"year": 2002,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter",
+"landmarks",
+"movies"
+]
+},
+{
+"id": "b12pz-047",
+"category": "geography",
+"difficulty": "medium",
+"question": "South Sudan gained independence in 2011 by separating from which country?",
+"options": [
+"Sudan",
+"Ethiopia",
+"Chad",
+"Egypt"
+],
+"answer": 0,
+"fact": "It is Africa's youngest country.",
+"year": 2011,
+"sub": null,
+"canada": false
+},
+{
+"id": "b12pz-048",
+"category": "geography",
+"difficulty": "medium",
+"question": "Breaking Bad is set and filmed in which US city?",
+"options": [
+"Phoenix",
+"Tucson",
+"Las Vegas",
+"Albuquerque"
+],
+"answer": 3,
+"fact": "Albuquerque's real locations, including Walter White's house, draw fans from around the world.",
+"year": 2008,
+"sub": null,
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b12pz-049",
+"category": "geography",
+"difficulty": "medium",
+"question": "The 2018 Winter Olympics took place in PyeongChang, in which country?",
+"options": [
+"South Korea",
+"Japan",
+"China",
+"North Korea"
+],
+"answer": 0,
+"fact": "Beijing hosted the next Winter Games in 2022.",
+"year": 2018,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b12pz-050",
+"category": "geography",
+"difficulty": "hard",
+"question": "The Millau Viaduct, a soaring cable-stayed bridge that opened in 2004, is in which country?",
+"options": [
+"Spain",
+"Switzerland",
+"France",
+"Italy"
+],
+"answer": 2,
+"fact": "Its tallest mast reaches about 343 m, taller than the Eiffel Tower.",
+"year": 2004,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b12pz-051",
+"category": "arts",
+"difficulty": "easy",
+"question": "What is the title of the seventh and final Harry Potter book, published in 2007?",
+"options": [
+"Harry Potter and the Deathly Hallows",
+"Harry Potter and the Half-Blood Prince",
+"Harry Potter and the Order of the Phoenix",
+"Harry Potter and the Goblet of Fire"
+],
+"answer": 0,
+"fact": "It sold 8.3 million copies in the US alone in its first 24 hours, a Guinness World Record.",
+"year": 2007,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"harry potter"
+]
+},
+{
+"id": "b12pz-052",
+"category": "arts",
+"difficulty": "easy",
+"question": "In The Hunger Games, which bird is on Katniss Everdeen's famous pin?",
+"options": [
+"A raven",
+"A hawk",
+"A dove",
+"A mockingjay"
+],
+"answer": 3,
+"fact": "The pin later becomes the symbol of the rebellion.",
+"year": 2008,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b12pz-053",
+"category": "arts",
+"difficulty": "easy",
+"question": "HBO's Game of Thrones is based on the fantasy series 'A Song of Ice and Fire' by which author?",
+"options": [
+"J. R. R. Tolkien",
+"Brandon Sanderson",
+"George R. R. Martin",
+"Terry Pratchett"
+],
+"answer": 2,
+"fact": "The first book came out in 1996, long before the TV show premiered in 2011.",
+"year": 2011,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"tv"
+]
+},
+{
+"id": "b12pz-054",
+"category": "arts",
+"difficulty": "medium",
+"question": "'Matilda the Musical', a 2010 stage hit, is based on a children's book by which author?",
+"options": [
+"Dr. Seuss",
+"Roald Dahl",
+"J. K. Rowling",
+"Lemony Snicket"
+],
+"answer": 1,
+"fact": "Comedian Tim Minchin wrote its songs.",
+"year": 2010,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"musicals"
+]
+},
+{
+"id": "b12pz-055",
+"category": "arts",
+"difficulty": "medium",
+"question": "In Jeff Kinney's 'Diary of a Wimpy Kid' series, what is the narrator's name?",
+"options": [
+"Rowley Jefferson",
+"Manny Heffley",
+"Fregley",
+"Greg Heffley"
+],
+"answer": 3,
+"fact": "The series began as a web comic before becoming a book phenomenon in 2007.",
+"year": 2007,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b12pz-056",
+"category": "arts",
+"difficulty": "medium",
+"question": "AMC's hit zombie series The Walking Dead began life as what?",
+"options": [
+"A novel",
+"A video game",
+"A comic book series",
+"A podcast"
+],
+"answer": 2,
+"fact": "Writer Robert Kirkman launched the comic in 2003; the TV show premiered in 2010.",
+"year": 2010,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"tv"
+]
+},
+{
+"id": "b12pz-057",
+"category": "arts",
+"difficulty": "medium",
+"question": "The 2017 'Fearless Girl' statue was installed on Wall Street to face off against which famous statue?",
+"options": [
+"Statue of Liberty",
+"Charging Bull",
+"Atlas",
+"George Washington"
+],
+"answer": 1,
+"fact": "The statue was later moved to stand in front of the New York Stock Exchange.",
+"year": 2017,
+"sub": null,
+"canada": false,
+"topics": [
+"art",
+"landmarks"
+]
+},
+{
+"id": "b12pz-058",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which 2012 John Green novel, turned into a 2014 film with Shailene Woodley, follows teens Hazel and Gus?",
+"options": [
+"The Fault in Our Stars",
+"Paper Towns",
+"Looking for Alaska",
+"Turtles All the Way Down"
+],
+"answer": 0,
+"fact": "Its title comes from a line in Shakespeare's Julius Caesar.",
+"year": 2012,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"movies"
+]
+},
+{
+"id": "b12pz-059",
+"category": "arts",
+"difficulty": "medium",
+"question": "In 2017, which Renaissance master's 'Salvator Mundi', attributed to him, sold for $450 million at auction?",
+"options": [
+"Leonardo da Vinci",
+"Michelangelo",
+"Raphael",
+"Botticelli"
+],
+"answer": 0,
+"fact": "It sold at Christie's in New York and set a record for the most expensive artwork sold at auction.",
+"year": 2017,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b12pz-060",
+"category": "arts",
+"difficulty": "hard",
+"question": "In 2005, artists Christo and Jeanne-Claude lined paths with saffron-orange fabric 'gates' in which park?",
+"options": [
+"Hyde Park",
+"Golden Gate Park",
+"Central Park",
+"High Park"
+],
+"answer": 2,
+"fact": "About 7,500 gates stretched along 23 miles for just 16 days.",
+"year": 2005,
+"sub": null,
+"canada": false,
+"topics": [
+"art",
+"landmarks"
+]
+},
+{
 "id": "sci2-001",
 "category": "science",
 "difficulty": "easy",
@@ -29098,7 +30300,10 @@
 "fact": "Like her charmed bag, they're small outside but huge inside, able to store gases or pull water from desert air.",
 "year": 2025,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"harry potter"
+]
 },
 {
 "id": "b1sci-050",

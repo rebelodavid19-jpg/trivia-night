@@ -66,10 +66,10 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 .msg p{color:var(--mute);max-width:36ch;margin:0 auto 18px}
 .msg .stack{max-width:340px;margin:0 auto}
 </style>
-<script src="qrcode.js?v=e454e417d7"></script>
-<script>window.PN_VERSION="e454e417d7";</script>
-<script src="mqtt.min.js?v=e454e417d7"></script>
-<script src="pn-live.js?v=e454e417d7"></script>
+<script src="qrcode.js?v=71d9cbd9c4"></script>
+<script>window.PN_VERSION="71d9cbd9c4";</script>
+<script src="mqtt.min.js?v=71d9cbd9c4"></script>
+<script src="pn-live.js?v=71d9cbd9c4"></script>
 <meta name="description" content="Pie Night: trivia on your phones">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pie Night Trivia">
@@ -352,7 +352,7 @@ function cap(n){if(!capP[n])capP[n]=(async()=>{try{const c=window.claude;if(!c||
 
 /* ---------- question bank ---------- */
 async function loadBank(){A.bank=null;A.bankErr=null;paint();
- try{const r=await fetch('questions.json?v=e454e417d7',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d))throw new Error('the file is not a list');
+ try{const r=await fetch('questions.json?v=71d9cbd9c4',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d))throw new Error('the file is not a list');
   const seen=new Set();A.bank=d.filter(q=>q&&typeof q.id==='string'&&CAT[q.category]&&DP[q.difficulty]&&typeof q.question==='string'&&q.question.trim()&&Array.isArray(q.options)&&q.options.length===4&&q.options.every(o=>typeof o==='string'&&o.trim())&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4&&!seen.has(q.id)&&seen.add(q.id));
   if(!A.bank.length)throw new Error('no usable questions');
  }catch(e){A.bank=null;A.bankErr=String(e&&e.message||e)}
@@ -361,7 +361,7 @@ async function loadBank(){A.bank=null;A.bankErr=null;paint();
 function fits(S,q){if(S.topic&&!(Array.isArray(q.topics)&&q.topics.includes(S.topic)))return false;if(q.category!=='entertainment')return true;const y=q.year,s=q.sub==='internet'?'games':q.sub;
  if(Number.isInteger(y)){const e=ERAS.find(e=>y>=e[3]&&y<=e[4]);if(e&&!S.era[e[0]])return false}return !(s&&S.mix[s]===false)}
 /* themes for themed games: every topic tag with at least TOPIC_MIN questions, biggest first */
-const TOPIC_MIN=50,TOPIC_L={tv:'TV','world war ii':'WW2','video games':'Video games','ancient world':'Ancient world','human body':'Human body'};
+const TOPIC_MIN=50,TOPIC_L={'harry potter':'Harry Potter',tv:'TV','world war ii':'WW2','video games':'Video games','ancient world':'Ancient world','human body':'Human body'};
 const topicName=k=>TOPIC_L[k]||(k?k[0].toUpperCase()+k.slice(1):'Everything');
 let topicMemo=null;function topicList(){if(!A.bank)return [];if(topicMemo&&topicMemo.b===A.bank)return topicMemo.l;const c={};
  A.bank.forEach(q=>{if(Array.isArray(q.topics))q.topics.forEach(t=>{if(typeof t==='string')c[t]=(c[t]||0)+1})});
