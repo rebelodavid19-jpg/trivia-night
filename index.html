@@ -66,10 +66,10 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 .msg p{color:var(--mute);max-width:36ch;margin:0 auto 18px}
 .msg .stack{max-width:340px;margin:0 auto}
 </style>
-<script src="qrcode.js?v=55e0d9b967"></script>
-<script>window.PN_VERSION="55e0d9b967";</script>
-<script src="mqtt.min.js?v=55e0d9b967"></script>
-<script src="pn-live.js?v=55e0d9b967"></script>
+<script src="qrcode.js?v=1b81806e44"></script>
+<script>window.PN_VERSION="1b81806e44";</script>
+<script src="mqtt.min.js?v=1b81806e44"></script>
+<script src="pn-live.js?v=1b81806e44"></script>
 <meta name="description" content="Pie Night: trivia on your phones">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pie Night Trivia">
@@ -119,7 +119,7 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 .diffs{display:flex;gap:8px}
 .diffs button{flex:1;min-height:48px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-weight:800;cursor:pointer}
 .diffs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.diffs button[aria-pressed=true]::before,.mc[aria-pressed=true]::before{content:"\2713\00a0";font-weight:900}
+.diffs button[aria-pressed=true]::before{content:"\2713\00a0";font-weight:900}
 .stepper{display:flex;align-items:center;gap:8px}
 .stepper b{min-width:5.5em;text-align:center;font-size:18px}
 .stepper .btn{width:50px;font-size:22px}
@@ -299,7 +299,7 @@ const SHARE_BASE=window.PN_SHARE_BASE||(location.origin+location.pathname);
 const inviteUrl=c=>SHARE_BASE+'#join-'+c;
 function qrSvg(t){try{if(typeof window.qrcode!=='function')return'';const q=window.qrcode(0,'M');q.addData(t);q.make();return q.createSvgTag({cellSize:4,margin:2,scalable:true,alt:'QR code',title:'Scan to join'})}catch(e){return''}}
 const PERM='Couldn’t reach the live game server. Check your internet connection and try again, or play on one phone instead.';
-const DEF={unit:'teams',style:'streak',steal:false,points:'flat',wedges:true,rounds:6,endless:false,cats:{geography:2,entertainment:2,history:2,arts:2,science:2,sports:2},diffs:{easy:true,medium:true,hard:true},dmode:'standard',era:{classic:true,y80:true,y00:true,y10:true},mix:{film:true,tv:true,music:true,games:true,celebs:true},canada:'normal',timer:0,shuffle:true,facts:true};
+const DEF={unit:'teams',style:'streak',steal:false,points:'flat',wedges:true,rounds:6,endless:false,cats:{geography:2,entertainment:2,history:2,arts:2,science:2,sports:2},diffs:{easy:true,medium:true,hard:true},dmode:'standard',era:{classic:true,y80:true,y00:true,y10:true},mix:{film:true,tv:true,music:true,games:true,celebs:true},canada:'normal',timer:0,shuffle:true,facts:true,topic:''};
 /* More options: era [key, chip, chip note, from, to, summary]; mix keys match the question's `sub` (internet counts as games) */
 const ERAS=[['classic','Classic','before 1980',-1e9,1979,'Before 1980'],['y80','’80s & ’90s','',1980,1999,'’80s & ’90s'],['y00','2000s','',2000,2009,'2000s'],['y10','2010s & later','',2010,1e9,'2010s & later']];
 const MIX=[['film','Movies'],['tv','TV'],['music','Music'],['games','Games & internet'],['celebs','Celebrities']];
@@ -342,8 +342,8 @@ function fixS(s){s=s&&typeof s==='object'?s:{};const o={...clone(DEF),...s};o.ca
  /* settings from before Difficulty modes: all three levels on = Standard, anything else = Custom */
  if(!DMODES.some(m=>m[0]===s.dmode))o.dmode=Object.values(o.diffs).every(Boolean)?'standard':'custom';if(!Object.values(o.diffs).some(Boolean))o.diffs={...DEF.diffs};
  for(const [k,L] of [['era',ERAS],['mix',MIX]]){o[k]={...DEF[k],...(s[k]&&typeof s[k]==='object'?s[k]:{})};if(!L.some(e=>o[k][e[0]]))o[k]={...DEF[k]}}
- if(!CANW[o.canada])o.canada='normal';o.timer=[0,15,30,45].includes(+o.timer)?+o.timer:0;o.shuffle=o.shuffle!==false;o.facts=o.facts!==false;return o}
-let D=(()=>{const d=store.get('draft',null);if(!d||!Array.isArray(d.teams)||!Array.isArray(d.solo))return defDraft();d.S=fixS(d.S);d.S.cats=clone(DEF.cats);d.host=d.host||{name:'',plays:true};return d})();
+ if(!CANW[o.canada])o.canada='normal';o.timer=[0,15,30,45].includes(+o.timer)?+o.timer:0;o.shuffle=o.shuffle!==false;o.facts=o.facts!==false;o.topic=typeof o.topic==='string'?o.topic.slice(0,40):'';return o}
+let D=(()=>{const d=store.get('draft',null);if(!d||!Array.isArray(d.teams)||!Array.isArray(d.solo))return defDraft();d.S=fixS(d.S);d.S.cats=clone(DEF.cats);d.S.topic='';d.host=d.host||{name:'',plays:true};return d})();
 function saveDraft(){store.set('draft',D)}
 
 /* ---------- capabilities ---------- */
@@ -352,14 +352,20 @@ function cap(n){if(!capP[n])capP[n]=(async()=>{try{const c=window.claude;if(!c||
 
 /* ---------- question bank ---------- */
 async function loadBank(){A.bank=null;A.bankErr=null;paint();
- try{const r=await fetch('questions.json?v=55e0d9b967',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d))throw new Error('the file is not a list');
+ try{const r=await fetch('questions.json?v=1b81806e44',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d))throw new Error('the file is not a list');
   const seen=new Set();A.bank=d.filter(q=>q&&typeof q.id==='string'&&CAT[q.category]&&DP[q.difficulty]&&typeof q.question==='string'&&q.question.trim()&&Array.isArray(q.options)&&q.options.length===4&&q.options.every(o=>typeof o==='string'&&o.trim())&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4&&!seen.has(q.id)&&seen.add(q.id));
   if(!A.bank.length)throw new Error('no usable questions');
  }catch(e){A.bank=null;A.bankErr=String(e&&e.message||e)}
  paint()}
-/* era + mix filter Entertainment only; a missing year or sub always passes */
-function fits(S,q){if(q.category!=='entertainment')return true;const y=q.year,s=q.sub==='internet'?'games':q.sub;
+/* a theme keeps only questions tagged with it; era + mix filter Entertainment only (a missing year or sub always passes) */
+function fits(S,q){if(S.topic&&!(Array.isArray(q.topics)&&q.topics.includes(S.topic)))return false;if(q.category!=='entertainment')return true;const y=q.year,s=q.sub==='internet'?'games':q.sub;
  if(Number.isInteger(y)){const e=ERAS.find(e=>y>=e[3]&&y<=e[4]);if(e&&!S.era[e[0]])return false}return !(s&&S.mix[s]===false)}
+/* themes for themed games: every topic tag with at least TOPIC_MIN questions, biggest first */
+const TOPIC_MIN=50,TOPIC_L={tv:'TV','world war ii':'WW2','video games':'Video games','ancient world':'Ancient world','human body':'Human body'};
+const topicName=k=>TOPIC_L[k]||(k?k[0].toUpperCase()+k.slice(1):'Everything');
+let topicMemo=null;function topicList(){if(!A.bank)return [];if(topicMemo&&topicMemo.b===A.bank)return topicMemo.l;const c={};
+ A.bank.forEach(q=>{if(Array.isArray(q.topics))q.topics.forEach(t=>{if(typeof t==='string')c[t]=(c[t]||0)+1})});
+ const l=Object.entries(c).filter(([,n])=>n>=TOPIC_MIN).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));topicMemo={b:A.bank,l};return l}
 const dOK=(S,d)=>S.dmode!=='custom'||!!S.diffs[d];
 const qOK=(S,q)=>S.cats[q.category]>0&&fits(S,q)&&dOK(S,q.difficulty);
 function freshCount(S){if(!A.bank)return 0;return A.bank.filter(q=>qOK(S,q)&&!A.used.has(q.id)).length}
@@ -384,7 +390,7 @@ function draw(keep){const G=A.G,S=G.S,seen=new Set(G.seen),inC=k=>A.bank.some(q=
  if(note==='reshuffle'){A.bank.forEach(q=>{if(cats.includes(q.category)&&fits(S,q)&&dOK(S,q.difficulty))A.used.delete(q.id)});toast("You've seen every question in this mix, so it's been reshuffled.")}
  else if(note==='diff')toast('This difficulty mix ran out, so other levels are mixed in.');
  else if(note==='repeat')toast('Every question has been used this game. Repeats are back on.');
- if(none)toast(none==='filt'?'No questions in your categories match the pop culture filters, so other categories are mixed in.':'Those categories have no questions yet, so other categories are mixed in.');
+ if(none)toast(none==='filt'?(S.topic?`No ${topicName(S.topic)} questions in your categories, so other categories are mixed in.`:'No questions in your categories match the pop culture filters, so other categories are mixed in.'):'Those categories have no questions yet, so other categories are mixed in.');
  const cat=catNext(G,Object.keys(pools),w),l=pools[cat],lv=d=>l.filter(q=>q.difficulty===d);let sub=l,want=null;
  if(S.dmode==='standard'){want=keep&&G.want||bagNext(G);/* nearest level if the bag's level is used up here; never takes a second bag item */
   sub=(want==='medium'?['medium',...shuf(['easy','hard'])]:[want,'medium',want==='easy'?'hard':'easy']).map(lv).find(x=>x.length)||l}
@@ -560,6 +566,7 @@ function exitHost(){disconnect();try{history.replaceState(null,'',location.pathn
 
 /* ---------- setup validation & start ---------- */
 function validateDraft(mode){const S=D.S;if(!CATS.some(c=>S.cats[c.k]>0))return 'Turn on at least one category.';if(A.bank&&!A.bank.some(q=>S.cats[q.category]>0))return 'The categories you picked have no questions yet. Turn on another category.';if(!Object.values(S.diffs).some(Boolean))return 'Pick at least one difficulty.';
+ if(S.topic&&A.bank&&!A.bank.some(q=>qOK(S,q)))return `No ${topicName(S.topic)} questions match your categories and filters. Turn on more categories, loosen Difficulty or More options, or pick another theme.`;
  if(A.bank&&!A.bank.some(q=>qOK(S,q))){const on=q=>S.cats[q.category]>0,fl=A.bank.some(q=>on(q)&&dOK(S,q.difficulty)),df=A.bank.some(q=>on(q)&&fits(S,q));
   return fl?'No Entertainment questions match your pop culture era and mix. Turn more on in More options, or turn on another category.':df?'No questions in these categories match the difficulty levels you picked. Pick another level.':'No questions match your difficulty levels and pop culture filters. Loosen them in Difficulty or More options.'}
  if(mode==='live'){if(S.unit==='teams'&&!D.teams.length)return 'Add at least one team.';if(D.host.plays&&!(D.host.name||'').trim())return 'Enter your name, or turn off “I’m playing too”.';return ''}
@@ -620,16 +627,20 @@ function catsHTML(S,t){const T=t?` data-t="${t}"`:'';
  <p class="hint">${S.dmode==='standard'?`Mostly easy and medium with the odd hard one (about 50 / 40 / 10), in random order, dealt evenly so every ${S.unit==='teams'?'team':'player'} gets the same mix.`:S.dmode==='ramp'?(S.endless?'Rounds 1–2 lean easy, 3–4 are mixed, then it leans hard. Everyone in a round gets the same odds.':'Early rounds lean easy and the last rounds lean hard. Everyone in a round gets the same odds.'):'Questions come randomly from the levels you pick.'}</p>
  ${S.dmode==='custom'?`<div class="diffs" style="margin-top:10px">${['easy','medium','hard'].map(d=>`<button data-a="togDiff" data-d="${d}"${T} aria-pressed="${!!S.diffs[d]}">${d[0].toUpperCase()+d.slice(1)}</button>`).join('')}</div>`:''}
  <p class="hint">${A.bank?`${freshCount(S)} unplayed questions match (${A.bank.length} in the bank).`:'Loading questions…'} <button class="link" data-a="resetSeen" ${A.used.size?'':'disabled'}>Reset seen questions</button></p></div>`}
-function moreSum(S){const o=[],on=ERAS.filter(e=>S.era[e[0]]);
+function moreSum(S){const o=S.topic?['Theme: '+topicName(S.topic)]:[],on=ERAS.filter(e=>S.era[e[0]]);
  if(on.length<ERAS.length){const i=ERAS.indexOf(on[0]),j=ERAS.indexOf(on[on.length-1]);o.push(on.length>1&&j-i+1===on.length?(i===0?'Before '+(ERAS[j][4]+1):j===ERAS.length-1?ERAS[i][3]+'s & later':ERAS[i][3]+'–'+ERAS[j][4]):on.map(e=>e[5]).join(', '))}
  const mx=MIX.filter(x=>S.mix[x[0]]);if(mx.length<MIX.length)o.push(mx.map(x=>x[1]).join(', '));
  if(S.canada!=='normal')o.push(S.canada==='more'?'More Canadian':'Fewer Canadian');if(S.timer)o.push('Timer '+S.timer+' s');if(!S.shuffle)o.push('Answers not shuffled');if(!S.facts)o.push('No fun facts');return o}
+function topicHTML(S,T){const L=topicList();if(!L.length&&!S.topic)return '';
+ const c=(v,l,n)=>`<button class="mc" data-a="topic" data-v="${esc(v)}"${T} aria-pressed="${S.topic===v}">${S.topic===v?IC.check:''}<span>${esc(l)}${n?` <small>${n}</small>`:''}</span></button>`;
+ return `<h4>Theme</h4><div class="mchips">${c('','Everything',0)}${L.map(([k,n])=>c(k,topicName(k),n)).join('')}${S.topic&&!L.some(([k])=>k===S.topic)?c(S.topic,topicName(S.topic),0):''}</div>
+ <p class="hint">${S.topic?`Only ${esc(topicName(S.topic))} questions. Your categories, difficulty and filters still apply. If the theme sits in one category, only that wedge can be won.`:'Play a whole game on one theme. New themes appear here once they have '+TOPIC_MIN+' questions.'}</p>`}
 function moreHTML(S,t){const T=t?` data-t="${t}"`:'',open=!!A.more[t||'d'],sum=moreSum(S);
  const ch=(a,k,on,l)=>`<button class="mc" data-a="${a}" data-k="${k}"${T} aria-pressed="${!!on}">${on?IC.check:''}<span>${l}</span></button>`;
  const seg=(a,L,cur,lab)=>`<div class="seg sm" role="group" aria-label="${lab}">${L.map(([v,l])=>`<button data-a="${a}" data-v="${v}"${T} aria-pressed="${cur===v}">${l}</button>`).join('')}</div>`;
  const tg=(a,on,l,s)=>`<button class="sw" data-a="${a}"${T} aria-pressed="${!!on}"><span>${l}<small>${s}</small></span><span class="tk"></span></button>`;
  return `<div class="sec"><button class="mhd" data-a="more"${T} aria-expanded="${open}"><span>More options</span>${IC.chev}</button>${!open&&sum.length?`<p class="hint msum">${esc(sum.join(' · '))}</p>`:''}
- ${open?`<div class="mbody"><h4>Pop culture era</h4><div class="mchips">${ERAS.map(e=>ch('era',e[0],S.era[e[0]],e[1]+(e[2]?` <small>${e[2]}</small>`:''))).join('')}</div>
+ ${open?`<div class="mbody">${topicHTML(S,T)}<h4>Pop culture era</h4><div class="mchips">${ERAS.map(e=>ch('era',e[0],S.era[e[0]],e[1]+(e[2]?` <small>${e[2]}</small>`:''))).join('')}</div>
  <h4>Pop culture mix</h4><div class="mchips">${MIX.map(([k,l])=>ch('mix',k,S.mix[k],l)).join('')}</div>
  <p class="hint">${S.cats.entertainment>0?'For Entertainment questions. Ones without a year or type always stay in.':'Entertainment is off, so era and mix don’t apply.'}</p>
  <h4>Canadian questions</h4>${seg('canada',[['fewer','Fewer'],['normal','Normal'],['more','More']],S.canada,'Canadian questions')}
@@ -827,8 +838,9 @@ function act(a,d){const n=x=>parseInt(x,10);let S;
   case 'era':case 'mix':{S=tgtS(d);const o=S[a];if(o[d.k]&&Object.values(o).filter(Boolean).length<=1){toast(a==='era'?'Keep at least one era on.':'Keep at least one type on.');break}o[d.k]=!o[d.k];changed(d);break}
   case 'canada':S=tgtS(d);S.canada=d.v;changed(d);break;
   case 'timer':S=tgtS(d);S.timer=n(d.v);changed(d);break;
+  case 'topic':S=tgtS(d);S.topic=typeof d.v==='string'?d.v:'';changed(d);break;
   case 'shuffle':case 'facts':S=tgtS(d);S[a]=!S[a];changed(d);break;
-  case 'moreReset':S=tgtS(d);['era','mix','canada','timer','shuffle','facts'].forEach(k=>S[k]=clone(DEF[k]));changed(d);toast('More options are back to the defaults.');break;
+  case 'moreReset':S=tgtS(d);['topic','era','mix','canada','timer','shuffle','facts'].forEach(k=>S[k]=clone(DEF[k]));changed(d);toast('More options are back to the defaults.');break;
   case 'togDiff':S=tgtS(d);if(S.diffs[d.d]&&Object.values(S.diffs).filter(Boolean).length<=1){toast('Keep at least one difficulty on.');break}S.diffs[d.d]=!S.diffs[d.d];changed(d);break;
   case 'resetSeen':ask('Reset seen questions?','Questions you’ve already played on this phone can come up again.','Reset',()=>{A.used.clear();store.set('used',[]);toast('Seen questions reset.');paint()});break;
   case 'addTeam':D.teams.push({id:uid('t'),name:'Team '+(D.teams.length+1),members:[]});saveDraft();paint();break;
