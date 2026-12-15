@@ -7834,7 +7834,7 @@
 "Under My Skin"
 ],
 "answer": 1,
-"fact": "Lavigne grew up in Napanee, Ontario.",
+"fact": "'Complicated', her first single, reached No. 2 in the US.",
 "year": 2002,
 "sub": "music",
 "canada": true,
@@ -20806,6 +20806,144 @@
 ]
 },
 {
+"id": "b9ice-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "Vatnajökull, a giant ice cap covering about 8% of the country, is the largest glacier in which nation?",
+"options": [
+"Norway",
+"Iceland",
+"Switzerland",
+"Canada"
+],
+"answer": 1,
+"fact": "Around 30 outlet glaciers flow down from the ice cap like tongues.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b9ice-002",
+"category": "geography",
+"difficulty": "medium",
+"question": "What lies hidden beneath Iceland's Vatnajökull ice cap?",
+"options": [
+"A buried Viking town",
+"An underground sea",
+"Active volcanoes",
+"A huge diamond deposit"
+],
+"answer": 2,
+"fact": "One of the most active, Grímsvötn, erupted under the ice in 2011.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b9ice-003",
+"category": "geography",
+"difficulty": "medium",
+"question": "Iceland's biggest glacier, Vatnajökull, takes its name from the Icelandic for 'glacier of…' what?",
+"options": [
+"Lakes",
+"Fire",
+"Giants",
+"Whales"
+],
+"answer": 0,
+"fact": "'Jökull' is the Icelandic word for glacier, which is why so many Icelandic place names end with it.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b9ice-004",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Svínafellsjökull, a tongue of Iceland's Vatnajökull glacier, played Dr. Mann's ice planet in which 2014 Christopher Nolan film?",
+"options": [
+"Gravity",
+"The Martian",
+"Inception",
+"Interstellar"
+],
+"answer": 3,
+"fact": "Game of Thrones also filmed on Vatnajökull for its second season.",
+"year": 2014,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b9ice-005",
+"category": "geography",
+"difficulty": "medium",
+"question": "According to legend, what did a Viking settler hide behind Iceland's Skógafoss waterfall?",
+"options": [
+"A longship",
+"A chest of gold",
+"His sword",
+"A dragon's egg"
+],
+"answer": 1,
+"fact": "The story goes that a boy grabbed the chest's ring before it vanished; a ring said to be it is shown at the nearby Skógar museum.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b9ice-006",
+"category": "geography",
+"difficulty": "easy",
+"question": "Thanks to its constant spray, what can visitors usually see at Iceland's Skógafoss waterfall on sunny days?",
+"options": [
+"Geysers erupting",
+"Glowing lava",
+"Whales breaching",
+"A rainbow"
+],
+"answer": 3,
+"fact": "The falls drop about 60 metres and are about 25 metres wide.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks",
+"nature"
+]
+},
+{
+"id": "b9ice-007",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Iceland's Skógafoss waterfall appears in which 2013 Marvel film?",
+"options": [
+"Thor: The Dark World",
+"Iron Man 3",
+"Captain America: The Winter Soldier",
+"Guardians of the Galaxy"
+],
+"answer": 0,
+"fact": "Game of Thrones used it too: Jon and Daenerys fly there by dragon in the final season.",
+"year": 2013,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
 "id": "pop-001",
 "category": "entertainment",
 "difficulty": "easy",
@@ -21908,6 +22046,1215 @@
 "canada": false,
 "topics": [
 "tv"
+]
+},
+{
+"id": "b8mus-001",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which 1967 Beatles album cover shows the band in bright marching-band outfits, surrounded by a crowd of famous faces?",
+"options": [
+"Revolver",
+"Rubber Soul",
+"Sgt. Pepper's Lonely Hearts Club Band",
+"Help!"
+],
+"answer": 2,
+"fact": "The collage behind the band includes cutouts of figures such as Marilyn Monroe and Bob Dylan.",
+"year": 1967,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-002",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who was the lead singer of the Motown trio the Supremes?",
+"options": [
+"Diana Ross",
+"Florence Ballard",
+"Mary Wilson",
+"Martha Reeves"
+],
+"answer": 0,
+"fact": "The group was renamed Diana Ross & the Supremes in 1967, and she went solo in 1970.",
+"year": 1964,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-003",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Motown group sang the 1964 classic 'My Girl'?",
+"options": [
+"The Four Tops",
+"The Miracles",
+"Gladys Knight & the Pips",
+"The Temptations"
+],
+"answer": 3,
+"fact": "Fellow Motown star Smokey Robinson co-wrote it for them.",
+"year": 1964,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-004",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which guitarist closed the 1969 Woodstock festival with a famous solo-guitar version of the US national anthem?",
+"options": [
+"Eric Clapton",
+"Jimi Hendrix",
+"Carlos Santana",
+"Pete Townshend"
+],
+"answer": 1,
+"fact": "Schedule delays pushed his set to Monday morning, when much of the crowd had already gone home.",
+"year": 1969,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-005",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Beatle took the lead vocal on 'Yellow Submarine'?",
+"options": [
+"John Lennon",
+"Paul McCartney",
+"Ringo Starr",
+"George Harrison"
+],
+"answer": 2,
+"fact": "It first appeared on the 1966 album Revolver and later gave its name to a 1968 animated film.",
+"year": 1966,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-006",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Simon & Garfunkel's 'Mrs. Robinson' was featured in which 1967 film starring Dustin Hoffman?",
+"options": [
+"The Graduate",
+"Midnight Cowboy",
+"Easy Rider",
+"Bonnie and Clyde"
+],
+"answer": 0,
+"fact": "The song won the Grammy for Record of the Year at the 1969 ceremony.",
+"year": 1967,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-007",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "The Monkees were put together in 1965 to star in what?",
+"options": [
+"A Broadway musical",
+"A radio drama",
+"A feature film",
+"A TV sitcom"
+],
+"answer": 3,
+"fact": "The show premiered on NBC in 1966, and the made-for-TV band then scored real hits.",
+"year": 1966,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-008",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which British band had a 1964 chart-topper with 'The House of the Rising Sun'?",
+"options": [
+"The Kinks",
+"The Animals",
+"The Zombies",
+"Herman's Hermits"
+],
+"answer": 1,
+"fact": "The song went to No. 1 on both sides of the Atlantic, with Eric Burdon on lead vocals.",
+"year": 1964,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-009",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "At which 1965 festival did Bob Dylan famously 'go electric' to a mixed reaction?",
+"options": [
+"Monterey Pop Festival",
+"Woodstock",
+"Newport Folk Festival",
+"Isle of Wight Festival"
+],
+"answer": 2,
+"fact": "Many folk purists were shocked, though the electric set is now seen as a turning point in rock history.",
+"year": 1965,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-010",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What was the title of the Beatles' first feature film, released in 1964?",
+"options": [
+"A Hard Day's Night",
+"Help!",
+"Yellow Submarine",
+"Let It Be"
+],
+"answer": 0,
+"fact": "The title came from an offhand remark by Ringo Starr.",
+"year": 1964,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-011",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which 1965 Rolling Stones song gave them their first US No. 1 single?",
+"options": [
+"Paint It Black",
+"Jumpin' Jack Flash",
+"Get Off of My Cloud",
+"(I Can't Get No) Satisfaction"
+],
+"answer": 3,
+"fact": "Keith Richards reportedly woke up with the riff in his head and recorded a rough take on a cassette.",
+"year": 1965,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-012",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In his 1968 TV comeback special, Elvis Presley famously performed in what outfit?",
+"options": [
+"A white jumpsuit with a cape",
+"A black leather suit",
+"A gold lamé suit",
+"His US Army uniform"
+],
+"answer": 1,
+"fact": "The NBC special aired in December 1968 and relaunched his career after years of movies.",
+"year": 1968,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-013",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which British band released the 1969 rock opera 'Tommy', about a deaf, dumb and blind boy?",
+"options": [
+"The Kinks",
+"Pink Floyd",
+"The Who",
+"The Small Faces"
+],
+"answer": 2,
+"fact": "Pete Townshend wrote most of it, and it was adapted into a 1975 film.",
+"year": 1969,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-014",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The 1967 'Summer of Love' centred on which San Francisco neighbourhood?",
+"options": [
+"Haight-Ashbury",
+"The Castro",
+"North Beach",
+"The Mission District"
+],
+"answer": 0,
+"fact": "Tens of thousands of young people flocked there as hippie culture and psychedelic rock took off.",
+"year": 1967,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-015",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Folk icon Joni Mitchell was born in which Canadian province?",
+"options": [
+"Saskatchewan",
+"British Columbia",
+"Ontario",
+"Alberta"
+],
+"answer": 3,
+"fact": "She was born in Fort Macleod, Alberta, and spent much of her childhood in Saskatchewan.",
+"year": 1968,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b8mus-016",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Where did the Beatles play their last public performance, an impromptu gig in January 1969?",
+"options": [
+"Royal Albert Hall",
+"Rooftop of Apple's London HQ",
+"Abbey Road Studios",
+"Cavern Club"
+],
+"answer": 1,
+"fact": "Police eventually shut it down after noise complaints from the neighbours.",
+"year": 1969,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-017",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Most members of The Band, who backed Bob Dylan and made 'Music from Big Pink', were from which country?",
+"options": [
+"The United States",
+"England",
+"Canada",
+"Ireland"
+],
+"answer": 2,
+"fact": "Four of the five were Canadian; drummer Levon Helm was from Arkansas.",
+"year": 1968,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b8mus-018",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Bob Dylan was born with which surname?",
+"options": [
+"Zimmerman",
+"Dillon",
+"Robertson",
+"Allyn"
+],
+"answer": 0,
+"fact": "He changed his name legally in 1962, the year his debut album came out.",
+"year": 1962,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-019",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Gordon Lightfoot's 'Canadian Railroad Trilogy' was written for which occasion?",
+"options": [
+"A Canadian Pacific anniversary",
+"The 1966 Grey Cup",
+"A 1964 royal visit",
+"Canada's 1967 centennial"
+],
+"answer": 3,
+"fact": "The CBC commissioned it, and Lightfoot reportedly wrote it in about three days.",
+"year": 1967,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b8mus-020",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "How many consecutive US No. 1 singles did the Supremes score in 1964 and 1965?",
+"options": [
+"Three",
+"Five",
+"Four",
+"Seven"
+],
+"answer": 1,
+"fact": "The run began with 'Where Did Our Love Go' and ended with 'Back in My Arms Again'.",
+"year": 1964,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-021",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which 1977 film's Bee Gees-heavy soundtrack became one of the best-selling albums ever?",
+"options": [
+"Grease",
+"Fame",
+"Saturday Night Fever",
+"Xanadu"
+],
+"answer": 2,
+"fact": "The soundtrack included 'Stayin' Alive' and 'Night Fever'.",
+"year": 1977,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-022",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "ABBA, the group behind 'Dancing Queen', came from which country?",
+"options": [
+"Sweden",
+"Norway",
+"Denmark",
+"Finland"
+],
+"answer": 0,
+"fact": "The name combines the first letters of Agnetha, Björn, Benny and Anni-Frid.",
+"year": 1976,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-023",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Queen song has the famous stomp-stomp-clap beat that sports crowds love?",
+"options": [
+"Another One Bites the Dust",
+"Don't Stop Me Now",
+"Killer Queen",
+"We Will Rock You"
+],
+"answer": 3,
+"fact": "Brian May wrote it so audiences could join in using only their feet and hands.",
+"year": 1977,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-024",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which epic Led Zeppelin song, from their untitled 1971 fourth album, builds from a gentle intro to a hard-rock finish?",
+"options": [
+"Kashmir",
+"Stairway to Heaven",
+"Whole Lotta Love",
+"Immigrant Song"
+],
+"answer": 1,
+"fact": "It was never released as a commercial single in the US, yet became a rock radio staple.",
+"year": 1971,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-025",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "David Bowie's 1973 album Aladdin Sane shows him with what painted across his face?",
+"options": [
+"A gold star",
+"A teardrop",
+"A lightning bolt",
+"A skull"
+],
+"answer": 2,
+"fact": "The title is a pun on 'a lad insane'.",
+"year": 1973,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-026",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Canadian band had a 1973 hit with 'Takin' Care of Business'?",
+"options": [
+"Bachman-Turner Overdrive",
+"April Wine",
+"Trooper",
+"Max Webster"
+],
+"answer": 0,
+"fact": "Randy Bachman had earlier been a member of the Guess Who.",
+"year": 1973,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b8mus-027",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Canadian singer from Springhill, Nova Scotia, had a 1970 hit with 'Snowbird'?",
+"options": [
+"Joni Mitchell",
+"Celine Dion",
+"Shania Twain",
+"Anne Murray"
+],
+"answer": 3,
+"fact": "The song crossed over into the US top ten and launched her international career.",
+"year": 1970,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b8mus-028",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which former Beatle released the 1971 solo song 'Imagine'?",
+"options": [
+"Paul McCartney",
+"John Lennon",
+"George Harrison",
+"Ringo Starr"
+],
+"answer": 1,
+"fact": "Phil Spector co-produced the album, which topped both the UK and US album charts.",
+"year": 1971,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-029",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Debbie Harry fronted which New York band behind the disco-tinged hit 'Heart of Glass'?",
+"options": [
+"Talking Heads",
+"The Go-Go's",
+"Blondie",
+"The Pretenders"
+],
+"answer": 2,
+"fact": "The track blended new wave with a disco beat.",
+"year": 1979,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-030",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Donna Summer, singer of 'Hot Stuff' and 'Last Dance', was nicknamed what?",
+"options": [
+"The Queen of Disco",
+"The Queen of Soul",
+"The Queen of Pop",
+"The Queen of Funk"
+],
+"answer": 0,
+"fact": "Producer Giorgio Moroder helped build her synth-driven sound.",
+"year": 1978,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-031",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Who was Elton John's longtime lyricist, who wrote the words to 'Your Song'?",
+"options": [
+"Tim Rice",
+"Hal David",
+"Jim Steinman",
+"Bernie Taupin"
+],
+"answer": 3,
+"fact": "The pair famously work apart: Taupin writes the words first and Elton then sets them to music.",
+"year": 1970,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-032",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which two Americans joined Fleetwood Mac on New Year's Eve 1974?",
+"options": [
+"Stevie Nicks and Christine McVie",
+"Stevie Nicks and Lindsey Buckingham",
+"Peter Green and Danny Kirwan",
+"Lindsey Buckingham and Mick Fleetwood"
+],
+"answer": 1,
+"fact": "The pair had already released a 1973 duo album, Buckingham Nicks, before joining the British band.",
+"year": 1974,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-033",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The Sex Pistols' 1977 single 'God Save the Queen' was timed to coincide with which royal event?",
+"options": [
+"Prince Charles's wedding",
+"The Queen's coronation",
+"Elizabeth II's Silver Jubilee",
+"Princess Anne's wedding"
+],
+"answer": 2,
+"fact": "Despite being banned by the BBC, it reached No. 2 on the official UK singles chart.",
+"year": 1977,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-034",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The Ramones, who all adopted the stage surname 'Ramone', formed in which city?",
+"options": [
+"New York City",
+"London",
+"Los Angeles",
+"Detroit"
+],
+"answer": 0,
+"fact": "They started in the Forest Hills neighbourhood of Queens in 1974.",
+"year": 1974,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-035",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Pink Floyd's 1977 album Animals has a cover showing a giant inflatable what floating over a London power station?",
+"options": [
+"A sheep",
+"A dog",
+"An elephant",
+"A pig"
+],
+"answer": 3,
+"fact": "The Battersea Power Station pig reportedly broke loose during the photo shoot and drifted off.",
+"year": 1977,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-036",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which 1976 Rush album, built around a side-long sci-fi suite, is named after a future year?",
+"options": [
+"Hemispheres",
+"2112",
+"Fly by Night",
+"Moving Pictures"
+],
+"answer": 1,
+"fact": "Its success gave the Toronto band the freedom to keep making long, ambitious music.",
+"year": 1976,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b8mus-037",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which reggae legend recorded the 1977 album Exodus in London?",
+"options": [
+"Peter Tosh",
+"Jimmy Cliff",
+"Bob Marley",
+"Burning Spear"
+],
+"answer": 2,
+"fact": "He recorded it with the Wailers while spending time away from Jamaica.",
+"year": 1977,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-038",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Meat Loaf's 1977 album with songs by Jim Steinman is called what?",
+"options": [
+"Bat Out of Hell",
+"Born to Run",
+"Highway to Hell",
+"Hell Freezes Over"
+],
+"answer": 0,
+"fact": "Meat Loaf was born Marvin Lee Aday and later legally changed his first name to Michael.",
+"year": 1977,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-039",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Stevie Wonder won Album of the Year with Innervisions and Fulfillingness' First Finale. Which 1976 album was his third winner?",
+"options": [
+"Talking Book",
+"Music of My Mind",
+"Hotter than July",
+"Songs in the Key of Life"
+],
+"answer": 3,
+"fact": "He won with three straight studio albums.",
+"year": 1976,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-040",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The Jackson 5 were the first act whose first four singles all hit No. 1. Which 1970 ballad was the fourth?",
+"options": [
+"Never Can Say Goodbye",
+"I'll Be There",
+"Rockin' Robin",
+"Dancing Machine"
+],
+"answer": 1,
+"fact": "Mariah Carey's 1992 cover also reached No. 1 in the US.",
+"year": 1970,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-041",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "The Killers, fronted by Brandon Flowers, hail from which US city?",
+"options": [
+"Los Angeles",
+"Salt Lake City",
+"Las Vegas",
+"Phoenix"
+],
+"answer": 2,
+"fact": "The band took its name from a fictional group in a New Order music video.",
+"year": 2004,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-042",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Rihanna, who broke through in 2005 with 'Pon de Replay', is from which island country?",
+"options": [
+"Barbados",
+"Jamaica",
+"Trinidad and Tobago",
+"The Bahamas"
+],
+"answer": 0,
+"fact": "Producer Evan Rogers met her in Barbados and helped launch her career.",
+"year": 2005,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-043",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What do Lady Gaga's devoted fans call themselves?",
+"options": [
+"Swifties",
+"The Beyhive",
+"Beliebers",
+"Little Monsters"
+],
+"answer": 3,
+"fact": "Her debut album, The Fame, arrived in 2008.",
+"year": 2008,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-044",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Canadian band had hits with 'How You Remind Me' and 'Photograph'?",
+"options": [
+"Our Lady Peace",
+"Nickelback",
+"Billy Talent",
+"Sum 41"
+],
+"answer": 1,
+"fact": "The band started out in Hanna, Alberta, before moving to Vancouver.",
+"year": 2001,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b8mus-045",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Gwen Stefani fronted which Californian band before her solo career?",
+"options": [
+"Garbage",
+"Hole",
+"No Doubt",
+"The Go-Go's"
+],
+"answer": 2,
+"fact": "Her 2004 solo debut, Love. Angel. Music. Baby., included 'Hollaback Girl'.",
+"year": 2004,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-046",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Linkin Park's 2000 debut album, featuring 'In the End' and 'Crawling', is called what?",
+"options": [
+"Hybrid Theory",
+"Meteora",
+"Minutes to Midnight",
+"Reanimation"
+],
+"answer": 0,
+"fact": "It was certified Diamond in the US for selling over 10 million copies.",
+"year": 2000,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-047",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What was the title of Beyoncé's 2003 debut solo album?",
+"options": [
+"B'Day",
+"Lemonade",
+"I Am... Sasha Fierce",
+"Dangerously in Love"
+],
+"answer": 3,
+"fact": "She won five Grammys at the 2004 ceremony, including for this album.",
+"year": 2003,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-048",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Kelly Clarkson's 2004 album featuring 'Since U Been Gone' is called what?",
+"options": [
+"Thankful",
+"Breakaway",
+"My December",
+"All I Ever Wanted"
+],
+"answer": 1,
+"fact": "It won the Grammy for Best Pop Vocal Album.",
+"year": 2004,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-049",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Michael Bublé, singer of 'Home' and 'Haven't Met You Yet', is from which Canadian province?",
+"options": [
+"Ontario",
+"Quebec",
+"British Columbia",
+"Alberta"
+],
+"answer": 2,
+"fact": "He was born in Burnaby and grew up loving swing and classic crooners.",
+"year": 2005,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b8mus-050",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which alter ego did Eminem name his 1999 major-label debut album after?",
+"options": [
+"Slim Shady",
+"B-Rabbit",
+"Stan",
+"Em Dre"
+],
+"answer": 0,
+"fact": "That album, The Slim Shady LP, won the Grammy for Best Rap Album.",
+"year": 1999,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-051",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Eminem's 2002 film 8 Mile is named after a road in which US city?",
+"options": [
+"Chicago",
+"Cleveland",
+"New York",
+"Detroit"
+],
+"answer": 3,
+"fact": "The road marks Detroit's northern boundary with its suburbs.",
+"year": 2002,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-052",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Destiny's Child's 2001 trio was Beyoncé, Kelly Rowland and which third member?",
+"options": [
+"LaTavia Roberson",
+"Michelle Williams",
+"LeToya Luckett",
+"Farrah Franklin"
+],
+"answer": 1,
+"fact": "Michelle joined in 2000 after earlier members LaTavia and LeToya left.",
+"year": 2001,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-053",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which 2003 OutKast double album won the 2004 Grammy for Album of the Year?",
+"options": [
+"Stankonia",
+"Aquemini",
+"Speakerboxxx/The Love Below",
+"ATLiens"
+],
+"answer": 2,
+"fact": "It combines one disc by Big Boi and one by André 3000.",
+"year": 2003,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-054",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which 2004 Britney Spears single won her a Grammy for Best Dance Recording?",
+"options": [
+"Toxic",
+"Oops!... I Did It Again",
+"Womanizer",
+"Gimme More"
+],
+"answer": 0,
+"fact": "The song is known for its spy-themed music video and swirling string hook.",
+"year": 2004,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-055",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which hit producer co-wrote and produced Justin Timberlake's 2006 hit 'SexyBack'?",
+"options": [
+"Pharrell Williams",
+"Dr. Dre",
+"Kanye West",
+"Timbaland"
+],
+"answer": 3,
+"fact": "It was the lead single from his album FutureSex/LoveSounds.",
+"year": 2006,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-056",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which small Ontario town did pop-punk star Avril Lavigne grow up in?",
+"options": [
+"Belleville",
+"Napanee",
+"Kingston",
+"Peterborough"
+],
+"answer": 1,
+"fact": "She was born in nearby Belleville but raised in Napanee.",
+"year": 2002,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b8mus-057",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In the White Stripes, which instrument did Jack White's bandmate Meg White play?",
+"options": [
+"Bass",
+"Keyboards",
+"Drums",
+"Guitar"
+],
+"answer": 2,
+"fact": "The pair posed as siblings, though they had actually been married.",
+"year": 2003,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-058",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Atlanta rapper-producer, nicknamed the 'King of Crunk', joined Ludacris on Usher's 2004 hit 'Yeah!'?",
+"options": [
+"Lil Jon",
+"Timbaland",
+"T.I.",
+"Pharrell"
+],
+"answer": 0,
+"fact": "The single spent 12 weeks at No. 1 in the US.",
+"year": 2004,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-059",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Coldplay's 2008 album Viva la Vida took its title from a painting by which artist?",
+"options": [
+"Diego Rivera",
+"Salvador Dalí",
+"Pablo Picasso",
+"Frida Kahlo"
+],
+"answer": 3,
+"fact": "Chris Martin saw her last painting, which has those words carved on a watermelon, on a visit to Mexico.",
+"year": 2008,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b8mus-060",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "How many Grammy Awards did Amy Winehouse win at the 2008 ceremony?",
+"options": [
+"Three",
+"Five",
+"Four",
+"Six"
+],
+"answer": 1,
+"fact": "She was nominated six times and performed by satellite from London.",
+"year": 2008,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
 ]
 },
 {
