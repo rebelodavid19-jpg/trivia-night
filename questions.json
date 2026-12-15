@@ -12529,6 +12529,559 @@
 "canada": false
 },
 {
+"id": "b11geo-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Mona Lisa hangs in the Louvre museum in which city?",
+"options": [
+"Rome",
+"Florence",
+"Madrid",
+"Paris"
+],
+"answer": 3,
+"fact": "The Louvre was a royal palace before it became a museum.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art",
+"landmarks"
+]
+},
+{
+"id": "b11geo-002",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Leaning Tower of Pisa is in which country?",
+"options": [
+"France",
+"Spain",
+"Italy",
+"Greece"
+],
+"answer": 2,
+"fact": "The tilt began during construction because the ground on one side was too soft.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b11geo-003",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital of Australia?",
+"options": [
+"Melbourne",
+"Canberra",
+"Sydney",
+"Perth"
+],
+"answer": 1,
+"fact": "Canberra was purpose-built as a compromise between rivals Sydney and Melbourne.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11geo-004",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which city is the capital of Ontario?",
+"options": [
+"Hamilton",
+"London",
+"Ottawa",
+"Toronto"
+],
+"answer": 3,
+"fact": "Ontario's legislature sits at Queen's Park in downtown Toronto.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b11geo-005",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which city is the capital of Manitoba?",
+"options": [
+"Winnipeg",
+"Saskatoon",
+"Thunder Bay",
+"Brandon"
+],
+"answer": 0,
+"fact": "The city grew up where two rivers meet, at a spot now called The Forks.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b11geo-006",
+"category": "geography",
+"difficulty": "easy",
+"question": "Montreal is Quebec's biggest city, but which city is the province's capital?",
+"options": [
+"Sherbrooke",
+"Quebec City",
+"Gatineau",
+"Trois-Rivières"
+],
+"answer": 1,
+"fact": "Quebec's National Assembly meets in the provincial capital, not in Montreal.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b11geo-007",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which of these is one of Canada's three territories, rather than a province?",
+"options": [
+"Yukon",
+"Newfoundland and Labrador",
+"Saskatchewan",
+"Manitoba"
+],
+"answer": 0,
+"fact": "The others are the Northwest Territories and Nunavut.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b11geo-008",
+"category": "geography",
+"difficulty": "easy",
+"question": "Canada's coastline touches the Atlantic, the Pacific and which other ocean?",
+"options": [
+"Southern Ocean",
+"Indian Ocean",
+"Caribbean Sea",
+"Arctic Ocean"
+],
+"answer": 3,
+"fact": "Canada has the longest coastline of any country in the world.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b11geo-009",
+"category": "geography",
+"difficulty": "easy",
+"question": "Toronto sits on the northwest shore of which Great Lake?",
+"options": [
+"Lake Erie",
+"Lake Superior",
+"Lake Ontario",
+"Lake Huron"
+],
+"answer": 2,
+"fact": "Water from this lake flows out through the St. Lawrence River towards the sea.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b11geo-010",
+"category": "geography",
+"difficulty": "easy",
+"question": "Both Montreal and Quebec City are on which major river?",
+"options": [
+"St. Lawrence River",
+"Fraser River",
+"Mackenzie River",
+"Hudson River"
+],
+"answer": 0,
+"fact": "It is the waterway that links the Great Lakes to the sea.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b11geo-011",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which is the largest of the world's five oceans?",
+"options": [
+"Pacific Ocean",
+"Atlantic Ocean",
+"Indian Ocean",
+"Arctic Ocean"
+],
+"answer": 0,
+"fact": "The Pacific is bigger than all of Earth's land put together.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11geo-012",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which icy continent has no countries and no permanent residents?",
+"options": [
+"Antarctica",
+"The Arctic",
+"Iceland",
+"Greenland"
+],
+"answer": 0,
+"fact": "About 98% of it is covered in ice; the people there are mostly scientists.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b11geo-013",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which is the largest continent by area?",
+"options": [
+"Asia",
+"Europe",
+"North America",
+"Africa"
+],
+"answer": 0,
+"fact": "More than half of the world's people live in Asia.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11geo-014",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which sacred river, flowing through northern India, do millions of Hindus visit to bathe and pray?",
+"options": [
+"Indus",
+"Mekong",
+"Ganges",
+"Yangtze"
+],
+"answer": 2,
+"fact": "The city of Varanasi on its banks is often called one of the world's oldest continuously inhabited cities.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11geo-015",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Rocky Mountains run south from Canada into which country?",
+"options": [
+"Chile",
+"Mexico",
+"United States",
+"Russia"
+],
+"answer": 2,
+"fact": "Banff and Jasper are in the Canadian Rockies, while Yellowstone sits in the American Rockies.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"nature"
+]
+},
+{
+"id": "b11geo-016",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the vast, dry interior of Australia popularly called?",
+"options": [
+"The Savanna",
+"The Outback",
+"The Tundra",
+"The Steppe"
+],
+"answer": 1,
+"fact": "Most Australians live in cities near the coast, far from the Outback's red desert.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b11geo-017",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which US state's Lower Peninsula is famously shaped like a mitten?",
+"options": [
+"Ohio",
+"Indiana",
+"Wisconsin",
+"Michigan"
+],
+"answer": 3,
+"fact": "Locals often hold up a hand to show where in the state they are from.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11geo-018",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the flag of the United Kingdom nicknamed?",
+"options": [
+"The Union Jack",
+"The Red Ensign",
+"The Tricolour",
+"The Stars and Stripes"
+],
+"answer": 0,
+"fact": "It combines the crosses of England, Scotland and Ireland's St Patrick.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b11geo-019",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country's flag is green with a big yellow diamond and a blue globe in the middle?",
+"options": [
+"Portugal",
+"Bolivia",
+"Brazil",
+"Jamaica"
+],
+"answer": 2,
+"fact": "The globe carries the motto 'Order and Progress' in Portuguese.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b11geo-020",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country's flag has three horizontal stripes of black, red and gold?",
+"options": [
+"Belgium",
+"Spain",
+"Austria",
+"Germany"
+],
+"answer": 3,
+"fact": "Those colours have been tied to German democratic movements since the 1800s.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b11geo-021",
+"category": "geography",
+"difficulty": "easy",
+"question": "Seoul is the capital of which country?",
+"options": [
+"South Korea",
+"China",
+"Japan",
+"North Korea"
+],
+"answer": 0,
+"fact": "The city lies on the Han River and is home to millions of people.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11geo-022",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital of Argentina?",
+"options": [
+"Lima",
+"Buenos Aires",
+"Santiago",
+"Montevideo"
+],
+"answer": 1,
+"fact": "The tango was born in the port neighbourhoods of Buenos Aires and nearby Montevideo.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11geo-024",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which US state is nicknamed the 'Lone Star State'?",
+"options": [
+"Alaska",
+"Texas",
+"Nevada",
+"Oklahoma"
+],
+"answer": 1,
+"fact": "The nickname goes back to its time as an independent republic, whose flag had a single star.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11geo-025",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which is the largest US state by area?",
+"options": [
+"Texas",
+"Montana",
+"California",
+"Alaska"
+],
+"answer": 3,
+"fact": "Alaska is more than twice the size of Texas, the runner-up.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11geo-026",
+"category": "geography",
+"difficulty": "easy",
+"question": "Tacos are a classic dish of which country's cuisine?",
+"options": [
+"Argentina",
+"Spain",
+"Mexico",
+"Peru"
+],
+"answer": 2,
+"fact": "Tacos are usually soft tortillas folded around fillings like meat, beans, salsa and onion.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b11geo-027",
+"category": "geography",
+"difficulty": "easy",
+"question": "Fondue, a pot of melted cheese eaten with bread, is a classic dish of which country?",
+"options": [
+"Belgium",
+"Germany",
+"Switzerland",
+"Austria"
+],
+"answer": 2,
+"fact": "Traditional fondue uses cheeses like Gruyère and Emmental, melted with white wine.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b11geo-028",
+"category": "geography",
+"difficulty": "easy",
+"question": "Pad Thai, a stir-fried rice noodle dish with peanuts and lime, comes from which country?",
+"options": [
+"Philippines",
+"Thailand",
+"Vietnam",
+"Cambodia"
+],
+"answer": 1,
+"fact": "It is one of the most popular street foods in Bangkok.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b11geo-029",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the smallest country in the world by area?",
+"options": [
+"Liechtenstein",
+"Vatican City",
+"Monaco",
+"San Marino"
+],
+"answer": 1,
+"fact": "It covers less than half a square kilometre and has its own post office and stamps.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11geo-030",
+"category": "geography",
+"difficulty": "easy",
+"question": "Sushi, vinegared rice served with fish and other toppings, is a signature dish of which country's cuisine?",
+"options": [
+"South Korea",
+"Thailand",
+"China",
+"Japan"
+],
+"answer": 3,
+"fact": "Sushi's ancestor was fermented fish packed in rice, a preservation method from Southeast Asia; Japan developed the modern dish.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"food"
+]
+},
+{
 "id": "b2geo-001",
 "category": "geography",
 "difficulty": "easy",
@@ -17516,6 +18069,552 @@
 "year": 1789,
 "sub": null,
 "canada": false
+},
+{
+"id": "b11his-001",
+"category": "history",
+"difficulty": "easy",
+"question": "Sony launched the Walkman in 1979, a pocket-sized player for which music format?",
+"options": [
+"CDs",
+"MiniDiscs",
+"Cassette tapes",
+"Vinyl records"
+],
+"answer": 2,
+"fact": "The Walkman let people carry their own soundtrack on headphones, a huge change from boomboxes and living-room stereos.",
+"year": 1979,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions",
+"music"
+]
+},
+{
+"id": "b11his-002",
+"category": "history",
+"difficulty": "easy",
+"question": "Mark Zuckerberg launched Facebook in 2004 while a student at which university?",
+"options": [
+"Harvard",
+"Yale",
+"Stanford",
+"MIT"
+],
+"answer": 0,
+"fact": "It began as a campus-only network for college students before opening to everyone.",
+"year": 2004,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11his-003",
+"category": "history",
+"difficulty": "easy",
+"question": "Before it became a streaming giant, Netflix started out by mailing what to customers' homes?",
+"options": [
+"Music CDs",
+"VHS tapes",
+"Video games",
+"DVDs"
+],
+"answer": 3,
+"fact": "Netflix began renting DVDs by mail in the late 1990s and only started streaming in 2007.",
+"year": 1997,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b11his-004",
+"category": "history",
+"difficulty": "easy",
+"question": "Standing at the Berlin Wall in 1987, which US president urged the Soviet leader to 'tear down this wall'?",
+"options": [
+"Jimmy Carter",
+"John F. Kennedy",
+"Ronald Reagan",
+"Richard Nixon"
+],
+"answer": 2,
+"fact": "The Wall did come down in 1989, bringing the Cold War era to a close.",
+"year": 1987,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11his-005",
+"category": "history",
+"difficulty": "easy",
+"question": "Who became the first Black president of the United States?",
+"options": [
+"Jesse Jackson",
+"Colin Powell",
+"Bill Clinton",
+"Barack Obama"
+],
+"answer": 3,
+"fact": "Obama won the White House in 2008 and was sworn in the following January.",
+"year": 2008,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11his-006",
+"category": "history",
+"difficulty": "easy",
+"question": "The 'unsinkable' Titanic sank on its maiden voyage in 1912 after striking what?",
+"options": [
+"A coral reef",
+"An iceberg",
+"Another ship",
+"A German submarine"
+],
+"answer": 1,
+"fact": "It went down in the North Atlantic on its very first trip across the ocean.",
+"year": 1912,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11his-007",
+"category": "history",
+"difficulty": "easy",
+"question": "Cartoon Vikings always wear helmets with what feature that real Vikings almost certainly never had?",
+"options": [
+"Nose guards",
+"Horns",
+"Chain-mail neck flaps",
+"Eye-and-brow guards"
+],
+"answer": 1,
+"fact": "The horned look is widely credited to costumes for an 1876 Wagner opera; real Viking helmets were mostly simple rounded iron caps.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11his-008",
+"category": "history",
+"difficulty": "easy",
+"question": "According to legend, Romulus and Remus, the twin founders of Rome, were raised by which animal?",
+"options": [
+"A lioness",
+"A wolf",
+"An eagle",
+"A bear"
+],
+"answer": 1,
+"fact": "A statue of the she-wolf nursing the twins is one of Rome's best-known symbols.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world",
+"mythology"
+]
+},
+{
+"id": "b11his-009",
+"category": "history",
+"difficulty": "easy",
+"question": "What is the water-filled ditch dug around a medieval castle called?",
+"options": [
+"A bailey",
+"A keep",
+"A rampart",
+"A moat"
+],
+"answer": 3,
+"fact": "Moats made it much harder for attackers to reach the walls or dig tunnels beneath them.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b11his-010",
+"category": "history",
+"difficulty": "easy",
+"question": "In legend, what is the name of King Arthur's magical sword?",
+"options": [
+"Excalibur",
+"Durendal",
+"Longclaw",
+"Sting"
+],
+"answer": 0,
+"fact": "Stories differ on how Arthur got it; in many versions the Lady of the Lake hands it to him.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"mythology"
+]
+},
+{
+"id": "b11his-011",
+"category": "history",
+"difficulty": "easy",
+"question": "Robin Hood and his Merry Men are said to have hidden in which English forest?",
+"options": [
+"Forest of Dean",
+"Sherwood Forest",
+"The New Forest",
+"Epping Forest"
+],
+"answer": 1,
+"fact": "The legendary outlaw supposedly robbed the rich to help the poor, clashing with the Sheriff of Nottingham.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11his-012",
+"category": "history",
+"difficulty": "easy",
+"question": "The Pony Express, a relay of fast horseback riders in the 1860s, carried what across the American West?",
+"options": [
+"Mail",
+"Cattle",
+"Gold bars",
+"Medicine"
+],
+"answer": 0,
+"fact": "It ran for only about 18 months before the telegraph made it obsolete.",
+"year": 1860,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11his-013",
+"category": "history",
+"difficulty": "easy",
+"question": "Pioneers heading west along the Oregon Trail in the 1800s mostly travelled in what?",
+"options": [
+"Canal barges",
+"Covered wagons",
+"Steamboats",
+"Stagecoaches"
+],
+"answer": 1,
+"fact": "Generations of students later met the trail through the classic school computer game 'The Oregon Trail'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11his-014",
+"category": "history",
+"difficulty": "easy",
+"question": "Who was Canada's first prime minister, taking office when Confederation began?",
+"options": [
+"Lester Pearson",
+"John A. Macdonald",
+"Pierre Trudeau",
+"Wilfrid Laurier"
+],
+"answer": 1,
+"fact": "Macdonald championed the railway that later linked the country from coast to coast.",
+"year": 1867,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b11his-015",
+"category": "history",
+"difficulty": "medium",
+"question": "Basketball was invented in 1891 by teacher James Naismith. Which country was he from?",
+"options": [
+"Canada",
+"United States",
+"Scotland",
+"England"
+],
+"answer": 0,
+"fact": "Naismith, born in Ontario, hung up peach baskets at a school in Massachusetts for the first games.",
+"year": 1891,
+"sub": null,
+"canada": true,
+"topics": [
+"basketball",
+"canada"
+]
+},
+{
+"id": "b11his-016",
+"category": "history",
+"difficulty": "easy",
+"question": "On which date is Canada Day celebrated every year?",
+"options": [
+"July 4",
+"June 24",
+"August 1",
+"July 1"
+],
+"answer": 3,
+"fact": "Until 1982 the holiday was officially known as Dominion Day.",
+"year": 1867,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b11his-017",
+"category": "history",
+"difficulty": "medium",
+"question": "Before 1834, Toronto went by what name, which also lives on in 'North York' and 'East York'?",
+"options": [
+"Bytown",
+"Berlin",
+"York",
+"Kingston"
+],
+"answer": 2,
+"fact": "The town got its original name in 1793 and was nicknamed 'Muddy York' before becoming the City of Toronto.",
+"year": 1834,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b11his-018",
+"category": "history",
+"difficulty": "easy",
+"question": "Canadians wear red poppies each November to remember what?",
+"options": [
+"Victims of the 1918 flu",
+"Victims of the Halifax Explosion",
+"Soldiers who died in war",
+"Firefighters and first responders"
+],
+"answer": 2,
+"fact": "The tradition grew from a famous First World War poem about poppies blooming on the battlefield.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b11his-019",
+"category": "history",
+"difficulty": "easy",
+"question": "Which woman, nicknamed 'Moses', guided many enslaved people to freedom on the Underground Railroad?",
+"options": [
+"Harriet Tubman",
+"Rosa Parks",
+"Sojourner Truth",
+"Florence Nightingale"
+],
+"answer": 0,
+"fact": "Tubman lived for several years in St. Catharines, Ontario, in the 1850s.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11his-020",
+"category": "history",
+"difficulty": "easy",
+"question": "Whose face appears on the American one-cent coin, the penny?",
+"options": [
+"Thomas Jefferson",
+"Abraham Lincoln",
+"George Washington",
+"Franklin D. Roosevelt"
+],
+"answer": 1,
+"fact": "The cent has carried his profile since 1909, the 100th anniversary of his birth.",
+"year": 1909,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11his-021",
+"category": "history",
+"difficulty": "medium",
+"question": "The 1881 Gunfight at the O.K. Corral in Tombstone, Arizona, is tied to which famous lawman?",
+"options": [
+"Buffalo Bill",
+"Jesse James",
+"Wyatt Earp",
+"Billy the Kid"
+],
+"answer": 2,
+"fact": "It lasted about 30 seconds, and about 30 shots were fired, yet it became the most famous gunfight of the Wild West.",
+"year": 1881,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11his-023",
+"category": "history",
+"difficulty": "easy",
+"question": "The Romans built huge stone bridge-like structures called what to carry water into their cities?",
+"options": [
+"Locks",
+"Viaducts",
+"Causeways",
+"Aqueducts"
+],
+"answer": 3,
+"fact": "Some Roman aqueducts still stand today in places like Spain and France.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b11his-024",
+"category": "history",
+"difficulty": "easy",
+"question": "The Great Pyramids of Giza stand on the edge of which modern capital city?",
+"options": [
+"Cairo",
+"Alexandria",
+"Baghdad",
+"Athens"
+],
+"answer": 0,
+"fact": "Giza is part of Greater Cairo, so the pyramids look out over apartment blocks on the edge of the city.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world",
+"landmarks"
+]
+},
+{
+"id": "b11his-025",
+"category": "history",
+"difficulty": "easy",
+"question": "Which Canadian prime minister, who brought home the Constitution in 1982, is the father of Justin Trudeau?",
+"options": [
+"Lester Pearson",
+"Jean Chrétien",
+"Pierre Trudeau",
+"Brian Mulroney"
+],
+"answer": 2,
+"fact": "Pierre Trudeau was also behind the Canadian Charter of Rights and Freedoms.",
+"year": 1982,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b11his-026",
+"category": "history",
+"difficulty": "medium",
+"question": "Google began in the late 1990s as a project by two graduate students at which university?",
+"options": [
+"Stanford",
+"MIT",
+"Harvard",
+"UC Berkeley"
+],
+"answer": 0,
+"fact": "Larry Page and Sergey Brin started it in 1998 and soon moved the company into a garage.",
+"year": 1998,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b11his-027",
+"category": "history",
+"difficulty": "easy",
+"question": "When Columbus sailed west in 1492, which part of the world was he hoping to reach?",
+"options": [
+"Antarctica",
+"Asia",
+"Australia",
+"Africa"
+],
+"answer": 1,
+"fact": "He believed he had reached the Indies, which is why the Caribbean is still called the West Indies.",
+"year": 1492,
+"sub": null,
+"canada": false,
+"topics": [
+"explorers"
+]
+},
+{
+"id": "b11his-028",
+"category": "history",
+"difficulty": "easy",
+"question": "Mahatma Gandhi used non-violent protest to win India's independence from which country?",
+"options": [
+"Portugal",
+"The Netherlands",
+"France",
+"Britain"
+],
+"answer": 3,
+"fact": "India gained independence in August 1947, when British India was divided into India and Pakistan.",
+"year": 1947,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11his-029",
+"category": "history",
+"difficulty": "easy",
+"question": "Medieval knights charged each other on horseback with lances in which sport?",
+"options": [
+"Archery",
+"Fencing",
+"Jousting",
+"Wrestling"
+],
+"answer": 2,
+"fact": "Jousting tournaments were major social events, complete with banners, heralds and cheering crowds.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b11his-030",
+"category": "history",
+"difficulty": "easy",
+"question": "The 1849 Gold Rush, which gave the NFL's '49ers' their name, drew prospectors to which state?",
+"options": [
+"California",
+"Nevada",
+"Alaska",
+"Colorado"
+],
+"answer": 0,
+"fact": "News of gold at Sutter's Mill in 1848 sent tens of thousands rushing west.",
+"year": 1849,
+"sub": null,
+"canada": false,
+"topics": [
+"football"
+]
 },
 {
 "id": "b2his-001",
