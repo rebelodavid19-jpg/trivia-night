@@ -5668,6 +5668,637 @@
 ]
 },
 {
+"id": "b7dis-001",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In The Lion King, who is Simba's scheming uncle?",
+"options": [
+"Mufasa",
+"Zazu",
+"Scar",
+"Rafiki"
+],
+"answer": 2,
+"fact": "Scar's jealousy of his brother Mufasa drives the whole plot, loosely echoing Hamlet.",
+"year": 1994,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-002",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What is the name of Aladdin's pet monkey?",
+"options": [
+"Abu",
+"Iago",
+"Rajah",
+"Genie"
+],
+"answer": 0,
+"fact": "Iago is the parrot and Rajah is Jasmine's tiger, so Abu is the monkey.",
+"year": 1992,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-003",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What is the name of the friendly snowman Elsa creates in Frozen?",
+"options": [
+"Sven",
+"Kristoff",
+"Hans",
+"Olaf"
+],
+"answer": 3,
+"fact": "Olaf dreams of experiencing summer, which seems like a risky hobby for a snowman.",
+"year": 2013,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-004",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Toy Story character is the nervous green Tyrannosaurus rex toy?",
+"options": [
+"Slinky",
+"Rex",
+"Hamm",
+"Mr. Potato Head"
+],
+"answer": 1,
+"fact": "Rex worries he is not scary enough, despite being a dinosaur.",
+"year": 1995,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-005",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Moana, what is the name of the dim-witted rooster who stows away on Moana's boat?",
+"options": [
+"Pua",
+"Tamatoa",
+"Heihei",
+"Sina"
+],
+"answer": 2,
+"fact": "Pua is Moana's pet pig, and Heihei is the chicken that seems to peck its way through every disaster.",
+"year": 2016,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-006",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Pixar's Up, what is the name of the friendly dog with a collar that translates his thoughts?",
+"options": [
+"Dug",
+"Kevin",
+"Russell",
+"Muntz"
+],
+"answer": 0,
+"fact": "Kevin is the tall colourful bird, and Dug is the dog who gets distracted by squirrels.",
+"year": 2009,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-007",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Monsters, Inc., what does Sulley call the toddler who wanders into the monster world?",
+"options": [
+"Mei",
+"Bonnie",
+"Riley",
+"Boo"
+],
+"answer": 3,
+"fact": "Boo's laughter is a big clue to the movie's discovery that laughs power the city more than screams.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-008",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actor played the Genie in Disney's 2019 live-action Aladdin?",
+"options": [
+"Eddie Murphy",
+"Will Smith",
+"Kevin Hart",
+"Dwayne Johnson"
+],
+"answer": 1,
+"fact": "The film was a live-action remake of the 1992 animated hit.",
+"year": 2019,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-009",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actress played Belle in Disney's 2017 live-action Beauty and the Beast?",
+"options": [
+"Lily James",
+"Emma Stone",
+"Emma Watson",
+"Anne Hathaway"
+],
+"answer": 2,
+"fact": "The remake earned more than $1.2 billion at the worldwide box office.",
+"year": 2017,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-010",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which star played the title villain in Disney's 2014 live-action film Maleficent?",
+"options": [
+"Angelina Jolie",
+"Charlize Theron",
+"Meryl Streep",
+"Julia Roberts"
+],
+"answer": 0,
+"fact": "The film retells Sleeping Beauty from the villain's point of view.",
+"year": 2014,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-011",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Disney film features the duet 'A Whole New World'?",
+"options": [
+"The Little Mermaid",
+"Pocahontas",
+"Beauty and the Beast",
+"Aladdin"
+],
+"answer": 3,
+"fact": "The song won the Oscar for Best Original Song and was a pop duet hit by Peabo Bryson and Regina Belle.",
+"year": 1992,
+"sub": "music",
+"canada": false,
+"topics": [
+"disney",
+"music"
+]
+},
+{
+"id": "b7dis-012",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In The Little Mermaid, which crab sings 'Under the Sea'?",
+"options": [
+"Flounder",
+"Sebastian",
+"Scuttle",
+"Eric"
+],
+"answer": 1,
+"fact": "Flounder is a fish and Scuttle is a seagull, so only Sebastian is the singing crab.",
+"year": 1989,
+"sub": "music",
+"canada": false,
+"topics": [
+"disney",
+"music"
+]
+},
+{
+"id": "b7dis-013",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which blue tang forgets everything in Finding Nemo and is voiced by Ellen DeGeneres?",
+"options": [
+"Marlin",
+"Gill",
+"Dory",
+"Bruce"
+],
+"answer": 2,
+"fact": "Dory got her own film, Finding Dory, in 2016.",
+"year": 2003,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-014",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Disney Channel star played Alex Russo in Wizards of Waverly Place?",
+"options": [
+"Selena Gomez",
+"Demi Lovato",
+"Miley Cyrus",
+"Vanessa Hudgens"
+],
+"answer": 0,
+"fact": "The show ran from 2007 to 2012 and followed a family of wizards living in New York City.",
+"year": 2007,
+"sub": "tv",
+"canada": false,
+"topics": [
+"disney",
+"tv"
+]
+},
+{
+"id": "b7dis-015",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Disney character sings 'When You Wish Upon a Star' in Pinocchio?",
+"options": [
+"Geppetto",
+"Figaro",
+"The Blue Fairy",
+"Jiminy Cricket"
+],
+"answer": 3,
+"fact": "The song became the Walt Disney Company's signature tune and won the Oscar for Best Original Song.",
+"year": 1940,
+"sub": "music",
+"canada": false,
+"topics": [
+"disney",
+"music"
+]
+},
+{
+"id": "b7dis-016",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which film was Pixar's first full-length feature?",
+"options": [
+"A Bug's Life",
+"Toy Story",
+"Monsters, Inc.",
+"Finding Nemo"
+],
+"answer": 1,
+"fact": "Toy Story arrived in 1995 and is considered the first entirely computer-animated feature film.",
+"year": 1995,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-017",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Who voiced the sly fox Nick Wilde in Zootopia?",
+"options": [
+"Ginnifer Goodwin",
+"Idris Elba",
+"Jason Bateman",
+"Will Arnett"
+],
+"answer": 2,
+"fact": "Ginnifer Goodwin voiced his partner, the rabbit cop Judy Hopps.",
+"year": 2016,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-018",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which singer voiced Nala in Disney's 2019 live-action remake of The Lion King?",
+"options": [
+"Beyoncé",
+"Alicia Keys",
+"Rihanna",
+"Lizzo"
+],
+"answer": 0,
+"fact": "Donald Glover voiced adult Simba, and Beyoncé also contributed new song 'Spirit'.",
+"year": 2019,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-019",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which famous dragon sidekick from the 1998 animation was left out of the 2020 live-action Mulan?",
+"options": [
+"Cri-Kee",
+"Khan",
+"Meeko",
+"Mushu"
+],
+"answer": 3,
+"fact": "Eddie Murphy voiced Mushu in the animated original.",
+"year": 2020,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-020",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In which year did the original Disneyland open in Anaheim, California?",
+"options": [
+"1948",
+"1955",
+"1961",
+"1971"
+],
+"answer": 1,
+"fact": "Walt Disney opened the park on July 17, 1955, in Anaheim.",
+"year": 1955,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-021",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "What shape is the iconic Spaceship Earth structure at Epcot?",
+"options": [
+"A pyramid",
+"A castle tower",
+"A geodesic sphere",
+"A rocket"
+],
+"answer": 2,
+"fact": "The silver ball is often compared to a giant golf ball.",
+"year": 1982,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-022",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In High School Musical, what is the team name of Troy Bolton's East High basketball squad?",
+"options": [
+"The Wildcats",
+"The Panthers",
+"The Eagles",
+"The Tigers"
+],
+"answer": 0,
+"fact": "The cast sings 'We're All in This Together' in the big finale.",
+"year": 2006,
+"sub": "tv",
+"canada": false,
+"topics": [
+"disney",
+"tv"
+]
+},
+{
+"id": "b7dis-023",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "On Hannah Montana, what is the name of Lilly's disguised alter ego who accompanies Hannah?",
+"options": [
+"Lola Montana",
+"Lucy Stewart",
+"Lana Truscott",
+"Lola Luftnagle"
+],
+"answer": 3,
+"fact": "Lilly Truscott, Miley's best friend, was played by Emily Osment.",
+"year": 2006,
+"sub": "tv",
+"canada": false,
+"topics": [
+"disney",
+"tv"
+]
+},
+{
+"id": "b7dis-024",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Phil Collins song from Tarzan won the Oscar for Best Original Song?",
+"options": [
+"Two Worlds",
+"You'll Be in My Heart",
+"Strangers Like Me",
+"Son of Man"
+],
+"answer": 1,
+"fact": "Collins wrote and performed the songs for Tarzan, and this one won the Oscar.",
+"year": 1999,
+"sub": "music",
+"canada": false,
+"topics": [
+"disney",
+"music"
+]
+},
+{
+"id": "b7dis-025",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which song from Encanto topped the US Billboard Hot 100 in 2022?",
+"options": [
+"Surface Pressure",
+"Dos Oruguitas",
+"We Don't Talk About Bruno",
+"What Else Can I Do?"
+],
+"answer": 2,
+"fact": "Lin-Manuel Miranda wrote the song, which features an unusually large ensemble of singers.",
+"year": 2021,
+"sub": "music",
+"canada": false,
+"topics": [
+"disney",
+"music"
+]
+},
+{
+"id": "b7dis-026",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which songwriter worked on the songs for both Disney's Moana and Encanto?",
+"options": [
+"Lin-Manuel Miranda",
+"Alan Menken",
+"Randy Newman",
+"Elton John"
+],
+"answer": 0,
+"fact": "Miranda co-wrote Moana's songs and wrote Encanto's, and he also created the Broadway musical Hamilton.",
+"year": 2016,
+"sub": "music",
+"canada": false,
+"topics": [
+"disney",
+"music",
+"musicals"
+]
+},
+{
+"id": "b7dis-027",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In Sleeping Beauty, which trio of good fairies looks after Princess Aurora?",
+"options": [
+"Tinker Bell, Silvermist and Rosetta",
+"Anna, Elsa and Olaf",
+"Daisy, Lily and Violet",
+"Flora, Fauna and Merryweather"
+],
+"answer": 3,
+"fact": "Aurora lives with them in the woods under the name Briar Rose.",
+"year": 1959,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-028",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which actor voiced Scar in the original 1994 animated The Lion King?",
+"options": [
+"Alan Rickman",
+"Jeremy Irons",
+"Tim Curry",
+"Christopher Lee"
+],
+"answer": 1,
+"fact": "Irons voiced Scar, and Jim Cummings is credited with singing part of 'Be Prepared'.",
+"year": 1994,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-029",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which actor voiced Hades, the fast-talking god of the Underworld, in Disney's Hercules?",
+"options": [
+"Danny DeVito",
+"Robin Williams",
+"James Woods",
+"John Goodman"
+],
+"answer": 2,
+"fact": "Danny DeVito voiced Phil, Hercules's satyr trainer.",
+"year": 1997,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b7dis-030",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "What was the original name of Disneyland Paris when it opened in 1992?",
+"options": [
+"Euro Disney",
+"Disney Europa",
+"Parc Disney",
+"Magic Kingdom France"
+],
+"answer": 0,
+"fact": "It was later renamed Disneyland Paris to tie it to the city.",
+"year": 1992,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
 "id": "b1ent-001",
 "category": "entertainment",
 "difficulty": "medium",
