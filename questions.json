@@ -20883,43 +20883,44 @@
 ]
 },
 {
-"id": "b9ice-005",
+"id": "b9ice-006",
 "category": "geography",
-"difficulty": "medium",
-"question": "According to legend, what did a Viking settler hide behind Iceland's Skógafoss waterfall?",
+"difficulty": "easy",
+"question": "Thanks to its constant spray, what can visitors usually see at Iceland's Skógafoss waterfall on sunny days?",
 "options": [
-"A longship",
-"A chest of gold",
-"His sword",
-"A dragon's egg"
+"Geysers erupting",
+"Glowing lava",
+"Whales breaching",
+"A rainbow"
 ],
-"answer": 1,
-"fact": "The story goes that a boy grabbed the chest's ring before it vanished; a ring said to be it is shown at the nearby Skógar museum.",
+"answer": 3,
+"fact": "The falls drop about 60 metres and are about 25 metres wide.",
 "year": null,
 "sub": null,
 "canada": false,
 "topics": [
-"landmarks"
+"landmarks",
+"nature"
 ]
 },
 {
-"id": "b9ice-007",
+"id": "b9ice-008",
 "category": "entertainment",
 "difficulty": "medium",
-"question": "Iceland's Skógafoss waterfall appears in which 2013 Marvel film?",
+"question": "In Game of Thrones' final season, which two characters fly by dragon to Iceland's Skógafoss waterfall?",
 "options": [
-"Thor: The Dark World",
-"Iron Man 3",
-"Captain America: The Winter Soldier",
-"Guardians of the Galaxy"
+"Arya Stark and the Hound",
+"Jon Snow and Daenerys",
+"Jaime and Brienne",
+"Tyrion and Varys"
 ],
-"answer": 0,
-"fact": "Game of Thrones used it too: Jon and Daenerys fly there by dragon in the final season.",
-"year": 2013,
-"sub": "film",
+"answer": 1,
+"fact": "They share a kiss in front of the falls, which also appear in the 2013 film Thor: The Dark World.",
+"year": 2019,
+"sub": "tv",
 "canada": false,
 "topics": [
-"movies"
+"tv"
 ]
 },
 {
