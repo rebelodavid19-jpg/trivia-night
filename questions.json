@@ -124,7 +124,7 @@
 {
 "id": "art2-008",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "When the Statue of Liberty was unveiled in 1886, what colour was it?",
 "options": [
 "Pale green",
@@ -141,7 +141,7 @@
 {
 "id": "art2-009",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Before writing Sherlock Holmes, Arthur Conan Doyle trained for which profession?",
 "options": [
 "Doctor",
@@ -558,7 +558,7 @@
 {
 "id": "b1art-003",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Shakespeare play features Prospero, a magician stranded on an island with his daughter Miranda?",
 "options": [
 "Twelfth Night",
@@ -575,7 +575,7 @@
 {
 "id": "b1art-004",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which composer wrote 'Eine kleine Nachtmusik'?",
 "options": [
 "Wolfgang Amadeus Mozart",
@@ -609,7 +609,7 @@
 {
 "id": "b1art-006",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In 'The Gruffalo', which small animal invents a monster to scare off predators, then meets the real thing?",
 "options": [
 "A squirrel",
@@ -626,7 +626,7 @@
 {
 "id": "b1art-007",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is the name of the boy in Maurice Sendak's 'Where the Wild Things Are'?",
 "options": [
 "Milo",
@@ -677,7 +677,7 @@
 {
 "id": "b1art-010",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which composer wrote the famous 'Hallelujah' chorus?",
 "options": [
 "Johann Sebastian Bach",
@@ -711,7 +711,7 @@
 {
 "id": "b1art-012",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Parthenon in Athens was built as a temple to which goddess?",
 "options": [
 "Hera",
@@ -1389,7 +1389,7 @@
 {
 "id": "b2art-001",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who wrote the novel 'Little Women'?",
 "options": [
 "Jane Austen",
@@ -1508,7 +1508,7 @@
 {
 "id": "b2art-008",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "How many keys does a standard modern piano have?",
 "options": [
 "76",
@@ -1796,7 +1796,7 @@
 {
 "id": "b3art-004",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Yo-Yo Ma is a world-famous player of which instrument?",
 "options": [
 "Violin",
@@ -1856,7 +1856,7 @@
 {
 "id": "b3art-008",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Hans Christian Andersen, author of 'The Ugly Duckling' and 'The Little Mermaid', was from which country?",
 "options": [
 "Sweden",
@@ -1916,7 +1916,7 @@
 {
 "id": "b3art-011",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Hercules famously had how many labours to perform?",
 "options": [
 "7",
@@ -2507,7 +2507,7 @@
 {
 "id": "b5art-025",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Pointed arches, flying buttresses and gargoyles are hallmarks of which architectural style, seen in Notre-Dame?",
 "options": [
 "Baroque",
@@ -2527,7 +2527,7 @@
 {
 "id": "b5art-026",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who wrote 'Charlotte's Web', the tale of a pig saved by a clever spider?",
 "options": [
 "Roald Dahl",
@@ -2644,7 +2644,7 @@
 {
 "id": "b5art-032",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In the musical 'Annie', what is the name of the orphan's scruffy stray dog?",
 "options": [
 "Lassie",
@@ -2684,7 +2684,7 @@
 {
 "id": "b5art-034",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who wrote 'Twilight', the vampire romance about Bella Swan and Edward Cullen?",
 "options": [
 "Suzanne Collins",
@@ -2724,7 +2724,7 @@
 {
 "id": "b5art-037",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In 'Hamlet', Hamlet is the prince of which country?",
 "options": [
 "Norway",
@@ -3064,7 +3064,7 @@
 {
 "id": "b5art-054",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which 'Peanuts' character is rarely seen without his security blanket?",
 "options": [
 "Franklin",
@@ -3198,7 +3198,7 @@
 {
 "id": "b5art-061",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Percy Jackson, hero of Rick Riordan's fantasy series, is the son of which Greek god?",
 "options": [
 "Poseidon",
@@ -3357,7 +3357,7 @@
 {
 "id": "b5art-070",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is the name of Garfield's hapless owner in the comic strip?",
 "options": [
 "Jon Arbuckle",
@@ -3408,7 +3408,7 @@
 {
 "id": "ezart-003",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Michelangelo's famous marble statue of David is displayed in which Italian city?",
 "options": [
 "Rome",
@@ -3527,7 +3527,7 @@
 {
 "id": "ezart-011",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In which Italian city is Shakespeare's 'Romeo and Juliet' set?",
 "options": [
 "Venice",
@@ -3663,7 +3663,7 @@
 {
 "id": "ezart-019",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who wrote 'The Chronicles of Narnia'?",
 "options": [
 "J. R. R. Tolkien",
@@ -4003,7 +4003,7 @@
 {
 "id": "ezart-039",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which composer wrote the famous set of violin concertos called 'The Four Seasons'?",
 "options": [
 "Johann Sebastian Bach",
@@ -4020,7 +4020,7 @@
 {
 "id": "ezart-040",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Russian composer wrote the music for the ballets 'Swan Lake' and 'The Nutcracker'?",
 "options": [
 "Igor Stravinsky",
@@ -4037,7 +4037,7 @@
 {
 "id": "ezart-041",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Plácido Domingo, José Carreras and which Italian star made up opera's 'Three Tenors'?",
 "options": [
 "Andrea Bocelli",
@@ -4054,7 +4054,7 @@
 {
 "id": "ezart-042",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Andrew Lloyd Webber musical features the song 'Memory'?",
 "options": [
 "Evita",
@@ -4071,7 +4071,7 @@
 {
 "id": "ezart-043",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In the musical 'Hamilton', Alexander Hamilton becomes America's first what?",
 "options": [
 "Vice President",
@@ -4122,7 +4122,7 @@
 {
 "id": "ezart-046",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Cirque du Soleil, the acrobatic circus with no animal acts, was founded in which province?",
 "options": [
 "Quebec",
@@ -4202,7 +4202,7 @@
 {
 "id": "ezart-050",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "A giant bronze spider sculpture called 'Maman' guards the National Gallery of Canada in which city?",
 "options": [
 "Ottawa",
@@ -4290,7 +4290,7 @@
 {
 "id": "art-005",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who composed the music for the musical 'The Phantom of the Opera'?",
 "options": [
 "Andrew Lloyd Webber",
@@ -4307,7 +4307,7 @@
 {
 "id": "art-006",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Mark Twain was the pen name of which writer?",
 "options": [
 "William Sydney Porter",
@@ -4443,7 +4443,7 @@
 {
 "id": "art-014",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is the name of Tintin's dog in Hergé's comics?",
 "options": [
 "Snowy",
@@ -4670,7 +4670,7 @@
 {
 "id": "art-027",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Holden Caulfield is the teenage narrator of which novel?",
 "options": [
 "The Outsiders",
@@ -4687,7 +4687,7 @@
 {
 "id": "art-028",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Goneril, Regan and Cordelia are the daughters of which Shakespearean king?",
 "options": [
 "King Duncan",
@@ -4738,7 +4738,7 @@
 {
 "id": "art-031",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In Greek mythology, which Titan was punished by Zeus for giving fire to humans?",
 "options": [
 "Atlas",
@@ -4823,7 +4823,7 @@
 {
 "id": "art-036",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which French sculptor created 'The Thinker'?",
 "options": [
 "Edgar Degas",
@@ -4982,7 +4982,7 @@
 {
 "id": "art-045",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which novel opens with the line 'It was the best of times'?",
 "options": [
 "Great Expectations",
@@ -5121,7 +5121,7 @@
 {
 "id": "art-053",
 "category": "arts",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Winnie-the-Pooh was named after a real black bear, who was herself named after which Canadian city?",
 "options": [
 "Winnipeg",
@@ -5628,7 +5628,7 @@
 {
 "id": "dis-024",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which princess's castle stands at the centre of the Magic Kingdom at Walt Disney World?",
 "options": [
 "Sleeping Beauty",
@@ -5754,7 +5754,7 @@
 {
 "id": "b7dis-005",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In Moana, what is the name of the dim-witted rooster who stows away on Moana's boat?",
 "options": [
 "Pua",
@@ -6363,7 +6363,7 @@
 {
 "id": "b1ent-004",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Justin Timberlake voiced which grumpy character in DreamWorks' Trolls (2016)?",
 "options": [
 "King Peppy",
@@ -6403,7 +6403,7 @@
 {
 "id": "b1ent-006",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In the early 1960s, the Beatles sharpened their act playing clubs in which German city?",
 "options": [
 "Hamburg",
@@ -6504,7 +6504,7 @@
 {
 "id": "b1ent-011",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who sang lead vocals on Santana's 1999 smash hit 'Smooth'?",
 "options": [
 "Rob Thomas",
@@ -6524,7 +6524,7 @@
 {
 "id": "b1ent-012",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Guitar legend Carlos Santana was born in which country?",
 "options": [
 "Mexico",
@@ -6601,7 +6601,7 @@
 {
 "id": "b1ent-016",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Kirk Franklin is a Grammy-winning star of which music genre?",
 "options": [
 "Reggae",
@@ -6698,7 +6698,7 @@
 {
 "id": "b1ent-021",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In Apple TV+'s Severance, Mark and his co-workers work for which mysterious company?",
 "options": [
 "Hooli",
@@ -6718,7 +6718,7 @@
 {
 "id": "b1ent-022",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who plays Mark Scout, the lead character in Severance?",
 "options": [
 "John Krasinski",
@@ -6798,7 +6798,7 @@
 {
 "id": "b1ent-026",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "HBO's prequel House of the Dragon centres on which royal house?",
 "options": [
 "Lannister",
@@ -6818,7 +6818,7 @@
 {
 "id": "b1ent-027",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "According to Game of Thrones lore, the Iron Throne was forged from what?",
 "options": [
 "Dragon bones",
@@ -6918,7 +6918,7 @@
 {
 "id": "b1ent-032",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In Pixar's Inside Out 2 (2024), which new orange emotion rushes into Riley's head?",
 "options": [
 "Guilt",
@@ -7037,7 +7037,7 @@
 {
 "id": "b1ent-038",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In which sitcom do the friends hang out at MacLaren's Pub?",
 "options": [
 "Cheers",
@@ -7057,7 +7057,7 @@
 {
 "id": "b1ent-039",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In Netflix's Wednesday (2022), what is the name of Wednesday Addams's boarding school?",
 "options": [
 "Nevermore Academy",
@@ -7077,7 +7077,7 @@
 {
 "id": "b1ent-040",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Canadian rock trio released 'Tom Sawyer' in 1981?",
 "options": [
 "The Tragically Hip",
@@ -7118,7 +7118,7 @@
 {
 "id": "b1ent-042",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Hollywood star married Prince Rainier III to become Princess of Monaco in 1956?",
 "options": [
 "Audrey Hepburn",
@@ -7804,7 +7804,7 @@
 {
 "id": "b6ent-002",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Bryan Adams's 1991 smash '(Everything I Do) I Do It for You' was the love theme from which film starring Kevin Costner?",
 "options": [
 "Dances with Wolves",
@@ -7825,7 +7825,7 @@
 {
 "id": "b6ent-003",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Avril Lavigne's 2002 debut album, featuring 'Complicated' and 'Sk8er Boi', was called what?",
 "options": [
 "Goodbye Lullaby",
@@ -7951,7 +7951,7 @@
 {
 "id": "b6ent-009",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Alanis Morissette's 1995 breakthrough album, featuring 'Ironic' and 'You Oughta Know', is called what?",
 "options": [
 "So-Called Chaos",
@@ -8014,7 +8014,7 @@
 {
 "id": "b6ent-012",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The synth-pop hit 'Take On Me', with its pencil-sketch music video, is by a band from which country?",
 "options": [
 "Denmark",
@@ -8456,7 +8456,7 @@
 {
 "id": "b6ent-034",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which actress played Ellen Ripley in the Alien films?",
 "options": [
 "Geena Davis",
@@ -8818,7 +8818,7 @@
 {
 "id": "b6ent-052",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which actor played mob boss Tony Soprano in The Sopranos?",
 "options": [
 "Ray Liotta",
@@ -8940,7 +8940,7 @@
 {
 "id": "b6ent-058",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What did Mister Rogers change into at the start of each episode of his show?",
 "options": [
 "A blazer and loafers",
@@ -8960,7 +8960,7 @@
 {
 "id": "b6ent-059",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who hosted the US version of Who Wants to Be a Millionaire when it debuted in 1999?",
 "options": [
 "Pat Sajak",
@@ -9377,7 +9377,7 @@
 {
 "id": "ezent-010",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who directed the 2023 hit film Barbie?",
 "options": [
 "Sofia Coppola",
@@ -9598,7 +9598,7 @@
 {
 "id": "ezent-021",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In The Mandalorian, what is the real name of the little green character fans nicknamed 'Baby Yoda'?",
 "options": [
 "Grogu",
@@ -9760,7 +9760,7 @@
 {
 "id": "ezent-029",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "How is the title of Ed Sheeran's album '÷' pronounced?",
 "options": [
 "Split",
@@ -9840,7 +9840,7 @@
 {
 "id": "ezent-033",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In The Sims, the characters chatter in a made-up language called what?",
 "options": [
 "Sim-speak",
@@ -9917,7 +9917,7 @@
 {
 "id": "ezent-037",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is the name of Charlie Chaplin's famous bowler-hatted, cane-twirling character?",
 "options": [
 "The Tramp",
@@ -9988,7 +9988,7 @@
 {
 "id": "geo-001",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In which Indian city is the Taj Mahal?",
 "options": [
 "New Delhi",
@@ -10161,7 +10161,7 @@
 {
 "id": "geo-011",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which city was originally called New Amsterdam?",
 "options": [
 "Boston",
@@ -10266,7 +10266,7 @@
 {
 "id": "geo-017",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which US city is nicknamed 'The Mile High City'?",
 "options": [
 "Salt Lake City",
@@ -10402,7 +10402,7 @@
 {
 "id": "geo-025",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Ben Nevis, the highest mountain in the British Isles, is in which country?",
 "options": [
 "Wales",
@@ -10490,7 +10490,7 @@
 {
 "id": "geo-030",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Angkor Wat, one of the world's largest religious monuments, is in which country?",
 "options": [
 "Thailand",
@@ -10507,7 +10507,7 @@
 {
 "id": "geo-031",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The baht is the currency of which country?",
 "options": [
 "Vietnam",
@@ -10592,7 +10592,7 @@
 {
 "id": "geo-036",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Haiti shares the Caribbean island of Hispaniola with which country?",
 "options": [
 "Cuba",
@@ -10646,7 +10646,7 @@
 {
 "id": "geo-039",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Lake Titicaca straddles the border between Peru and which other country?",
 "options": [
 "Chile",
@@ -10734,7 +10734,7 @@
 {
 "id": "geo-044",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is the highest mountain in the Alps?",
 "options": [
 "Matterhorn",
@@ -10921,7 +10921,7 @@
 {
 "id": "geo-055",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Neuschwanstein, the fairy-tale castle in the Alps, is in which country?",
 "options": [
 "Germany",
@@ -11108,7 +11108,7 @@
 {
 "id": "geo-066",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Gobi Desert stretches across northern China and which other country?",
 "options": [
 "Kazakhstan",
@@ -11125,7 +11125,7 @@
 {
 "id": "geo2-001",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is the capital of Turkey?",
 "options": [
 "Istanbul",
@@ -11142,7 +11142,7 @@
 {
 "id": "geo2-002",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is the capital of Brazil?",
 "options": [
 "Rio de Janeiro",
@@ -11159,7 +11159,7 @@
 {
 "id": "geo2-003",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Great Barrier Reef lies off the coast of which Australian state?",
 "options": [
 "Queensland",
@@ -11213,7 +11213,7 @@
 {
 "id": "geo2-006",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Expo 2025, the world's fair that ran from April to October 2025, was held in which Japanese city?",
 "options": [
 "Tokyo",
@@ -11230,7 +11230,7 @@
 {
 "id": "geo2-007",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The village with the famously long name Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch is in which country?",
 "options": [
 "Scotland",
@@ -11264,7 +11264,7 @@
 {
 "id": "geo2-009",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Galápagos Islands belong to which country?",
 "options": [
 "Ecuador",
@@ -11673,7 +11673,7 @@
 {
 "id": "b1geo-002",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Komodo dragons, the world's largest lizards, live in the wild only in which country?",
 "options": [
 "Philippines",
@@ -11744,7 +11744,7 @@
 {
 "id": "b1geo-006",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Churchill, nicknamed the 'Polar Bear Capital of the World', is in which province?",
 "options": [
 "Ontario",
@@ -11853,7 +11853,7 @@
 {
 "id": "b1geo-012",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The famous swimming pigs of Big Major Cay live in which country?",
 "options": [
 "Jamaica",
@@ -11955,7 +11955,7 @@
 {
 "id": "b1geo-018",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Giant's Causeway, made of about 40,000 basalt columns, is in which part of the UK?",
 "options": [
 "Northern Ireland",
@@ -11972,7 +11972,7 @@
 {
 "id": "b1geo-019",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The towering sandstone pillars often credited with inspiring the floating mountains in the film 'Avatar' are in which country?",
 "options": [
 "Vietnam",
@@ -12114,7 +12114,7 @@
 {
 "id": "b1geo-027",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Volcanic eruptions repeatedly forced the evacuation of Grindavík, a fishing town, during 2024. Which country is it in?",
 "options": [
 "Iceland",
@@ -12185,7 +12185,7 @@
 {
 "id": "b1geo-031",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Ljubljana is the capital of which country?",
 "options": [
 "Slovakia",
@@ -12446,7 +12446,7 @@
 {
 "id": "b1geo-046",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The path of totality of the 12 August 2026 solar eclipse crossed Greenland and Iceland before reaching which other European country?",
 "options": [
 "France",
@@ -12463,7 +12463,7 @@
 {
 "id": "b1geo-047",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Venice and Croatia's Dubrovnik both lie on which sea?",
 "options": [
 "Aegean Sea",
@@ -12602,7 +12602,7 @@
 {
 "id": "b2geo-005",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which is the smallest of the world's five oceans?",
 "options": [
 "Arctic Ocean",
@@ -12724,7 +12724,7 @@
 {
 "id": "b2geo-015",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The island nation of the Maldives lies in which ocean?",
 "options": [
 "Pacific Ocean",
@@ -12869,7 +12869,7 @@
 {
 "id": "b3geo-005",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Blue Lagoon, a geothermal spa with milky-blue water, is in which country?",
 "options": [
 "Norway",
@@ -12969,7 +12969,7 @@
 {
 "id": "b3geo-010",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is the capital city of California?",
 "options": [
 "Los Angeles",
@@ -13205,7 +13205,7 @@
 {
 "id": "b5geo-004",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Alamo, a mission turned battle site, is a landmark of which Texas city?",
 "options": [
 "Houston",
@@ -13225,7 +13225,7 @@
 {
 "id": "b5geo-005",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The dramatic Cliffs of Moher, rising from the Atlantic, are in which country?",
 "options": [
 "Scotland",
@@ -13345,7 +13345,7 @@
 {
 "id": "b5geo-011",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is 'Big Ben', strictly speaking?",
 "options": [
 "The great bell",
@@ -13541,7 +13541,7 @@
 {
 "id": "b5geo-022",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is the capital of Texas?",
 "options": [
 "Austin",
@@ -13819,7 +13819,7 @@
 {
 "id": "b5geo-038",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "How many stripes are on the flag of the United States?",
 "options": [
 "13",
@@ -13859,7 +13859,7 @@
 {
 "id": "b5geo-040",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In which direction does the Nile flow?",
 "options": [
 "South",
@@ -13919,7 +13919,7 @@
 {
 "id": "b5geo-043",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Greenland, the huge Arctic island, belongs to which country?",
 "options": [
 "Denmark",
@@ -14016,7 +14016,7 @@
 {
 "id": "b5geo-049",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Death Valley, one of the hottest places on Earth, is mostly in which US state?",
 "options": [
 "Nevada",
@@ -14538,7 +14538,7 @@
 {
 "id": "ezgeo-009",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Mount Everest sits on the border between Nepal and which country?",
 "options": [
 "China",
@@ -14657,7 +14657,7 @@
 {
 "id": "ezgeo-016",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which continent has the most countries?",
 "options": [
 "Africa",
@@ -14691,7 +14691,7 @@
 {
 "id": "ezgeo-018",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which strait separates Russia from Alaska?",
 "options": [
 "Strait of Magellan",
@@ -14725,7 +14725,7 @@
 {
 "id": "ezgeo-020",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Suez Canal connects the Mediterranean Sea with which sea?",
 "options": [
 "Black Sea",
@@ -14810,7 +14810,7 @@
 {
 "id": "ezgeo-025",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Marina Bay Sands hotel, with its famous rooftop infinity pool, is in which city?",
 "options": [
 "Singapore",
@@ -14827,7 +14827,7 @@
 {
 "id": "ezgeo-026",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Petronas Twin Towers are in which country?",
 "options": [
 "Singapore",
@@ -15014,7 +15014,7 @@
 {
 "id": "ezgeo-037",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Serengeti National Park, famous for its huge wildebeest migration, is in which country?",
 "options": [
 "Kenya",
@@ -15133,7 +15133,7 @@
 {
 "id": "ezgeo-044",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which South American country is named after the equator?",
 "options": [
 "Colombia",
@@ -15150,7 +15150,7 @@
 {
 "id": "ezgeo-045",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The wild southern region of Patagonia is shared by Argentina and which other country?",
 "options": [
 "Peru",
@@ -15218,7 +15218,7 @@
 {
 "id": "ezgeo-049",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Prime Meridian, the line of 0° longitude, runs through which part of London?",
 "options": [
 "Westminster",
@@ -15252,7 +15252,7 @@
 {
 "id": "his-001",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Wonder of the Ancient World stood at Alexandria in Egypt?",
 "options": [
 "The Colossus",
@@ -15272,7 +15272,7 @@
 {
 "id": "his-002",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which river did Julius Caesar cross in 49 BC, starting a civil war?",
 "options": [
 "Tiber",
@@ -15292,7 +15292,7 @@
 {
 "id": "his-003",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which philosopher tutored the young Alexander the Great?",
 "options": [
 "Aristotle",
@@ -15312,7 +15312,7 @@
 {
 "id": "his-004",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Tenochtitlan was the capital city of which civilization?",
 "options": [
 "Maya",
@@ -15329,7 +15329,7 @@
 {
 "id": "his-005",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Spartan king led the famous stand at Thermopylae in 480 BC?",
 "options": [
 "Xerxes",
@@ -15349,7 +15349,7 @@
 {
 "id": "his-006",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who was the principal author of the US Declaration of Independence?",
 "options": [
 "Benjamin Franklin",
@@ -15366,7 +15366,7 @@
 {
 "id": "his-007",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In which city was Archduke Franz Ferdinand assassinated in 1914?",
 "options": [
 "Vienna",
@@ -15400,7 +15400,7 @@
 {
 "id": "his-009",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who was the last leader of the Soviet Union?",
 "options": [
 "Boris Yeltsin",
@@ -15434,7 +15434,7 @@
 {
 "id": "his-011",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which US president was elected to four terms?",
 "options": [
 "Theodore Roosevelt",
@@ -15451,7 +15451,7 @@
 {
 "id": "his-012",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who was India's first prime minister?",
 "options": [
 "Jawaharlal Nehru",
@@ -15468,7 +15468,7 @@
 {
 "id": "his-013",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which of Henry VIII's wives was the mother of Elizabeth I?",
 "options": [
 "Catherine of Aragon",
@@ -15485,7 +15485,7 @@
 {
 "id": "his-014",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In which city was Marie Antoinette, Queen of France, born?",
 "options": [
 "Vienna",
@@ -15502,7 +15502,7 @@
 {
 "id": "his-015",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who invented the World Wide Web?",
 "options": [
 "Bill Gates",
@@ -15519,7 +15519,7 @@
 {
 "id": "his-016",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In the Gettysburg Address, how many years is 'four score and seven'?",
 "options": [
 "87",
@@ -16346,7 +16346,7 @@
 {
 "id": "his2-005",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Grand Egyptian Museum, which fully opened in November 2025, stands near which famous site?",
 "options": [
 "Valley of the Kings",
@@ -16363,7 +16363,7 @@
 {
 "id": "his2-006",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Hadrian's Wall, the Roman frontier in Britain, lies entirely within which modern country?",
 "options": [
 "England",
@@ -16383,7 +16383,7 @@
 {
 "id": "his2-007",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The wreck of the Endurance was found in Antarctica's Weddell Sea in 2022. Whose expedition ship was it?",
 "options": [
 "Robert Falcon Scott",
@@ -16400,7 +16400,7 @@
 {
 "id": "his2-008",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The 1932 'Great Emu War', in which soldiers with machine guns battled flocks of birds, took place in which country?",
 "options": [
 "New Zealand",
@@ -16806,7 +16806,7 @@
 {
 "id": "b1his-001",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "According to the Gospels, in which town in Galilee did Jesus grow up?",
 "options": [
 "Jericho",
@@ -16908,7 +16908,7 @@
 {
 "id": "b1his-007",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Germany's June 1941 invasion of which country was code-named Operation Barbarossa?",
 "options": [
 "Poland",
@@ -16925,7 +16925,7 @@
 {
 "id": "b1his-008",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Wojtek, who helped Polish troops carry ammunition crates at Monte Cassino in 1944, was what kind of animal?",
 "options": [
 "A camel",
@@ -17151,7 +17151,7 @@
 {
 "id": "b1his-020",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In April 2020, 99-year-old WWII veteran Captain Tom Moore raised millions for UK health charities by doing what?",
 "options": [
 "Swimming 100 pool lengths",
@@ -17330,7 +17330,7 @@
 {
 "id": "b1his-030",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Eiffel Tower was built as the entrance arch for which event?",
 "options": [
 "The 1900 Paris Olympics",
@@ -17347,7 +17347,7 @@
 {
 "id": "b1his-031",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "England's Wars of the Roses were fought between the House of Lancaster and which other house?",
 "options": [
 "York",
@@ -17591,7 +17591,7 @@
 {
 "id": "b2his-005",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In 1789, Fletcher Christian led a famous mutiny against Captain William Bligh aboard which ship?",
 "options": [
 "HMS Bounty",
@@ -17841,7 +17841,7 @@
 {
 "id": "b3his-002",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In which theatre was Abraham Lincoln shot in 1865?",
 "options": [
 "Booth's Theatre",
@@ -17901,7 +17901,7 @@
 {
 "id": "b3his-011",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which British admiral died winning the Battle of Trafalgar in 1805?",
 "options": [
 "Duke of Wellington",
@@ -18062,7 +18062,7 @@
 {
 "id": "b5his-004",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The marathon race is named after a 490 BC battle in which Athens defeated which empire?",
 "options": [
 "The Roman Empire",
@@ -18103,7 +18103,7 @@
 {
 "id": "b5his-006",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which ancient Greek physician is traditionally called the 'Father of Medicine'?",
 "options": [
 "Hippocrates",
@@ -18280,7 +18280,7 @@
 {
 "id": "b5his-015",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which English king, nicknamed 'the Lionheart', led the Third Crusade and spent most of his reign abroad?",
 "options": [
 "King John",
@@ -18317,7 +18317,7 @@
 {
 "id": "b5his-017",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which two Spanish monarchs financed Christopher Columbus's 1492 voyage?",
 "options": [
 "Philip and Mary",
@@ -18338,7 +18338,7 @@
 {
 "id": "b5his-018",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which powerful banking family ruled Renaissance Florence and sponsored artists such as Michelangelo?",
 "options": [
 "The Borgia",
@@ -18432,7 +18432,7 @@
 {
 "id": "b5his-023",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Shoshone woman guided Lewis and Clark's expedition across western North America?",
 "options": [
 "Sacagawea",
@@ -18452,7 +18452,7 @@
 {
 "id": "b5his-024",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which British captain charted the east coast of Australia in 1770?",
 "options": [
 "Abel Tasman",
@@ -18652,7 +18652,7 @@
 {
 "id": "b5his-035",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who developed the electric telegraph and a famous dot-and-dash code in the 1830s and 1840s?",
 "options": [
 "Samuel Morse",
@@ -18773,7 +18773,7 @@
 {
 "id": "b5his-042",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which French king, husband of Marie Antoinette, was executed in 1793?",
 "options": [
 "Louis XVI",
@@ -18793,7 +18793,7 @@
 {
 "id": "b5his-043",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Russian ruler, the first to be crowned tsar, is remembered by the nickname 'the Terrible'?",
 "options": [
 "Peter the Great",
@@ -18853,7 +18853,7 @@
 {
 "id": "b5his-046",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Prince Harry and Meghan Markle were married in 2018 at which castle?",
 "options": [
 "Balmoral Castle",
@@ -18961,7 +18961,7 @@
 {
 "id": "b5his-052",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which revolutionary led the Bolsheviks to power in Russia in 1917?",
 "options": [
 "Vladimir Lenin",
@@ -19163,7 +19163,7 @@
 {
 "id": "b5his-064",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Apple's first iPhone went on sale in which year?",
 "options": [
 "2004",
@@ -19234,7 +19234,7 @@
 {
 "id": "b5his-068",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In which year was Wikipedia launched?",
 "options": [
 "1997",
@@ -19498,7 +19498,7 @@
 {
 "id": "ezhis-014",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The ancient Olympic Games were held in honour of which Greek god?",
 "options": [
 "Zeus",
@@ -19701,7 +19701,7 @@
 {
 "id": "ezhis-025",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which French explorer founded Quebec City in 1608?",
 "options": [
 "Samuel de Champlain",
@@ -19741,7 +19741,7 @@
 {
 "id": "ezhis-027",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In 1813, Laura Secord trekked about 30 km to warn British troops of an American attack during which war?",
 "options": [
 "Seven Years' War",
@@ -19761,7 +19761,7 @@
 {
 "id": "ezhis-028",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which city hosted Expo 67, the world's fair held for Canada's 100th birthday?",
 "options": [
 "Montreal",
@@ -19889,7 +19889,7 @@
 {
 "id": "ezhis-035",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Americas are named after which Italian explorer?",
 "options": [
 "Christopher Columbus",
@@ -19906,7 +19906,7 @@
 {
 "id": "ezhis-036",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Wonder of the Ancient World was a giant bronze statue of the sun god Helios?",
 "options": [
 "Statue of Zeus at Olympia",
@@ -19980,7 +19980,7 @@
 {
 "id": "ezhis-040",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In 1867, the United States bought Alaska from which country?",
 "options": [
 "Canada",
@@ -20245,7 +20245,7 @@
 {
 "id": "b4hoc-004",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What perk does every member of a Stanley Cup-winning team get each summer?",
 "options": [
 "A replica Cup to keep",
@@ -20642,7 +20642,7 @@
 {
 "id": "b4hoc-023",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Detroit Red Wings legend was nicknamed 'Mr. Hockey'?",
 "options": [
 "Maurice Richard",
@@ -20788,7 +20788,7 @@
 {
 "id": "b4hoc-030",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "When the Stanley Cup is presented, who traditionally lifts it first?",
 "options": [
 "The winning team's captain",
@@ -20808,7 +20808,7 @@
 {
 "id": "b9ice-001",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Vatnajökull, a giant ice cap covering about 8% of the country, is the largest glacier in which nation?",
 "options": [
 "Norway",
@@ -20885,7 +20885,7 @@
 {
 "id": "b9ice-006",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Thanks to its constant spray, what can visitors usually see at Iceland's Skógafoss waterfall on sunny days?",
 "options": [
 "Geysers erupting",
@@ -21144,7 +21144,7 @@
 {
 "id": "pop-008",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is the name of Arya Stark's sword in Game of Thrones?",
 "options": [
 "Longclaw",
@@ -21244,7 +21244,7 @@
 {
 "id": "pop-013",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The sitcom Frasier was a spin-off of which show?",
 "options": [
 "Wings",
@@ -21424,7 +21424,7 @@
 {
 "id": "pop-022",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is the name of Ross's pet capuchin monkey in Friends?",
 "options": [
 "Marcel",
@@ -21504,7 +21504,7 @@
 {
 "id": "pop-026",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who hosted the first season of the US version of Survivor in 2000?",
 "options": [
 "Jeff Probst",
@@ -21564,7 +21564,7 @@
 {
 "id": "pop-029",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What breed of dog is Bluey, star of the hit Australian kids' show?",
 "options": [
 "Border Collie",
@@ -21684,7 +21684,7 @@
 {
 "id": "pop-035",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who does Rocky Balboa fight in the first Rocky film (1976)?",
 "options": [
 "Clubber Lang",
@@ -22148,7 +22148,7 @@
 {
 "id": "b8mus-003",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Motown group sang the 1964 classic 'My Girl'?",
 "options": [
 "The Four Tops",
@@ -22208,7 +22208,7 @@
 {
 "id": "b8mus-006",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Simon & Garfunkel's 'Mrs. Robinson' was featured in which 1967 film starring Dustin Hoffman?",
 "options": [
 "The Graduate",
@@ -22228,7 +22228,7 @@
 {
 "id": "b8mus-007",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Monkees were put together in 1965 to star in what?",
 "options": [
 "A Broadway musical",
@@ -22288,7 +22288,7 @@
 {
 "id": "b8mus-010",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What was the title of the Beatles' first feature film, released in 1964?",
 "options": [
 "A Hard Day's Night",
@@ -22914,7 +22914,7 @@
 {
 "id": "b8mus-041",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Killers, fronted by Brandon Flowers, hail from which US city?",
 "options": [
 "Los Angeles",
@@ -22934,7 +22934,7 @@
 {
 "id": "b8mus-042",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Rihanna, who broke through in 2005 with 'Pon de Replay', is from which island country?",
 "options": [
 "Barbados",
@@ -23015,7 +23015,7 @@
 {
 "id": "b8mus-046",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Linkin Park's 2000 debut album, featuring 'In the End' and 'Crawling', is called what?",
 "options": [
 "Hybrid Theory",
@@ -23035,7 +23035,7 @@
 {
 "id": "b8mus-047",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What was the title of Beyoncé's 2003 debut solo album?",
 "options": [
 "B'Day",
@@ -23055,7 +23055,7 @@
 {
 "id": "b8mus-048",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Kelly Clarkson's 2004 album featuring 'Since U Been Gone' is called what?",
 "options": [
 "Thankful",
@@ -23495,7 +23495,7 @@
 {
 "id": "mus-010",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The teddy bear is named after which US president?",
 "options": [
 "Franklin D. Roosevelt",
@@ -23795,7 +23795,7 @@
 {
 "id": "mus-025",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "On which TV show did the Beatles make their famous live US debut in February 1964?",
 "options": [
 "American Bandstand",
@@ -23876,7 +23876,7 @@
 {
 "id": "mus-029",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In 2015's viral 'The Dress' debate, what colours was the dress actually?",
 "options": [
 "White and gold",
@@ -24085,7 +24085,7 @@
 {
 "id": "mus-040",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "On which TV talent show was One Direction formed in 2010?",
 "options": [
 "Britain's Got Talent",
@@ -24145,7 +24145,7 @@
 {
 "id": "mus-043",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which band's members wore makeup personas called the Starchild, the Demon, the Spaceman and the Catman?",
 "options": [
 "Slipknot",
@@ -24397,7 +24397,7 @@
 {
 "id": "pm-002",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who voiced Puss in Boots, the swashbuckling cat introduced in Shrek 2?",
 "options": [
 "Javier Bardem",
@@ -24881,7 +24881,7 @@
 {
 "id": "pm-026",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Before Breaking Bad, Bryan Cranston played Hal, the dad, in which sitcom?",
 "options": [
 "Malcolm in the Middle",
@@ -25082,7 +25082,7 @@
 {
 "id": "pm-036",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Season 3 of The White Lotus (2025) is set in which country?",
 "options": [
 "Thailand",
@@ -25304,7 +25304,7 @@
 {
 "id": "pm-047",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who produced Billie Eilish's 2019 debut album, When We All Fall Asleep, Where Do We Go?",
 "options": [
 "Jack Antonoff",
@@ -25425,7 +25425,7 @@
 {
 "id": "pm-053",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In 2026, which artist won the Grammy for Album of the Year with the first Spanish-language album ever to win it?",
 "options": [
 "Shakira",
@@ -25937,7 +25937,7 @@
 {
 "id": "pr-010",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is Ringo Starr's real name?",
 "options": [
 "Ronald Sterling",
@@ -26236,7 +26236,7 @@
 {
 "id": "pr-025",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "On Cheers, bar owner Sam Malone used to pitch for which baseball team?",
 "options": [
 "New York Yankees",
@@ -26276,7 +26276,7 @@
 {
 "id": "pr-027",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In Knight Rider, what is the name of Michael Knight's talking car?",
 "options": [
 "KARR",
@@ -26621,7 +26621,7 @@
 {
 "id": "sci2-004",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Olympus Mons, a gigantic volcano, is found on which planet?",
 "options": [
 "Mars",
@@ -26641,7 +26641,7 @@
 {
 "id": "sci2-005",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "NASA's Europa Clipper, launched in October 2024, will study an icy moon of which planet?",
 "options": [
 "Saturn",
@@ -26681,7 +26681,7 @@
 {
 "id": "sci2-007",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which animal is famous for producing cube-shaped poop?",
 "options": [
 "Koala",
@@ -26721,7 +26721,7 @@
 {
 "id": "sci2-009",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "How many compartments does a cow's stomach have?",
 "options": [
 "One",
@@ -27159,7 +27159,7 @@
 {
 "id": "b1sci-003",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is the 'lead' in an ordinary pencil actually made of?",
 "options": [
 "Lead metal",
@@ -27176,7 +27176,7 @@
 {
 "id": "b1sci-004",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The heat of chili peppers is measured on which scale?",
 "options": [
 "Scoville",
@@ -27227,7 +27227,7 @@
 {
 "id": "b1sci-007",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which human organ can regrow to nearly full size after part of it is removed?",
 "options": [
 "Heart",
@@ -27366,7 +27366,7 @@
 {
 "id": "b1sci-015",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Why are flamingos pink?",
 "options": [
 "Too much sun",
@@ -28822,7 +28822,7 @@
 {
 "id": "b5sci-005",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Sharks have no true bones. What is their skeleton made of?",
 "options": [
 "Cartilage",
@@ -28982,7 +28982,7 @@
 {
 "id": "b5sci-013",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What colour are a beaver's front teeth, thanks to iron in the enamel?",
 "options": [
 "Orange",
@@ -29142,7 +29142,7 @@
 {
 "id": "b5sci-021",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In which part of the body are red blood cells made?",
 "options": [
 "Bone marrow",
@@ -29162,7 +29162,7 @@
 {
 "id": "b5sci-022",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Roughly how much of an adult human body is water?",
 "options": [
 "About 10%",
@@ -29202,7 +29202,7 @@
 {
 "id": "b5sci-024",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which pea-sized gland at the base of the brain is nicknamed the 'master gland'?",
 "options": [
 "Thyroid gland",
@@ -29363,7 +29363,7 @@
 {
 "id": "b5sci-032",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which armoured dinosaur swung a heavy bony club on the end of its tail?",
 "options": [
 "Stegosaurus",
@@ -29644,7 +29644,7 @@
 {
 "id": "b5sci-048",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "A metal spoon left in a hot pot of soup gets hot by which process?",
 "options": [
 "Convection",
@@ -29722,7 +29722,7 @@
 {
 "id": "b5sci-053",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Robertson screws, a Canadian invention, are recognized by what shape of socket?",
 "options": [
 "Square",
@@ -29944,7 +29944,7 @@
 {
 "id": "b5sci-065",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Bamboo, one of the fastest-growing plants, is actually a type of what?",
 "options": [
 "Grass",
@@ -30101,7 +30101,7 @@
 {
 "id": "ezsci-003",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In 1610, which Italian astronomer used a telescope to discover four moons orbiting Jupiter?",
 "options": [
 "Nicolaus Copernicus",
@@ -30269,7 +30269,7 @@
 {
 "id": "ezsci-012",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What type of rock forms when lava or magma cools and hardens?",
 "options": [
 "Sedimentary",
@@ -30548,7 +30548,7 @@
 {
 "id": "ezsci-027",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which organ makes insulin, the hormone that controls blood sugar?",
 "options": [
 "Pancreas",
@@ -30820,7 +30820,7 @@
 {
 "id": "ezsci-043",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which scientist is called the father of genetics after his experiments with pea plants?",
 "options": [
 "Dmitri Mendeleev",
@@ -30837,7 +30837,7 @@
 {
 "id": "ezsci-044",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which scientist developed the first rabies vaccine and the germ-killing heat treatment now used on milk?",
 "options": [
 "Joseph Lister",
@@ -30854,7 +30854,7 @@
 {
 "id": "ezsci-045",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which inventor created the phonograph, the first machine to record and play back sound?",
 "options": [
 "Thomas Edison",
@@ -30891,7 +30891,7 @@
 {
 "id": "ezsci-047",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In 1901, which inventor received the first transatlantic radio signal at Signal Hill in St. John's, Newfoundland?",
 "options": [
 "Nikola Tesla",
@@ -30911,7 +30911,7 @@
 {
 "id": "ezsci-048",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The Canadarm, Canada's famous robotic arm, first flew in 1981 aboard which spacecraft?",
 "options": [
 "The Mir space station",
@@ -31326,7 +31326,7 @@
 {
 "id": "sci-020",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Roughly how long does light from the Sun take to reach Earth?",
 "options": [
 "8 minutes",
@@ -31462,7 +31462,7 @@
 {
 "id": "sci-028",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Sound travels fastest through which of these?",
 "options": [
 "Air",
@@ -31513,7 +31513,7 @@
 {
 "id": "sci-031",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "How many centimetres are in one inch?",
 "options": [
 "2.54 cm",
@@ -31683,7 +31683,7 @@
 {
 "id": "sci-041",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which type of cloud produces thunderstorms?",
 "options": [
 "Cirrus",
@@ -31808,7 +31808,7 @@
 {
 "id": "sci-049",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "On which ship did Charles Darwin make his famous voyage?",
 "options": [
 "HMS Endeavour",
@@ -32058,7 +32058,7 @@
 {
 "id": "sci-063",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who invented dynamite?",
 "options": [
 "Thomas Edison",
@@ -32154,7 +32154,7 @@
 {
 "id": "b4spa-004",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who became the first American woman in space, in 1983?",
 "options": [
 "Mae Jemison",
@@ -32194,7 +32194,7 @@
 {
 "id": "b4spa-006",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which pair are the two moons of Mars?",
 "options": [
 "Phobos and Deimos",
@@ -32448,7 +32448,7 @@
 {
 "id": "spo2-004",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which sport made its Olympic debut at Paris 2024?",
 "options": [
 "Breaking",
@@ -32489,7 +32489,7 @@
 {
 "id": "spo2-006",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Toronto swimmer became the first Canadian to win three gold medals at a single Olympics, at Paris 2024?",
 "options": [
 "Penny Oleksiak",
@@ -32946,7 +32946,7 @@
 {
 "id": "b1spo-001",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "What is the name of FC Barcelona's famous youth academy, which produced Messi, Xavi and Iniesta?",
 "options": [
 "La Fábrica",
@@ -33197,7 +33197,7 @@
 {
 "id": "b1spo-014",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In 2000, Luís Figo made a hugely controversial world-record transfer from Barcelona to which club?",
 "options": [
 "Real Madrid",
@@ -33358,7 +33358,7 @@
 {
 "id": "b1spo-022",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "A famous 2007 charity-calendar photo shows which footballer, then 20, bathing baby Lamine Yamal?",
 "options": [
 "Ronaldinho",
@@ -33378,7 +33378,7 @@
 {
 "id": "b1spo-023",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Lamine Yamal turned 17 the day before the Euro 2024 final, which Spain won 2-1 against which team?",
 "options": [
 "England",
@@ -33438,7 +33438,7 @@
 {
 "id": "b1spo-026",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Kaká won the 2007 Ballon d'Or while playing for which club?",
 "options": [
 "Real Madrid",
@@ -33686,7 +33686,7 @@
 {
 "id": "b1spo-039",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Earl Grey tea gets its distinctive flavour from the oil of which citrus fruit?",
 "options": [
 "Bergamot orange",
@@ -33723,7 +33723,7 @@
 {
 "id": "b1spo-041",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which vegetable is the base of the smoky Middle Eastern dip baba ghanoush?",
 "options": [
 "Chickpea",
@@ -33743,7 +33743,7 @@
 {
 "id": "b1spo-042",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Gin gets its signature flavour from which berry?",
 "options": [
 "Elderberry",
@@ -33760,7 +33760,7 @@
 {
 "id": "b1spo-043",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Much of the 'wasabi' served outside Japan is mostly which other root, dyed green?",
 "options": [
 "Ginger",
@@ -33848,7 +33848,7 @@
 {
 "id": "b1spo-048",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The America's Cup, first contested in 1851, is a trophy in which sport?",
 "options": [
 "Sailing",
@@ -33882,7 +33882,7 @@
 {
 "id": "b1spo-050",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In darts, how many points is the inner bullseye worth?",
 "options": [
 "25",
@@ -34422,7 +34422,7 @@
 {
 "id": "b5spo-001",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "How many men's FIFA World Cups has Brazil won, more than any other nation?",
 "options": [
 "4",
@@ -34442,7 +34442,7 @@
 {
 "id": "b5spo-002",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In the 2006 World Cup final, Zinedine Zidane was sent off for headbutting which Italian defender?",
 "options": [
 "Gennaro Gattuso",
@@ -34562,7 +34562,7 @@
 {
 "id": "b5spo-008",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which team stunned the football world by winning the 2015-16 Premier League at odds of 5000-1?",
 "options": [
 "Tottenham Hotspur",
@@ -34624,7 +34624,7 @@
 {
 "id": "b5spo-011",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which club has won the most European Cup and Champions League titles?",
 "options": [
 "FC Barcelona",
@@ -34684,7 +34684,7 @@
 {
 "id": "b5spo-014",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "England's only men's World Cup win came in which year?",
 "options": [
 "1970",
@@ -34724,7 +34724,7 @@
 {
 "id": "b5spo-016",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which NBA legend scored 100 points in a single game in 1962?",
 "options": [
 "Wilt Chamberlain",
@@ -34744,7 +34744,7 @@
 {
 "id": "b5spo-017",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Magic Johnson spent his entire NBA career with which team?",
 "options": [
 "Boston Celtics",
@@ -34804,7 +34804,7 @@
 {
 "id": "b5spo-020",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which jersey number is retired across all of Major League Baseball in honour of Jackie Robinson?",
 "options": [
 "24",
@@ -34965,7 +34965,7 @@
 {
 "id": "b5spo-028",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "How many French Open singles titles did Rafael Nadal win?",
 "options": [
 "12",
@@ -35148,7 +35148,7 @@
 {
 "id": "b5spo-037",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "NASCAR's biggest race, nicknamed 'The Great American Race', is held at which Florida track?",
 "options": [
 "Daytona",
@@ -35289,7 +35289,7 @@
 {
 "id": "b5spo-044",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Spanish city hosted the 1992 Olympics, where the NBA 'Dream Team' made its debut?",
 "options": [
 "Madrid",
@@ -35352,7 +35352,7 @@
 {
 "id": "b5spo-047",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Pizza Margherita, topped with tomato, mozzarella and basil, is said to come from which Italian city?",
 "options": [
 "Rome",
@@ -35412,7 +35412,7 @@
 {
 "id": "b5spo-050",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which country grows more coffee than any other?",
 "options": [
 "Colombia",
@@ -35589,7 +35589,7 @@
 {
 "id": "b5spo-059",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "How many letter tiles does each player hold at a time in Scrabble?",
 "options": [
 "7",
@@ -35831,7 +35831,7 @@
 {
 "id": "ezspo-002",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Jamaica's bobsled team, whose story inspired the film Cool Runnings, made its Olympic debut at which Winter Games?",
 "options": [
 "Sarajevo 1984",
@@ -36245,7 +36245,7 @@
 {
 "id": "ezspo-024",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which German driver won seven Formula One world titles, five of them with Ferrari?",
 "options": [
 "Michael Schumacher",
@@ -36316,7 +36316,7 @@
 {
 "id": "ezspo-028",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In 1980's 'Miracle on Ice', the US Olympic hockey team stunned which powerhouse?",
 "options": [
 "Canada",
@@ -36473,7 +36473,7 @@
 {
 "id": "ezspo-037",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which pastime's Japanese name means 'empty orchestra'?",
 "options": [
 "Anime",
@@ -36747,7 +36747,7 @@
 {
 "id": "spo-002",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "How long is the full shot clock in the NBA?",
 "options": [
 "20 seconds",
@@ -36808,7 +36808,7 @@
 {
 "id": "spo-005",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Diego Maradona's 'Hand of God' goal at the 1986 World Cup was scored against which team?",
 "options": [
 "West Germany",
@@ -36828,7 +36828,7 @@
 {
 "id": "spo-006",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Babe Ruth was famously sold to the New York Yankees by which team?",
 "options": [
 "Boston Red Sox",
@@ -36848,7 +36848,7 @@
 {
 "id": "spo-007",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The NFL's Super Bowl trophy is named after which legendary coach?",
 "options": [
 "George Halas",
@@ -36868,7 +36868,7 @@
 {
 "id": "spo-008",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Scottish town is home to the Old Course, often called the 'Home of Golf'?",
 "options": [
 "Carnoustie",
@@ -36919,7 +36919,7 @@
 {
 "id": "spo-011",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "The sport of rugby takes its name from a school in which country?",
 "options": [
 "Wales",
@@ -36956,7 +36956,7 @@
 {
 "id": "spo-013",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Winter Olympic sport combines cross-country skiing with rifle shooting?",
 "options": [
 "Biathlon",
@@ -36976,7 +36976,7 @@
 {
 "id": "spo-014",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Formula One legend Ayrton Senna came from which country?",
 "options": [
 "Argentina",
@@ -37027,7 +37027,7 @@
 {
 "id": "spo-017",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In Texas Hold'em poker, what is the fifth and final community card called?",
 "options": [
 "The flop",
@@ -37044,7 +37044,7 @@
 {
 "id": "spo-019",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which cheese is a key ingredient in classic tiramisu?",
 "options": [
 "Ricotta",
@@ -37726,7 +37726,7 @@
 {
 "id": "b4ww2-004",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "During WWII, what were 'Victory Gardens'?",
 "options": [
 "Memorial parks for fallen soldiers",
@@ -37829,7 +37829,7 @@
 {
 "id": "b4ww2-009",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who was the Supreme Allied Commander in Europe on D-Day?",
 "options": [
 "Dwight D. Eisenhower",
@@ -37869,7 +37869,7 @@
 {
 "id": "b4ww2-011",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "A famous 1945 photo shows US Marines raising a flag on which Pacific island?",
 "options": [
 "Guadalcanal",
@@ -37950,7 +37950,7 @@
 {
 "id": "b4ww2-015",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Victory in Europe (VE) Day, marking Germany's surrender, is celebrated on which date?",
 "options": [
 "June 6",
