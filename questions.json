@@ -3033,7 +3033,7 @@
 "Seth"
 ],
 "answer": 1,
-"fact": "The series is set in Toronto, and its first volume came out in 2004.",
+"fact": "The six-volume series ran from 2004 to 2010 and was adapted into a 2010 film.",
 "year": 2004,
 "sub": null,
 "canada": true,
@@ -7148,6 +7148,1417 @@
 "topics": [
 "video games"
 ]
+},
+{
+"id": "b6ent-001",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Shania Twain was born in Windsor, Ontario, but grew up in which northern Ontario city?",
+"options": [
+"Timmins",
+"Sudbury",
+"Thunder Bay",
+"North Bay"
+],
+"answer": 0,
+"fact": "Twain started singing in Timmins bars as a child to help support her family.",
+"year": 1993,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b6ent-002",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Bryan Adams's 1991 smash '(Everything I Do) I Do It for You' was the love theme from which film starring Kevin Costner?",
+"options": [
+"Dances with Wolves",
+"Robin Hood: Prince of Thieves",
+"Hook",
+"Ghost"
+],
+"answer": 1,
+"fact": "The ballad spent 16 weeks at No. 1 in the UK.",
+"year": 1991,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b6ent-003",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Avril Lavigne's 2002 debut album, featuring 'Complicated' and 'Sk8er Boi', was called what?",
+"options": [
+"Goodbye Lullaby",
+"Let Go",
+"The Best Damn Thing",
+"Under My Skin"
+],
+"answer": 1,
+"fact": "Lavigne grew up in Napanee, Ontario.",
+"year": 2002,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b6ent-004",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Who was the drummer and main lyricist of the Canadian prog-rock band Rush?",
+"options": [
+"Alex Lifeson",
+"Sam Roberts",
+"Neil Peart",
+"Geddy Lee"
+],
+"answer": 2,
+"fact": "Geddy Lee sang and played bass, while Alex Lifeson played guitar.",
+"year": 1974,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b6ent-005",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The Tragically Hip, fronted by Gord Downie, formed in 1984 in which Ontario city?",
+"options": [
+"Hamilton",
+"Kingston",
+"Ottawa",
+"London"
+],
+"answer": 1,
+"fact": "Their emotional 2016 farewell concert in Kingston was broadcast live across Canada.",
+"year": 1984,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b6ent-006",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The Weeknd's 2019 hit 'Blinding Lights' comes from which album?",
+"options": [
+"Starboy",
+"Dawn FM",
+"After Hours",
+"Beauty Behind the Madness"
+],
+"answer": 2,
+"fact": "The Toronto-raised singer's album arrived in March 2020.",
+"year": 2020,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b6ent-007",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Drake's nickname for his hometown Toronto, nodding to its 416 and 647 area codes, is 'The' what?",
+"options": [
+"4",
+"7",
+"9",
+"6"
+],
+"answer": 3,
+"fact": "It is often written 'The 6ix' and became a Toronto-wide nickname.",
+"year": 2013,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b6ent-008",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Céline Dion was the youngest of how many children in her family from Charlemagne, Quebec?",
+"options": [
+"8",
+"10",
+"14",
+"12"
+],
+"answer": 2,
+"fact": "Her parents ran a small piano bar where the family performed.",
+"year": 1968,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b6ent-009",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Alanis Morissette's 1995 breakthrough album, featuring 'Ironic' and 'You Oughta Know', is called what?",
+"options": [
+"So-Called Chaos",
+"Jagged Little Pill",
+"Under Rug Swept",
+"Flavors of Entanglement"
+],
+"answer": 1,
+"fact": "The Ottawa-born singer was only 21 when it came out.",
+"year": 1995,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b6ent-010",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Rock legend Neil Young was born in which Canadian city?",
+"options": [
+"Hamilton",
+"Winnipeg",
+"Calgary",
+"Toronto"
+],
+"answer": 3,
+"fact": "His family soon moved to Omemee, Ontario, and later Winnipeg.",
+"year": 1945,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b6ent-011",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Gordon Lightfoot's hit 'The Wreck of the Edmund Fitzgerald' tells of a freighter lost in 1975 on which Great Lake?",
+"options": [
+"Lake Huron",
+"Lake Superior",
+"Lake Erie",
+"Lake Michigan"
+],
+"answer": 1,
+"fact": "The ship sank in a November storm with all 29 crew aboard.",
+"year": 1976,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b6ent-012",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "The synth-pop hit 'Take On Me', with its pencil-sketch music video, is by a band from which country?",
+"options": [
+"Denmark",
+"Norway",
+"Sweden",
+"Finland"
+],
+"answer": 1,
+"fact": "The band a-ha's video used rotoscoped animation.",
+"year": 1985,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b6ent-013",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The 1996 dance craze 'Macarena' was recorded by a duo, Los del Río, from which country?",
+"options": [
+"Colombia",
+"Argentina",
+"Mexico",
+"Spain"
+],
+"answer": 3,
+"fact": "A Bayside Boys remix helped it top the US chart for 14 weeks.",
+"year": 1996,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b6ent-014",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Prince starred in which 1984 film, whose soundtrack album shares its title?",
+"options": [
+"Under the Cherry Moon",
+"Purple Rain",
+"Sign o' the Times",
+"Graffiti Bridge"
+],
+"answer": 1,
+"fact": "The title song is among his best-known.",
+"year": 1984,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b6ent-015",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which 1992 film marked Whitney Houston's acting debut, co-starring Kevin Costner?",
+"options": [
+"The Bodyguard",
+"Sparkle",
+"Waiting to Exhale",
+"The Preacher's Wife"
+],
+"answer": 0,
+"fact": "Its soundtrack was a massive seller.",
+"year": 1992,
+"sub": "music",
+"canada": false,
+"topics": [
+"movies",
+"music"
+]
+},
+{
+"id": "b6ent-016",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What was the title of Britney Spears's 1998 debut single, which launched her career?",
+"options": [
+"Toxic",
+"Lucky",
+"Oops!... I Did It Again",
+"...Baby One More Time"
+],
+"answer": 3,
+"fact": "Swedish songwriter Max Martin wrote it.",
+"year": 1998,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b6ent-017",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which singer's 1994 holiday song 'All I Want for Christmas Is You' returns to the charts every December?",
+"options": [
+"Whitney Houston",
+"Mariah Carey",
+"Céline Dion",
+"Madonna"
+],
+"answer": 1,
+"fact": "It appears on her album Merry Christmas.",
+"year": 1994,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b6ent-018",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which boy band sang the 1999 hit 'I Want It That Way'?",
+"options": [
+"Boyz II Men",
+"98 Degrees",
+"Backstreet Boys",
+"*NSYNC"
+],
+"answer": 2,
+"fact": "It came from their album Millennium.",
+"year": 1999,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b6ent-019",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "After AC/DC's singer Bon Scott died in 1980, who sang on the band's next album, Back in Black?",
+"options": [
+"Steven Tyler",
+"Rob Halford",
+"Brian Johnson",
+"Axl Rose"
+],
+"answer": 2,
+"fact": "Back in Black became one of the best-selling albums ever.",
+"year": 1980,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b6ent-020",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Canadian band is known for the hit 'If I Had $1000000'?",
+"options": [
+"The Guess Who",
+"Barenaked Ladies",
+"Our Lady Peace",
+"Blue Rodeo"
+],
+"answer": 1,
+"fact": "The song's fans love its mentions of Kraft Dinner and furniture.",
+"year": 1992,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b6ent-021",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which pop-punk band released the 2004 rock-opera album 'American Idiot'?",
+"options": [
+"Green Day",
+"Good Charlotte",
+"Sum 41",
+"Blink-182"
+],
+"answer": 0,
+"fact": "Billie Joe Armstrong fronts the band.",
+"year": 2004,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b6ent-022",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The Britpop band Oasis, led by brothers Noel and Liam Gallagher, came from which English city?",
+"options": [
+"London",
+"Manchester",
+"Sheffield",
+"Liverpool"
+],
+"answer": 1,
+"fact": "Their rivalry with Blur defined 1990s British pop.",
+"year": 1994,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b6ent-023",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which director made Jaws, E.T. and Jurassic Park?",
+"options": [
+"James Cameron",
+"Ridley Scott",
+"Steven Spielberg",
+"George Lucas"
+],
+"answer": 2,
+"fact": "He also directed Schindler's List.",
+"year": 1975,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-024",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Star Wars, Luke Skywalker grows up on which desert planet?",
+"options": [
+"Dagobah",
+"Endor",
+"Tatooine",
+"Hoth"
+],
+"answer": 2,
+"fact": "The planet has two suns and was named after a Tunisian town.",
+"year": 1977,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-025",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actor played the Roman general Maximus in Gladiator (2000)?",
+"options": [
+"Russell Crowe",
+"Mel Gibson",
+"Joaquin Phoenix",
+"Brad Pitt"
+],
+"answer": 0,
+"fact": "Crowe won Best Actor for the role.",
+"year": 2000,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-026",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Mrs. Doubtfire (1993), Robin Williams disguises himself as what to be near his kids?",
+"options": [
+"A nanny",
+"A doctor",
+"A teacher",
+"A chef"
+],
+"answer": 0,
+"fact": "He plays an elderly Scottish nanny, Mrs. Doubtfire.",
+"year": 1993,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-027",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which comedian voices Donkey in the original Shrek?",
+"options": [
+"Jim Carrey",
+"Chris Rock",
+"Eddie Murphy",
+"Mike Myers"
+],
+"answer": 2,
+"fact": "Murphy improvised many of Donkey's lines, and the role became one of his most famous.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-028",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actress starred opposite Richard Gere in the 1990 hit Pretty Woman?",
+"options": [
+"Demi Moore",
+"Julia Roberts",
+"Sandra Bullock",
+"Meg Ryan"
+],
+"answer": 1,
+"fact": "The role made Roberts a major star.",
+"year": 1990,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-029",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What is Indiana Jones famously afraid of?",
+"options": [
+"Heights",
+"Spiders",
+"Snakes",
+"Water"
+],
+"answer": 2,
+"fact": "He tumbles into a pit of them in Raiders of the Lost Ark.",
+"year": 1981,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-030",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actor played the vampire Edward Cullen in the Twilight films?",
+"options": [
+"Ian Somerhalder",
+"Zac Efron",
+"Robert Pattinson",
+"Taylor Lautner"
+],
+"answer": 2,
+"fact": "Taylor Lautner played werewolf Jacob Black.",
+"year": 2008,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-031",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actor starred as Spider-Man in Sam Raimi's 2002 blockbuster?",
+"options": [
+"Jake Gyllenhaal",
+"Tom Holland",
+"Andrew Garfield",
+"Tobey Maguire"
+],
+"answer": 3,
+"fact": "It was among the first huge superhero hits of the modern era.",
+"year": 2002,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-032",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actress played Hermione Granger in the Harry Potter films?",
+"options": [
+"Bonnie Wright",
+"Emma Watson",
+"Keira Knightley",
+"Emma Stone"
+],
+"answer": 1,
+"fact": "Watson was a child when cast, and the film series spanned a decade.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-033",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In The Hunger Games, Katniss Everdeen comes from which district?",
+"options": [
+"District 13",
+"District 1",
+"District 12",
+"District 9"
+],
+"answer": 2,
+"fact": "It is a poor coal-mining region.",
+"year": 2012,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-034",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actress played Ellen Ripley in the Alien films?",
+"options": [
+"Geena Davis",
+"Linda Hamilton",
+"Jamie Lee Curtis",
+"Sigourney Weaver"
+],
+"answer": 3,
+"fact": "Ripley became one of cinema's best-known sci-fi heroes.",
+"year": 1979,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-035",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who played J. Robert Oppenheimer in Christopher Nolan's 2023 film Oppenheimer?",
+"options": [
+"Christian Bale",
+"Robert Downey Jr.",
+"Cillian Murphy",
+"Matt Damon"
+],
+"answer": 2,
+"fact": "It was released the same day as Barbie, a pairing nicknamed 'Barbenheimer'.",
+"year": 2023,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-036",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Which actor was Oscar-nominated for playing Mr. Miyagi in the original The Karate Kid?",
+"options": [
+"Jackie Chan",
+"Pat Morita",
+"Jet Li",
+"Ken Watanabe"
+],
+"answer": 1,
+"fact": "Jackie Chan later starred in the 2010 remake.",
+"year": 1984,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-037",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Clueless (1995) is a modern teen retelling of which Jane Austen novel?",
+"options": [
+"Sense and Sensibility",
+"Persuasion",
+"Emma",
+"Pride and Prejudice"
+],
+"answer": 2,
+"fact": "Alicia Silverstone plays Cher Horowitz.",
+"year": 1995,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-038",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "On what night is the Nakatomi Plaza party interrupted in Die Hard (1988)?",
+"options": [
+"Halloween",
+"Thanksgiving",
+"Christmas Eve",
+"New Year's Eve"
+],
+"answer": 2,
+"fact": "Bruce Willis plays John McClane.",
+"year": 1988,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-039",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which actor played the chaos theorist Dr. Ian Malcolm in Jurassic Park?",
+"options": [
+"Jeff Goldblum",
+"Sam Neill",
+"Richard Attenborough",
+"Bill Murray"
+],
+"answer": 0,
+"fact": "Sam Neill plays paleontologist Alan Grant.",
+"year": 1993,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-040",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Canadian city is the setting of Edgar Wright's 2010 comedy Scott Pilgrim vs. the World?",
+"options": [
+"Vancouver",
+"Montreal",
+"Ottawa",
+"Toronto"
+],
+"answer": 3,
+"fact": "Michael Cera stars as Scott Pilgrim.",
+"year": 2010,
+"sub": "film",
+"canada": true,
+"topics": [
+"canada",
+"movies"
+]
+},
+{
+"id": "b6ent-041",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Citizen Kane (1941), what is 'Rosebud'?",
+"options": [
+"A mansion",
+"A lost love",
+"A sled",
+"A horse"
+],
+"answer": 2,
+"fact": "The dying word of Charles Foster Kane is the film's central mystery.",
+"year": 1941,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-042",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Who won the Oscar for writing Good Will Hunting (1997) as a pair?",
+"options": [
+"Matt Damon and Minnie Driver",
+"Ben Affleck and Casey Affleck",
+"Matt Damon and Ben Affleck",
+"Matt Damon and Robin Williams"
+],
+"answer": 2,
+"fact": "They were both in their twenties at the time.",
+"year": 1997,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-043",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which 1997 film was the first ever to gross over $1 billion worldwide?",
+"options": [
+"Star Wars",
+"Titanic",
+"Jurassic Park",
+"The Lion King"
+],
+"answer": 1,
+"fact": "It reached the milestone in early 1998 and kept breaking records.",
+"year": 1997,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-044",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which actor won Best Actor Oscars for My Left Foot, There Will Be Blood and Lincoln?",
+"options": [
+"Joaquin Phoenix",
+"Daniel Day-Lewis",
+"Gary Oldman",
+"Jack Nicholson"
+],
+"answer": 1,
+"fact": "He is the only man to win three Best Actor awards.",
+"year": 1989,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b6ent-045",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The Golden Girls share a home in which Florida city?",
+"options": [
+"Miami",
+"Jacksonville",
+"Orlando",
+"Tampa"
+],
+"answer": 0,
+"fact": "The sitcom ran from 1985 to 1992.",
+"year": 1985,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b6ent-046",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In Saved by the Bell, Zack, Kelly and Screech attend which high school?",
+"options": [
+"Rydell High",
+"Sunnydale High",
+"West Beverly High",
+"Bayside High"
+],
+"answer": 3,
+"fact": "The show's school nickname was the Tigers.",
+"year": 1989,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b6ent-047",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Dora the Explorer, what kind of animal is Dora's best friend Boots?",
+"options": [
+"A dog",
+"A fox",
+"A parrot",
+"A monkey"
+],
+"answer": 3,
+"fact": "The fox Swiper is the one always trying to swipe things.",
+"year": 2000,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b6ent-048",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What kind of animal is Blue, the star of Blue's Clues?",
+"options": [
+"A kitten",
+"A rabbit",
+"A bear",
+"A puppy"
+],
+"answer": 3,
+"fact": "Viewers help the host spot paw prints as clues.",
+"year": 1996,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b6ent-049",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In the classic Canadian kids' show Mr. Dressup, what was his magical box of costumes called?",
+"options": [
+"The Giggle Box",
+"The Costume Chest",
+"The Tickle Trunk",
+"The Wonder Bag"
+],
+"answer": 2,
+"fact": "Ernie Coombs starred in it on CBC for nearly three decades.",
+"year": 1967,
+"sub": "tv",
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
+},
+{
+"id": "b6ent-050",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What kind of animal is Arthur in the kids' cartoon Arthur?",
+"options": [
+"An aardvark",
+"A hedgehog",
+"An anteater",
+"An armadillo"
+],
+"answer": 0,
+"fact": "The series is based on Marc Brown's picture books.",
+"year": 1996,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b6ent-051",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Gordon Ramsay show pits red and blue kitchen teams against each other?",
+"options": [
+"Hell's Kitchen",
+"Top Chef",
+"MasterChef",
+"Kitchen Nightmares"
+],
+"answer": 0,
+"fact": "The winner earns a head-chef job.",
+"year": 2005,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b6ent-052",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actor played mob boss Tony Soprano in The Sopranos?",
+"options": [
+"Ray Liotta",
+"Steve Buscemi",
+"James Gandolfini",
+"Joe Pesci"
+],
+"answer": 2,
+"fact": "The HBO drama ran from 1999 to 2007.",
+"year": 1999,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b6ent-053",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which actress played FBI agent Dana Scully in The X-Files?",
+"options": [
+"Lucy Lawless",
+"Sarah Michelle Gellar",
+"Gillian Anderson",
+"Calista Flockhart"
+],
+"answer": 2,
+"fact": "David Duchovny co-starred as Fox Mulder.",
+"year": 1993,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b6ent-054",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Lorelai and Rory live in which fictional Connecticut town in Gilmore Girls?",
+"options": [
+"Stars Hollow",
+"Sunnydale",
+"Capeside",
+"Cabot Cove"
+],
+"answer": 0,
+"fact": "Its Stars Hollow set is on the Warner Bros. backlot in Burbank, where fans can tour it.",
+"year": 2000,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b6ent-055",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Ricky, Julian and Bubbles are the troublemakers of which Canadian comedy series?",
+"options": [
+"Schitt's Creek",
+"Trailer Park Boys",
+"Corner Gas",
+"Letterkenny"
+],
+"answer": 1,
+"fact": "It is filmed in Nova Scotia and began in 2001.",
+"year": 2001,
+"sub": "tv",
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
+},
+{
+"id": "b6ent-056",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The Canadian sitcom Corner Gas is set in the fictional town of Dog River in which province?",
+"options": [
+"Saskatchewan",
+"Manitoba",
+"Ontario",
+"Alberta"
+],
+"answer": 0,
+"fact": "Brent Butt created and starred in it.",
+"year": 2004,
+"sub": "tv",
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
+},
+{
+"id": "b6ent-057",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "In Rugrats, what is the name of Angelica's favourite doll?",
+"options": [
+"Cynthia",
+"Polly",
+"Dottie",
+"Priscilla"
+],
+"answer": 0,
+"fact": "Angelica treats it as a prized possession.",
+"year": 1991,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b6ent-058",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What did Mister Rogers change into at the start of each episode of his show?",
+"options": [
+"A blazer and loafers",
+"A lab coat and slippers",
+"Overalls and boots",
+"A cardigan and sneakers"
+],
+"answer": 3,
+"fact": "Fred Rogers's show ran on PBS for decades.",
+"year": 1968,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b6ent-059",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who hosted the US version of Who Wants to Be a Millionaire when it debuted in 1999?",
+"options": [
+"Pat Sajak",
+"Regis Philbin",
+"Meredith Vieira",
+"Alex Trebek"
+],
+"answer": 1,
+"fact": "Philbin's catchphrase, 'Is that your final answer?', became a pop-culture staple.",
+"year": 1999,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b6ent-060",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who has turned the letters on Wheel of Fortune since 1982?",
+"options": [
+"Pat Sajak",
+"Vanna White",
+"Bob Barker",
+"Carol Merrill"
+],
+"answer": 1,
+"fact": "Sajak was the longtime host, not the letter-turner.",
+"year": 1982,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b6ent-061",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the original Pokémon Red and Blue, which is the Fire-type starter?",
+"options": [
+"Charmander",
+"Cyndaquil",
+"Vulpix",
+"Torchic"
+],
+"answer": 0,
+"fact": "Bulbasaur and Squirtle are the other two starters.",
+"year": 1996,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b6ent-062",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Fortnite Battle Royale, what do players ride from at the start of each match?",
+"options": [
+"A rocket",
+"The Battle Bus",
+"A helicopter",
+"A hot-air balloon"
+],
+"answer": 1,
+"fact": "It flies over the island before everyone jumps.",
+"year": 2017,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b6ent-063",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Among Us, what are the secret saboteurs called?",
+"options": [
+"Spies",
+"Moles",
+"Traitors",
+"Impostors"
+],
+"answer": 3,
+"fact": "The game took off hugely in 2020.",
+"year": 2018,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b6ent-064",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "The 'Doge' meme features which breed of dog?",
+"options": [
+"Shiba Inu",
+"Akita",
+"Corgi",
+"Husky"
+],
+"answer": 0,
+"fact": "The photo was taken in 2010 of a dog called Kabosu.",
+"year": 2013,
+"sub": "internet",
+"canada": false
+},
+{
+"id": "b6ent-065",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which 2011 role-playing game spawned the 'arrow to the knee' joke?",
+"options": [
+"Fallout 3",
+"Oblivion",
+"Dragon Age II",
+"Skyrim"
+],
+"answer": 3,
+"fact": "It's set in the northern province of Tamriel.",
+"year": 2011,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b6ent-066",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The 2016 augmented-reality hit Pokémon Go was developed by which company?",
+"options": [
+"Nintendo EAD",
+"Game Freak",
+"Niantic",
+"Capcom"
+],
+"answer": 2,
+"fact": "Players walked outdoors to catch Pokémon.",
+"year": 2016,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b6ent-067",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Sonic's nemesis, known as Dr. Eggman in Japan, was long called Dr. what in the West?",
+"options": [
+"Nefarious",
+"Eggbert",
+"Robotnik",
+"Von Schmidt"
+],
+"answer": 2,
+"fact": "Western games often used the name Ivo Robotnik.",
+"year": 1991,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b6ent-068",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The Witcher 3: Wild Hunt was developed by a studio from which country?",
+"options": [
+"Poland",
+"Czech Republic",
+"Canada",
+"Sweden"
+],
+"answer": 0,
+"fact": "Studio CD Projekt Red released it in 2015.",
+"year": 2015,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b6ent-069",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Yoshi first appeared in which Mario game?",
+"options": [
+"Super Mario World",
+"Super Mario Bros. 2",
+"Super Mario Bros. 3",
+"Super Mario 64"
+],
+"answer": 0,
+"fact": "It debuted in Japan in November 1990, alongside the Super Famicom.",
+"year": 1990,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b6ent-070",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The short-video app Vine limited clips to about how many seconds?",
+"options": [
+"6",
+"10",
+"15",
+"30"
+],
+"answer": 0,
+"fact": "It ran from 2013 to 2017.",
+"year": 2013,
+"sub": "internet",
+"canada": false
 },
 {
 "id": "ezent-001",
