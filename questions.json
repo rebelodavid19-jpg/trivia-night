@@ -5182,6 +5182,373 @@
 "canada": false
 },
 {
+"id": "b17cty-001",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which ancient language was revived as an everyday spoken language in modern Israel?",
+"options": [
+"Hebrew",
+"Aramaic",
+"Latin",
+"Sanskrit"
+],
+"answer": 0,
+"fact": "Eliezer Ben-Yehuda championed the revival in the late 1800s, coining many words for modern life.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b17cty-002",
+"category": "geography",
+"difficulty": "medium",
+"question": "In the Gospels, Jesus walks on water and calls fishermen as his first disciples on which lake in northern Israel?",
+"options": [
+"Dead Sea",
+"Sea of Galilee",
+"Lake Nasser",
+"Lake Geneva"
+],
+"answer": 1,
+"fact": "Despite its name, it's a freshwater lake, and the lowest freshwater lake on Earth.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b17cty-003",
+"category": "science",
+"difficulty": "medium",
+"question": "The crowd-sourced navigation app Waze was created by a start-up in which country?",
+"options": [
+"Sweden",
+"Israel",
+"Finland",
+"Canada"
+],
+"answer": 1,
+"fact": "Google bought Waze in 2013 for more than $1 billion.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b17cty-004",
+"category": "geography",
+"difficulty": "hard",
+"question": "Tel Aviv's 'White City', a UNESCO World Heritage Site, is famous for thousands of buildings in which modernist style?",
+"options": [
+"Baroque",
+"Gothic Revival",
+"Bauhaus",
+"Rococo"
+],
+"answer": 2,
+"fact": "Many were built in the 1930s by architects trained in Europe, making it one of the world's largest collections of the style.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b17cty-005",
+"category": "sports",
+"difficulty": "medium",
+"question": "South Africa's national rugby team, four-time World Cup champions, is nicknamed what?",
+"options": [
+"Wallabies",
+"Springboks",
+"Pumas",
+"Lions"
+],
+"answer": 1,
+"fact": "They won in 1995, 2007, 2019 and 2023, the most titles of any country.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b17cty-006",
+"category": "history",
+"difficulty": "medium",
+"question": "The world's first human-to-human heart transplant was performed in 1967 in which city?",
+"options": [
+"London",
+"Boston",
+"Cape Town",
+"Stockholm"
+],
+"answer": 2,
+"fact": "Surgeon Christiaan Barnard led the operation at Groote Schuur Hospital.",
+"year": 1967,
+"sub": null,
+"canada": false
+},
+{
+"id": "b17cty-007",
+"category": "science",
+"difficulty": "medium",
+"question": "The giant, spiky king protea is the national flower of which country?",
+"options": [
+"Australia",
+"New Zealand",
+"Brazil",
+"South Africa"
+],
+"answer": 3,
+"fact": "Proteas are named after Proteus, the shape-shifting Greek sea god, for their many different forms.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b17cty-008",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which animals famously waddle among the swimmers at Boulders Beach near Cape Town?",
+"options": [
+"Seals",
+"Penguins",
+"Tortoises",
+"Crabs"
+],
+"answer": 1,
+"fact": "The colony of African penguins there began with just two breeding pairs in 1982.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b17cty-009",
+"category": "sports",
+"difficulty": "medium",
+"question": "Pastéis de nata, the flaky custard tarts loved around the world, come from which country?",
+"options": [
+"Spain",
+"France",
+"Portugal",
+"Brazil"
+],
+"answer": 2,
+"fact": "Monks at Lisbon's Jerónimos Monastery are credited with the original recipe.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b17cty-010",
+"category": "history",
+"difficulty": "hard",
+"question": "Portugal has the oldest alliance in the world still in force, first signed in 1373 with which country?",
+"options": [
+"France",
+"Spain",
+"England",
+"The Netherlands"
+],
+"answer": 2,
+"fact": "It was renewed by the Treaty of Windsor in 1386 and still stands today.",
+"year": 1373,
+"sub": null,
+"canada": false
+},
+{
+"id": "b17cty-011",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Fado, a soulful style of song often about longing, is the traditional music of which country?",
+"options": [
+"Portugal",
+"Spain",
+"Italy",
+"Greece"
+],
+"answer": 0,
+"fact": "UNESCO added fado to its list of Intangible Cultural Heritage in 2011.",
+"year": null,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b17cty-012",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which country produces about half of the world's cork?",
+"options": [
+"Spain",
+"Italy",
+"France",
+"Portugal"
+],
+"answer": 3,
+"fact": "Its cork oaks are protected by law, and harvesting the bark doesn't harm the tree.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b17cty-013",
+"category": "geography",
+"difficulty": "medium",
+"question": "Besides Vatican City, which tiny republic is completely surrounded by Italy?",
+"options": [
+"Monaco",
+"San Marino",
+"Andorra",
+"Liechtenstein"
+],
+"answer": 1,
+"fact": "It claims to be the world's oldest surviving republic, traditionally founded in AD 301.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b17cty-014",
+"category": "sports",
+"difficulty": "medium",
+"question": "The name of the Italian dessert tiramisu translates to what?",
+"options": [
+"Pick me up",
+"Sweet dream",
+"Little cloud",
+"Coffee kiss"
+],
+"answer": 0,
+"fact": "The name refers to the boost from its espresso and cocoa.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b17cty-015",
+"category": "arts",
+"difficulty": "hard",
+"question": "The Italian greeting 'ciao' comes from an old Venetian phrase meaning what?",
+"options": [
+"Good day",
+"I am your servant",
+"Peace be with you",
+"Until tomorrow"
+],
+"answer": 1,
+"fact": "Venetians said 's-ciào vostro', a polite way of saying 'at your service'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b17cty-016",
+"category": "geography",
+"difficulty": "medium",
+"question": "Mount Etna, one of the world's most active volcanoes, is on which Italian island?",
+"options": [
+"Sardinia",
+"Sicily",
+"Capri",
+"Elba"
+],
+"answer": 1,
+"fact": "At roughly 3,300 metres, it is the tallest active volcano in Europe.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b17cty-017",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital city of Jamaica?",
+"options": [
+"Montego Bay",
+"Kingston",
+"Ocho Rios",
+"Negril"
+],
+"answer": 1,
+"fact": "Kingston sits on one of the largest natural harbours in the world.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b17cty-018",
+"category": "sports",
+"difficulty": "medium",
+"question": "Jamaican jerk seasoning gets its fiery kick from which pepper?",
+"options": [
+"Scotch bonnet",
+"Jalapeño",
+"Chipotle",
+"Banana pepper"
+],
+"answer": 0,
+"fact": "Allspice, called pimento in Jamaica, is the other key ingredient.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b17cty-019",
+"category": "arts",
+"difficulty": "hard",
+"question": "James Bond's creator wrote all of the Bond novels at his Jamaican holiday home. What was the estate called?",
+"options": [
+"Moonraker",
+"Skyfall",
+"GoldenEye",
+"Thunderball"
+],
+"answer": 2,
+"fact": "The name was later used for the 1995 Bond film starring Pierce Brosnan.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b17cty-020",
+"category": "sports",
+"difficulty": "medium",
+"question": "Jamaica's Blue Mountains are world-famous for growing what?",
+"options": [
+"Coffee",
+"Bananas",
+"Sugar cane",
+"Cocoa"
+],
+"answer": 0,
+"fact": "Blue Mountain coffee is grown at high altitude and is among the world's priciest.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
 "id": "dis-001",
 "category": "entertainment",
 "difficulty": "easy",
