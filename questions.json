@@ -25217,6 +25217,23 @@
 ]
 },
 {
+"id": "b16mod-008",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which country welcomed the most international tourists in 2025?",
+"options": [
+"Spain",
+"France",
+"United States",
+"Italy"
+],
+"answer": 1,
+"fact": "France drew a record 102 million international visitors in 2025, with Spain close behind at about 97 million.",
+"year": 2025,
+"sub": null,
+"canada": false
+},
+{
 "id": "pop-001",
 "category": "entertainment",
 "difficulty": "easy",
