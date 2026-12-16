@@ -23133,6 +23133,1068 @@
 ]
 },
 {
+"id": "b15mil-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which of these is NOT one of the five Great Lakes?",
+"options": [
+"Lake Huron",
+"Lake Erie",
+"Lake Superior",
+"Lake Winnipeg"
+],
+"answer": 3,
+"fact": "Lake Winnipeg is huge, but it sits entirely inside Canada and isn't connected as one of the five.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b15mil-002",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which of these is NOT one of the four nations that make up the United Kingdom?",
+"options": [
+"Ireland",
+"Wales",
+"Scotland",
+"England"
+],
+"answer": 0,
+"fact": "The UK is England, Scotland, Wales and Northern Ireland. The Republic of Ireland is a separate country.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-003",
+"category": "geography",
+"difficulty": "medium",
+"question": "The straw 'Panama hat' actually originated in which country?",
+"options": [
+"Panama",
+"Colombia",
+"Ecuador",
+"Mexico"
+],
+"answer": 2,
+"fact": "Ecuadorian weavers made the hats from toquilla palm straw. They were sold via Panama, and the name stuck.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-004",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which Ontario city is nicknamed 'The Hammer'?",
+"options": [
+"London",
+"Hamilton",
+"Windsor",
+"Kitchener"
+],
+"answer": 1,
+"fact": "Hamilton earned the nickname from its long history as a steel-making city.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b15mil-005",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which of these countries uses the euro as its currency?",
+"options": [
+"Sweden",
+"Denmark",
+"Norway",
+"Finland"
+],
+"answer": 3,
+"fact": "Sweden, Denmark and Norway all kept their own currencies.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-006",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the capital of New York State?",
+"options": [
+"Albany",
+"Buffalo",
+"Syracuse",
+"New York City"
+],
+"answer": 0,
+"fact": "Albany sits on the Hudson River, well north of New York City.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-007",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which of these Canadian cities is NOT a provincial capital?",
+"options": [
+"Victoria",
+"Fredericton",
+"Calgary",
+"St. John's"
+],
+"answer": 2,
+"fact": "Alberta's legislature meets in a different city, about 300 km to the north.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b15mil-008",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which famous London street is home to the Prime Minister's official residence at No. 10?",
+"options": [
+"Baker Street",
+"Downing Street",
+"Oxford Street",
+"Abbey Road"
+],
+"answer": 1,
+"fact": "The black door of No. 10 has been the PM's official residence for nearly three centuries.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b15mil-009",
+"category": "geography",
+"difficulty": "medium",
+"question": "Canada's huge Hudson Bay is named after which English explorer?",
+"options": [
+"John Cabot",
+"Martin Frobisher",
+"Henry Hudson",
+"James Cook"
+],
+"answer": 2,
+"fact": "Hudson explored the bay in 1610-11, and his crew mutinied and set him adrift.",
+"year": 1610,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"explorers"
+]
+},
+{
+"id": "b15mil-011",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Jurassic Park, the scientists recover dinosaur DNA from blood in which insect preserved in amber?",
+"options": [
+"A tick",
+"A mosquito",
+"A dragonfly",
+"A housefly"
+],
+"answer": 1,
+"fact": "The film's cloning plan starts with mosquitoes that bit dinosaurs and were trapped in amber.",
+"year": 1993,
+"sub": "film",
+"canada": false,
+"topics": [
+"dinosaurs",
+"movies"
+]
+},
+{
+"id": "b15mil-012",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Disney's Bambi, what is the name of Bambi's rabbit friend?",
+"options": [
+"Flower",
+"Faline",
+"Friend Owl",
+"Thumper"
+],
+"answer": 3,
+"fact": "Thumper gets his name from the way he thumps his foot. Flower is the skunk.",
+"year": 1942,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b15mil-013",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actor played Captain Jack Sparrow in the Pirates of the Caribbean films?",
+"options": [
+"Johnny Depp",
+"Orlando Bloom",
+"Geoffrey Rush",
+"Javier Bardem"
+],
+"answer": 0,
+"fact": "Depp was Oscar-nominated for the first film, The Curse of the Black Pearl.",
+"year": 2003,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b15mil-014",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In Disney's Tangled, what is the name of Rapunzel's pet chameleon?",
+"options": [
+"Abu",
+"Sebastian",
+"Pascal",
+"Timon"
+],
+"answer": 2,
+"fact": "Pascal changes colour to show his mood and helps Rapunzel through her adventure.",
+"year": 2010,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b15mil-015",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What is Walter White's day job when Breaking Bad begins?",
+"options": [
+"Hospital pharmacist",
+"High school chemistry teacher",
+"Police detective",
+"Used-car salesman"
+],
+"answer": 1,
+"fact": "His chemistry knowledge becomes the foundation of his new, criminal career.",
+"year": 2008,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b15mil-016",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "What is the name of the Simpson family's pet dog?",
+"options": [
+"Brian",
+"Odie",
+"Gromit",
+"Santa's Little Helper"
+],
+"answer": 3,
+"fact": "The greyhound joined the family in the first full episode of the series, a Christmas special.",
+"year": 1989,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b15mil-017",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Game of Thrones, which noble house's motto is 'Winter Is Coming'?",
+"options": [
+"House Stark",
+"House Lannister",
+"House Targaryen",
+"House Baratheon"
+],
+"answer": 0,
+"fact": "The Starks rule the North from Winterfell.",
+"year": 2011,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b15mil-018",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which British singer had the 2010 hit 'Rolling in the Deep'?",
+"options": [
+"Amy Winehouse",
+"Duffy",
+"Adele",
+"Lily Allen"
+],
+"answer": 2,
+"fact": "The song won the Grammy for Record of the Year in 2012.",
+"year": 2010,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b15mil-019",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which band had the 1986 hit 'Livin' on a Prayer'?",
+"options": [
+"Def Leppard",
+"Bon Jovi",
+"Journey",
+"Aerosmith"
+],
+"answer": 1,
+"fact": "The song is about a working-class couple named Tommy and Gina.",
+"year": 1986,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b15mil-020",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In which country was the music-streaming service Spotify founded?",
+"options": [
+"Norway",
+"Denmark",
+"Germany",
+"Sweden"
+],
+"answer": 3,
+"fact": "Daniel Ek and Martin Lorentzon launched Spotify in Stockholm in 2006.",
+"year": 2006,
+"sub": "internet",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b15mil-021",
+"category": "history",
+"difficulty": "hard",
+"question": "Which British ocean liner was sunk by a German U-boat off Ireland in 1915, killing nearly 1,200 people?",
+"options": [
+"Olympic",
+"Lusitania",
+"Britannic",
+"Mauretania"
+],
+"answer": 1,
+"fact": "The deaths of about 128 Americans on board helped shift US opinion against Germany.",
+"year": 1915,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-022",
+"category": "history",
+"difficulty": "medium",
+"question": "Which revolutionary leader took power in Cuba in 1959?",
+"options": [
+"Che Guevara",
+"Fulgencio Batista",
+"Fidel Castro",
+"Juan Peron"
+],
+"answer": 2,
+"fact": "Castro's rebels overthrew the dictator Fulgencio Batista, and Castro then led Cuba for decades.",
+"year": 1959,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-023",
+"category": "history",
+"difficulty": "medium",
+"question": "Which of these presidents is NOT carved into Mount Rushmore?",
+"options": [
+"Franklin D. Roosevelt",
+"Abraham Lincoln",
+"George Washington",
+"Theodore Roosevelt"
+],
+"answer": 0,
+"fact": "It is Teddy, not Franklin, who shares the mountain with the other presidents.",
+"year": 1927,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-024",
+"category": "history",
+"difficulty": "medium",
+"question": "The Viking settlement at L'Anse aux Meadows, from about the year 1000, is in which Canadian province?",
+"options": [
+"Nova Scotia",
+"Quebec",
+"Prince Edward Island",
+"Newfoundland and Labrador"
+],
+"answer": 3,
+"fact": "The site on Newfoundland's northern tip is a UNESCO World Heritage Site.",
+"year": 1000,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"explorers"
+]
+},
+{
+"id": "b15mil-025",
+"category": "history",
+"difficulty": "medium",
+"question": "Gangster Al Capone was finally sent to prison in 1931 for which crime?",
+"options": [
+"Murder",
+"Tax evasion",
+"Bootlegging",
+"Bank robbery"
+],
+"answer": 1,
+"fact": "Prosecutors could not pin the violence on him, but they proved he had hidden his income.",
+"year": 1931,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-026",
+"category": "history",
+"difficulty": "easy",
+"question": "Which Boston silversmith made a famous 'midnight ride' in 1775 to warn colonists that British troops were coming?",
+"options": [
+"Samuel Adams",
+"Benjamin Franklin",
+"Paul Revere",
+"Patrick Henry"
+],
+"answer": 2,
+"fact": "Revere rode on the night of 18 April 1775, just before the battles of Lexington and Concord.",
+"year": 1775,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-027",
+"category": "history",
+"difficulty": "easy",
+"question": "In Canada, Thanksgiving is celebrated in which month?",
+"options": [
+"November",
+"September",
+"December",
+"October"
+],
+"answer": 3,
+"fact": "Canadian Thanksgiving falls on the second Monday of October, weeks before the American holiday.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b15mil-029",
+"category": "history",
+"difficulty": "hard",
+"question": "Which British activist founded the suffragette group the Women's Social and Political Union in 1903?",
+"options": [
+"Emily Davison",
+"Emmeline Pankhurst",
+"Millicent Fawcett",
+"Ada Lovelace"
+],
+"answer": 1,
+"fact": "The group's motto was 'Deeds, not words'.",
+"year": 1903,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-030",
+"category": "history",
+"difficulty": "medium",
+"question": "What kind of aircraft was the Hindenburg, which burst into flames over New Jersey in 1937?",
+"options": [
+"A biplane",
+"A hot-air balloon",
+"An airship",
+"A seaplane"
+],
+"answer": 2,
+"fact": "The huge German passenger airship was filled with hydrogen, which is highly flammable.",
+"year": 1937,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-031",
+"category": "arts",
+"difficulty": "easy",
+"question": "The letters 'RSVP' on an invitation come from French and mean what?",
+"options": [
+"Seat reserved",
+"Arrive promptly",
+"Dress formally",
+"Please reply"
+],
+"answer": 3,
+"fact": "It stands for 'Répondez s'il vous plaît'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-032",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which of these phrases is an oxymoron?",
+"options": [
+"Jumbo shrimp",
+"Heavy rain",
+"Loud music",
+"Bright sun"
+],
+"answer": 0,
+"fact": "An oxymoron joins contradictory words, like 'jumbo shrimp' or 'deafening silence'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-033",
+"category": "arts",
+"difficulty": "medium",
+"question": "A cappella singing is performed without what?",
+"options": [
+"Lyrics",
+"Instruments",
+"A conductor",
+"An audience"
+],
+"answer": 1,
+"fact": "The Italian phrase means 'in the style of the chapel'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-034",
+"category": "arts",
+"difficulty": "easy",
+"question": "A bibliophile is someone who loves what?",
+"options": [
+"Birds",
+"Bikes",
+"Books",
+"Boats"
+],
+"answer": 2,
+"fact": "'Biblio' comes from the Greek word for book.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-035",
+"category": "arts",
+"difficulty": "medium",
+"question": "What does the French phrase 'déjà vu' literally mean?",
+"options": [
+"Seen again",
+"Never seen",
+"Seen from afar",
+"Already seen"
+],
+"answer": 3,
+"fact": "It describes the eerie feeling that you have lived a moment before.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-036",
+"category": "arts",
+"difficulty": "easy",
+"question": "What does it mean to talk about 'the elephant in the room'?",
+"options": [
+"A big problem everyone ignores",
+"A very large guest",
+"A secret only one person knows",
+"A joke everyone laughs at"
+],
+"answer": 0,
+"fact": "It describes an obvious issue that people avoid mentioning.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-037",
+"category": "arts",
+"difficulty": "easy",
+"question": "What does it mean to 'bite the bullet'?",
+"options": [
+"Give up and quit",
+"Speak without thinking",
+"Face something unpleasant bravely",
+"Take a risky shortcut"
+],
+"answer": 2,
+"fact": "People use it for pushing through a tough situation without complaining.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-038",
+"category": "arts",
+"difficulty": "hard",
+"question": "Which letter of the alphabet does NOT appear in the name of any US state?",
+"options": [
+"X",
+"Q",
+"Z",
+"J"
+],
+"answer": 1,
+"fact": "X is in Texas, Z is in Arizona and J is in New Jersey, but Q is nowhere to be found.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-039",
+"category": "arts",
+"difficulty": "medium",
+"question": "In the classic novel 'Frankenstein', who is actually named Frankenstein?",
+"options": [
+"The creature itself",
+"The scientist's assistant, Igor",
+"The creature's bride",
+"The scientist who creates the creature"
+],
+"answer": 3,
+"fact": "Victor Frankenstein is the scientist. The creature has no name, and Igor is not in the book.",
+"year": 1818,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b15mil-040",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which language has the most native speakers in the world?",
+"options": [
+"Mandarin Chinese",
+"English",
+"Spanish",
+"Hindi"
+],
+"answer": 0,
+"fact": "English has more speakers overall once second-language speakers count, but Mandarin leads for native speakers.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-041",
+"category": "science",
+"difficulty": "easy",
+"question": "Which of these is NOT an insect?",
+"options": [
+"Ant",
+"Spider",
+"Beetle",
+"Dragonfly"
+],
+"answer": 1,
+"fact": "Insects have six legs and three body parts, while spiders have eight legs and two.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b15mil-042",
+"category": "science",
+"difficulty": "medium",
+"question": "The Great Dane dog breed was developed in which country?",
+"options": [
+"Denmark",
+"Netherlands",
+"Germany",
+"Norway"
+],
+"answer": 2,
+"fact": "Despite the name, it was bred in Germany, where it is known as the 'German mastiff'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b15mil-043",
+"category": "science",
+"difficulty": "medium",
+"question": "A rhino's horn is made of the same material as what?",
+"options": [
+"Elephant tusks",
+"Human teeth",
+"Cow bones",
+"Human fingernails"
+],
+"answer": 3,
+"fact": "Rhino horn is keratin, the same protein in hair and nails. It has no bone inside.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b15mil-044",
+"category": "science",
+"difficulty": "medium",
+"question": "About what percentage of Earth's surface is covered by water?",
+"options": [
+"71%",
+"51%",
+"61%",
+"81%"
+],
+"answer": 0,
+"fact": "Most of that water is salty ocean.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-046",
+"category": "science",
+"difficulty": "easy",
+"question": "What is it called when water vapour cools and turns into liquid droplets?",
+"options": [
+"Evaporation",
+"Precipitation",
+"Condensation",
+"Filtration"
+],
+"answer": 2,
+"fact": "It is why cold drinks get beads of water on the outside of the glass.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-047",
+"category": "science",
+"difficulty": "easy",
+"question": "Which part of a cell holds most of its DNA?",
+"options": [
+"Mitochondria",
+"Membrane",
+"Ribosome",
+"Nucleus"
+],
+"answer": 3,
+"fact": "The nucleus acts as the cell's control centre.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-048",
+"category": "science",
+"difficulty": "easy",
+"question": "Antibiotics are medicines used to fight infections caused by what?",
+"options": [
+"Bacteria",
+"Viruses",
+"Allergens",
+"Cancer cells"
+],
+"answer": 0,
+"fact": "They do not work against viruses such as the common cold or flu.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-049",
+"category": "science",
+"difficulty": "medium",
+"question": "Absolute zero, the coldest possible temperature, is about what in degrees Celsius?",
+"options": [
+"-100°C",
+"-196°C",
+"-273°C",
+"-459°C"
+],
+"answer": 2,
+"fact": "It is 0 on the Kelvin scale. The figure -459 is the Fahrenheit equivalent.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-050",
+"category": "science",
+"difficulty": "medium",
+"question": "What happens to most scorpions under an ultraviolet (black) light?",
+"options": [
+"They turn invisible",
+"They glow",
+"They freeze in place",
+"They shrink"
+],
+"answer": 1,
+"fact": "A compound in their outer shell fluoresces, giving them an eerie blue-green glow.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b15mil-051",
+"category": "sports",
+"difficulty": "hard",
+"question": "How many tiles are in a standard double-six set of dominoes?",
+"options": [
+"21",
+"32",
+"28",
+"36"
+],
+"answer": 2,
+"fact": "Every pairing of the numbers blank through six appears exactly once.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-052",
+"category": "sports",
+"difficulty": "easy",
+"question": "Botanically speaking, a tomato is classified as what?",
+"options": [
+"A fruit",
+"A vegetable",
+"A root",
+"An herb"
+],
+"answer": 0,
+"fact": "It grows from a flower and holds seeds, so scientists call it a fruit, though cooks treat it as a vegetable.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b15mil-053",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which coffee drink is made by adding hot water to a shot of espresso?",
+"options": [
+"Macchiato",
+"Americano",
+"Cortado",
+"Flat white"
+],
+"answer": 1,
+"fact": "Adding water gives a longer drink that is closer to drip coffee in strength.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b15mil-054",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which pasta shape looks like little bow ties?",
+"options": [
+"Fusilli",
+"Penne",
+"Rigatoni",
+"Farfalle"
+],
+"answer": 3,
+"fact": "'Farfalle' is Italian for 'butterflies'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b15mil-055",
+"category": "sports",
+"difficulty": "easy",
+"question": "Sushi rolls are wrapped in nori, which is made from what?",
+"options": [
+"Seaweed",
+"Rice paper",
+"Soy skin",
+"Dried fish"
+],
+"answer": 0,
+"fact": "Nori sheets are pressed from dried red algae.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b15mil-056",
+"category": "sports",
+"difficulty": "easy",
+"question": "In golf, what is a score of one stroke under par on a hole called?",
+"options": [
+"A bogey",
+"An eagle",
+"A birdie",
+"An albatross"
+],
+"answer": 2,
+"fact": "One stroke over par is called a bogey.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"golf"
+]
+},
+{
+"id": "b15mil-057",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which three sports make up a standard triathlon?",
+"options": [
+"Swimming, cycling and running",
+"Swimming, rowing and running",
+"Swimming, cycling and rowing",
+"Running, cycling and skiing"
+],
+"answer": 0,
+"fact": "Triathlon made its Olympic debut at the 2000 Sydney Games.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b15mil-058",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which sport is Canada's official national summer sport?",
+"options": [
+"Baseball",
+"Lacrosse",
+"Soccer",
+"Golf"
+],
+"answer": 1,
+"fact": "Hockey is the official winter sport. Indigenous peoples played lacrosse long before Europeans arrived.",
+"year": 1994,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b15mil-059",
+"category": "sports",
+"difficulty": "medium",
+"question": "The Frisbee flying disc is named after empty tins from a company that sold what?",
+"options": [
+"Candy",
+"Pizza",
+"Pies",
+"Ice cream"
+],
+"answer": 2,
+"fact": "By popular account, Yale students tossed empty Frisbie Pie Company tins, and Wham-O's 1957 plastic disc took the name.",
+"year": 1957,
+"sub": null,
+"canada": false
+},
+{
+"id": "b15mil-060",
+"category": "sports",
+"difficulty": "easy",
+"question": "In checkers, what happens when a piece reaches the far side of the board?",
+"options": [
+"It is removed",
+"It can no longer move",
+"It switches colour",
+"It becomes a king"
+],
+"answer": 3,
+"fact": "A king can move backward as well as forward.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
 "id": "pop-001",
 "category": "entertainment",
 "difficulty": "easy",
