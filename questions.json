@@ -24195,6 +24195,1028 @@
 "canada": false
 },
 {
+"id": "b16mod-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "In 2023, which country overtook China as the world's most populous nation?",
+"options": [
+"India",
+"United States",
+"Indonesia",
+"Nigeria"
+],
+"answer": 0,
+"fact": "UN estimates showed India edging past China in 2023, with both countries home to around 1.4 billion people.",
+"year": 2023,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-002",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Sphere, a giant LED-covered entertainment venue that opened in 2023, is in which US city?",
+"options": [
+"Orlando",
+"Los Angeles",
+"Miami",
+"Las Vegas"
+],
+"answer": 3,
+"fact": "Its outer surface is covered in more than a million LEDs that can turn the whole building into a giant glowing screen.",
+"year": 2023,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-003",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Coachella music festival is held in the desert of which US state?",
+"options": [
+"Nevada",
+"Arizona",
+"California",
+"Texas"
+],
+"answer": 2,
+"fact": "Coachella takes place at a polo ground in Indio, in the Coachella Valley east of Los Angeles.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-004",
+"category": "geography",
+"difficulty": "easy",
+"question": "Cancún, a hugely popular spring-break and resort town, sits on the Caribbean coast of which country?",
+"options": [
+"Costa Rica",
+"Mexico",
+"Cuba",
+"Dominican Republic"
+],
+"answer": 1,
+"fact": "Cancún is on the Yucatán Peninsula, not far from the Mayan ruins at Tulum and Chichén Itzá.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-005",
+"category": "geography",
+"difficulty": "medium",
+"question": "Until it was officially renamed in 1995, India's biggest city, Mumbai, was known by what name?",
+"options": [
+"Bombay",
+"Calcutta",
+"Madras",
+"Bangalore"
+],
+"answer": 0,
+"fact": "The change honoured the local goddess Mumbadevi. Madras and Calcutta were renamed later, in 1996 and 2001.",
+"year": 1995,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-006",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Amalfi Coast, with its cliffside villages of Positano and Ravello, is a bucket-list destination in which country?",
+"options": [
+"Greece",
+"Spain",
+"Croatia",
+"Italy"
+],
+"answer": 3,
+"fact": "The winding coastal road clings to cliffs above the Mediterranean and is famous for lemons and pastel-coloured houses.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-007",
+"category": "geography",
+"difficulty": "hard",
+"question": "Opened in 2016 after 17 years of work, the Gotthard Base Tunnel is the world's longest railway tunnel. Which country is it in?",
+"options": [
+"Japan",
+"Norway",
+"Switzerland",
+"Austria"
+],
+"answer": 2,
+"fact": "At about 57 km it runs deep under the Alps and beat Japan's Seikan Tunnel for the record.",
+"year": 2016,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-009",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Shibuya Crossing, where crowds surge across a huge intersection in every direction, is in which city?",
+"options": [
+"Tokyo",
+"Seoul",
+"Osaka",
+"Shanghai"
+],
+"answer": 0,
+"fact": "Thousands of people cross at once whenever the lights change, and the spot is a huge tourist magnet.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-010",
+"category": "geography",
+"difficulty": "hard",
+"question": "Bora Bora, famous for its overwater bungalows, is an island in which country or territory?",
+"options": [
+"Fiji",
+"Maldives",
+"Seychelles",
+"French Polynesia"
+],
+"answer": 3,
+"fact": "Bora Bora is part of the Society Islands, a group in the South Pacific that includes Tahiti.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-011",
+"category": "history",
+"difficulty": "medium",
+"question": "When you joined MySpace, which person was automatically added as your first friend?",
+"options": [
+"Mark",
+"Tom",
+"Jack",
+"Chad"
+],
+"answer": 1,
+"fact": "Co-founder Tom Anderson's smiling profile photo made him everyone's default friend on the early-2000s social network.",
+"year": 2003,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-012",
+"category": "history",
+"difficulty": "easy",
+"question": "A popular 2012 doomsday rumour claimed that the calendar of which ancient civilization predicted the end of the world?",
+"options": [
+"The Maya",
+"The Aztecs",
+"The Incas",
+"The Egyptians"
+],
+"answer": 0,
+"fact": "The Maya calendar simply began a new cycle on December 21, 2012, and the world carried on.",
+"year": 2012,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-013",
+"category": "history",
+"difficulty": "medium",
+"question": "In which year did the social network Twitter launch publicly?",
+"options": [
+"2004",
+"2008",
+"2010",
+"2006"
+],
+"answer": 3,
+"fact": "Co-founder Jack Dorsey sent the first tweet in March 2006, and the service opened to everyone that July.",
+"year": 2006,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-014",
+"category": "history",
+"difficulty": "medium",
+"question": "Apple announced the first iPad in which year?",
+"options": [
+"2008",
+"2012",
+"2010",
+"2014"
+],
+"answer": 2,
+"fact": "The tablet was unveiled by Steve Jobs in January 2010 and went on sale a few months later.",
+"year": 2010,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-015",
+"category": "history",
+"difficulty": "medium",
+"question": "Airbnb began in 2007 when its founders rented out what in their San Francisco apartment to conference-goers?",
+"options": [
+"Sofa beds",
+"Air mattresses",
+"Hammocks",
+"Bunk beds"
+],
+"answer": 1,
+"fact": "They called the idea AirBed & Breakfast, and the company later became Airbnb.",
+"year": 2007,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-016",
+"category": "history",
+"difficulty": "medium",
+"question": "When Google launched Gmail in 2004, roughly how much free storage did it give each user, which seemed almost unbelievable at the time?",
+"options": [
+"1 gigabyte",
+"10 megabytes",
+"100 megabytes",
+"15 gigabytes"
+],
+"answer": 0,
+"fact": "It debuted on April 1, so many people assumed it was an April Fools' prank.",
+"year": 2004,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-017",
+"category": "history",
+"difficulty": "medium",
+"question": "Facebook launched in 2004 under what original name?",
+"options": [
+"Facemash",
+"FaceSpace",
+"BookFace",
+"TheFacebook"
+],
+"answer": 3,
+"fact": "The site dropped 'The' from its name in 2005, after buying the domain facebook.com.",
+"year": 2004,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-018",
+"category": "history",
+"difficulty": "easy",
+"question": "In 2015, a photo of a dress split the internet over whether it was blue and black or which other colour pair?",
+"options": [
+"Pink and grey",
+"Purple and green",
+"White and gold",
+"Red and black"
+],
+"answer": 2,
+"fact": "Scientists said the argument came down to how each person's brain guesses at the lighting in the photo.",
+"year": 2015,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-019",
+"category": "history",
+"difficulty": "medium",
+"question": "In the 2011 'planking' craze, people posed for photos doing what?",
+"options": [
+"Balancing on one leg",
+"Lying stiff and face down",
+"Doing push-ups on benches",
+"Walking along railings"
+],
+"answer": 1,
+"fact": "Planking fans posted photos on social media from rooftops, shop counters and other odd places.",
+"year": 2011,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-020",
+"category": "history",
+"difficulty": "hard",
+"question": "In 2011, which tech giant bought the video-calling service Skype for about $8.5 billion?",
+"options": [
+"Microsoft",
+"Google",
+"Apple",
+"Facebook"
+],
+"answer": 0,
+"fact": "Skype had launched in 2003 and made free video calls to family abroad an everyday thing.",
+"year": 2011,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-021",
+"category": "arts",
+"difficulty": "easy",
+"question": "In texting and social media slang, what does FOMO stand for?",
+"options": [
+"Fear of messing up",
+"Fun on my own",
+"Fear of missing out",
+"Free of mobile obligations"
+],
+"answer": 2,
+"fact": "The term took off in the 2010s as people watched friends' best moments scroll past on social media.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-022",
+"category": "arts",
+"difficulty": "easy",
+"question": "In sports and pop culture slang, what does 'GOAT' stand for?",
+"options": [
+"Great on any terrain",
+"Greatest of all time",
+"Gold on all teams",
+"Genius of any talent"
+],
+"answer": 1,
+"fact": "Fans use it for athletes, musicians and others seen as the best ever.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-023",
+"category": "arts",
+"difficulty": "easy",
+"question": "Online, what does 'TL;DR' stand for?",
+"options": [
+"Too long; didn't read",
+"Talk later; don't reply",
+"Try learning; do review",
+"Typed late; delete reply"
+],
+"answer": 0,
+"fact": "People often add a TL;DR summary at the end of a long post for readers who skipped the rest.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-024",
+"category": "arts",
+"difficulty": "easy",
+"question": "In modern dating slang, what does 'ghosting' someone mean?",
+"options": [
+"Texting them only at night",
+"Pretending not to see them in public",
+"Texting an ex by mistake",
+"Cutting off contact without explanation"
+],
+"answer": 3,
+"fact": "The person simply vanishes, ignoring calls and messages, like a ghost.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-025",
+"category": "arts",
+"difficulty": "medium",
+"question": "'Rizz', Oxford's Word of the Year for 2023, is slang short for which word?",
+"options": [
+"Rhythm",
+"Realism",
+"Charisma",
+"Reputation"
+],
+"answer": 2,
+"fact": "It means charm in attracting someone, and it spread after actor Tom Holland used it in an interview.",
+"year": 2023,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-026",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which scientist coined the word 'meme' in his 1976 book The Selfish Gene?",
+"options": [
+"Stephen Hawking",
+"Richard Dawkins",
+"Carl Sagan",
+"Neil deGrasse Tyson"
+],
+"answer": 1,
+"fact": "Dawkins meant a unit of culture, like a tune or catchphrase, that spreads from person to person.",
+"year": 1976,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-027",
+"category": "arts",
+"difficulty": "medium",
+"question": "The slang word 'stan', meaning an obsessive super-fan, comes from a 2000 song by which rapper?",
+"options": [
+"Eminem",
+"Jay-Z",
+"50 Cent",
+"Kanye West"
+],
+"answer": 0,
+"fact": "The song's title character is a fan who becomes dangerously fixated, and dictionaries now list 'stan' as a word.",
+"year": 2000,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-028",
+"category": "arts",
+"difficulty": "medium",
+"question": "In 2015, the Oxford Dictionaries 'Word of the Year' was not a word at all. What was it?",
+"options": [
+"A hashtag",
+"A GIF",
+"A text abbreviation",
+"An emoji"
+],
+"answer": 3,
+"fact": "The laughing 'face with tears of joy' won, as it made up about a fifth of all emoji used in the UK.",
+"year": 2015,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-029",
+"category": "arts",
+"difficulty": "medium",
+"question": "Marie Kondo's bestselling tidying method tells you to keep only the items that do what?",
+"options": [
+"Cost the most",
+"Were gifts",
+"Spark joy",
+"Fit in one box"
+],
+"answer": 2,
+"fact": "Her book The Life-Changing Magic of Tidying Up topped bestseller lists, and a Netflix show followed in 2019.",
+"year": 2014,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b16mod-030",
+"category": "arts",
+"difficulty": "hard",
+"question": "Which Canadian poet's self-published 2014 collection 'milk and honey' became a worldwide bestseller?",
+"options": [
+"Margaret Atwood",
+"Rupi Kaur",
+"Lang Leav",
+"Amanda Gorman"
+],
+"answer": 1,
+"fact": "Kaur was raised in Brampton, Ontario, and her short poems and drawings found a huge audience on Instagram.",
+"year": 2014,
+"sub": null,
+"canada": true,
+"topics": [
+"books",
+"canada"
+]
+},
+{
+"id": "b16mod-031",
+"category": "science",
+"difficulty": "medium",
+"question": "Bluetooth wireless technology is named after a 10th-century king of which country?",
+"options": [
+"Norway",
+"Sweden",
+"Finland",
+"Denmark"
+],
+"answer": 3,
+"fact": "King Harald 'Bluetooth' united Denmark, and the logo merges the runes for his initials.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-032",
+"category": "science",
+"difficulty": "hard",
+"question": "According to the people who named it, what does 'Wi-Fi' actually stand for?",
+"options": [
+"Wireless Fidelity",
+"Wide Frequency",
+"Nothing, it is just a brand name",
+"Wireless Finder"
+],
+"answer": 2,
+"fact": "Branding firm Interbrand coined it in 1999 as a play on 'hi-fi'; the 'wireless fidelity' tagline was added later and has no real meaning.",
+"year": 1999,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-033",
+"category": "science",
+"difficulty": "medium",
+"question": "What does 'QR' stand for in QR code?",
+"options": [
+"Quality Rating",
+"Quick Response",
+"Quantum Reader",
+"Queue Registry"
+],
+"answer": 1,
+"fact": "A Japanese company created QR codes in 1994 to track car parts, and phone cameras later made them everywhere.",
+"year": 1994,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-034",
+"category": "science",
+"difficulty": "easy",
+"question": "The 'I'm not a robot' CAPTCHA tests on websites are designed to tell which two things apart?",
+"options": [
+"Humans and computers",
+"Adults and children",
+"Real and fake websites",
+"Phones and laptops"
+],
+"answer": 0,
+"fact": "Image puzzles and distorted text are easy for most people but trip up automated bots.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-035",
+"category": "science",
+"difficulty": "medium",
+"question": "CRISPR, whose inventors won the 2020 Chemistry Nobel Prize, is best known as a tool for doing what?",
+"options": [
+"Cloning animals",
+"Mapping the brain",
+"Making vaccines",
+"Editing genes"
+],
+"answer": 3,
+"fact": "Jennifer Doudna and Emmanuelle Charpentier developed the DNA-cutting technique, often called molecular scissors.",
+"year": 2012,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-036",
+"category": "science",
+"difficulty": "medium",
+"question": "What is a planet that orbits a star other than our Sun called?",
+"options": [
+"A protoplanet",
+"A dwarf planet",
+"An exoplanet",
+"A planetoid"
+],
+"answer": 2,
+"fact": "Thousands have been found since the first confirmed ones in the 1990s, many by space telescopes.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b16mod-037",
+"category": "science",
+"difficulty": "easy",
+"question": "Facebook's parent company, Meta, also owns which popular messaging app?",
+"options": [
+"Telegram",
+"WhatsApp",
+"Signal",
+"WeChat"
+],
+"answer": 1,
+"fact": "Facebook bought WhatsApp in 2014 for about $19 billion, and it now has billions of users.",
+"year": 2014,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-038",
+"category": "science",
+"difficulty": "easy",
+"question": "Samsung phones run Android, an operating system developed by which company?",
+"options": [
+"Google",
+"Samsung",
+"Microsoft",
+"Huawei"
+],
+"answer": 0,
+"fact": "Google bought Android in 2005, and the first Android phone arrived in 2008.",
+"year": 2008,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-039",
+"category": "science",
+"difficulty": "easy",
+"question": "What does the 'G' in 5G mobile networks stand for?",
+"options": [
+"Gigabit",
+"Global",
+"Grid",
+"Generation"
+],
+"answer": 3,
+"fact": "5G is the fifth generation of mobile network technology, following 4G and its predecessors.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-041",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "'Barbenheimer' was the 2023 craze of seeing Barbie on the same day as which other film?",
+"options": [
+"Oppenheimer",
+"Napoleon",
+"Killers of the Flower Moon",
+"The Marvels"
+],
+"answer": 0,
+"fact": "Both films opened on July 21, 2023, and fans dressed in pink and black for the double feature.",
+"year": 2023,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b16mod-042",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Avengers: Infinity War (2018), what does the villain Thanos want to do with the Infinity Stones?",
+"options": [
+"Conquer Earth",
+"Travel back in time",
+"Free his home world",
+"Erase half of all life"
+],
+"answer": 3,
+"fact": "Thanos snaps his fingers and half the heroes turn to dust, setting up the film Avengers: Endgame.",
+"year": 2018,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b16mod-043",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which streaming service sends users a 'Wrapped' recap of their top songs and artists at the end of each year?",
+"options": [
+"Apple Music",
+"YouTube Music",
+"Spotify",
+"Tidal"
+],
+"answer": 2,
+"fact": "Spotify Wrapped has become a social media tradition, as people share their listening stats.",
+"year": null,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b16mod-044",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What are the devoted fans of Taylor Swift called?",
+"options": [
+"Swifters",
+"Swifties",
+"Taylorites",
+"Swiftlings"
+],
+"answer": 1,
+"fact": "Oxford named 'Swiftie' one of four finalists for its 2023 Word of the Year.",
+"year": null,
+"sub": "celebs",
+"canada": false
+},
+{
+"id": "b16mod-045",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "'Bennifer' was the celebrity nickname for which famous couple?",
+"options": [
+"Ben Affleck and Jennifer Lopez",
+"Brad Pitt and Angelina Jolie",
+"Ben Stiller and Christine Taylor",
+"Justin Timberlake and Jessica Biel"
+],
+"answer": 0,
+"fact": "The name caught on during their first romance in the early 2000s and returned when they reunited in 2021.",
+"year": 2002,
+"sub": "celebs",
+"canada": false
+},
+{
+"id": "b16mod-046",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In Netflix's Bridgerton, the anonymous gossip writer who narrates society news is known as Lady what?",
+"options": [
+"Danbury",
+"Featherington",
+"Kilmartin",
+"Whistledown"
+],
+"answer": 3,
+"fact": "The Regency-era romance premiered in December 2020, and Julie Andrews voices the gossip writer.",
+"year": 2020,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b16mod-048",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In 2023, Twitter was rebranded with which new name?",
+"options": [
+"Threads",
+"X",
+"Bluesky",
+"Mastodon"
+],
+"answer": 1,
+"fact": "The company swapped its famous bird logo for a simple X in July 2023.",
+"year": 2023,
+"sub": "internet",
+"canada": false
+},
+{
+"id": "b16mod-049",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which social media app's logo is a white ghost on a bright yellow background?",
+"options": [
+"Snapchat",
+"Bumble",
+"TikTok",
+"Pinterest"
+],
+"answer": 0,
+"fact": "Snapchat launched in 2011 around photos that vanish after being viewed.",
+"year": 2011,
+"sub": "internet",
+"canada": false
+},
+{
+"id": "b16mod-050",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which 2006 game came bundled with the Nintendo Wii, letting players bowl and play tennis using motion controls?",
+"options": [
+"Wii Fit",
+"Mario Kart Wii",
+"Just Dance",
+"Wii Sports"
+],
+"answer": 3,
+"fact": "It became one of the best-selling video games of all time, largely because it came with the console.",
+"year": 2006,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b16mod-051",
+"category": "sports",
+"difficulty": "medium",
+"question": "The name of the word game Wordle is a pun on the surname of its creator. What is that surname?",
+"options": [
+"Wordsworth",
+"Wardle",
+"Webster",
+"Winkle"
+],
+"answer": 1,
+"fact": "Software engineer Josh Wardle made it as a gift for his partner before it went viral in 2021.",
+"year": 2021,
+"sub": null,
+"canada": false
+},
+{
+"id": "b16mod-052",
+"category": "sports",
+"difficulty": "medium",
+"question": "A poke bowl, with cubed raw fish served over rice, comes from the cuisine of which US state?",
+"options": [
+"Hawaii",
+"California",
+"Alaska",
+"Florida"
+],
+"answer": 0,
+"fact": "'Poke' is Hawaiian for 'to slice or cut crosswise into pieces'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b16mod-053",
+"category": "sports",
+"difficulty": "medium",
+"question": "Sriracha chili sauce takes its name from a coastal town in which country?",
+"options": [
+"Vietnam",
+"Mexico",
+"China",
+"Thailand"
+],
+"answer": 3,
+"fact": "The town of Si Racha gave the sauce its name, though the famous rooster-bottle version is made in California.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b16mod-054",
+"category": "sports",
+"difficulty": "easy",
+"question": "Matcha, the bright-green powdered tea used in lattes and desserts, is most associated with which country?",
+"options": [
+"China",
+"India",
+"Japan",
+"Thailand"
+],
+"answer": 2,
+"fact": "The tea leaves are shaded before harvest and ground into a fine powder, which is whisked into water or milk.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b16mod-055",
+"category": "sports",
+"difficulty": "hard",
+"question": "Which New York pastry chef created the Cronut, a croissant-doughnut hybrid that caused huge lines in 2013?",
+"options": [
+"Buddy Valastro",
+"Dominique Ansel",
+"Duff Goldman",
+"Jacques Torres"
+],
+"answer": 1,
+"fact": "Ansel's SoHo bakery sold a limited number each day, and fans queued before dawn.",
+"year": 2013,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b16mod-056",
+"category": "sports",
+"difficulty": "easy",
+"question": "Kombucha, the fizzy, tangy health drink, is made by fermenting what?",
+"options": [
+"Tea",
+"Coffee",
+"Coconut water",
+"Apple juice"
+],
+"answer": 0,
+"fact": "A mix of bacteria and yeast, often called a SCOBY, turns sweetened tea into the drink.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b16mod-057",
+"category": "sports",
+"difficulty": "hard",
+"question": "In 2003, Starbucks first tested its Pumpkin Spice Latte in Washington, D.C., and which Canadian city?",
+"options": [
+"Toronto",
+"Montreal",
+"Calgary",
+"Vancouver"
+],
+"answer": 3,
+"fact": "About 100 stores tried the drink, and it launched across the US and Canada the following year.",
+"year": 2003,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"food"
+]
+},
+{
+"id": "b16mod-058",
+"category": "sports",
+"difficulty": "medium",
+"question": "In tennis, which system uses cameras to judge whether a ball landed in or out?",
+"options": [
+"Eagle-Eye",
+"Falcon Vision",
+"Hawk-Eye",
+"Sky-Eye"
+],
+"answer": 2,
+"fact": "Developed in Britain, it tracks the ball with multiple cameras and is used at major tennis tournaments.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"tennis"
+]
+},
+{
+"id": "b16mod-059",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which of these sports made its Olympic debut at the Tokyo 2020 Games?",
+"options": [
+"Squash",
+"Skateboarding",
+"Cricket",
+"Bowling"
+],
+"answer": 1,
+"fact": "Skateboarding joined surfing, sport climbing and karate as new events at the Tokyo Games.",
+"year": 2021,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b16mod-060",
+"category": "sports",
+"difficulty": "medium",
+"question": "The whipped 'dalgona coffee' craze of spring 2020 is named after a candy from which country?",
+"options": [
+"South Korea",
+"Japan",
+"Turkey",
+"Brazil"
+],
+"answer": 0,
+"fact": "It was named after dalgona, a Korean honeycomb-toffee candy, because the foam looked and tasted similar.",
+"year": 2020,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
 "id": "pop-001",
 "category": "entertainment",
 "difficulty": "easy",
