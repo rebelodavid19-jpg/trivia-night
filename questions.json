@@ -6969,7 +6969,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -13869,7 +13870,10 @@
 "fact": "The stadium is in East Rutherford, just outside New York City; FIFA called it New York New Jersey Stadium during the tournament.",
 "year": 2026,
 "sub": null,
-"canada": false
+"canada": false,
+"topics": [
+"world cup"
+]
 },
 {
 "id": "geo2-020",
@@ -14850,8 +14854,12 @@
 "year": 2026,
 "sub": null,
 "canada": true,
+"avoid": [
+"b20wc-025"
+],
 "topics": [
-"canada"
+"canada",
+"world cup"
 ]
 },
 {
@@ -33521,7 +33529,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -35437,7 +35446,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ],
 "avoid": [
 "b5spo-013"
@@ -42109,7 +42119,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -42528,7 +42539,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -42548,7 +42560,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -42932,9 +42945,13 @@
 "year": 2026,
 "sub": null,
 "canada": true,
+"avoid": [
+"b20wc-025"
+],
 "topics": [
 "canada",
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -43594,7 +43611,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -43816,7 +43834,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -43836,7 +43855,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -43856,7 +43876,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -43876,7 +43897,11 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
+],
+"avoid": [
+"b20wc-010"
 ]
 },
 {
@@ -44041,7 +44066,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ],
 "avoid": [
 "b12pz-019"
@@ -44064,7 +44090,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -44691,7 +44718,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -46147,7 +46175,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -46188,7 +46217,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -46831,7 +46861,8 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -47046,6 +47077,651 @@
 "year": null,
 "sub": null,
 "canada": false
+},
+{
+"id": "b20wc-001",
+"category": "sports",
+"difficulty": "easy",
+"question": "In 2010, which creature became a worldwide star by 'predicting' World Cup winners, choosing between two boxes of mussels?",
+"options": [
+"Octopus",
+"Parrot",
+"Sea lion",
+"Tortoise"
+],
+"answer": 0,
+"fact": "Paul, an octopus at a German aquarium, correctly picked the winner of all seven of Germany's matches plus the final.",
+"year": 2010,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-002",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which pop star sang 'Waka Waka (This Time for Africa)', the official song of the 2010 World Cup?",
+"options": [
+"Rihanna",
+"Shakira",
+"Beyoncé",
+"Jennifer Lopez"
+],
+"answer": 1,
+"fact": "Shakira's anthem mixed pop with African rhythms and became one of the best-known tournament songs ever.",
+"year": 2010,
+"sub": "music",
+"canada": false,
+"topics": [
+"music",
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-003",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which long plastic horn made the non-stop buzzing drone heard at the 2010 World Cup in South Africa?",
+"options": [
+"Alphorn",
+"Kazoo",
+"Vuvuzela",
+"Didgeridoo"
+],
+"answer": 2,
+"fact": "Fans blew vuvuzelas through whole matches; some broadcasters offered ways to filter out the drone for viewers.",
+"year": 2010,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-004",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which Italian company is famous for the World Cup sticker albums that fans collect and swap?",
+"options": [
+"Barilla",
+"Lavazza",
+"Ferrero",
+"Panini"
+],
+"answer": 3,
+"fact": "Panini released its first World Cup sticker album for Mexico 1970, and the tradition has continued ever since.",
+"year": 1970,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-005",
+"category": "sports",
+"difficulty": "easy",
+"question": "The current World Cup trophy, first awarded in 1974, is made largely of which precious metal?",
+"options": [
+"Gold",
+"Silver",
+"Platinum",
+"Bronze"
+],
+"answer": 0,
+"fact": "It is 18-carat gold with green malachite bands at the base, about 36.8 cm tall and 6.175 kg.",
+"year": 1974,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-006",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which Uruguayan striker was banned for four months from football after biting an opponent at the 2014 World Cup?",
+"options": [
+"Edinson Cavani",
+"Luis Suárez",
+"Diego Forlán",
+"Diego Godín"
+],
+"answer": 1,
+"fact": "FIFA also gave him a nine-match international ban after the incident with Italy's Giorgio Chiellini.",
+"year": 2014,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-007",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which country won the 2018 World Cup in Russia?",
+"options": [
+"Croatia",
+"Belgium",
+"France",
+"England"
+],
+"answer": 2,
+"fact": "France beat Croatia 4–2 in Moscow. Didier Deschamps captained the 1998 winners and coached the 2018 ones.",
+"year": 2018,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-008",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which country won the 2011 Women's World Cup, beating the USA on penalties in the final?",
+"options": [
+"Germany",
+"Brazil",
+"Norway",
+"Japan"
+],
+"answer": 3,
+"fact": "Japan came back twice to draw 2–2 before winning the shootout in Frankfurt.",
+"year": 2011,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-009",
+"category": "geography",
+"difficulty": "easy",
+"question": "The 2002 World Cup was the first held in Asia and the first co-hosted by two nations. South Korea shared it with which country?",
+"options": [
+"Japan",
+"China",
+"Thailand",
+"Australia"
+],
+"answer": 0,
+"fact": "Brazil beat Germany 2–0 in the final, played in Yokohama.",
+"year": 2002,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-010",
+"category": "sports",
+"difficulty": "easy",
+"question": "At the World Cup, the Golden Boot is awarded to the tournament's what?",
+"options": [
+"Best player",
+"Top scorer",
+"Best goalkeeper",
+"Best young player"
+],
+"answer": 1,
+"fact": "The best player wins the Golden Ball and the best goalkeeper the Golden Glove.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+],
+"avoid": [
+"b10yr-029",
+"b20wc-027",
+"b5spo-005"
+]
+},
+{
+"id": "b20wc-011",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which national team is famous for its bright orange shirts?",
+"options": [
+"Belgium",
+"Denmark",
+"Netherlands",
+"Croatia"
+],
+"answer": 2,
+"fact": "Their orange honours the royal House of Orange-Nassau, which is why the team is nicknamed Oranje.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-012",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which country's national team is nicknamed the Azzurri, after its blue shirts?",
+"options": [
+"France",
+"Scotland",
+"Uruguay",
+"Italy"
+],
+"answer": 3,
+"fact": "Italy has won four men's World Cups, in 1934, 1938, 1982 and 2006.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-013",
+"category": "sports",
+"difficulty": "medium",
+"question": "Zinedine Zidane scored twice with his head in the 1998 World Cup final to beat which team 3–0?",
+"options": [
+"Brazil",
+"Italy",
+"Croatia",
+"Germany"
+],
+"answer": 0,
+"fact": "It was France's first World Cup title, won on home soil at the Stade de France.",
+"year": 1998,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-014",
+"category": "sports",
+"difficulty": "medium",
+"question": "Four months before the 1966 World Cup, the stolen trophy was sniffed out in a south London street by a collie named what?",
+"options": [
+"Buster",
+"Pickles",
+"Scamp",
+"Rover"
+],
+"answer": 1,
+"fact": "The trophy was wrapped in newspaper in Norwood, south London, a week after being stolen from a stamp exhibition.",
+"year": 1966,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-015",
+"category": "sports",
+"difficulty": "medium",
+"question": "World Cup Willie, the first official World Cup mascot (1966), was which animal?",
+"options": [
+"Bulldog",
+"Eagle",
+"Lion",
+"Bear"
+],
+"answer": 2,
+"fact": "Willie wore a Union Jack shirt and was designed by illustrator Reg Hoye.",
+"year": 1966,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-016",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which midfielder scored the extra-time winner in the 2010 World Cup final?",
+"options": [
+"Xavi",
+"David Villa",
+"Fernando Torres",
+"Andrés Iniesta"
+],
+"answer": 3,
+"fact": "His goal in the 116th minute won 1–0 in Johannesburg, and he showed a tribute to his late friend Dani Jarque.",
+"year": 2010,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-017",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which substitute scored the 113th-minute winner in the 2014 World Cup final at the Maracanã?",
+"options": [
+"Mario Götze",
+"Thomas Müller",
+"Miroslav Klose",
+"Mesut Özil"
+],
+"answer": 0,
+"fact": "Götze, aged 22, volleyed in André Schürrle's cross to win it 1–0 in extra time.",
+"year": 2014,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-018",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Pavarotti's 'Nessun Dorma', the BBC's theme for Italia '90, comes from which Puccini opera?",
+"options": [
+"La Bohème",
+"Turandot",
+"Tosca",
+"Madama Butterfly"
+],
+"answer": 1,
+"fact": "The Three Tenors sang it in Rome's Baths of Caracalla on the eve of the 1990 final.",
+"year": 1990,
+"sub": "music",
+"canada": false,
+"topics": [
+"music",
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-019",
+"category": "sports",
+"difficulty": "medium",
+"question": "Roberto Baggio's penalty flew over the bar in the 1994 final shootout, handing the title to which country?",
+"options": [
+"Germany",
+"Argentina",
+"Brazil",
+"Netherlands"
+],
+"answer": 2,
+"fact": "It was the first World Cup final ever decided on penalties, after a 0–0 draw.",
+"year": 1994,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-020",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which California stadium hosted both the 1994 men's World Cup final and the 1999 Women's World Cup final?",
+"options": [
+"Dodger Stadium",
+"Candlestick Park",
+"Angel Stadium",
+"Rose Bowl"
+],
+"answer": 3,
+"fact": "The 1999 final drew over 90,000 fans, a landmark crowd for women's sport.",
+"year": 1994,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-021",
+"category": "sports",
+"difficulty": "medium",
+"question": "At Italia '90, 38-year-old Roger Milla danced at the corner flag after scoring for which African nation?",
+"options": [
+"Cameroon",
+"Nigeria",
+"Senegal",
+"Ghana"
+],
+"answer": 0,
+"fact": "Milla scored four goals as Cameroon became the first African team in a quarter-final; at 42 in 1994 he was the oldest scorer.",
+"year": 1990,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-022",
+"category": "sports",
+"difficulty": "medium",
+"question": "Before 2026, which German striker held the men's World Cup career scoring record with 16 goals?",
+"options": [
+"Gerd Müller",
+"Miroslav Klose",
+"Ronaldo",
+"Just Fontaine"
+],
+"answer": 1,
+"fact": "He scored across four tournaments from 2002 to 2014. Messi passed him in June 2026, then Mbappé took the record, finishing on 22 goals.",
+"year": 2014,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-023",
+"category": "sports",
+"difficulty": "medium",
+"question": "Spain won its first Women's World Cup in 2023 by beating which team in the final?",
+"options": [
+"Sweden",
+"United States",
+"England",
+"Australia"
+],
+"answer": 2,
+"fact": "Olga Carmona scored the only goal of the 1–0 win in Sydney.",
+"year": 2023,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-024",
+"category": "sports",
+"difficulty": "medium",
+"question": "In its 1986 World Cup debut in Mexico, how many goals did Canada's men's team score in its three games?",
+"options": [
+"One",
+"Two",
+"Three",
+"None"
+],
+"answer": 3,
+"fact": "Canada lost to France, Hungary and the Soviet Union without scoring.",
+"year": 1986,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-025",
+"category": "geography",
+"difficulty": "medium",
+"question": "The 2015 Women's World Cup final, where Carli Lloyd scored a hat-trick for the USA, was played in which Canadian city?",
+"options": [
+"Vancouver",
+"Winnipeg",
+"Ottawa",
+"Moncton"
+],
+"answer": 0,
+"fact": "The USA beat Japan 5–2 at BC Place, with Lloyd's hat-trick completed inside the first 16 minutes.",
+"year": 2015,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"world cup"
+],
+"avoid": [
+"b1geo-045",
+"b1spo-032"
+]
+},
+{
+"id": "b20wc-026",
+"category": "sports",
+"difficulty": "medium",
+"question": "How old was Pelé when he scored twice in the 1958 World Cup final for Brazil?",
+"options": [
+"19",
+"17",
+"21",
+"23"
+],
+"answer": 1,
+"fact": "As of 2026, he remains the youngest scorer in a World Cup final, aged 17 years and 249 days.",
+"year": 1958,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-027",
+"category": "sports",
+"difficulty": "medium",
+"question": "Brazilian striker Ronaldo's 2002 World Cup look was famous for which hairstyle?",
+"options": [
+"Bleached blond mohawk",
+"Long braids",
+"Shaved head with one triangle of hair at the front",
+"Dyed red spikes"
+],
+"answer": 2,
+"fact": "He scored eight goals, including both in the final, and won the Golden Boot.",
+"year": 2002,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+],
+"avoid": [
+"b20wc-010"
+]
+},
+{
+"id": "b20wc-028",
+"category": "history",
+"difficulty": "hard",
+"question": "The first goal in World Cup history, scored in 1930 against Mexico, was by a player from which country?",
+"options": [
+"Uruguay",
+"Argentina",
+"United States",
+"France"
+],
+"answer": 3,
+"fact": "Lucien Laurent volleyed it in the 19th minute of France's 4–1 win in Montevideo.",
+"year": 1930,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-029",
+"category": "sports",
+"difficulty": "hard",
+"question": "Which Frenchman scored a record 13 goals at a single World Cup, in 1958?",
+"options": [
+"Just Fontaine",
+"Raymond Kopa",
+"Michel Platini",
+"Thierry Henry"
+],
+"answer": 0,
+"fact": "He did it in just six matches, and as of 2026 the single-tournament record still stands.",
+"year": 1958,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b20wc-030",
+"category": "sports",
+"difficulty": "hard",
+"question": "Three players scored six goals at the 2019 Women's World Cup. Who took the Golden Boot on the tiebreaker?",
+"options": [
+"Alex Morgan",
+"Megan Rapinoe",
+"Ellen White",
+"Sam Kerr"
+],
+"answer": 1,
+"fact": "Rapinoe also won the Golden Ball; Morgan and England's White also scored six.",
+"year": 2019,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
 },
 {
 "id": "b4ww2-002",
@@ -47354,7 +48030,8 @@
 "canada": false,
 "topics": [
 "landmarks",
-"soccer"
+"soccer",
+"world cup"
 ],
 "avoid": [
 "b11geo-023"
@@ -47398,7 +48075,8 @@
 "canada": true,
 "topics": [
 "canada",
-"soccer"
+"soccer",
+"world cup"
 ]
 },
 {
@@ -47897,7 +48575,11 @@
 "sub": null,
 "canada": false,
 "topics": [
-"soccer"
+"soccer",
+"world cup"
+],
+"avoid": [
+"b20wc-010"
 ]
 },
 {
