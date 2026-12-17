@@ -3099,6 +3099,9 @@
 "canada": false,
 "topics": [
 "art"
+],
+"avoid": [
+"b19fr-019"
 ]
 },
 {
@@ -7856,6 +7859,9 @@
 "canada": false,
 "topics": [
 "space"
+],
+"avoid": [
+"b19fr-024"
 ]
 },
 {
@@ -11792,6 +11798,602 @@
 "fact": "Fans soon merged their names into the nickname 'Brangelina'.",
 "year": 2005,
 "sub": "celebs",
+"canada": false
+},
+{
+"id": "b19fr-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "Times Square, the neon-lit home of the New Year's Eve ball drop, is in which New York City borough?",
+"options": [
+"Manhattan",
+"Brooklyn",
+"Queens",
+"The Bronx"
+],
+"answer": 0,
+"fact": "Times Square sits in Midtown Manhattan, at the crossing of Broadway and Seventh Avenue.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b19fr-002",
+"category": "geography",
+"difficulty": "medium",
+"question": "Copacabana, with its famous wave-patterned promenade, is a beach in which Brazilian city?",
+"options": [
+"São Paulo",
+"Rio de Janeiro",
+"Salvador",
+"Brasília"
+],
+"answer": 1,
+"fact": "The black-and-white wave mosaic along the beachfront is a Rio landmark, and the beach hosts huge New Year's Eve parties.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b19fr-003",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which lake, in Siberia, is the deepest in the world?",
+"options": [
+"Lake Superior",
+"Lake Victoria",
+"Lake Baikal",
+"Caspian Lake"
+],
+"answer": 2,
+"fact": "Baikal plunges to about 1,642 metres and holds roughly a fifth of the world's unfrozen surface fresh water.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b19fr-004",
+"category": "geography",
+"difficulty": "medium",
+"question": "The 'rose-red city' of Petra, with temples carved straight into cliffs, is in which country?",
+"options": [
+"Egypt",
+"Turkey",
+"Saudi Arabia",
+"Jordan"
+],
+"answer": 3,
+"fact": "Petra was the capital of the Nabataeans and is a UNESCO World Heritage Site; it also features in an Indiana Jones film.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b19fr-005",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which Moroccan city is nicknamed the 'Red City' because of the colour of its old walls and buildings?",
+"options": [
+"Casablanca",
+"Fez",
+"Marrakech",
+"Rabat"
+],
+"answer": 2,
+"fact": "Its 12th-century walls are built of red rammed earth, which gives the old city its warm colour.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b19fr-006",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which talk show host famously shouted 'You get a car! You get a car! Everybody gets a car!' at her studio audience?",
+"options": [
+"Ellen DeGeneres",
+"Rosie O'Donnell",
+"Tyra Banks",
+"Oprah Winfrey"
+],
+"answer": 3,
+"fact": "In September 2004 Oprah gave all 276 audience members a new Pontiac G6.",
+"year": 2004,
+"sub": "celebs",
+"canada": false
+},
+{
+"id": "b19fr-007",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which British comedian is best known for playing the nearly wordless, teddy-bear-loving Mr. Bean?",
+"options": [
+"Rowan Atkinson",
+"Hugh Laurie",
+"Stephen Fry",
+"Peter Kay"
+],
+"answer": 0,
+"fact": "The character first appeared on British TV in 1990 and became a global hit with little dialogue.",
+"year": 1990,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b19fr-008",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Pixar's WALL-E, which sleek white robot does the little trash-compacting hero fall for?",
+"options": [
+"AVA",
+"EVE",
+"EMMA",
+"ELLA"
+],
+"answer": 1,
+"fact": "EVE is a probe sent to Earth to search for signs of plant life; WALL-E came out in 2008.",
+"year": 2008,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b19fr-009",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which huge English music festival is held on Worthy Farm in Somerset?",
+"options": [
+"Reading",
+"Glastonbury",
+"Download",
+"Isle of Wight"
+],
+"answer": 1,
+"fact": "The festival began in 1970, and its famous Pyramid Stage is on the farm site.",
+"year": 1970,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b19fr-010",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In Nintendo's Kirby games, what is the pink puffball's signature move for dealing with enemies?",
+"options": [
+"Punching them",
+"Jumping on them",
+"Inhaling (swallowing) them",
+"Singing to them"
+],
+"answer": 2,
+"fact": "Kirby debuted in 1992 with his inhale; copying enemies' powers arrived in 1993's Kirby's Adventure.",
+"year": 1992,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b19fr-011",
+"category": "history",
+"difficulty": "easy",
+"question": "The legendary ancient Library of Alexandria, one of the biggest libraries of the ancient world, stood in which country?",
+"options": [
+"Greece",
+"Italy",
+"Turkey",
+"Egypt"
+],
+"answer": 3,
+"fact": "It was founded under the Ptolemies in the 3rd century BC, in a city named for Alexander the Great.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+],
+"avoid": [
+"his-001"
+]
+},
+{
+"id": "b19fr-012",
+"category": "history",
+"difficulty": "hard",
+"question": "The Antikythera mechanism, a 2,000-year-old geared device pulled from a Greek shipwreck in 1901, is often called the world's first what?",
+"options": [
+"Analogue computer",
+"Mechanical clock",
+"Telescope",
+"Navigation compass"
+],
+"answer": 0,
+"fact": "Its bronze gears modelled the movements of the Sun and Moon and predicted eclipses.",
+"year": 1901,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b19fr-013",
+"category": "history",
+"difficulty": "medium",
+"question": "Which Spanish conquistador led the conquest of the Inca Empire in the 1530s?",
+"options": [
+"Hernán Cortés",
+"Christopher Columbus",
+"Ferdinand Magellan",
+"Francisco Pizarro"
+],
+"answer": 3,
+"fact": "Pizarro captured the Inca ruler Atahualpa in 1532 at Cajamarca.",
+"year": 1532,
+"sub": null,
+"canada": false,
+"topics": [
+"explorers"
+]
+},
+{
+"id": "b19fr-014",
+"category": "history",
+"difficulty": "easy",
+"question": "From 1892 to 1954, Ellis Island was the main gateway for millions of immigrants arriving in which city?",
+"options": [
+"New York City",
+"Boston",
+"Philadelphia",
+"Halifax"
+],
+"answer": 0,
+"fact": "The island sits in New York Harbor near the Statue of Liberty and is now a museum.",
+"year": 1892,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b19fr-015",
+"category": "history",
+"difficulty": "easy",
+"question": "Which supersonic passenger jet, which could fly London to New York in about three and a half hours, was retired in 2003?",
+"options": [
+"Boeing 747",
+"Concorde",
+"Airbus A380",
+"Hindenburg"
+],
+"answer": 1,
+"fact": "The British-French Concorde flew at about twice the speed of sound from 1976 until 2003.",
+"year": 2003,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b19fr-016",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which ancient Greek storyteller is credited with fables such as 'The Tortoise and the Hare'?",
+"options": [
+"Homer",
+"Sophocles",
+"Aesop",
+"Plato"
+],
+"answer": 2,
+"fact": "Aesop is thought to have lived around the 6th century BC; his tales end with a moral.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world",
+"books"
+]
+},
+{
+"id": "b19fr-017",
+"category": "arts",
+"difficulty": "easy",
+"question": "In George Orwell's 'Animal Farm', which type of animal ends up in charge of the farm?",
+"options": [
+"Horses",
+"Sheep",
+"Pigs",
+"Dogs"
+],
+"answer": 2,
+"fact": "The pigs Napoleon and Snowball lead the revolt, and the book was published in 1945.",
+"year": 1945,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b19fr-018",
+"category": "arts",
+"difficulty": "easy",
+"question": "Who wrote the 1925 novel 'The Great Gatsby'?",
+"options": [
+"Ernest Hemingway",
+"John Steinbeck",
+"William Faulkner",
+"F. Scott Fitzgerald"
+],
+"answer": 3,
+"fact": "The novel follows the mysterious millionaire Jay Gatsby in 1920s Long Island.",
+"year": 1925,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b19fr-019",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which surrealist painter is famous for the melting clocks in 'The Persistence of Memory'?",
+"options": [
+"Salvador Dalí",
+"Pablo Picasso",
+"René Magritte",
+"Joan Miró"
+],
+"answer": 0,
+"fact": "Dalí painted it in 1931, and it hangs in New York's Museum of Modern Art.",
+"year": 1931,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+],
+"avoid": [
+"b5art-055"
+]
+},
+{
+"id": "b19fr-020",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Dutch master painted 'Girl with a Pearl Earring'?",
+"options": [
+"Rembrandt",
+"Johannes Vermeer",
+"Frans Hals",
+"Vincent van Gogh"
+],
+"answer": 1,
+"fact": "The painting dates from around 1665 and is nicknamed the 'Mona Lisa of the North'.",
+"year": 1665,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b19fr-021",
+"category": "science",
+"difficulty": "easy",
+"question": "How many hearts does an octopus have?",
+"options": [
+"Three",
+"One",
+"Two",
+"Eight"
+],
+"answer": 0,
+"fact": "Two pump blood through the gills and one pumps it around the body; octopus blood is also blue.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b19fr-022",
+"category": "science",
+"difficulty": "medium",
+"question": "Marie Curie won Nobel Prizes in which two fields?",
+"options": [
+"Chemistry and Medicine",
+"Physics and Chemistry",
+"Physics and Peace",
+"Medicine and Literature"
+],
+"answer": 1,
+"fact": "She won the Physics prize in 1903 and the Chemistry prize in 1911.",
+"year": 1911,
+"sub": null,
+"canada": false
+},
+{
+"id": "b19fr-023",
+"category": "science",
+"difficulty": "medium",
+"question": "Which blood type is called the 'universal donor' for red blood cells?",
+"options": [
+"AB positive",
+"A positive",
+"O negative",
+"B negative"
+],
+"answer": 2,
+"fact": "O negative red cells can be given to almost any patient in an emergency.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b19fr-024",
+"category": "science",
+"difficulty": "medium",
+"question": "The famous star pattern called the Big Dipper is part of which constellation?",
+"options": [
+"Orion",
+"Ursa Minor",
+"Cassiopeia",
+"Ursa Major"
+],
+"answer": 3,
+"fact": "Ursa Major is Latin for 'Great Bear'; the Big Dipper is an asterism, a recognisable pattern within it.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+],
+"avoid": [
+"b18eb-027"
+]
+},
+{
+"id": "b19fr-025",
+"category": "science",
+"difficulty": "hard",
+"question": "What is the closest living relative of the extinct woolly mammoth?",
+"options": [
+"African elephant",
+"Hippopotamus",
+"White rhinoceros",
+"Asian elephant"
+],
+"answer": 3,
+"fact": "DNA studies show mammoths were more closely related to Asian elephants than to African ones.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b19fr-026",
+"category": "sports",
+"difficulty": "easy",
+"question": "Guacamole is made by mashing which fruit?",
+"options": [
+"Avocado",
+"Mango",
+"Lime",
+"Papaya"
+],
+"answer": 0,
+"fact": "The name comes from the Aztec Nahuatl word for 'avocado sauce'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b19fr-027",
+"category": "sports",
+"difficulty": "easy",
+"question": "Yoga, now practiced worldwide, originated in which country?",
+"options": [
+"China",
+"India",
+"Japan",
+"Nepal"
+],
+"answer": 1,
+"fact": "Yoga traces back thousands of years in ancient India.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b19fr-028",
+"category": "sports",
+"difficulty": "medium",
+"question": "Traditionally, caviar is the salt-cured roe (eggs) of which fish?",
+"options": [
+"Salmon",
+"Cod",
+"Sturgeon",
+"Tuna"
+],
+"answer": 2,
+"fact": "The most prized caviar comes from sturgeon in the Caspian Sea region.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b19fr-029",
+"category": "sports",
+"difficulty": "medium",
+"question": "In fencing, the three weapons are foil, épée and what?",
+"options": [
+"Rapier",
+"Cutlass",
+"Sabre",
+"Dagger"
+],
+"answer": 2,
+"fact": "Fencing has been an Olympic sport since the first modern Games in 1896.",
+"year": 1896,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b19fr-030",
+"category": "sports",
+"difficulty": "medium",
+"question": "The winner of the Kentucky Derby is draped in a garland of which flower?",
+"options": [
+"Tulips",
+"Roses",
+"Carnations",
+"Lilies"
+],
+"answer": 1,
+"fact": "The race is nicknamed 'the Run for the Roses'; a garland of more than 400 red roses is made each year.",
+"year": null,
+"sub": null,
 "canada": false
 },
 {
@@ -17630,6 +18232,9 @@
 "year": -280,
 "sub": null,
 "canada": false,
+"avoid": [
+"b19fr-011"
+],
 "topics": [
 "ancient world"
 ]
