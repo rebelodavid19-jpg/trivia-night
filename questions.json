@@ -1376,7 +1376,7 @@
 "id": "b1art-050",
 "category": "arts",
 "difficulty": "hard",
-"question": "In 2025, a portrait by which painter sold for $236.4 million, a record for modern art at auction?",
+"question": "In 2025, a portrait by which painter sold for $236.4 million, then a record for modern art at auction?",
 "options": [
 "Pablo Picasso",
 "Gustav Klimt",
@@ -1384,7 +1384,7 @@
 "Egon Schiele"
 ],
 "answer": 1,
-"fact": "'Portrait of Elisabeth Lederer' was once on loan to the National Gallery of Canada; only 'Salvator Mundi' had fetched more at auction.",
+"fact": "'Portrait of Elisabeth Lederer' was once on loan to the National Gallery of Canada; at the time of the 2025 sale, only 'Salvator Mundi' had fetched more at auction.",
 "year": 2025,
 "sub": null,
 "canada": false
@@ -5253,7 +5253,7 @@
 "id": "b17cty-005",
 "category": "sports",
 "difficulty": "medium",
-"question": "South Africa's national rugby team, four-time World Cup champions, is nicknamed what?",
+"question": "South Africa's national rugby team, four-time World Cup champions as of 2026, is nicknamed what?",
 "options": [
 "Wallabies",
 "Springboks",
@@ -5261,7 +5261,7 @@
 "Lions"
 ],
 "answer": 1,
-"fact": "They won in 1995, 2007, 2019 and 2023, the most titles of any country.",
+"fact": "They won in 1995, 2007, 2019 and 2023, more men's titles than any other country as of 2026.",
 "year": null,
 "sub": null,
 "canada": false
@@ -5286,7 +5286,7 @@
 {
 "id": "b17cty-007",
 "category": "science",
-"difficulty": "medium",
+"difficulty": "hard",
 "question": "The giant, spiky king protea is the national flower of which country?",
 "options": [
 "Australia",
@@ -5315,7 +5315,7 @@
 "Crabs"
 ],
 "answer": 1,
-"fact": "The colony of African penguins there began with just two breeding pairs in 1982.",
+"fact": "The colony of African penguins there began with just two breeding pairs in the early 1980s.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -5326,7 +5326,7 @@
 {
 "id": "b17cty-009",
 "category": "sports",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Pastéis de nata, the flaky custard tarts loved around the world, come from which country?",
 "options": [
 "Spain",
@@ -5347,7 +5347,7 @@
 "id": "b17cty-010",
 "category": "history",
 "difficulty": "hard",
-"question": "Portugal has the oldest alliance in the world still in force, first signed in 1373 with which country?",
+"question": "Portugal's alliance with which country, forged in the 1300s, is the oldest in the world still in force?",
 "options": [
 "France",
 "Spain",
@@ -5355,8 +5355,8 @@
 "The Netherlands"
 ],
 "answer": 2,
-"fact": "It was renewed by the Treaty of Windsor in 1386 and still stands today.",
-"year": 1373,
+"fact": "Treaties in 1373 and the Treaty of Windsor in 1386 cemented a pact of perpetual friendship that still stands today.",
+"year": 1386,
 "sub": null,
 "canada": false
 },
@@ -5426,7 +5426,7 @@
 "Coffee kiss"
 ],
 "answer": 0,
-"fact": "The name refers to the boost from its espresso and cocoa.",
+"fact": "The name is said to refer to the pick-me-up boost from its espresso and cocoa.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -5438,7 +5438,7 @@
 "id": "b17cty-015",
 "category": "arts",
 "difficulty": "hard",
-"question": "The Italian greeting 'ciao' comes from an old Venetian phrase meaning what?",
+"question": "The Italian greeting 'ciao' comes from an old Venetian phrase meaning roughly what?",
 "options": [
 "Good day",
 "I am your servant",
@@ -5446,7 +5446,7 @@
 "Until tomorrow"
 ],
 "answer": 1,
-"fact": "Venetians said 's-ciào vostro', a polite way of saying 'at your service'.",
+"fact": "Venetians said 's-ciào vostro', literally 'your slave', as a polite way of saying 'at your service'.",
 "year": null,
 "sub": null,
 "canada": false
@@ -9043,7 +9043,7 @@
 "Jack Nicholson"
 ],
 "answer": 1,
-"fact": "He is the only man to win three Best Actor awards.",
+"fact": "As of 2026, he is the only man to win three Best Actor awards.",
 "year": 1989,
 "sub": "film",
 "canada": false,
@@ -20506,7 +20506,7 @@
 "id": "b5his-057",
 "category": "history",
 "difficulty": "medium",
-"question": "Which province was the most recent to join Canada, in 1949?",
+"question": "As of 2026, which province was the most recent to join Canada, doing so in 1949?",
 "options": [
 "Nunavut",
 "Newfoundland",
@@ -21742,7 +21742,7 @@
 "id": "b4hoc-005",
 "category": "sports",
 "difficulty": "easy",
-"question": "Which franchise has won the most Stanley Cups?",
+"question": "As of 2026, which franchise has won the most Stanley Cups?",
 "options": [
 "Toronto Maple Leafs",
 "Montreal Canadiens",
@@ -21763,7 +21763,7 @@
 "id": "b4hoc-006",
 "category": "sports",
 "difficulty": "easy",
-"question": "In which year did the Maple Leafs last win the Stanley Cup?",
+"question": "As of 2026, in which year did the Maple Leafs last win the Stanley Cup?",
 "options": [
 "1962",
 "1972",
@@ -22023,7 +22023,7 @@
 "10"
 ],
 "answer": 3,
-"fact": "Sittler had six goals and four assists against Boston at Maple Leaf Gardens, and the record still stands.",
+"fact": "Sittler had six goals and four assists against Boston at Maple Leaf Gardens, and the record still stands as of 2026.",
 "year": 1976,
 "sub": null,
 "canada": true,
@@ -22324,7 +22324,7 @@
 {
 "id": "b9ice-003",
 "category": "geography",
-"difficulty": "medium",
+"difficulty": "hard",
 "question": "Iceland's biggest glacier, Vatnajökull, takes its name from the Icelandic for 'glacier of…' what?",
 "options": [
 "Lakes",
@@ -22402,7 +22402,7 @@
 {
 "id": "b9ice-009",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which English word comes from the name of a famous hot spring in Iceland?",
 "options": [
 "Spa",
@@ -22442,7 +22442,7 @@
 {
 "id": "b9ice-011",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Iceland is home to huge colonies of which seabird, known for its colourful striped beak?",
 "options": [
 "Toucan",
@@ -24667,7 +24667,7 @@
 "id": "b16mod-007",
 "category": "geography",
 "difficulty": "hard",
-"question": "Opened in 2016 after 17 years of work, the Gotthard Base Tunnel is the world's longest railway tunnel. Which country is it in?",
+"question": "Opened in 2016 after 17 years of work, the Gotthard Base Tunnel is the world's longest railway tunnel as of 2026. Which country is it in?",
 "options": [
 "Japan",
 "Norway",
@@ -32087,7 +32087,7 @@
 "Egypt"
 ],
 "answer": 0,
-"fact": "It is Africa's youngest country.",
+"fact": "As of 2026, it is Africa's youngest country.",
 "year": 2011,
 "sub": null,
 "canada": false
@@ -32330,7 +32330,7 @@
 "Botticelli"
 ],
 "answer": 0,
-"fact": "It sold at Christie's in New York and set a record for the most expensive artwork sold at auction.",
+"fact": "It sold at Christie's in New York and, as of 2026, remains the most expensive artwork ever sold at auction.",
 "year": 2017,
 "sub": null,
 "canada": false,
@@ -34744,7 +34744,7 @@
 "id": "b1sci-050",
 "category": "science",
 "difficulty": "hard",
-"question": "Comet 3I/ATLAS, spotted in July 2025, made news as only the third known object to come from where?",
+"question": "As of its discovery in July 2025, comet 3I/ATLAS was only the third known object to come from where?",
 "options": [
 "The Oort Cloud",
 "The Kuiper Belt",
@@ -36262,7 +36262,7 @@
 "id": "b5sci-041",
 "category": "science",
 "difficulty": "medium",
-"question": "How many elements are on the modern periodic table?",
+"question": "How many elements are on the modern periodic table as of 2026?",
 "options": [
 "118",
 "92",
@@ -39828,7 +39828,7 @@
 "Denmark"
 ],
 "answer": 2,
-"fact": "The title was Liverpool's 20th English top-flight crown, equalling Manchester United's record total.",
+"fact": "The title was Liverpool's 20th English top-flight crown, equalling Manchester United's total of 20 at that point.",
 "year": 2025,
 "sub": null,
 "canada": false,
@@ -40345,7 +40345,7 @@
 "Brooks Koepka"
 ],
 "answer": 2,
-"fact": "He beat Justin Rose on the first playoff hole, becoming only the sixth man to win all four majors.",
+"fact": "He beat Justin Rose on the first playoff hole, becoming the sixth man in history to win all four majors.",
 "year": 2025,
 "sub": null,
 "canada": false
@@ -41364,7 +41364,7 @@
 "id": "b5spo-011",
 "category": "sports",
 "difficulty": "medium",
-"question": "Which club has won the most European Cup and Champions League titles?",
+"question": "As of 2026, which club has won the most European Cup and Champions League titles?",
 "options": [
 "FC Barcelona",
 "AC Milan",
@@ -41665,7 +41665,7 @@
 "id": "b5spo-026",
 "category": "sports",
 "difficulty": "medium",
-"question": "Which team went 17-0 in 1972 to complete the NFL's only perfect season, playoffs included?",
+"question": "Which team went 17-0 in 1972 to complete the NFL's only perfect season through 2025, playoffs included?",
 "options": [
 "Chicago Bears",
 "New England Patriots",
@@ -41876,7 +41876,7 @@
 "Belgian"
 ],
 "answer": 0,
-"fact": "Only Graham Hill has won all three of the Triple Crown races.",
+"fact": "As of 2026, only Graham Hill has won all three of the Triple Crown races.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -44849,7 +44849,7 @@
 "id": "b10yr-009",
 "category": "science",
 "difficulty": "medium",
-"question": "At their farthest point in April 2026, about how far from Earth did the Artemis II astronauts travel, a human record?",
+"question": "At their farthest point in April 2026, about how far from Earth did the Artemis II astronauts travel, a human spaceflight record as of 2026?",
 "options": [
 "About 250,000 miles",
 "About 25,000 miles",
@@ -44997,7 +44997,7 @@
 "Renzo Piano"
 ],
 "answer": 0,
-"fact": "It opened on 11 December on Saadiyat Island and is the largest museum in the Guggenheim network.",
+"fact": "It opened on 11 December on Saadiyat Island and was the largest museum in the Guggenheim network at its opening.",
 "year": 2026,
 "sub": null,
 "canada": false,
@@ -45159,7 +45159,7 @@
 "San Fierro"
 ],
 "answer": 0,
-"fact": "It is the first new GTA in 13 years, and Rockstar estimated a record $3.79 billion in day-one retail sales.",
+"fact": "It is the first new GTA in 13 years, and Rockstar estimated $3.79 billion in day-one retail sales, an entertainment-launch record as of late 2026.",
 "year": 2026,
 "sub": "games",
 "canada": false,
