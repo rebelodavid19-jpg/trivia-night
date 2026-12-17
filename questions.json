@@ -6675,6 +6675,1423 @@
 ]
 },
 {
+"id": "b18ea-001",
+"category": "sports",
+"difficulty": "easy",
+"question": "When a player scores a hat trick in hockey, what do fans traditionally throw onto the ice?",
+"options": [
+"Hats",
+"Octopuses",
+"Teddy bears",
+"Waffles"
+],
+"answer": 0,
+"fact": "Fans toss hats onto the ice when a player scores a third goal in a game. Detroit fans, by contrast, famously throw octopuses at playoff games.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b18ea-002",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which team do hockey fans nickname the 'Habs'?",
+"options": [
+"Ottawa Senators",
+"Montreal Canadiens",
+"Boston Bruins",
+"Winnipeg Jets"
+],
+"answer": 1,
+"fact": "The nickname comes from 'les Habitants', an old term for French settlers in Quebec. Montreal has won 24 Stanley Cups, the most of any club.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b18ea-003",
+"category": "sports",
+"difficulty": "easy",
+"question": "As of 2026, Sidney Crosby, from Cole Harbour, Nova Scotia, has spent his entire NHL career with which team?",
+"options": [
+"Toronto Maple Leafs",
+"Montreal Canadiens",
+"Pittsburgh Penguins",
+"Edmonton Oilers"
+],
+"answer": 2,
+"fact": "The Penguins picked him first overall in the 2005 draft, and he has been their captain since 2007.",
+"year": 2026,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b18ea-004",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which flashy-suited commentator was a Hockey Night in Canada fixture for decades, with his segment 'Coach's Corner'?",
+"options": [
+"Ron MacLean",
+"Bob Cole",
+"Howie Meeker",
+"Don Cherry"
+],
+"answer": 3,
+"fact": "Cherry joined Hockey Night in Canada in 1980, and Coach's Corner ran until 2019. His co-host in later years was Ron MacLean.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b18ea-005",
+"category": "sports",
+"difficulty": "easy",
+"question": "In Canada, what is a casual pickup game of hockey on a pond or outdoor rink called?",
+"options": [
+"Shinny",
+"Scrimmage-ball",
+"Pond puck",
+"Rinkball"
+],
+"answer": 0,
+"fact": "No refs, no goalies required: shinny is played with whatever sticks, nets and skaters show up, and goal posts are often just boots or snowbanks.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b18ea-006",
+"category": "sports",
+"difficulty": "easy",
+"question": "What do NHL players famously stop doing during the Stanley Cup playoffs, as a superstition?",
+"options": [
+"Cutting their hair",
+"Shaving",
+"Washing their jerseys",
+"Talking to reporters"
+],
+"answer": 1,
+"fact": "The 'playoff beard' tradition is often credited to the New York Islanders during their 1980s dynasty.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b18ea-007",
+"category": "sports",
+"difficulty": "easy",
+"question": "When an opposing player is sent to the penalty box, the other team gets what?",
+"options": [
+"A free kick",
+"A shootout",
+"A power play",
+"A face-off in the corner"
+],
+"answer": 2,
+"fact": "With one more skater on the ice, the team on the power play has a big scoring chance until the penalty ends or they score (for a minor penalty).",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b18ea-008",
+"category": "sports",
+"difficulty": "easy",
+"question": "Tim Hortons founder Tim Horton was also a star NHL defenceman, best known for playing with which team?",
+"options": [
+"Montreal Canadiens",
+"Boston Bruins",
+"Detroit Red Wings",
+"Toronto Maple Leafs"
+],
+"answer": 3,
+"fact": "Horton won four Stanley Cups with the Leafs in the 1960s, and opened his first doughnut shop in Hamilton, Ontario in 1964.",
+"year": 1964,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b18ea-009",
+"category": "sports",
+"difficulty": "easy",
+"question": "Wayne Gretzky's most famous quote says you miss what percentage of the shots you don't take?",
+"options": [
+"100%",
+"50%",
+"90%",
+"75%"
+],
+"answer": 0,
+"fact": "The line is one of hockey's most-quoted bits of motivation and shows up on countless posters and locker-room walls.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"hockey"
+]
+},
+{
+"id": "b18ea-010",
+"category": "sports",
+"difficulty": "easy",
+"question": "In April 2025, Alex Ovechkin broke Wayne Gretzky's NHL career goals record while playing for which team?",
+"options": [
+"Edmonton Oilers",
+"Washington Capitals",
+"Pittsburgh Penguins",
+"Boston Bruins"
+],
+"answer": 1,
+"fact": "He scored his 895th goal on April 6, 2025 against the New York Islanders, passing Gretzky's 894, in his 1,487th game, the same number Gretzky played.",
+"year": 2025,
+"sub": null,
+"canada": false,
+"topics": [
+"hockey"
+]
+},
+{
+"id": "b18ea-011",
+"category": "sports",
+"difficulty": "easy",
+"question": "In soccer, which rule stops an attacker from waiting behind the last defender for a long pass?",
+"options": [
+"Handball",
+"Advantage",
+"Offside",
+"Obstruction"
+],
+"answer": 2,
+"fact": "A player is offside if they are nearer the opponent's goal line than the ball and the second-last defender when the ball is played to them, with some exceptions such as goal kicks and throw-ins.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b18ea-012",
+"category": "sports",
+"difficulty": "easy",
+"question": "Mohamed Salah, who starred for Liverpool in the late 2010s and 2020s, is from which country?",
+"options": [
+"Morocco",
+"Nigeria",
+"Algeria",
+"Egypt"
+],
+"answer": 3,
+"fact": "Nicknamed 'the Egyptian King', Salah is one of the Premier League's all-time great scorers and Egypt's biggest sporting hero.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b18ea-013",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which 2002 film about a British-Indian teenage girl who dreams of playing pro soccer is named after a famous player?",
+"options": [
+"Bend It Like Beckham",
+"Kick It Like Pelé",
+"Score It Like Zidane",
+"Shoot Like Becks"
+],
+"answer": 0,
+"fact": "Starring Parminder Nagra and Keira Knightley, the film is named for David Beckham, famed for his curling free kicks.",
+"year": 2002,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b18ea-014",
+"category": "sports",
+"difficulty": "easy",
+"question": "How often is the men's FIFA World Cup held?",
+"options": [
+"Every two years",
+"Every four years",
+"Every three years",
+"Every five years"
+],
+"answer": 1,
+"fact": "It has been held every four years since 1930, with breaks only for World War II (1942 and 1946 were skipped).",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b18ea-017",
+"category": "sports",
+"difficulty": "easy",
+"question": "In most league competitions, how many points does a team get for a soccer win?",
+"options": [
+"3",
+"2",
+"1",
+"5"
+],
+"answer": 0,
+"fact": "Most leagues give 3 for a win, 1 for a draw and 0 for a loss. Many leagues once gave only 2 for a win before switching to 3.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+]
+},
+{
+"id": "b18ea-018",
+"category": "sports",
+"difficulty": "medium",
+"question": "As of 2026, which Canadian legend holds the record for most international goals by any soccer player, men or women?",
+"options": [
+"Alphonso Davies",
+"Christine Sinclair",
+"Jonathan David",
+"Diana Matheson"
+],
+"answer": 1,
+"fact": "Sinclair, from Burnaby, B.C., scored 190 goals for Canada before retiring from international play in 2023. She passed American Abby Wambach's total of 184 in 2020.",
+"year": 2026,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"soccer"
+]
+},
+{
+"id": "b18ea-019",
+"category": "sports",
+"difficulty": "medium",
+"question": "At the Olympic opening ceremony, which country's team always enters the stadium first in the Parade of Nations?",
+"options": [
+"The host country",
+"Canada",
+"Greece",
+"United States"
+],
+"answer": 2,
+"fact": "Greece leads out the parade as the birthplace of the Olympics. The host country marches in last.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b18ea-020",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which city hosted the first modern Olympic Games, in 1896?",
+"options": [
+"Paris",
+"London",
+"Rome",
+"Athens"
+],
+"answer": 3,
+"fact": "The Games were revived by Frenchman Pierre de Coubertin and began in Athens, where the marathon was also introduced, as a nod to ancient Greece.",
+"year": 1896,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b18ea-021",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which city will host the 2028 Summer Olympics?",
+"options": [
+"Los Angeles",
+"Brisbane",
+"Paris",
+"Tokyo"
+],
+"answer": 0,
+"fact": "It will be the third time LA has hosted, after 1932 and 1984. Brisbane gets the 2032 Games.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b18ea-022",
+"category": "sports",
+"difficulty": "easy",
+"question": "As of the 2024 Paris Games, which country has won the most Summer Olympic medals of all time?",
+"options": [
+"China",
+"United States",
+"Great Britain",
+"Soviet Union"
+],
+"answer": 1,
+"fact": "The US also led the overall medal table at Paris 2024 with 126 medals, its eighth straight Summer Games on top.",
+"year": 2024,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b18ea-023",
+"category": "sports",
+"difficulty": "medium",
+"question": "Olympic gold medals are made mostly of which metal, with only a thin coating of gold?",
+"options": [
+"Bronze",
+"Platinum",
+"Silver",
+"Copper"
+],
+"answer": 2,
+"fact": "IOC rules require gold medals to be at least 92.5% silver, with at least 6 grams of gold plating.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b18ea-024",
+"category": "sports",
+"difficulty": "medium",
+"question": "At the 1988 Seoul Olympics, which Canadian sprinter won the 100 m but was stripped of his gold after a positive drug test?",
+"options": [
+"Donovan Bailey",
+"Bruny Surin",
+"Gary Reed",
+"Ben Johnson"
+],
+"answer": 3,
+"fact": "Johnson was born in Jamaica and moved to the Toronto area as a teen. He was disqualified three days after the race, after testing positive for a steroid.",
+"year": 1988,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"olympics"
+]
+},
+{
+"id": "b18ea-025",
+"category": "sports",
+"difficulty": "medium",
+"question": "How is the Olympic flame traditionally lit before each Games?",
+"options": [
+"With the sun's rays and a curved mirror",
+"With a lighter",
+"From a lightning strike",
+"From a hearth in Athens"
+],
+"answer": 0,
+"fact": "At ancient Olympia, an actress playing a priestess focuses the sun's rays with a parabolic mirror. If it's cloudy, a backup flame lit at the rehearsal is used.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b18ea-026",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which event did Dick Fosbury revolutionize at the 1968 Olympics by going over the bar backward?",
+"options": [
+"Pole vault",
+"High jump",
+"Long jump",
+"Hurdles"
+],
+"answer": 1,
+"fact": "Fosbury won gold in Mexico City with his technique, now called the 'Fosbury Flop'. Nearly all elite high jumpers use it today.",
+"year": 1968,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b18ea-027",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What is the original default player character in Minecraft called?",
+"options": [
+"Alex",
+"Herobrine",
+"Steve",
+"Mario"
+],
+"answer": 2,
+"fact": "Steve has been in the game since its earliest versions. Alex was added in 2014 as a second default skin. Herobrine is a fan legend, not a playable character.",
+"year": null,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b18ea-028",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the Super Mario games, collecting 100 of what typically earns you an extra life?",
+"options": [
+"Mushrooms",
+"Stars",
+"Flowers",
+"Coins"
+],
+"answer": 3,
+"fact": "Gold coins are scattered all over the levels. Collecting enough in most Mario games gives an extra life.",
+"year": null,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b18ea-029",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the Pokémon anime, which Pokémon is Ash Ketchum's famous partner?",
+"options": [
+"Pikachu",
+"Charmander",
+"Squirtle",
+"Eevee"
+],
+"answer": 0,
+"fact": "Pikachu, an Electric-type, famously refuses to stay in its Poké Ball. In the anime, Ash got Pikachu as his starter.",
+"year": null,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b18ea-030",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Most Legend of Zelda games are set in which kingdom?",
+"options": [
+"Mushroom Kingdom",
+"Hyrule",
+"Termina",
+"Azeroth"
+],
+"answer": 1,
+"fact": "Hyrule is the setting of most Zelda games and home to Princess Zelda and the Triforce.",
+"year": null,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b18ea-031",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Fortnite, what do you win when you are the last player or squad standing?",
+"options": [
+"A Chicken Dinner",
+"A Golden Crown",
+"A Victory Royale",
+"A Battle Pass"
+],
+"answer": 2,
+"fact": "The words 'Victory Royale' appear on screen when you win. 'Winner winner chicken dinner' belongs to rival PUBG.",
+"year": null,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b18ea-032",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Sonic the Hedgehog, what do you collect to protect yourself from damage?",
+"options": [
+"Coins",
+"Gems",
+"Mushrooms",
+"Gold rings"
+],
+"answer": 3,
+"fact": "If Sonic is hit while holding rings, he scatters them and can grab some back. If he has none, he loses a life.",
+"year": null,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b18ea-033",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Mario Kart, which item, officially called the Spiny Shell, is famous for hitting whoever is in first place?",
+"options": [
+"The Blue Shell",
+"The Red Shell",
+"The Banana Peel",
+"The Bullet Bill"
+],
+"answer": 0,
+"fact": "The Spiny Shell, nicknamed the blue shell, debuted in Mario Kart 64 (1996). It chases down the racer in first place and explodes.",
+"year": null,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b18ea-036",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Disney's first full-length animated film, Snow White lives with how many dwarfs?",
+"options": [
+"5",
+"6",
+"9",
+"7"
+],
+"answer": 3,
+"fact": "The dwarfs are Doc, Grumpy, Happy, Sleepy, Bashful, Sneezy and Dopey. The film came out in 1937.",
+"year": 1937,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b18ea-037",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Disney's Aladdin, how many wishes does the Genie grant?",
+"options": [
+"3",
+"1",
+"2",
+"5"
+],
+"answer": 0,
+"fact": "The Genie also lays out rules, such as no bringing people back from the dead and no making anyone fall in love.",
+"year": null,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b18ea-038",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In The Little Mermaid, what does Ariel give to Ursula in exchange for legs?",
+"options": [
+"Her tail only",
+"Her voice",
+"Her crown",
+"Her necklace"
+],
+"answer": 1,
+"fact": "Ursula keeps Ariel's voice in a shell. Ariel has three days to get a kiss from Prince Eric.",
+"year": null,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b18ea-039",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Disney's Beauty and the Beast, what enchanted flower counts down the time before the curse becomes permanent?",
+"options": [
+"A tulip",
+"A lily",
+"A rose",
+"A daisy"
+],
+"answer": 2,
+"fact": "The Enchantress left it in the Beast's castle; he has until the last petal falls to learn to love and be loved.",
+"year": null,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b18eb-001",
+"category": "history",
+"difficulty": "easy",
+"question": "Ancient Egyptians made a paper-like writing material from the stems of which Nile plant?",
+"options": [
+"Papyrus",
+"Bamboo",
+"Palm leaves",
+"Cotton"
+],
+"answer": 0,
+"fact": "Strips of papyrus were pressed together and dried into sheets. The word 'paper' actually comes from 'papyrus'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b18eb-002",
+"category": "history",
+"difficulty": "easy",
+"question": "Ancient Egyptian mummies were wrapped in long strips of which fabric?",
+"options": [
+"Silk",
+"Wool",
+"Linen",
+"Cotton"
+],
+"answer": 2,
+"fact": "Egyptians wrapped bodies in linen, made from flax, after drying them with natron salt. Mummies often had many layers of it.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b18eb-003",
+"category": "history",
+"difficulty": "easy",
+"question": "Ancient Egyptians so revered which household animal that the goddess Bastet was shown with its head?",
+"options": [
+"Dogs",
+"Falcons",
+"Cats",
+"Cobras"
+],
+"answer": 2,
+"fact": "Cats were so valued that harming one was a serious offence, and many were mummified. Bastet was a protector of the home.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b18eb-005",
+"category": "history",
+"difficulty": "easy",
+"question": "In Roman numerals, which letter stands for 100?",
+"options": [
+"M",
+"C",
+"L",
+"D"
+],
+"answer": 1,
+"fact": "C comes from the Latin 'centum', meaning hundred, the same root as 'century' and 'cent'. M is 1,000, D is 500 and L is 50.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b18eb-007",
+"category": "history",
+"difficulty": "easy",
+"question": "French, Spanish, Italian and Portuguese all descend mainly from which ancient language?",
+"options": [
+"Latin",
+"Greek",
+"Etruscan",
+"Phoenician"
+],
+"answer": 0,
+"fact": "These 'Romance' languages grew out of the everyday Latin spoken across the Roman Empire. Romanian does too.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b18eb-008",
+"category": "history",
+"difficulty": "easy",
+"question": "In the old saying, 'all roads lead to' which ancient city?",
+"options": [
+"Athens",
+"Rome",
+"Alexandria",
+"Carthage"
+],
+"answer": 1,
+"fact": "The Romans built tens of thousands of kilometres of stone-paved roads linking their empire to the capital. Many modern routes still follow them.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b18eb-009",
+"category": "history",
+"difficulty": "medium",
+"question": "In the original ancient Olympic Games, male athletes famously competed wearing what?",
+"options": [
+"Nothing at all",
+"Bronze armour",
+"Leather sandals only",
+"Linen tunics"
+],
+"answer": 0,
+"fact": "The Greek word 'gymnos' means naked, and it gives us the word 'gymnasium'. Athletes also covered themselves in olive oil.",
+"year": -776,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world",
+"olympics"
+]
+},
+{
+"id": "b18eb-011",
+"category": "history",
+"difficulty": "easy",
+"question": "The popular claim that the Great Wall of China can be seen from the Moon is what, according to astronauts?",
+"options": [
+"True in winter only",
+"A myth: it's far too narrow",
+"True at night only",
+"True with binoculars only"
+],
+"answer": 1,
+"fact": "NASA says it is certainly not visible from the Moon and is very hard to spot even from low orbit. China's first astronaut, Yang Liwei, said he couldn't see it in 2003.",
+"year": 2003,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b18eb-012",
+"category": "history",
+"difficulty": "medium",
+"question": "The ancient Maya city of Tikal, whose temples appear in the first Star Wars film, is in which country?",
+"options": [
+"Guatemala",
+"Honduras",
+"Peru",
+"Costa Rica"
+],
+"answer": 0,
+"fact": "Tikal's rainforest temples stood in for the rebel base on Yavin 4 in 1977's Star Wars. The Maya built it into one of their largest cities.",
+"year": 1977,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b18eb-013",
+"category": "geography",
+"difficulty": "easy",
+"question": "The famous roof shells of the Sydney Opera House are often compared to what?",
+"options": [
+"Wedding cakes",
+"Wings",
+"Tents",
+"Sails"
+],
+"answer": 3,
+"fact": "The roof is covered in over a million glossy tiles. Designer Jørn Utzon is said to have worked out the shell geometry with an orange peel.",
+"year": 1973,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b18eb-014",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Golden Gate Bridge is painted a shade known as what?",
+"options": [
+"Golden yellow",
+"International orange",
+"Fire-engine red",
+"Rust brown"
+],
+"answer": 1,
+"fact": "Despite the name, the bridge isn't gold. The colour was picked partly because it stands out in the area's thick fog.",
+"year": 1937,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b18eb-015",
+"category": "geography",
+"difficulty": "easy",
+"question": "Niagara Falls lies on the river that connects which two Great Lakes?",
+"options": [
+"Huron and Superior",
+"Erie and Ontario",
+"Superior and Michigan",
+"Huron and Erie"
+],
+"answer": 1,
+"fact": "The Niagara River carries water from Lake Erie over the falls and on into Lake Ontario. Horseshoe Falls is the biggest of the three waterfalls and straddles the border.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"landmarks"
+]
+},
+{
+"id": "b18eb-016",
+"category": "geography",
+"difficulty": "medium",
+"question": "Stonehenge is famously lined up with the sunrise on which day of the year?",
+"options": [
+"The summer solstice",
+"The spring equinox",
+"Halloween",
+"New Year's Day"
+],
+"answer": 0,
+"fact": "On the longest day of the year, the Sun rises over the Heel Stone and shines into the centre of the monument. Thousands gather there to watch.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b18eb-017",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Taj Mahal is famous for its gleaming white walls made of what?",
+"options": [
+"Limestone",
+"Sandstone",
+"Marble",
+"Plaster"
+],
+"answer": 2,
+"fact": "Its white marble came from quarries hundreds of kilometres away. The stone looks pink at dawn and dazzling white at midday.",
+"year": 1653,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b18eb-018",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Eiffel Tower is built mainly from what material?",
+"options": [
+"Steel",
+"Cast bronze",
+"Aluminium",
+"Wrought iron"
+],
+"answer": 3,
+"fact": "It's made of about 18,000 pieces of puddled iron, not steel as many assume. It gets repainted roughly every seven years.",
+"year": 1889,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b18eb-019",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which famous Paris landmark stands at the top of the Champs-Élysées and honours soldiers who fought for France?",
+"options": [
+"Arc de Triomphe",
+"Pont Neuf",
+"Sacré-Cœur",
+"Place de la Concorde"
+],
+"answer": 0,
+"fact": "Napoleon ordered it built in 1806 after his victory at Austerlitz. The Tomb of the Unknown Soldier lies beneath it.",
+"year": 1836,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b18eb-020",
+"category": "geography",
+"difficulty": "easy",
+"question": "The London Eye, a giant Ferris wheel, stands on the banks of which river?",
+"options": [
+"The Seine",
+"The Tyne",
+"The Thames",
+"The Severn"
+],
+"answer": 2,
+"fact": "It opened in 2000 as the 'Millennium Wheel' and was the world's tallest Ferris wheel at the time. A full rotation takes about 30 minutes.",
+"year": 2000,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b18eb-021",
+"category": "geography",
+"difficulty": "medium",
+"question": "The famous Hollywood Sign originally spelled out what?",
+"options": [
+"Hollywood Hills",
+"Hollywoodland",
+"Hollywood Studios",
+"Hollywood Dream"
+],
+"answer": 1,
+"fact": "It went up in 1923 to advertise a housing development. The last four letters were removed in 1949.",
+"year": 1923,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b18eb-022",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which animal do visitors to Machu Picchu most often see wandering among the ruins?",
+"options": [
+"Llamas",
+"Camels",
+"Goats",
+"Wild horses"
+],
+"answer": 0,
+"fact": "Llamas graze on the terraces and are a favourite photo subject. The Inca used them to carry loads through the Andes.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"landmarks"
+]
+},
+{
+"id": "b18eb-024",
+"category": "science",
+"difficulty": "easy",
+"question": "Which planet is nicknamed the Red Planet?",
+"options": [
+"Jupiter",
+"Mercury",
+"Venus",
+"Mars"
+],
+"answer": 3,
+"fact": "Its surface is covered in iron-rich dust that has rusted. That's what gives it its reddish colour.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b18eb-025",
+"category": "science",
+"difficulty": "easy",
+"question": "The Moon takes about how long to go through all its phases, from one full Moon to the next?",
+"options": [
+"About a week",
+"About 3 months",
+"About a month",
+"About a year"
+],
+"answer": 2,
+"fact": "The cycle takes roughly 29.5 days, which is where the word 'month' comes from. Phases come from our changing view of its sunlit half.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b18eb-026",
+"category": "science",
+"difficulty": "easy",
+"question": "A solar eclipse happens when which object passes between Earth and the Sun?",
+"options": [
+"Venus",
+"A planet's shadow",
+"A giant asteroid",
+"The Moon"
+],
+"answer": 3,
+"fact": "During a total eclipse the Moon blocks the Sun's face and the sky goes dark in the daytime. The Sun is about 400 times wider than the Moon but also about 400 times farther away.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b18eb-027",
+"category": "science",
+"difficulty": "medium",
+"question": "Which star, found at the end of the Little Dipper's handle, is known as the North Star?",
+"options": [
+"Sirius",
+"Betelgeuse",
+"Polaris",
+"Vega"
+],
+"answer": 2,
+"fact": "Polaris sits almost directly above Earth's North Pole, so it barely moves while other stars wheel around it. Sailors have used it to navigate for centuries.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b18eb-028",
+"category": "science",
+"difficulty": "easy",
+"question": "What does the 'S' in NASA stand for?",
+"options": [
+"Space",
+"Satellite",
+"Science",
+"Shuttle"
+],
+"answer": 0,
+"fact": "NASA is the National Aeronautics and Space Administration, created in 1958. It later ran the Apollo and Space Shuttle programs.",
+"year": 1958,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b18eb-029",
+"category": "science",
+"difficulty": "easy",
+"question": "Which planet is the largest in our solar system?",
+"options": [
+"Saturn",
+"Neptune",
+"Jupiter",
+"Earth"
+],
+"answer": 2,
+"fact": "More than 1,300 Earths could fit inside it. It's a gas giant with no solid surface to stand on.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b18eb-031",
+"category": "science",
+"difficulty": "medium",
+"question": "Astronauts on the International Space Station float because they are what?",
+"options": [
+"Beyond Earth's gravity",
+"In a vacuum with no gravity",
+"Cancelled out by the Moon's pull",
+"In constant free fall around Earth"
+],
+"answer": 3,
+"fact": "Gravity at the station's height is still about 90% of what it is on the ground. The crew and station are simply falling around Earth together.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b18eb-032",
+"category": "arts",
+"difficulty": "easy",
+"question": "What magical item lets Harry Potter become invisible, passed down from his father?",
+"options": [
+"The Marauder's Map",
+"The Sorting Hat",
+"The Time-Turner",
+"The Invisibility Cloak"
+],
+"answer": 3,
+"fact": "Harry gets it anonymously as a Christmas present in his first year. It helps him sneak around Hogwarts after dark.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter"
+]
+},
+{
+"id": "b18eb-033",
+"category": "arts",
+"difficulty": "easy",
+"question": "At Hogwarts, which talking object announces which house each new student belongs in?",
+"options": [
+"The Goblet of Fire",
+"The Sorting Hat",
+"The Mirror of Erised",
+"The Philosopher's Stone"
+],
+"answer": 1,
+"fact": "The battered old hat sings a new song every year before placing students. It once considered putting Harry in a different house.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter"
+]
+},
+{
+"id": "b18eb-034",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which spell makes objects levitate, as Hermione showed Ron in their first-year Charms class?",
+"options": [
+"Alohomora",
+"Accio",
+"Lumos",
+"Wingardium Leviosa"
+],
+"answer": 3,
+"fact": "Hermione corrects Ron to say 'Wing-GAR-dium Levi-OH-sa', not 'Levio-SAR'. Ron later uses the spell to knock out a mountain troll.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter"
+]
+},
+{
+"id": "b18eb-035",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which Hogwarts house has green and silver colours and a snake as its emblem?",
+"options": [
+"Slytherin",
+"Ravenclaw",
+"Hufflepuff",
+"Gryffindor"
+],
+"answer": 0,
+"fact": "Draco Malfoy and Lord Voldemort were both sorted into it. Its founder could speak to snakes.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter"
+]
+},
+{
+"id": "b18eb-036",
+"category": "arts",
+"difficulty": "easy",
+"question": "What name is given to the dark objects in which Voldemort hid fragments of his soul?",
+"options": [
+"Hallows",
+"Portkeys",
+"Remembralls",
+"Horcruxes"
+],
+"answer": 3,
+"fact": "Destroying them is what Harry, Ron and Hermione set out to do in the final book. A cursed diary was one.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter"
+]
+},
+{
+"id": "b18eb-037",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which village, the only entirely non-Muggle settlement in Britain, do Hogwarts students visit on weekend trips?",
+"options": [
+"Godric's Hollow",
+"Hogsmeade",
+"Little Whinging",
+"Diagon Alley"
+],
+"answer": 1,
+"fact": "Students stock up on sweets at Honeydukes and drink butterbeer at the Three Broomsticks. Third years and up could go with permission slips.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter"
+]
+},
+{
+"id": "b18eb-038",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the name of the street where Harry lives with his aunt and uncle in the first book?",
+"options": [
+"Privet Drive",
+"Grimmauld Place",
+"Spinner's End",
+"Hogsmeade Road"
+],
+"answer": 0,
+"fact": "Harry slept in the cupboard under the stairs at number four, in the suburb of Little Whinging, Surrey. His Hogwarts letters arrive there by the hundreds.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"harry potter"
+]
+},
+{
+"id": "b18eb-039",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the films, Harry's famous forehead scar has what shape?",
+"options": [
+"A star",
+"A crescent moon",
+"A cross",
+"A lightning bolt"
+],
+"answer": 3,
+"fact": "He got it as a baby when Voldemort's killing curse rebounded. It twinges whenever Voldemort is close.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
+"id": "b18eb-040",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the Harry Potter films, what colour is the steam engine of the Hogwarts Express?",
+"options": [
+"Forest green",
+"Black",
+"Navy blue",
+"Scarlet red"
+],
+"answer": 3,
+"fact": "The film train was a real steam locomotive, GWR 5972 Olton Hall, repainted crimson for the role. Great Western engines traditionally ran in green.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"harry potter",
+"movies"
+]
+},
+{
 "id": "b1ent-001",
 "category": "entertainment",
 "difficulty": "medium",
