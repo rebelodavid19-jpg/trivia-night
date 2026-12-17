@@ -66,10 +66,10 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 .msg p{color:var(--mute);max-width:36ch;margin:0 auto 18px}
 .msg .stack{max-width:340px;margin:0 auto}
 </style>
-<script src="qrcode.js?v=f6950377bd"></script>
-<script>window.PN_VERSION="f6950377bd";</script>
-<script src="mqtt.min.js?v=f6950377bd"></script>
-<script src="pn-live.js?v=f6950377bd"></script>
+<script src="qrcode.js?v=55238577cf"></script>
+<script>window.PN_VERSION="55238577cf";</script>
+<script src="mqtt.min.js?v=55238577cf"></script>
+<script src="pn-live.js?v=55238577cf"></script>
 <meta name="description" content="Pie Night: trivia on your phones">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pie Night Trivia">
@@ -352,7 +352,7 @@ function cap(n){if(!capP[n])capP[n]=(async()=>{try{const c=window.claude;if(!c||
 
 /* ---------- question bank ---------- */
 async function loadBank(){A.bank=null;A.bankErr=null;paint();
- try{const r=await fetch('questions.json?v=f6950377bd',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d))throw new Error('the file is not a list');
+ try{const r=await fetch('questions.json?v=55238577cf',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d))throw new Error('the file is not a list');
   const seen=new Set();A.bank=d.filter(q=>q&&typeof q.id==='string'&&CAT[q.category]&&DP[q.difficulty]&&typeof q.question==='string'&&q.question.trim()&&Array.isArray(q.options)&&q.options.length===4&&q.options.every(o=>typeof o==='string'&&o.trim())&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4&&!seen.has(q.id)&&seen.add(q.id));
   if(!A.bank.length)throw new Error('no usable questions');
  }catch(e){A.bank=null;A.bankErr=String(e&&e.message||e)}
@@ -380,11 +380,13 @@ function rampT(G){const S=G.S,r=G.round||1;return S.endless?(r<=2?0:r<=4?1:2):Ma
 function catNext(G,keys,w){const sig=keys.slice().sort().map(k=>k+':'+w(k)).join(',');if(G.cbagSig!==sig||!Array.isArray(G.cbag)){G.cbagSig=sig;G.cbag=[]}
  if(!G.cbag.some(k=>keys.includes(k))){const b=[];keys.forEach(k=>{for(let i=0;i<w(k);i++)b.push(k)});G.cbag=shuf(b)}
  const i=G.cbag.findIndex(k=>keys.includes(k));return G.cbag.splice(i,1)[0]}
+/* questions that give each other away never meet in one game (Endless excepted) */
+const clash=(q,seen)=>Array.isArray(q.avoid)&&q.avoid.some(x=>seen.has(x));
 function draw(keep){const G=A.G,S=G.S,seen=new Set(G.seen),inC=k=>A.bank.some(q=>q.category===k);
  let cats=CATS.map(c=>c.k).filter(k=>S.cats[k]>0),none='';
  if(!cats.some(k=>A.bank.some(q=>q.category===k&&fits(S,q)))){none=!cats.length?'':cats.some(inC)?'filt':'empty';cats=CATS.map(c=>c.k).filter(inC)}if(!cats.length)cats=CATS.map(c=>c.k);
  const w=k=>S.cats[k]>0?S.cats[k]:2;let pools=null,note='';
- for(const [iu,id] of [[false,false],[true,false],[true,true]]){const p={};for(const k of cats){const l=A.bank.filter(q=>q.category===k&&fits(S,q)&&(id||dOK(S,q.difficulty))&&!seen.has(q.id)&&(iu||!A.used.has(q.id)));if(l.length)p[k]=l}
+ for(const [iu,id] of [[false,false],[true,false],[true,true]]){const p={};for(const k of cats){const l=A.bank.filter(q=>q.category===k&&fits(S,q)&&(id||dOK(S,q.difficulty))&&!seen.has(q.id)&&(S.endless||!clash(q,seen))&&(iu||!A.used.has(q.id)));if(l.length)p[k]=l}
   if(Object.keys(p).length){pools=p;note=id?'diff':iu?'reshuffle':'';break}}
  if(!pools){G.seen=[];pools={};for(const k of cats){const l=A.bank.filter(q=>q.category===k&&fits(S,q));if(l.length)pools[k]=l}if(!Object.keys(pools).length)CATS.forEach(c=>{const l=A.bank.filter(q=>q.category===c.k);if(l.length)pools[c.k]=l});note='repeat'}
  if(note==='reshuffle'){A.bank.forEach(q=>{if(cats.includes(q.category)&&fits(S,q)&&dOK(S,q.difficulty))A.used.delete(q.id)});toast("You've seen every question in this mix, so it's been reshuffled.")}

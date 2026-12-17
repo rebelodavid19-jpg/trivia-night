@@ -3718,7 +3718,10 @@
 "fact": "Peter first appeared in an illustrated letter Potter sent to a sick five-year-old boy in 1893.",
 "year": 1902,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b5art-036"
+]
 },
 {
 "id": "ezart-022",
@@ -3939,7 +3942,10 @@
 "fact": "The hero Theseus killed it and escaped the maze by following a thread given to him by Ariadne.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b14mil-038"
+]
 },
 {
 "id": "ezart-035",
@@ -6104,6 +6110,9 @@
 "topics": [
 "disney",
 "movies"
+],
+"avoid": [
+"b18ea-035"
 ]
 },
 {
@@ -9410,6 +9419,9 @@
 "canada": false,
 "topics": [
 "music"
+],
+"avoid": [
+"b14mil-016"
 ]
 },
 {
@@ -11385,6 +11397,9 @@
 "year": 2016,
 "sub": "tv",
 "canada": false,
+"avoid": [
+"b16mod-047"
+],
 "topics": [
 "tv"
 ]
@@ -16429,7 +16444,10 @@
 "fact": "Statistics Sweden counted about 267,570 islands, though fewer than 1,000 are inhabited; counting methods vary by country.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b15mil-010"
+]
 },
 {
 "id": "b5geo-054",
@@ -17776,7 +17794,10 @@
 "fact": "Michael Collins also flew on Apollo 11 but stayed in lunar orbit aboard the command module Columbia.",
 "year": 1969,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b11his-022"
+]
 },
 {
 "id": "his-011",
@@ -18132,7 +18153,10 @@
 "fact": "Alan Turing was among thousands who worked there, and the operation stayed secret for decades.",
 "year": 1939,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b4ww2-001"
+]
 },
 {
 "id": "his-031",
@@ -18777,6 +18801,9 @@
 "year": 79,
 "sub": null,
 "canada": false,
+"avoid": [
+"b5geo-045"
+],
 "topics": [
 "ancient world"
 ]
@@ -21661,6 +21688,9 @@
 "canada": false,
 "topics": [
 "royalty"
+],
+"avoid": [
+"b15mil-028"
 ]
 },
 {
@@ -22211,6 +22241,9 @@
 "year": -51,
 "sub": null,
 "canada": false,
+"avoid": [
+"b18eb-004"
+],
 "topics": [
 "ancient world"
 ]
@@ -22231,6 +22264,9 @@
 "year": -44,
 "sub": null,
 "canada": false,
+"avoid": [
+"b18eb-006"
+],
 "topics": [
 "ancient world"
 ]
@@ -22441,7 +22477,10 @@
 "fact": "Two of them, Anne Boleyn and Catherine Howard, were beheaded.",
 "year": 1509,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b5art-007"
+]
 },
 {
 "id": "ezhis-017",
@@ -24251,6 +24290,9 @@
 "canada": false,
 "topics": [
 "video games"
+],
+"avoid": [
+"b18ea-034"
 ]
 },
 {
@@ -24325,6 +24367,9 @@
 "canada": false,
 "topics": [
 "ancient world"
+],
+"avoid": [
+"b18eb-006"
 ]
 },
 {
@@ -28563,6 +28608,9 @@
 "canada": false,
 "topics": [
 "music"
+],
+"avoid": [
+"b15mil-010"
 ]
 },
 {
@@ -32426,6 +32474,9 @@
 "year": 1991,
 "sub": "music",
 "canada": false,
+"avoid": [
+"b14mil-024"
+],
 "topics": [
 "music"
 ]
@@ -34718,6 +34769,533 @@
 "canada": false,
 "topics": [
 "harry potter"
+]
+},
+{
+"id": "b11geo-023",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital of Mexico?",
+"options": [
+"Cancún",
+"Mexico City",
+"Guadalajara",
+"Monterrey"
+],
+"answer": 1,
+"fact": "Mexico City sits high in a mountain valley, more than 2,000 metres above sea level.",
+"year": null,
+"sub": null,
+"canada": false,
+"avoid": [
+"b10yr-001"
+]
+},
+{
+"id": "b11his-022",
+"category": "history",
+"difficulty": "easy",
+"question": "Who was the first person to set foot on the Moon?",
+"options": [
+"John Glenn",
+"Yuri Gagarin",
+"Alan Shepard",
+"Neil Armstrong"
+],
+"answer": 3,
+"fact": "He stepped out of the lunar module Eagle and spoke of 'one small step for man'.",
+"year": 1969,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+],
+"avoid": [
+"b4spa-011",
+"his-010"
+]
+},
+{
+"id": "b12pz-019",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which player scored a hat-trick in the 2022 World Cup final but still finished on the losing side?",
+"options": [
+"Kylian Mbappe",
+"Julian Alvarez",
+"Olivier Giroud",
+"Antoine Griezmann"
+],
+"answer": 0,
+"fact": "Argentina beat France on penalties after a 3-3 draw.",
+"year": 2022,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+],
+"avoid": [
+"b5spo-013"
+]
+},
+{
+"id": "b14mil-016",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Spice Girl was nicknamed 'Posh Spice'?",
+"options": [
+"Melanie Brown",
+"Victoria Beckham",
+"Emma Bunton",
+"Melanie Chisholm"
+],
+"answer": 1,
+"fact": "She was Victoria Adams before marrying footballer David Beckham in 1999.",
+"year": 1996,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+],
+"avoid": [
+"b3ent-010"
+]
+},
+{
+"id": "b14mil-024",
+"category": "history",
+"difficulty": "easy",
+"question": "Whose portrait appears on the US one-dollar bill?",
+"options": [
+"Abraham Lincoln",
+"Benjamin Franklin",
+"Thomas Jefferson",
+"George Washington"
+],
+"answer": 3,
+"fact": "Lincoln is on the $5, Franklin on the $100 and Jefferson on the rarely seen $2.",
+"year": null,
+"sub": null,
+"canada": false,
+"avoid": [
+"pr-033"
+]
+},
+{
+"id": "b14mil-038",
+"category": "arts",
+"difficulty": "medium",
+"question": "In Greek myth, which hero killed the Minotaur in the Labyrinth?",
+"options": [
+"Perseus",
+"Theseus",
+"Heracles",
+"Odysseus"
+],
+"answer": 1,
+"fact": "Theseus found his way out of the maze using a ball of thread given to him by Ariadne.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"mythology"
+],
+"avoid": [
+"ezart-034"
+]
+},
+{
+"id": "b15mil-010",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the capital of Sweden?",
+"options": [
+"Copenhagen",
+"Oslo",
+"Helsinki",
+"Stockholm"
+],
+"answer": 3,
+"fact": "Stockholm is spread across 14 islands where Lake Malaren meets the Baltic Sea.",
+"year": null,
+"sub": null,
+"canada": false,
+"avoid": [
+"b5geo-052",
+"b5spo-010",
+"b8mus-022"
+]
+},
+{
+"id": "b15mil-028",
+"category": "history",
+"difficulty": "medium",
+"question": "Which Scottish queen was executed in 1587 on the orders of her cousin, Elizabeth I?",
+"options": [
+"Mary, Queen of Scots",
+"Lady Jane Grey",
+"Anne Boleyn",
+"Catherine of Aragon"
+],
+"answer": 0,
+"fact": "She had been held captive in England for nearly 19 years before her execution.",
+"year": 1587,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+],
+"avoid": [
+"b5his-041"
+]
+},
+{
+"id": "b16mod-047",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Stranger Things, which breakfast food is Eleven always craving?",
+"options": [
+"Pop-Tarts",
+"Pancakes",
+"Eggo waffles",
+"Cinnamon rolls"
+],
+"answer": 2,
+"fact": "The Netflix hit premiered in July 2016, turning Eleven's craving into a signature trait.",
+"year": 2016,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+],
+"avoid": [
+"ezent-020"
+]
+},
+{
+"id": "b18ea-015",
+"category": "sports",
+"difficulty": "medium",
+"question": "Anfield, where fans sing 'You'll Never Walk Alone' before kickoff, is the home of which English club?",
+"options": [
+"Manchester United",
+"Chelsea",
+"Liverpool",
+"Everton"
+],
+"answer": 2,
+"fact": "The song became the club's anthem in the 1960s, and the famous 'This Is Anfield' sign hangs in the tunnel.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+],
+"avoid": [
+"b1spo-005",
+"b1spo-007"
+]
+},
+{
+"id": "b18ea-016",
+"category": "sports",
+"difficulty": "easy",
+"question": "The huge Spanish rivalry between Real Madrid and Barcelona is known by what nickname?",
+"options": [
+"El Derbi",
+"La Liga Final",
+"El Gran Partido",
+"El Clásico"
+],
+"answer": 3,
+"fact": "'El Clásico' means 'the classic' in Spanish, and it is one of the most-watched club matches in the world.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer"
+],
+"avoid": [
+"b1spo-015"
+]
+},
+{
+"id": "b18ea-034",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Tetris, each falling piece is made of how many squares?",
+"options": [
+"3",
+"4",
+"5",
+"6"
+],
+"answer": 1,
+"fact": "The pieces are called tetrominoes, from the Greek 'tetra' for four.",
+"year": null,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+],
+"avoid": [
+"b14mil-020"
+]
+},
+{
+"id": "b18ea-035",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Frozen, which song asks 'Do you want to build a...' what?",
+"options": [
+"Sandcastle",
+"Igloo",
+"Snowman",
+"Snow fort"
+],
+"answer": 2,
+"fact": "Anna sings the song to her sister Elsa, who has shut herself away. It's one of the most memorable songs in the film.",
+"year": null,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+],
+"avoid": [
+"b7dis-003"
+]
+},
+{
+"id": "b18eb-004",
+"category": "history",
+"difficulty": "medium",
+"question": "Cleopatra lived closer in time to the 1969 Moon landing than to the building of which wonder?",
+"options": [
+"The Colosseum",
+"The Great Pyramid of Giza",
+"The Parthenon",
+"The Hanging Gardens"
+],
+"answer": 1,
+"fact": "The Great Pyramid was built around 2560 BC, roughly 2,500 years before Cleopatra died in 30 BC. The Moon landing came about 2,000 years after her.",
+"year": -30,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world",
+"space"
+],
+"avoid": [
+"ezhis-003"
+]
+},
+{
+"id": "b18eb-006",
+"category": "history",
+"difficulty": "easy",
+"question": "Which month is named after Julius Caesar?",
+"options": [
+"March",
+"August",
+"July",
+"June"
+],
+"answer": 2,
+"fact": "The Roman Senate renamed the month Quintilis 'Julius' after Caesar's death in 44 BC. The next month, August, was later named for his heir.",
+"year": -44,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+],
+"avoid": [
+"b14mil-025",
+"ezhis-004"
+]
+},
+{
+"id": "b4ww2-001",
+"category": "history",
+"difficulty": "medium",
+"question": "Which British mathematician led the Bletchley Park team that cracked German naval Enigma?",
+"options": [
+"Tommy Flowers",
+"Alan Turing",
+"Charles Babbage",
+"Stephen Hawking"
+],
+"answer": 1,
+"fact": "Turing's Hut 8 work helped the Allies track U-boats in the Atlantic.",
+"year": 1941,
+"sub": null,
+"canada": false,
+"topics": [
+"world war ii"
+],
+"avoid": [
+"his-030"
+]
+},
+{
+"id": "b5art-007",
+"category": "arts",
+"difficulty": "medium",
+"question": "The pop-powered musical 'Six' gives each queen her own song. Who are these six women?",
+"options": [
+"The queens of Scotland",
+"Queen Victoria's ladies-in-waiting",
+"The daughters of Elizabeth I",
+"The wives of Henry VIII"
+],
+"answer": 3,
+"fact": "Creators Toby Marlow and Lucy Moss wrote it while studying at Cambridge University.",
+"year": 2017,
+"sub": null,
+"canada": false,
+"topics": [
+"musicals",
+"royalty"
+],
+"avoid": [
+"ezhis-016"
+]
+},
+{
+"id": "b5art-036",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Beatrix Potter's tale, whose vegetable garden does Peter Rabbit sneak into?",
+"options": [
+"Mr. Brown's",
+"Farmer Giles's",
+"Mr. Tod's",
+"Mr. McGregor's"
+],
+"answer": 3,
+"fact": "The story began as a picture letter to a sick child in 1893.",
+"year": 1902,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+],
+"avoid": [
+"ezart-021"
+]
+},
+{
+"id": "b5geo-045",
+"category": "geography",
+"difficulty": "easy",
+"question": "Mount Vesuvius looms over the Bay of which Italian city?",
+"options": [
+"Palermo",
+"Venice",
+"Naples",
+"Genoa"
+],
+"answer": 2,
+"fact": "Its most recent eruption was in 1944.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+],
+"avoid": [
+"his2-009"
+]
+},
+{
+"id": "b5geo-066",
+"category": "geography",
+"difficulty": "easy",
+"question": "Emperor penguins, the largest penguins, breed on the ice of which continent?",
+"options": [
+"Australia",
+"South America",
+"Africa",
+"Antarctica"
+],
+"answer": 3,
+"fact": "Males keep the single egg warm on their feet through the Antarctic winter.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+],
+"avoid": [
+"b5sci-010"
+]
+},
+{
+"id": "b5geo-069",
+"category": "geography",
+"difficulty": "easy",
+"question": "The elusive snow leopard prowls the high mountains of which continent?",
+"options": [
+"Africa",
+"South America",
+"Asia",
+"Europe"
+],
+"answer": 2,
+"fact": "Its range stretches across the mountains of Central and South Asia, including the Himalayas.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+],
+"avoid": [
+"b5sci-018"
+]
+},
+{
+"id": "b5his-056",
+"category": "history",
+"difficulty": "easy",
+"question": "Which 1940 battle saw RAF fighter pilots defend Britain against the German Luftwaffe?",
+"options": [
+"The Battle of the Bulge",
+"The Blitz",
+"Operation Sea Lion",
+"The Battle of Britain"
+],
+"answer": 3,
+"fact": "Winston Churchill praised the pilots in August 1940, saying never was so much owed by so many to so few.",
+"year": 1940,
+"sub": null,
+"canada": false,
+"topics": [
+"world war ii"
+],
+"avoid": [
+"b4ww2-012"
+]
+},
+{
+"id": "b5his-070",
+"category": "history",
+"difficulty": "medium",
+"question": "In 1996, Dolly the sheep became the first mammal cloned from an adult cell. In which country was she born?",
+"options": [
+"England",
+"Scotland",
+"United States",
+"Australia"
+],
+"answer": 1,
+"fact": "She was created at the Roslin Institute near Edinburgh and lived to age six.",
+"year": 1996,
+"sub": null,
+"canada": false,
+"avoid": [
+"ezsci-026"
 ]
 },
 {
@@ -37093,6 +37671,9 @@
 "canada": false,
 "topics": [
 "animals"
+],
+"avoid": [
+"b5geo-066"
 ]
 },
 {
@@ -37253,6 +37834,9 @@
 "canada": false,
 "topics": [
 "animals"
+],
+"avoid": [
+"b5geo-069"
 ]
 },
 {
@@ -38697,6 +39281,9 @@
 "year": 1996,
 "sub": null,
 "canada": false,
+"avoid": [
+"b5his-070"
+],
 "topics": [
 "animals"
 ]
@@ -40465,6 +41052,9 @@
 "canada": false,
 "topics": [
 "space"
+],
+"avoid": [
+"b11his-022"
 ]
 },
 {
@@ -41194,7 +41784,10 @@
 "fact": "Liverpool band Gerry and the Pacemakers took it to No. 1 in the UK in 1963, and fans on Anfield's Kop adopted it.",
 "year": 1945,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b18ea-015"
+]
 },
 {
 "id": "b1spo-006",
@@ -41231,7 +41824,10 @@
 "fact": "Landlord John Houlding founded Liverpool to fill his empty stadium, while Everton moved across Stanley Park to Goodison Park.",
 "year": 1892,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b18ea-015"
+]
 },
 {
 "id": "b1spo-008",
@@ -41386,6 +41982,9 @@
 "year": 2002,
 "sub": null,
 "canada": false,
+"avoid": [
+"b18ea-016"
+],
 "topics": [
 "soccer"
 ]
@@ -42775,6 +43374,9 @@
 "canada",
 "olympics",
 "soccer"
+],
+"avoid": [
+"b15mil-010"
 ]
 },
 {
@@ -42835,6 +43437,9 @@
 "canada": false,
 "topics": [
 "soccer"
+],
+"avoid": [
+"b12pz-019"
 ]
 },
 {
@@ -46060,6 +46665,9 @@
 "canada": false,
 "topics": [
 "world war ii"
+],
+"avoid": [
+"b5his-056"
 ]
 },
 {
@@ -46142,6 +46750,9 @@
 "topics": [
 "landmarks",
 "soccer"
+],
+"avoid": [
+"b11geo-023"
 ]
 },
 {
