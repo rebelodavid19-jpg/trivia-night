@@ -13652,6 +13652,566 @@
 "canada": false
 },
 {
+"id": "b22fr-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "Oslo is the capital of which country?",
+"options": [
+"Norway",
+"Sweden",
+"Denmark",
+"Finland"
+],
+"answer": 0,
+"fact": "Oslo sits at the head of the Oslofjord and hosts the Nobel Peace Prize ceremony every December.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b22fr-002",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which South Pacific island nation is famous for luxury resorts and a bottled water brand?",
+"options": [
+"Fiji",
+"Maldives",
+"Jamaica",
+"Mauritius"
+],
+"answer": 0,
+"fact": "Fiji is made up of more than 300 islands, and its greeting is a cheerful 'Bula!'",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b22fr-003",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which Central American country, famous for rainforests and the saying 'pura vida', abolished its army in 1948?",
+"options": [
+"Panama",
+"Costa Rica",
+"Guatemala",
+"Honduras"
+],
+"answer": 1,
+"fact": "Costa Rica scrapped its military in 1948 and is known for eco-tourism and biodiversity.",
+"year": 1948,
+"sub": null,
+"canada": false
+},
+{
+"id": "b22fr-004",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which Japanese city was the imperial capital for over a thousand years before Tokyo took over?",
+"options": [
+"Osaka",
+"Kyoto",
+"Nagoya",
+"Hiroshima"
+],
+"answer": 1,
+"fact": "Kyoto was Japan's capital from 794 until 1868 and is famous for its thousands of temples and shrines.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b22fr-006",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actor plays secret agent Ethan Hunt in the Mission: Impossible films?",
+"options": [
+"Matt Damon",
+"Brad Pitt",
+"Keanu Reeves",
+"Tom Cruise"
+],
+"answer": 3,
+"fact": "The first film arrived in 1996 and was based on a 1960s TV series.",
+"year": 1996,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b22fr-007",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "HBO's drama Succession follows a scheming media-empire family with which surname?",
+"options": [
+"Murdoch",
+"Pryce",
+"Roy",
+"Sterling"
+],
+"answer": 2,
+"fact": "The show ran four seasons, from 2018 to 2023.",
+"year": 2018,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b22fr-008",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which British pop star released the 2020 album 'Future Nostalgia'?",
+"options": [
+"Ellie Goulding",
+"Charli XCX",
+"Rita Ora",
+"Dua Lipa"
+],
+"answer": 3,
+"fact": "The album includes the hit 'Levitating' and won the 2021 Grammy for Best Pop Vocal Album.",
+"year": 2020,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b22fr-009",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which company launched the original PlayStation in Japan in 1994?",
+"options": [
+"Sega",
+"Nintendo",
+"Sony",
+"Atari"
+],
+"answer": 2,
+"fact": "Sony entered the console market after a planned partnership with Nintendo fell apart.",
+"year": 1994,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b22fr-010",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Who has hosted the reality competition RuPaul's Drag Race since it premiered in 2009?",
+"options": [
+"Michelle Visage",
+"Tyra Banks",
+"Ellen DeGeneres",
+"RuPaul"
+],
+"answer": 3,
+"fact": "Contestants compete to be named 'America's Next Drag Superstar'.",
+"year": 2009,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b22fr-011",
+"category": "history",
+"difficulty": "easy",
+"question": "Catherine the Great, who expanded the empire in the 1700s, ruled which country?",
+"options": [
+"Austria",
+"Russia",
+"Prussia",
+"Sweden"
+],
+"answer": 1,
+"fact": "She reigned from 1762 to 1796 and was actually born a German princess.",
+"year": 1762,
+"sub": null,
+"canada": false,
+"topics": [
+"royalty"
+]
+},
+{
+"id": "b22fr-012",
+"category": "history",
+"difficulty": "medium",
+"question": "In 1534, which French explorer planted a cross at Gaspé and claimed the land for France?",
+"options": [
+"Jacques Cartier",
+"John Cabot",
+"Samuel de Champlain",
+"Henry Hudson"
+],
+"answer": 0,
+"fact": "Cartier's roughly 30-foot cross at Gaspé bore the words 'Long Live the King of France' and upset the local Iroquoian chief.",
+"year": 1534,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"explorers"
+],
+"avoid": [
+"b5his-025"
+]
+},
+{
+"id": "b22fr-013",
+"category": "history",
+"difficulty": "medium",
+"question": "The Bronze Age is named after an alloy of copper and which other metal?",
+"options": [
+"Zinc",
+"Lead",
+"Iron",
+"Tin"
+],
+"answer": 3,
+"fact": "Mixing in tin makes copper much harder; brass, by contrast, is copper plus zinc.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b22fr-014",
+"category": "history",
+"difficulty": "easy",
+"question": "The 'Roaring Twenties', famed for flappers, jazz clubs and Prohibition, refers to which decade?",
+"options": [
+"The 1920s",
+"The 1900s",
+"The 1930s",
+"The 1940s"
+],
+"answer": 0,
+"fact": "The party ended with the 1929 stock market crash, which led into the Great Depression.",
+"year": 1920,
+"sub": null,
+"canada": false
+},
+{
+"id": "b22fr-015",
+"category": "history",
+"difficulty": "medium",
+"question": "Which English sea captain sailed around the world in the Golden Hind in the late 1500s?",
+"options": [
+"Francis Drake",
+"Walter Raleigh",
+"James Cook",
+"John Hawkins"
+],
+"answer": 0,
+"fact": "Drake's voyage lasted from 1577 to 1580, and Queen Elizabeth I knighted him aboard the ship.",
+"year": 1577,
+"sub": null,
+"canada": false,
+"topics": [
+"explorers"
+]
+},
+{
+"id": "b22fr-016",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which author wrote the Goosebumps series of kids' horror books?",
+"options": [
+"Stephen King",
+"Roald Dahl",
+"Lemony Snicket",
+"R.L. Stine"
+],
+"answer": 3,
+"fact": "The first book, Welcome to Dead House, came out in 1992.",
+"year": 1992,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b22fr-017",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which author and illustrator created the Captain Underpants series and later Dog Man?",
+"options": [
+"Jeff Kinney",
+"Dav Pilkey",
+"Mo Willems",
+"Dr. Seuss"
+],
+"answer": 1,
+"fact": "The first Captain Underpants book came out in 1997.",
+"year": 1997,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b22fr-018",
+"category": "arts",
+"difficulty": "medium",
+"question": "A limerick is a humorous poem with how many lines?",
+"options": [
+"Five",
+"Four",
+"Three",
+"Six"
+],
+"answer": 0,
+"fact": "Edward Lear popularized the form with his 1846 'Book of Nonsense'.",
+"year": 1846,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b22fr-019",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who wrote the 1851 novel Moby-Dick?",
+"options": [
+"Nathaniel Hawthorne",
+"Herman Melville",
+"Mark Twain",
+"Edgar Allan Poe"
+],
+"answer": 1,
+"fact": "Melville dedicated the book to his friend Hawthorne, and it opens with the line 'Call me Ishmael.'",
+"year": 1851,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b22fr-020",
+"category": "arts",
+"difficulty": "medium",
+"question": "In Dante's Inferno, which ancient Roman poet guides Dante through Hell?",
+"options": [
+"Homer",
+"Ovid",
+"Horace",
+"Virgil"
+],
+"answer": 3,
+"fact": "Virgil, author of the Aeneid, leads Dante through Hell and Purgatory before Beatrice takes over.",
+"year": 1320,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b22fr-021",
+"category": "science",
+"difficulty": "easy",
+"question": "Pythagoras's famous theorem describes the sides of which type of triangle?",
+"options": [
+"Equilateral triangle",
+"Isosceles triangle",
+"Scalene triangle",
+"Right-angled triangle"
+],
+"answer": 3,
+"fact": "It states that a squared plus b squared equals c squared, where c is the longest side.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b22fr-022",
+"category": "science",
+"difficulty": "easy",
+"question": "Ivan Pavlov's famous experiments on conditioned reflexes involved which animal?",
+"options": [
+"Rats",
+"Dogs",
+"Pigeons",
+"Monkeys"
+],
+"answer": 1,
+"fact": "Pavlov won the 1904 Nobel Prize in Physiology or Medicine for his work on digestion; his famous conditioned-reflex experiments grew out of it.",
+"year": 1904,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b22fr-023",
+"category": "science",
+"difficulty": "medium",
+"question": "Which particle in an atom's nucleus has no electric charge?",
+"options": [
+"Proton",
+"Electron",
+"Neutron",
+"Ion"
+],
+"answer": 2,
+"fact": "Neutrons were discovered by James Chadwick in 1932.",
+"year": 1932,
+"sub": null,
+"canada": false
+},
+{
+"id": "b22fr-024",
+"category": "science",
+"difficulty": "medium",
+"question": "On which temperature scale does zero mean absolute zero, the coldest possible temperature?",
+"options": [
+"Kelvin",
+"Fahrenheit",
+"Celsius",
+"Rømer"
+],
+"answer": 0,
+"fact": "Zero kelvin is about minus 273.15 degrees Celsius.",
+"year": null,
+"sub": null,
+"canada": false,
+"avoid": [
+"b15mil-049"
+]
+},
+{
+"id": "b22fr-025",
+"category": "science",
+"difficulty": "hard",
+"question": "Which 19th-century scientist discovered electromagnetic induction in 1831?",
+"options": [
+"Michael Faraday",
+"Thomas Edison",
+"Nikola Tesla",
+"Alessandro Volta"
+],
+"answer": 0,
+"fact": "Faraday's discovery underlies electric generators and transformers.",
+"year": 1831,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b22fr-026",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the party game Charades, what are players not allowed to do while acting out a clue?",
+"options": [
+"Move",
+"Point",
+"Speak",
+"Stand"
+],
+"answer": 2,
+"fact": "Players use only gestures and mime to get their team to guess a title or phrase.",
+"year": null,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b22fr-027",
+"category": "sports",
+"difficulty": "easy",
+"question": "Gelato, the dense and creamy frozen dessert, comes from which country?",
+"options": [
+"France",
+"Italy",
+"Greece",
+"Spain"
+],
+"answer": 1,
+"fact": "Gelato is churned slower than ice cream, so it holds less air and is denser.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b22fr-028",
+"category": "sports",
+"difficulty": "medium",
+"question": "Shaquille O'Neal won three straight NBA championships from 2000 to 2002 with which team?",
+"options": [
+"Orlando Magic",
+"Miami Heat",
+"Los Angeles Lakers",
+"Chicago Bulls"
+],
+"answer": 2,
+"fact": "He teamed with Kobe Bryant on the Lakers' three-peat; he later won a fourth title with the Heat in 2006.",
+"year": 2000,
+"sub": null,
+"canada": false,
+"topics": [
+"basketball"
+]
+},
+{
+"id": "b22fr-029",
+"category": "sports",
+"difficulty": "medium",
+"question": "Pancake Day is the popular name for which day, right before Lent begins?",
+"options": [
+"Ash Wednesday",
+"Shrove Tuesday",
+"Good Friday",
+"Palm Sunday"
+],
+"answer": 1,
+"fact": "The day is also known as Mardi Gras, French for 'Fat Tuesday'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b22fr-030",
+"category": "sports",
+"difficulty": "medium",
+"question": "Floyd Mayweather beat Conor McGregor in 2017, which was still his last professional fight as of 2026. What was his unbeaten pro record?",
+"options": [
+"47-0",
+"49-0",
+"50-0",
+"52-0"
+],
+"answer": 2,
+"fact": "Mayweather retired with a perfect record, one win past Rocky Marciano's famous 49-0; his later bouts have been exhibitions.",
+"year": 2017,
+"sub": null,
+"canada": false
+},
+{
 "id": "geo-001",
 "category": "geography",
 "difficulty": "medium",
@@ -23275,6 +23835,9 @@
 "topics": [
 "canada",
 "explorers"
+],
+"avoid": [
+"b22fr-012"
 ]
 },
 {
@@ -27677,7 +28240,10 @@
 "fact": "It is 0 on the Kelvin scale. The figure -459 is the Fahrenheit equivalent.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b22fr-024"
+]
 },
 {
 "id": "b15mil-050",
