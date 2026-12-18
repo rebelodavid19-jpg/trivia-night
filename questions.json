@@ -7032,6 +7032,9 @@
 "canada": false,
 "topics": [
 "olympics"
+],
+"avoid": [
+"b21a-030"
 ]
 },
 {
@@ -8105,6 +8108,1257 @@
 "topics": [
 "harry potter",
 "movies"
+]
+},
+{
+"id": "b21b-001",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Teletubby is purple and always carries a red bag?",
+"options": [
+"Po",
+"Dipsy",
+"Tinky Winky",
+"Laa-Laa"
+],
+"answer": 2,
+"fact": "Po is the red one; Dipsy is green and Laa-Laa is yellow.",
+"year": 1997,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b21b-002",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What accidental ingredient, added to sugar, spice and everything nice, creates The Powerpuff Girls?",
+"options": [
+"Chemical X",
+"Compound Z",
+"Element Y",
+"Formula 7"
+],
+"answer": 0,
+"fact": "Professor Utonium spills it into his mixture, creating Blossom, Bubbles and Buttercup.",
+"year": 1998,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b21b-003",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which pair of fairy godparents grants Timmy Turner's wishes in The Fairly OddParents?",
+"options": [
+"Flora and Fauna",
+"Jorgen and Vicky",
+"Timmy and Tootie",
+"Cosmo and Wanda"
+],
+"answer": 3,
+"fact": "Cosmo and Wanda also have a baby, Poof, later in the series.",
+"year": 2001,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b21b-004",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "The gritty crime drama Peaky Blinders is set in which English city?",
+"options": [
+"Liverpool",
+"Birmingham",
+"Manchester",
+"London"
+],
+"answer": 1,
+"fact": "The show follows the Shelby family gang in Birmingham after the First World War.",
+"year": 2013,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b21b-005",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "How are the title characters of the animated sitcom Rick and Morty related?",
+"options": [
+"Father and son",
+"Uncle and nephew",
+"Grandfather and grandson",
+"Older and younger brothers"
+],
+"answer": 2,
+"fact": "Morty is Rick Sanchez's grandson, tagging along on interdimensional adventures.",
+"year": 2013,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b21b-006",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "The CBC sitcom Kim's Convenience follows a Korean-Canadian family running a corner store in which city?",
+"options": [
+"Montreal",
+"Vancouver",
+"Ottawa",
+"Toronto"
+],
+"answer": 3,
+"fact": "The show began as a play by Ins Choi and is set in Toronto's Moss Park area.",
+"year": 2016,
+"sub": "tv",
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
+},
+{
+"id": "b21b-007",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What is SpongeBob SquarePants' job at the Krusty Krab?",
+"options": [
+"Cashier",
+"Fry cook",
+"Dishwasher",
+"Delivery driver"
+],
+"answer": 1,
+"fact": "Squidward is the grumpy cashier, while Mr. Krabs owns the restaurant.",
+"year": 1999,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b21b-008",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "How many fingers does Homer Simpson have on each hand?",
+"options": [
+"Four",
+"Three",
+"Five",
+"Six"
+],
+"answer": 0,
+"fact": "Nearly every Simpsons character has four fingers per hand.",
+"year": 1989,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b21b-009",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "When a player is voted out of Survivor, host Jeff Probst snuffs what?",
+"options": [
+"Their flag",
+"Their buff",
+"Their campfire",
+"Their torch"
+],
+"answer": 3,
+"fact": "He then says, 'The tribe has spoken.'",
+"year": 2000,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+],
+"avoid": [
+"pop-026"
+]
+},
+{
+"id": "b21b-010",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Family Guy character is the evil-genius baby with a football-shaped head?",
+"options": [
+"Stewie",
+"Chris",
+"Brian",
+"Quagmire"
+],
+"answer": 0,
+"fact": "Stewie Griffin is the youngest Griffin and is known for his posh British accent.",
+"year": 1999,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b21b-011",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which cold, treeless biome sits on ground that stays frozen all year, called permafrost?",
+"options": [
+"Tundra",
+"Taiga",
+"Steppe",
+"Savanna"
+],
+"answer": 0,
+"fact": "Arctic tundra stretches across northern Canada, Alaska and Russia.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b21b-012",
+"category": "science",
+"difficulty": "easy",
+"question": "After time growing up at sea, Pacific salmon swim upstream to spawn in what place?",
+"options": [
+"The nearest bay",
+"The stream where they hatched",
+"The open ocean",
+"A lake of their choice"
+],
+"answer": 1,
+"fact": "They navigate partly by smell and often die after spawning.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
+"id": "b21b-013",
+"category": "geography",
+"difficulty": "easy",
+"question": "Heavy monsoon rains arrive each summer in which part of the world?",
+"options": [
+"Scandinavia",
+"Patagonia",
+"South Asia",
+"Central Sahara"
+],
+"answer": 2,
+"fact": "The word 'monsoon' refers to a seasonal shift in winds that brings the rains.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b21b-014",
+"category": "geography",
+"difficulty": "easy",
+"question": "In a rainforest, what is the dense leafy 'roof' formed by the treetops called?",
+"options": [
+"Understory",
+"Forest floor",
+"Thicket",
+"Canopy"
+],
+"answer": 3,
+"fact": "Much of a rainforest's wildlife lives up in the canopy.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b21b-015",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which mountain is the highest in Africa?",
+"options": [
+"Mount Kenya",
+"Mount Kilimanjaro",
+"Table Mountain",
+"Mount Toubkal"
+],
+"answer": 1,
+"fact": "Kilimanjaro in Tanzania rises about 5,895 metres.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b21b-016",
+"category": "science",
+"difficulty": "easy",
+"question": "'Leaves of three, let it be' is an old rhyme warning hikers about which plant?",
+"options": [
+"Poison ivy",
+"Stinging nettle",
+"Giant hogweed",
+"Wild mint"
+],
+"answer": 0,
+"fact": "Poison ivy's oil causes an itchy rash on many people who touch it.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b21b-017",
+"category": "science",
+"difficulty": "easy",
+"question": "When it's summer in Toronto, what season is it in Sydney, Australia?",
+"options": [
+"Summer",
+"Spring",
+"Winter",
+"Autumn"
+],
+"answer": 2,
+"fact": "Seasons are reversed between the northern and southern hemispheres.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b21b-018",
+"category": "geography",
+"difficulty": "easy",
+"question": "What do you call a fertile spot in a desert where water lets palm trees grow?",
+"options": [
+"Mirage",
+"Dune",
+"Mesa",
+"Oasis"
+],
+"answer": 3,
+"fact": "A mirage, by contrast, is an optical illusion that only looks like water.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b21b-019",
+"category": "science",
+"difficulty": "easy",
+"question": "Although they look like rocks or plants, the tiny creatures that build coral reefs are actually what?",
+"options": [
+"Plants",
+"Minerals",
+"Animals",
+"Algae"
+],
+"answer": 2,
+"fact": "Coral polyps are related to jellyfish and sea anemones.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
+"id": "b21b-020",
+"category": "science",
+"difficulty": "easy",
+"question": "Which familiar Canadian bird flies south in a V formation each autumn?",
+"options": [
+"Common loon",
+"Canada goose",
+"Blue jay",
+"Great horned owl"
+],
+"answer": 1,
+"fact": "Flying in a V helps the birds save energy on long migrations.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"animals",
+"canada",
+"nature"
+]
+},
+{
+"id": "b21b-021",
+"category": "geography",
+"difficulty": "easy",
+"question": "Tradition says tossing a coin into Rome's Trevi Fountain means what?",
+"options": [
+"You'll return to Rome",
+"You'll win the lottery",
+"You'll never be hungry",
+"You'll learn Italian"
+],
+"answer": 0,
+"fact": "Visitors throw in coins, which are collected daily and given to charity.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b21b-022",
+"category": "geography",
+"difficulty": "easy",
+"question": "In the original 1933 film, King Kong climbs which New York skyscraper?",
+"options": [
+"Chrysler Building",
+"Empire State Building",
+"Flatiron Building",
+"Woolworth Building"
+],
+"answer": 1,
+"fact": "The Empire State Building had opened just two years earlier, in 1931.",
+"year": 1933,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b21b-023",
+"category": "geography",
+"difficulty": "easy",
+"question": "Legend says that if the ravens ever leave the Tower of London, what will happen?",
+"options": [
+"The Thames will flood",
+"The monarch will fall ill",
+"The tower will burn",
+"The kingdom will fall"
+],
+"answer": 3,
+"fact": "The Tower keeps ravens cared for by an official Ravenmaster, though the legend itself is likely a later story.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b21b-024",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Brooklyn Bridge, linking Brooklyn and Manhattan, spans which river?",
+"options": [
+"Hudson River",
+"East River",
+"Harlem River",
+"Delaware River"
+],
+"answer": 1,
+"fact": "It opened in 1883 and was then the longest suspension bridge in the world.",
+"year": 1883,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b21b-025",
+"category": "geography",
+"difficulty": "easy",
+"question": "The Liberty Bell, famous for its big crack, is on display in which US city?",
+"options": [
+"Boston",
+"Washington, D.C.",
+"New York City",
+"Philadelphia"
+],
+"answer": 3,
+"fact": "Cast in London in 1752, it cracked soon after arriving and was recast in Philadelphia; it became a symbol of American independence.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b21b-026",
+"category": "geography",
+"difficulty": "easy",
+"question": "Each winter, Ottawa's Rideau Canal becomes what?",
+"options": [
+"A giant skating rink",
+"A snowmobile highway",
+"A ski-jump hill",
+"A frozen night market"
+],
+"answer": 0,
+"fact": "Its 7.8 km Skateway is recognized by Guinness as the largest naturally frozen rink.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"landmarks"
+]
+},
+{
+"id": "b21b-027",
+"category": "geography",
+"difficulty": "medium",
+"question": "Toronto's Casa Loma castle was built in the early 1900s as the private home of whom?",
+"options": [
+"A British duke",
+"A wealthy financier",
+"A fur trader",
+"A Catholic bishop"
+],
+"answer": 1,
+"fact": "Sir Henry Pellatt built it from 1911 to 1914, with 98 rooms.",
+"year": 1914,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"landmarks"
+]
+},
+{
+"id": "b21b-028",
+"category": "geography",
+"difficulty": "easy",
+"question": "What shape is the Washington Monument in Washington, D.C.?",
+"options": [
+"Pyramid",
+"Dome",
+"Obelisk",
+"Spire"
+],
+"answer": 2,
+"fact": "The stone obelisk honours George Washington and stands on the National Mall.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b21b-029",
+"category": "geography",
+"difficulty": "easy",
+"question": "Paris's famous Moulin Rouge cabaret is topped with a giant red what?",
+"options": [
+"Clock",
+"Dome",
+"Eiffel replica",
+"Windmill"
+],
+"answer": 3,
+"fact": "'Moulin Rouge' means 'Red Mill' in French; the cabaret opened in 1889.",
+"year": 1889,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b21b-030",
+"category": "geography",
+"difficulty": "easy",
+"question": "What gives the Pentagon, the US Defense Department headquarters, its name?",
+"options": [
+"Its five-sided shape",
+"Its five-star generals",
+"The five military branches",
+"Its five founders"
+],
+"answer": 0,
+"fact": "It sits in Arlington, Virginia, across the Potomac from Washington, D.C.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b21a-001",
+"category": "sports",
+"difficulty": "easy",
+"question": "Brazilian superstar Neymar has spent his whole international career playing for which national team?",
+"options": [
+"Brazil",
+"Argentina",
+"Portugal",
+"Spain"
+],
+"answer": 0,
+"fact": "Neymar has played for Brazil since 2010 and passed Pelé as the country's all-time top men's scorer in September 2023 (79 goals to Pelé's 77 by FIFA's count).",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b21a-002",
+"category": "sports",
+"difficulty": "easy",
+"question": "Lionel Messi wears which famous number on his Argentina shirt?",
+"options": [
+"7",
+"9",
+"11",
+"10"
+],
+"answer": 3,
+"fact": "Messi wears the No. 10 shirt Diego Maradona made famous, and he lifted the World Cup in it in 2022.",
+"year": 2022,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+],
+"avoid": [
+"b3spo-007"
+]
+},
+{
+"id": "b21a-003",
+"category": "sports",
+"difficulty": "easy",
+"question": "As of December 2026, which of these superstars has never won a men's World Cup?",
+"options": [
+"Lionel Messi",
+"Pelé",
+"Cristiano Ronaldo",
+"Kylian Mbappé"
+],
+"answer": 2,
+"fact": "Ronaldo became the first player to score at six World Cups (2006 to 2026), but he has never lifted the trophy with Portugal. Spain won in 2026.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b21a-004",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which Cristiano Ronaldo goal celebration, a jump, spin and shout, has fans yelling the same word back at him?",
+"options": [
+"\"Goal!\"",
+"\"Siuuu!\"",
+"\"Olé!\"",
+"\"Vamos!\""
+],
+"answer": 1,
+"fact": "The 'Siuuu' jump became his trademark and is copied by fans and kids all over the world.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b21a-005",
+"category": "sports",
+"difficulty": "easy",
+"question": "David Beckham, famous for bending free kicks, captained which country's national team?",
+"options": [
+"Scotland",
+"England",
+"Spain",
+"The United States"
+],
+"answer": 1,
+"fact": "Beckham captained England from 2000 to 2006, including at the 2002 and 2006 World Cups.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b21a-006",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which country's national team is nicknamed 'La Roja', meaning 'The Red One'?",
+"options": [
+"Spain",
+"Portugal",
+"Mexico",
+"Belgium"
+],
+"answer": 0,
+"fact": "La Roja are named for their red shirts and won the men's World Cup in 2010.",
+"year": 2010,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+],
+"avoid": [
+"spo2-020"
+]
+},
+{
+"id": "b21a-007",
+"category": "sports",
+"difficulty": "medium",
+"question": "The golden FIFA World Cup trophy shows two figures holding up what?",
+"options": [
+"A football",
+"A laurel wreath",
+"A torch",
+"The Earth"
+],
+"answer": 3,
+"fact": "The 18-carat gold trophy, first awarded in 1974, is topped by a globe held up by two athletes.",
+"year": 1974,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+],
+"avoid": [
+"b20wc-005"
+]
+},
+{
+"id": "b21a-008",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Somali-Canadian artist's 'Wavin' Flag' became the unofficial anthem of the 2010 World Cup?",
+"options": [
+"Drake",
+"Akon",
+"K'naan",
+"Shaggy"
+],
+"answer": 2,
+"fact": "Coca-Cola picked K'naan's 2009 song as its tournament anthem, and a celebrity remix followed.",
+"year": 2010,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music",
+"world cup"
+]
+},
+{
+"id": "b21a-009",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which BTS singer performed the song 'Dreamers' at the opening ceremony of the 2022 World Cup in Qatar?",
+"options": [
+"V",
+"Psy",
+"Jung Kook",
+"G-Dragon"
+],
+"answer": 2,
+"fact": "Jung Kook performed 'Dreamers' with Qatari singer Fahad Al Kubaisi on 20 November 2022.",
+"year": 2022,
+"sub": "music",
+"canada": false,
+"topics": [
+"music",
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b21a-010",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which song, with the chorus 'It's coming home', became England fans' football anthem?",
+"options": [
+"Wonderwall",
+"Three Lions",
+"Sweet Caroline",
+"Land of Hope and Glory"
+],
+"answer": 1,
+"fact": "'Three Lions' by Baddiel, Skinner and the Lightning Seeds was written for Euro 96 and returns every big tournament.",
+"year": 1996,
+"sub": "music",
+"canada": false,
+"topics": [
+"music",
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b21a-011",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country hosted the 2018 World Cup, the first one held in Eastern Europe?",
+"options": [
+"Russia",
+"Brazil",
+"Germany",
+"Qatar"
+],
+"answer": 0,
+"fact": "Russia hosted in 11 cities, with the final played at Luzhniki Stadium in Moscow.",
+"year": 2018,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+],
+"avoid": [
+"b20wc-007"
+]
+},
+{
+"id": "b21a-012",
+"category": "sports",
+"difficulty": "easy",
+"question": "In soccer, what does a player get after being shown two yellow cards in the same match?",
+"options": [
+"A warning only",
+"A penalty kick for the other team",
+"A one-game fine",
+"A red card and a dismissal"
+],
+"answer": 3,
+"fact": "A second yellow becomes a red card, so the player is sent off and the team plays a man down.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b21a-013",
+"category": "sports",
+"difficulty": "easy",
+"question": "In a World Cup knockout match tied after 90 minutes, how much extra time is played?",
+"options": [
+"10 minutes",
+"15 minutes",
+"45 minutes",
+"30 minutes"
+],
+"answer": 3,
+"fact": "Extra time is two 15-minute halves. If still level, the game goes to a penalty shootout.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b21a-014",
+"category": "sports",
+"difficulty": "easy",
+"question": "If a World Cup knockout game is still level after extra time, how is the winner decided?",
+"options": [
+"A coin toss",
+"A replay the next day",
+"A penalty shootout",
+"Sudden-death golden goal"
+],
+"answer": 2,
+"fact": "The first World Cup shootout was West Germany v France in the 1982 semi-final.",
+"year": 1982,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+],
+"avoid": [
+"b3spo-007",
+"b5spo-010"
+]
+},
+{
+"id": "b21a-015",
+"category": "sports",
+"difficulty": "easy",
+"question": "What is it called when a player accidentally kicks the ball into their own team's net?",
+"options": [
+"A back pass",
+"An own goal",
+"A reverse penalty",
+"A turnover"
+],
+"answer": 1,
+"fact": "The goal is credited to the opposing team, and the player who put it in doesn't get credit as the scorer.",
+"year": 1994,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b21a-016",
+"category": "sports",
+"difficulty": "easy",
+"question": "In which tournament did Alphonso Davies score Canada's first men's World Cup goal?",
+"options": [
+"2022 in Qatar",
+"1986 in Mexico",
+"2014 in Brazil",
+"2018 in Russia"
+],
+"answer": 0,
+"fact": "Davies headed in against Croatia in November 2022, just over a minute in. Canada had scored none in 1986.",
+"year": 2022,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"soccer",
+"world cup"
+],
+"avoid": [
+"b20wc-024"
+]
+},
+{
+"id": "b21a-017",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which country made history in 2022 by becoming the first African team to reach a World Cup semi-final?",
+"options": [
+"Morocco",
+"Senegal",
+"Nigeria",
+"Cameroon"
+],
+"answer": 0,
+"fact": "The Atlas Lions beat Spain and Portugal before losing to France in the semi-final.",
+"year": 2022,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b21a-019",
+"category": "sports",
+"difficulty": "medium",
+"question": "At the 2019 Women's World Cup, how did Alex Morgan celebrate her semi-final goal against England?",
+"options": [
+"With a cartwheel",
+"By taking a selfie",
+"By pretending to sip tea",
+"By doing a backflip"
+],
+"answer": 2,
+"fact": "She scored on her 30th birthday in a 2-1 US win, and the tea sip went viral.",
+"year": 2019,
+"sub": null,
+"canada": false,
+"topics": [
+"food",
+"soccer",
+"world cup"
+]
+},
+{
+"id": "b21a-020",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which country is the only team to have played in every men's World Cup since 1930?",
+"options": [
+"Germany",
+"Brazil",
+"Italy",
+"Argentina"
+],
+"answer": 1,
+"fact": "Brazil has appeared at every men's World Cup through 2026, winning five titles.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"soccer",
+"world cup"
+],
+"avoid": [
+"b5spo-001"
+]
+},
+{
+"id": "b21a-021",
+"category": "sports",
+"difficulty": "easy",
+"question": "Usain Bolt's famous victory pose copies which weather event?",
+"options": [
+"A raindrop",
+"A lightning bolt",
+"A tornado",
+"A rainbow"
+],
+"answer": 1,
+"fact": "Bolt's 'Lightning Bolt' pose, one arm pointing to the sky, became his signature celebration.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b21a-022",
+"category": "sports",
+"difficulty": "easy",
+"question": "Canada's Tessa Virtue and Scott Moir won Olympic gold in which sport?",
+"options": [
+"Ice dance",
+"Pairs skating",
+"Curling",
+"Synchronized swimming"
+],
+"answer": 0,
+"fact": "They won ice dance gold at Vancouver 2010 and again at PyeongChang 2018.",
+"year": 2018,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"olympics"
+],
+"avoid": [
+"b5spo-038"
+]
+},
+{
+"id": "b21a-023",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which Toronto teen swimmer won four medals at the 2016 Rio Olympics, including gold, at age 16?",
+"options": [
+"Summer McIntosh",
+"Sandrine Mainville",
+"Brittany MacLean",
+"Penny Oleksiak"
+],
+"answer": 3,
+"fact": "She was Canada's youngest Olympic champion and first Canadian with four medals at one Summer Games.",
+"year": 2016,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"olympics"
+]
+},
+{
+"id": "b21a-024",
+"category": "sports",
+"difficulty": "medium",
+"question": "At Vancouver 2010, who won Canada's first Olympic gold medal ever on home soil, in men's moguls skiing?",
+"options": [
+"Jon Montgomery",
+"Joannie Rochette",
+"Alexandre Bilodeau",
+"Sidney Crosby"
+],
+"answer": 2,
+"fact": "Canada had hosted in 1976 and 1988 without winning a home gold, until Bilodeau's run.",
+"year": 2010,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"olympics"
+],
+"avoid": [
+"b5spo-038"
+]
+},
+{
+"id": "b21a-025",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which boxing legend, living with Parkinson's, lit the cauldron at the 1996 Atlanta Olympics?",
+"options": [
+"Mike Tyson",
+"George Foreman",
+"Muhammad Ali",
+"Sugar Ray Leonard"
+],
+"answer": 2,
+"fact": "Ali's shaking hand lighting the flame was one of the most emotional moments in Olympic history.",
+"year": 1996,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b21a-026",
+"category": "sports",
+"difficulty": "easy",
+"question": "How often is each of the Summer and Winter Olympics held?",
+"options": [
+"Every year",
+"Every four years",
+"Every two years",
+"Every six years"
+],
+"answer": 1,
+"fact": "They alternate, so an Olympics of one type or the other happens every two years.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b21a-027",
+"category": "sports",
+"difficulty": "easy",
+"question": "Slalom and downhill are events in which Winter Olympic sport?",
+"options": [
+"Alpine skiing",
+"Snowboarding",
+"Ski jumping",
+"Biathlon"
+],
+"answer": 0,
+"fact": "Alpine skiing also includes super-G and giant slalom, and has been at the Winter Games since 1936.",
+"year": 1936,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b21a-028",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which of these sports is part of the WINTER Olympics?",
+"options": [
+"Rowing",
+"Archery",
+"Rugby sevens",
+"Curling"
+],
+"answer": 3,
+"fact": "Curling dates back to medieval Scotland and is a huge hit in Canada.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b21a-029",
+"category": "sports",
+"difficulty": "easy",
+"question": "What do the five Olympic rings represent?",
+"options": [
+"Five founding nations",
+"Five ancient sports",
+"Five Greek gods",
+"Five continents"
+],
+"answer": 3,
+"fact": "The rings symbolise the union of the five continents (Africa, the Americas, Asia, Europe and Oceania), with the Americas counted as one.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+],
+"avoid": [
+"ezspo-008"
+]
+},
+{
+"id": "b21a-030",
+"category": "sports",
+"difficulty": "medium",
+"question": "At the Olympic Opening Ceremony's Parade of Nations, which team always enters last?",
+"options": [
+"The defending champions",
+"The largest team",
+"The host country",
+"The USA"
+],
+"answer": 2,
+"fact": "Greece enters first as the birthplace of the Games, and the host nation closes the parade.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+],
+"avoid": [
+"b18ea-019"
 ]
 },
 {
@@ -28192,6 +29446,9 @@
 "year": 2000,
 "sub": "tv",
 "canada": false,
+"avoid": [
+"b21b-009"
+],
 "topics": [
 "tv"
 ]
@@ -42118,6 +43375,9 @@
 "year": 2026,
 "sub": null,
 "canada": false,
+"avoid": [
+"b21a-006"
+],
 "topics": [
 "soccer",
 "world cup"
@@ -43613,6 +44873,10 @@
 "topics": [
 "soccer",
 "world cup"
+],
+"avoid": [
+"b21a-002",
+"b21a-014"
 ]
 },
 {
@@ -43815,6 +45079,9 @@
 "canada": false,
 "topics": [
 "soccer"
+],
+"avoid": [
+"b21a-020"
 ]
 },
 {
@@ -44006,7 +45273,8 @@
 "soccer"
 ],
 "avoid": [
-"b15mil-010"
+"b15mil-010",
+"b21a-014"
 ]
 },
 {
@@ -44577,6 +45845,10 @@
 "topics": [
 "canada",
 "olympics"
+],
+"avoid": [
+"b21a-022",
+"b21a-024"
 ]
 },
 {
@@ -45359,6 +46631,9 @@
 "year": null,
 "sub": null,
 "canada": false,
+"avoid": [
+"b21a-029"
+],
 "topics": [
 "olympics"
 ]
@@ -47182,6 +48457,9 @@
 "topics": [
 "soccer",
 "world cup"
+],
+"avoid": [
+"b21a-007"
 ]
 },
 {
@@ -47224,6 +48502,9 @@
 "topics": [
 "soccer",
 "world cup"
+],
+"avoid": [
+"b21a-011"
 ]
 },
 {
@@ -47588,6 +48869,9 @@
 "canada",
 "soccer",
 "world cup"
+],
+"avoid": [
+"b21a-016"
 ]
 },
 {
