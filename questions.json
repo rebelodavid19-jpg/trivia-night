@@ -5132,6 +5132,9 @@
 "year": null,
 "sub": null,
 "canada": true,
+"avoid": [
+"b23ez-003"
+],
 "topics": [
 "canada"
 ]
@@ -6684,6 +6687,598 @@
 "topics": [
 "disney",
 "movies"
+]
+},
+{
+"id": "b23ez-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "Honolulu, home to Waikiki Beach, is the capital of which US state?",
+"options": [
+"Alaska",
+"Florida",
+"Hawaii",
+"California"
+],
+"answer": 2,
+"fact": "Honolulu sits on the island of Oahu.",
+"year": null,
+"sub": null,
+"canada": false,
+"avoid": [
+"b1spo-037",
+"b3geo-016"
+]
+},
+{
+"id": "b23ez-002",
+"category": "geography",
+"difficulty": "easy",
+"question": "Havana, famous for classic 1950s American cars, is the capital of which country?",
+"options": [
+"Jamaica",
+"Cuba",
+"Dominican Republic",
+"Haiti"
+],
+"answer": 1,
+"fact": "Old Havana and its fortifications are a UNESCO World Heritage Site.",
+"year": null,
+"sub": null,
+"canada": false,
+"avoid": [
+"b14mil-029",
+"b15mil-022",
+"his-031"
+]
+},
+{
+"id": "b23ez-003",
+"category": "geography",
+"difficulty": "easy",
+"question": "Algonquin Provincial Park, a favourite canoe-tripping escape for Torontonians, is in which province?",
+"options": [
+"Quebec",
+"Manitoba",
+"British Columbia",
+"Ontario"
+],
+"answer": 3,
+"fact": "The park's lakes and rivers inspired painter Tom Thomson.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"nature"
+],
+"avoid": [
+"art-052"
+]
+},
+{
+"id": "b23ez-004",
+"category": "geography",
+"difficulty": "easy",
+"question": "Bollywood is the nickname of the Hindi-language film industry of which country?",
+"options": [
+"India",
+"Pakistan",
+"Bangladesh",
+"Nepal"
+],
+"answer": 0,
+"fact": "Bollywood movies are known for colourful song-and-dance numbers.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"movies"
+],
+"avoid": [
+"b16mod-005"
+]
+},
+{
+"id": "b23ez-005",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Hoover Dam on the Colorado River sits on the border of Nevada and which other state?",
+"options": [
+"Utah",
+"Arizona",
+"California",
+"New Mexico"
+],
+"answer": 1,
+"fact": "Lake Mead, the reservoir behind the dam, is one of the biggest in the United States.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b23ez-006",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Miss Piggy's on-again, off-again love interest in The Muppets is which character?",
+"options": [
+"Kermit the Frog",
+"Fozzie Bear",
+"Gonzo",
+"Animal"
+],
+"answer": 0,
+"fact": "Jim Henson created Kermit, who first appeared in the 1950s.",
+"year": 1976,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b23ez-007",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the Pokémon games, what do trainers throw to catch wild Pokémon?",
+"options": [
+"Pokédex",
+"Berries",
+"Poké Balls",
+"Potions"
+],
+"answer": 2,
+"fact": "The first Pokémon games launched in Japan in 1996.",
+"year": 1996,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b23ez-008",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In 'The Lord of the Rings', which creature is obsessed with the One Ring and calls it his 'precious'?",
+"options": [
+"Saruman",
+"Gimli",
+"Treebeard",
+"Gollum"
+],
+"answer": 3,
+"fact": "Andy Serkis performed Gollum using motion capture.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b23ez-009",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Blackpink, the group of Jisoo, Jennie, Rosé and Lisa, debuted in 2016 in which country?",
+"options": [
+"Japan",
+"South Korea",
+"China",
+"Thailand"
+],
+"answer": 1,
+"fact": "They debuted under the label YG Entertainment.",
+"year": 2016,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b23ez-010",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Lara Croft is the adventurer hero of which video game series?",
+"options": [
+"Tomb Raider",
+"Uncharted",
+"Resident Evil",
+"Assassin's Creed"
+],
+"answer": 0,
+"fact": "The first Tomb Raider game arrived in 1996.",
+"year": 1996,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b23ez-012",
+"category": "history",
+"difficulty": "medium",
+"question": "Which of these was a real pirate who raided ships in the Caribbean and off the American coast in the early 1700s?",
+"options": [
+"Blackbeard",
+"Captain Hook",
+"Long John Silver",
+"Jack Sparrow"
+],
+"answer": 0,
+"fact": "Blackbeard, real name Edward Teach, was killed in 1718 off North Carolina.",
+"year": 1718,
+"sub": null,
+"canada": false
+},
+{
+"id": "b23ez-013",
+"category": "history",
+"difficulty": "easy",
+"question": "Outlaws like Jesse James and Billy the Kid are legends of which era of American history?",
+"options": [
+"The Roaring Twenties",
+"The Great Depression",
+"The Wild West",
+"The Civil Rights era"
+],
+"answer": 2,
+"fact": "Jesse James and his gang robbed banks and trains in the years after the Civil War.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b23ez-014",
+"category": "history",
+"difficulty": "easy",
+"question": "Woolly mammoths lived during which cold period of Earth's history?",
+"options": [
+"The Jurassic Period",
+"The Ice Age",
+"The Renaissance",
+"The Dark Ages"
+],
+"answer": 1,
+"fact": "The last glacial period ended roughly 11,700 years ago.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b23ez-015",
+"category": "history",
+"difficulty": "medium",
+"question": "Which ancient civilization is credited with inventing the magnetic compass?",
+"options": [
+"Ancient Greece",
+"Ancient Egypt",
+"Ancient Rome",
+"Ancient China"
+],
+"answer": 3,
+"fact": "The earliest compasses were made of lodestone, in China's Han dynasty.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world",
+"inventions"
+],
+"avoid": [
+"b5his-005"
+]
+},
+{
+"id": "b23ez-016",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which TV painter hosted 'The Joy of Painting' and often added 'happy little trees' to his landscapes?",
+"options": [
+"Thomas Kinkade",
+"Norman Rockwell",
+"Bob Ross",
+"Bob Barker"
+],
+"answer": 2,
+"fact": "His show ran from 1983 to 1994.",
+"year": 1983,
+"sub": null,
+"canada": false,
+"topics": [
+"art",
+"tv"
+]
+},
+{
+"id": "b23ez-017",
+"category": "arts",
+"difficulty": "easy",
+"question": "The word 'origami', for the art of folding paper into shapes like cranes, comes from which language?",
+"options": [
+"Japanese",
+"Mandarin",
+"Korean",
+"Thai"
+],
+"answer": 0,
+"fact": "'Ori' means folding and 'kami' means paper.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b23ez-018",
+"category": "arts",
+"difficulty": "easy",
+"question": "Scottish Highland regiments are famous for marching to which instrument?",
+"options": [
+"Fiddle",
+"Bagpipes",
+"Accordion",
+"Harmonica"
+],
+"answer": 1,
+"fact": "The Great Highland bagpipe feeds air from a bag through its pipes.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b23ez-019",
+"category": "arts",
+"difficulty": "medium",
+"question": "Piet Mondrian is famous for grid paintings of black lines and blocks in which three primary colours?",
+"options": [
+"Red, green and blue",
+"Orange, green and purple",
+"Black, white and grey",
+"Red, yellow and blue"
+],
+"answer": 3,
+"fact": "Mondrian was Dutch and part of the De Stijl art movement.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b23ez-020",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Japanese animation studio made 'Spirited Away' and 'My Neighbour Totoro'?",
+"options": [
+"Studio Ghibli",
+"Toei Animation",
+"Studio Pierrot",
+"Kyoto Animation"
+],
+"answer": 0,
+"fact": "Spirited Away won the Best Animated Feature Oscar at the March 2003 ceremony.",
+"year": 2001,
+"sub": null,
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b23ez-021",
+"category": "science",
+"difficulty": "easy",
+"question": "The ozone layer in our atmosphere protects us from which harmful radiation from the Sun?",
+"options": [
+"Infrared",
+"Ultraviolet",
+"Radio waves",
+"Visible light"
+],
+"answer": 1,
+"fact": "Ozone is a form of oxygen made of three oxygen atoms.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b23ez-022",
+"category": "science",
+"difficulty": "easy",
+"question": "Which stimulant in coffee and tea gives you that wake-up buzz?",
+"options": [
+"Glucose",
+"Nicotine",
+"Caffeine",
+"Sodium"
+],
+"answer": 2,
+"fact": "It is one of the most widely consumed stimulants in the world.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b23ez-023",
+"category": "science",
+"difficulty": "easy",
+"question": "Which hormone, released when you're scared or excited, triggers the 'fight or flight' response?",
+"options": [
+"Insulin",
+"Melatonin",
+"Oxytocin",
+"Adrenaline"
+],
+"answer": 3,
+"fact": "Adrenaline, also called epinephrine, speeds up your heart rate.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b23ez-024",
+"category": "science",
+"difficulty": "easy",
+"question": "People who are lactose intolerant have trouble digesting a sugar found in which food?",
+"options": [
+"Milk",
+"Bread",
+"Eggs",
+"Rice"
+],
+"answer": 0,
+"fact": "Lactose intolerance is very common among adults worldwide.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food",
+"human body"
+]
+},
+{
+"id": "b23ez-025",
+"category": "science",
+"difficulty": "medium",
+"question": "Which of these sea creatures has no brain?",
+"options": [
+"Octopus",
+"Dolphin",
+"Jellyfish",
+"Squid"
+],
+"answer": 2,
+"fact": "Instead of a brain, jellyfish sense the world with a simple net of nerves.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b23ez-026",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which hard Italian cheese is traditionally grated over spaghetti?",
+"options": [
+"Feta",
+"Parmesan",
+"Gouda",
+"Brie"
+],
+"answer": 1,
+"fact": "True Parmigiano-Reggiano is aged for at least 12 months.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b23ez-027",
+"category": "sports",
+"difficulty": "easy",
+"question": "In which party game do teammates try to guess words from drawings?",
+"options": [
+"Taboo",
+"Charades",
+"Scattergories",
+"Pictionary"
+],
+"answer": 3,
+"fact": "Pictionary was first published in 1985.",
+"year": 1985,
+"sub": null,
+"canada": false
+},
+{
+"id": "b23ez-028",
+"category": "sports",
+"difficulty": "easy",
+"question": "Butter tarts, a gooey pastry famous for the raisins-or-no-raisins debate, are a classic dessert of which country?",
+"options": [
+"Canada",
+"New Zealand",
+"Australia",
+"Ireland"
+],
+"answer": 0,
+"fact": "The earliest known printed butter tart recipe is from a 1900 cookbook in Barrie, Ontario.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"food"
+]
+},
+{
+"id": "b23ez-029",
+"category": "sports",
+"difficulty": "medium",
+"question": "In which Winter Olympic sport do athletes race feet-first on their backs on a small sled?",
+"options": [
+"Skeleton",
+"Bobsleigh",
+"Luge",
+"Snowboard cross"
+],
+"answer": 2,
+"fact": "Luge riders steer by shifting their weight and pressing on the sled's runners.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b23ez-030",
+"category": "sports",
+"difficulty": "medium",
+"question": "A 'Salchow' is a jump in which sport?",
+"options": [
+"Gymnastics",
+"Figure skating",
+"Diving",
+"Snowboarding"
+],
+"answer": 1,
+"fact": "The jump is named after Swedish skater Ulrich Salchow, who first performed it in 1909.",
+"year": 1909,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+],
+"avoid": [
+"b14mil-060",
+"ezspo-029"
 ]
 },
 {
@@ -17851,6 +18446,9 @@
 "canada": false,
 "topics": [
 "islands"
+],
+"avoid": [
+"b23ez-001"
 ]
 },
 {
@@ -20600,7 +21198,10 @@
 "fact": "The standoff lasted about 13 days in October; the failed Bay of Pigs invasion came the year before.",
 "year": 1962,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b23ez-002"
+]
 },
 {
 "id": "his-032",
@@ -23445,6 +24046,9 @@
 "topics": [
 "ancient world",
 "inventions"
+],
+"avoid": [
+"b23ez-015"
 ]
 },
 {
@@ -26871,7 +27475,10 @@
 "fact": "After a tense 13-day standoff, Khrushchev agreed to remove the missiles from Cuba.",
 "year": 1962,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b23ez-002"
+]
 },
 {
 "id": "b14mil-030",
@@ -27389,6 +27996,9 @@
 "canada": false,
 "topics": [
 "olympics"
+],
+"avoid": [
+"b23ez-030"
 ]
 },
 {
@@ -27796,7 +28406,10 @@
 "fact": "Castro's rebels overthrew the dictator Fulgencio Batista, and Castro then led Cuba for decades.",
 "year": 1959,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b23ez-002"
+]
 },
 {
 "id": "b15mil-023",
@@ -28539,7 +29152,10 @@
 "fact": "The change honoured the local goddess Mumbadevi. Madras and Calcutta were renamed later, in 1996 and 2001.",
 "year": 1995,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b23ez-004"
+]
 },
 {
 "id": "b16mod-006",
@@ -44864,6 +45480,9 @@
 "year": 1962,
 "sub": null,
 "canada": true,
+"avoid": [
+"b23ez-001"
+],
 "topics": [
 "canada",
 "food"
@@ -47584,7 +48203,10 @@
 "fact": "Named after Norwegian skater Axel Paulsen, the axel is the only standard competition jump that takes off facing forward.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b23ez-030"
+]
 },
 {
 "id": "ezspo-030",
