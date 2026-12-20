@@ -7282,6 +7282,83 @@
 ]
 },
 {
+"id": "b24ez-001",
+"category": "arts",
+"difficulty": "easy",
+"question": "In the 'Where's Waldo?' picture books, Waldo wears a shirt with stripes in which colours?",
+"options": [
+"Red and white",
+"Blue and white",
+"Black and yellow",
+"Green and white"
+],
+"answer": 0,
+"fact": "British illustrator Martin Handford created him in 1987; in the UK he's known as Wally.",
+"year": 1987,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b24ez-002",
+"category": "arts",
+"difficulty": "easy",
+"question": "In the fairy tale, Goldilocks tastes the porridge, tries the chairs and naps in the beds of which family?",
+"options": [
+"The Three Little Pigs",
+"The Three Bears",
+"The Seven Dwarfs",
+"The Three Billy Goats Gruff"
+],
+"answer": 1,
+"fact": "Astronomers borrowed her name: a star's 'Goldilocks zone' is the band that's not too hot and not too cold for liquid water.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b24ez-003",
+"category": "history",
+"difficulty": "easy",
+"question": "The Statue of Liberty was a gift to the United States from which country?",
+"options": [
+"Britain",
+"Italy",
+"France",
+"Spain"
+],
+"answer": 2,
+"fact": "Its full name is 'Liberty Enlightening the World', and it was dedicated in New York Harbor in 1886.",
+"year": 1886,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b24ez-004",
+"category": "science",
+"difficulty": "easy",
+"question": "At sea level, water boils at what temperature in degrees Celsius?",
+"options": [
+"90°C",
+"120°C",
+"80°C",
+"100°C"
+],
+"answer": 3,
+"fact": "Air pressure is lower up high, so on the summit of Mount Everest water boils at only about 70°C.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
 "id": "b18ea-001",
 "category": "sports",
 "difficulty": "easy",
