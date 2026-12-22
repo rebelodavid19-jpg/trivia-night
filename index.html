@@ -66,10 +66,10 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 .msg p{color:var(--mute);max-width:36ch;margin:0 auto 18px}
 .msg .stack{max-width:340px;margin:0 auto}
 </style>
-<script src="qrcode.js?v=f735dbd607"></script>
-<script>window.PN_VERSION="f735dbd607";</script>
-<script src="mqtt.min.js?v=f735dbd607"></script>
-<script src="pn-live.js?v=f735dbd607"></script>
+<script src="qrcode.js?v=f431beedd7"></script>
+<script>window.PN_VERSION="f431beedd7";</script>
+<script src="mqtt.min.js?v=f431beedd7"></script>
+<script src="pn-live.js?v=f431beedd7"></script>
 <meta name="description" content="Pie Night: trivia on your phones">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pie Night Trivia">
@@ -172,7 +172,7 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 .band{display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--cc);color:var(--ct)}
 .band .cn{flex:1;font:600 19px/1.1 Fredoka,sans-serif}
 .band .tag{font-weight:800;font-size:13px;padding:3px 10px;border-radius:99px;background:rgb(255 255 255/.9);color:#201a28;white-space:nowrap}
-.qtext{font-size:clamp(22px,6.4vw,30px);line-height:1.18;padding:16px 16px 6px;font-weight:600}
+.qtext{font-size:clamp(22px,6.4vw,30px);line-height:1.18;padding:16px 16px 6px;font-weight:600;overflow-wrap:anywhere}
 .tmr{display:flex;align-items:center;gap:10px;padding:10px 14px 0;min-height:28px}
 .tmr .trk{flex:1;height:8px;border-radius:9px;background:var(--soft);overflow:hidden}
 .tmr i{display:block;height:100%;width:100%;border-radius:9px;background:var(--ink)}
@@ -246,6 +246,50 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 .hl{padding:12px 14px;border-radius:14px;background:var(--soft)}
 .hl small{display:block;font-weight:800;color:var(--mute);font-size:13px}
 .hl b{font-size:17px}
+</style>
+
+<style>
+/* solo mode: picker cards, run HUD, reveal line, results */
+.scard{align-items:flex-start;text-align:left;gap:2px;padding:12px 16px}
+.scard .sct{font:600 21px/1.15 Fredoka,Nunito,sans-serif}
+.scard small{font-size:14px;opacity:.78}
+.scard .scs{font-size:14px;font-weight:800;margin-top:4px;padding:2px 10px;border-radius:99px;background:var(--soft)}
+.sdone{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;padding:12px 16px;border-radius:14px;border:2px solid var(--line);background:var(--card);font-weight:800}
+.sdone .sdrow{width:100%;margin-top:8px}.sdone .sdrow .btn{flex:1}
+.sdone .snext{font-size:13px;font-weight:700;color:var(--mute);margin-top:6px}.sdone small{font-weight:600}
+.sbar{min-height:44px}.sbar .bl{white-space:nowrap}
+.hearts{display:inline-flex;gap:1px;flex:none}.hearts svg{display:block}
+.dsq{display:flex;gap:3px;margin-top:5px}
+.dsq i{display:block;width:14px;height:14px;border-radius:4px;border:2px solid var(--line)}
+.dsq i.ok{border-color:transparent;background:var(--cc)}.dsq i.no{border-color:transparent;background:var(--mute)}.dsq i.cur{border-color:var(--ink)}
+.sst{flex-wrap:wrap}.sst .grow{flex:1;min-width:55%}.sst b{font-size:17px}
+.sst small{display:block;font-size:13px;font-weight:700;opacity:.85}
+.wg.sbad{--cc:var(--bad);--ct:var(--on)}.wg.sink{--cc:var(--ink);--ct:var(--bg)}
+.final .champ .sbig{font:600 clamp(32px,10vw,44px)/1.05 Fredoka,Nunito,sans-serif;opacity:1;margin-top:6px}
+.shls{grid-template-columns:1fr 1fr}.shls .wide{grid-column:1/-1}.shls .sq{font-size:19px;letter-spacing:1px;line-height:1.35;overflow-wrap:anywhere}
+.sres .stack .link{justify-self:center}
+.sopts .om{position:absolute;top:-10px;right:12px;box-shadow:0 0 0 2px var(--card)}/* the mark sits on the border, so picking and the reveal never rewrap an option */
+#r-sact{position:sticky;bottom:0;z-index:3}/* Lock in / Next stay on screen on short phones (the wrapper sticks, like #r-foot in setup) */
+#r-sact.flow{position:static}/* a question too tall to fit above the pinned Lock in: the button follows the content instead of covering option D */
+.seg.ssel button[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
+/* short screens (360x640 and the like): everything for one question fits above the pinned Lock in */
+@media (max-height:720px){
+ .sbar{margin-bottom:6px}
+ .sturn{min-height:50px;padding:5px 12px;margin-bottom:8px;gap:10px}.sturn .pie{width:34px;height:34px}.sturn b{font-size:18px}
+ .sqc .band{padding:8px 12px;gap:8px}.sqc .band .pie{width:26px;height:26px}
+ .sqc .band .cn{font-size:17px}
+ .sqc .tmr{padding-top:7px;min-height:24px}
+ .sqc .qtext{font-size:19px;padding:8px 14px 2px}
+ .sopts{gap:6px;padding:8px 10px 10px}
+ .sopts .opt{min-height:46px;padding:6px 10px;gap:10px;font-size:16px}.sopts .opt .L{width:30px;height:30px;font-size:16px}
+ #r-sact .sticky{padding:6px 0 calc(6px + env(safe-area-inset-bottom))}#r-sact .btn.big{min-height:54px}
+}
+@media (max-height:600px){
+ .sturn{min-height:44px;padding:3px 12px}.sturn small{display:none}.sturn .pie{width:30px;height:30px}.sturn .dsq{margin-top:0}
+ .sqc .qtext{font-size:17.5px}.sopts .opt{min-height:44px;padding:5px 10px;font-size:15px}
+ #r-sact .btn.big{min-height:50px}
+}
+.sharebox{min-height:132px;resize:none;font:700 16px/1.45 Nunito,system-ui,sans-serif;white-space:pre-wrap}
 </style>
 
 <style>
@@ -324,11 +368,11 @@ const IC={
  crown:'<svg class="crown" viewBox="0 0 24 24" width="18" height="18" aria-label="Full pie"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z" fill="currentColor"/></svg>',
  dots:'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="5" cy="12" r="2.2" fill="currentColor"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><circle cx="19" cy="12" r="2.2" fill="currentColor"/></svg>',
  chev:'<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>'};
-function pie(have,size,hi){
+function pie(have,size,hi,dim){/* dim: categories drawn faded (the solo Pie Run wheel fades wedges you already own) */
  let p='',ln='';
  CATS.forEach((c,i)=>{const a0=(i*60-120)*Math.PI/180,a1=(i*60-60)*Math.PI/180;
   const on=have==='all'||(Array.isArray(have)&&have.includes(c.k));
-  const op=hi&&hi!==c.k?' opacity=".25"':'';
+  const op=(hi&&hi!==c.k)||(Array.isArray(dim)&&dim.includes(c.k))?' opacity=".25"':'';
   p+=`<path d="M50 50L${(50+48*Math.cos(a0)).toFixed(2)} ${(50+48*Math.sin(a0)).toFixed(2)}A48 48 0 0 1 ${(50+48*Math.cos(a1)).toFixed(2)} ${(50+48*Math.sin(a1)).toFixed(2)}Z" fill="${on?c.c:'var(--soft)'}"${op}/>`;
   ln+=`<line x1="50" y1="50" x2="${(50+48*Math.cos(a0)).toFixed(2)}" y2="${(50+48*Math.sin(a0)).toFixed(2)}"/>`;});
  return `<svg class="pie" viewBox="-2 -2 104 104" width="${size}" height="${size}" aria-hidden="true"><circle cx="50" cy="50" r="51" fill="var(--card)" stroke="var(--line)" stroke-width="2.5"/>${p}<g stroke="var(--card)" stroke-width="2.6">${ln}</g><circle cx="50" cy="50" r="8" fill="var(--card)" stroke="var(--line)" stroke-width="2.5"/></svg>`;
@@ -352,7 +396,7 @@ function cap(n){if(!capP[n])capP[n]=(async()=>{try{const c=window.claude;if(!c||
 
 /* ---------- question bank ---------- */
 async function loadBank(){A.bank=null;A.bankErr=null;paint();
- try{const r=await fetch('questions.json?v=f735dbd607',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d))throw new Error('the file is not a list');
+ try{const r=await fetch('questions.json?v=f431beedd7',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d))throw new Error('the file is not a list');
   const seen=new Set();A.bank=d.filter(q=>q&&typeof q.id==='string'&&CAT[q.category]&&DP[q.difficulty]&&typeof q.question==='string'&&q.question.trim()&&Array.isArray(q.options)&&q.options.length===4&&q.options.every(o=>typeof o==='string'&&o.trim())&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4&&!seen.has(q.id)&&seen.add(q.id));
   if(!A.bank.length)throw new Error('no usable questions');
  }catch(e){A.bank=null;A.bankErr=String(e&&e.message||e)}
@@ -577,16 +621,172 @@ function startLocal(){if(!A.bank){toast('Questions are still loading.');return}c
  const G=baseG('local');G.teams=D.teams.map((t,i)=>({id:t.id,name:t.name.trim()||('Team '+(i+1)),members:t.members.slice()}));G.players=D.solo.filter(p=>p.name.trim()).map(p=>({id:p.id,name:p.name.trim()}));
  A.G=G;A.role='host';A.view='game';startGame()}
 
+/* ---------- solo mode: Pie Run, Endless and today's Daily (one player; bests stay on this phone) ----------
+   The run lives in A.R (saved to pn.soloRun after every change), apart from the party game A.G. Solo settings are pn.soloS,
+   bests and Daily results pn.solo. Party play never reads these keys, and solo never writes pn.host or pn.draft. */
+const CATK=CATS.map(c=>c.k),SQ={geography:'🟦',entertainment:'🟪',history:'🟨',arts:'🟫',science:'🟩',sports:'🟧'},SQX='⬛';
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const BASEP={easy:100,medium:200,hard:300},ROLL_MS=1250,SMODE={pie:'Pie Run',endless:'Endless',daily:'Today’s Daily'},SRUN={pie:'Pie Run',endless:'Endless run',daily:'Daily'};
+const fmtN=n=>String(Math.round(+n||0)).replace(/\B(?=(\d{3})+(?!\d))/g,',');/* no toLocale*: share text must be identical everywhere */
+function h32(s){let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)}
+ h^=h>>>16;h=Math.imul(h,0x85ebca6b);h^=h>>>13;h=Math.imul(h,0xc2b2ae35);h^=h>>>16;return h>>>0}
+/* points for a right answer: (base + speed bonus) x streak multiplier; the streak includes this answer */
+const smult=k=>k>=5?2:k>=3?1.5:1;
+function qPoints(d,k,s,T){const sb=T?Math.round(50*Math.max(0,Math.min(T,+s||0))/T):0;return Math.round(((BASEP[d]||100)+sb)*smult(k))}
+const p2=n=>(n<10?'0':'')+n;
+function todayStr(){const d=new Date();return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate())}/* the LOCAL date */
+const dshift=(s,n)=>{const [y,m,d]=s.split('-').map(Number);return new Date(Date.UTC(y,m-1,d+n)).toISOString().slice(0,10)};
+const dlabel=(s,yr)=>{const [y,m,d]=String(s).split('-').map(Number);return (MON[m-1]||'')+' '+d+(yr?', '+y:'')};
+const livesTxt=n=>n+' '+(n===1?'life':'lives');
+/* Daily selection (deterministic for a given bank + local date; ignores settings, filters and seen history).
+   Slot categories come from a date-seeded shuffle: Q1-6 cover all six, Q7-10 are four different ones. Levels: Q1-5 easy, Q6-9 medium, Q10 hard.
+   Each slot takes the candidate (its category + level, nearest level if that pool is empty) with the lowest h32(salt|date|id).
+   Adding questions to the bank therefore only changes a slot when a new question happens to hash lower: never a wholesale reshuffle.
+   The two best-ranked candidates of every slot on each of the 14 days before are skipped when there's another choice, so repeats are rare
+   (about one a year with today's bank), and nothing needs the whole history since day one. To change the algorithm, bump DSALT. */
+const DSALT='pn-daily-v2',DREC=14,DDIFF=['easy','easy','easy','easy','easy','medium','medium','medium','medium','hard'],NEAR={easy:['easy','medium','hard'],medium:['medium','easy','hard'],hard:['hard','medium','easy']};
+const hcmp=(ka,kb,a,b)=>(ka-kb)||(a<b?-1:a>b?1:0);
+function dayCats(s){const seed=DSALT+'|'+s,r=t=>CATK.slice().sort((a,b)=>hcmp(h32(seed+'|'+t+'|'+a),h32(seed+'|'+t+'|'+b),a,b));return r('c1').concat(r('c2').slice(0,4))}
+function dayPick(P,date,ex){const cats=dayCats(date),got=new Set(),salt=DSALT+'|'+date+'|',alt=[];
+ const top2=(k,skip)=>{let a=null,ah=0,b=null,bh=0;for(const id of P[k]){if(skip(id))continue;const h=h32(salt+id);
+  if(a===null||h<ah||(h===ah&&id<a)){b=a;bh=ah;a=id;ah=h}else if(b===null||h<bh||(h===bh&&id<b)){b=id;bh=h}}return[a,b]};
+ const ids=cats.map((c,i)=>{const ks=NEAR[DDIFF[i]].map(x=>c+'/'+x).filter(k=>P[k]&&P[k].length);let id=null;
+  for(const k of ks){if(ex)id=top2(k,x=>got.has(x)||ex.has(x))[0];if(id===null){const t=top2(k,x=>got.has(x));id=t[0];if(!ex&&t[1]!==null)alt.push(t[1])}if(id!==null)break}
+  if(id===null&&ks.length)id=top2(ks[0],()=>false)[0];if(id!==null)got.add(id);return id});
+ return{cats,ids,alt}}
+function dailySet(bank,date){const P={};for(const c of CATK)for(const d of ['easy','medium','hard'])P[c+'/'+d]=[];
+ for(const q of bank)if(q&&P[q.category+'/'+q.difficulty])P[q.category+'/'+q.difficulty].push(q.id);
+ const ex=new Set();for(let j=1;j<=DREC;j++){const r=dayPick(P,dshift(date,-j),null);r.ids.concat(r.alt).forEach(id=>{if(id!==null)ex.add(id)})}
+ const r=dayPick(P,date,ex);return{cats:r.cats,ids:r.ids}}
+let dsMemo={b:null,c:{}};
+function dailyFor(date){if(dsMemo.b!==A.bank)dsMemo={b:A.bank,c:{}};return dsMemo.c[date]||(dsMemo.c[date]=dailySet(A.bank||[],date))}
+const dailyOK=()=>!!A.bank&&CATK.every(c=>A.bank.some(q=>q.category===c));
+function untilMidnight(){const n=new Date(),m=Math.max(1,Math.ceil((new Date(n.getFullYear(),n.getMonth(),n.getDate()+1)-n)/60000));return (m>=60?Math.floor(m/60)+' h ':'')+(m%60)+' m'}
+/* solo settings: timer + the More options filters; categories are always all six at equal weight */
+function soloFixS(s){const o=fixS({...(s&&typeof s==='object'?s:{}),topic:''});return{timer:o.timer,era:o.era,mix:o.mix,canada:o.canada,shuffle:o.shuffle,facts:o.facts,cats:clone(DEF.cats),topic:'',dmode:'standard',diffs:clone(DEF.diffs)}}
+function soloSaveS(){const S=A.soloS;store.set('soloS',{timer:S.timer,era:S.era,mix:S.mix,canada:S.canada,shuffle:S.shuffle,facts:S.facts})}
+function soloLoadData(){const d=store.get('solo',null),o={v:1,best:{},daily:{}},ob=x=>x&&typeof x==='object';if(!ob(d))return o;/* numbers only: everything here ends up on screen */
+ const b=ob(d.best)?d.best:{};if(ob(b.pie))o.best.pie={score:+b.pie.score||0,qs:+b.pie.qs||0};if(ob(b.endless))o.best.endless={n:+b.endless.n||0,score:+b.endless.score||0};if(ob(b.daily))o.best.daily={score:+b.daily.score||0};
+ if(ob(d.daily))for(const [k,e] of Object.entries(d.daily))if(/^\d{4}-\d\d-\d\d$/.test(k)&&ob(e))o.daily[k]={right:Math.max(0,Math.min(10,+e.right||0)),score:+e.score||0,grid:[...String(e.grid||'')].filter(ch=>ch===SQX||CATK.some(c=>SQ[c]===ch)).slice(0,10).join(''),closed:!!e.closed,streak:+e.streak||0,sb:+e.sb||0};
+ return o}
+function soloSaveData(){const k=Object.keys(A.solo.daily).sort();if(k.length>400)k.slice(0,k.length-400).forEach(x=>delete A.solo.daily[x]);store.set('solo',A.solo)}
+function soloLoadRun(){const R=store.get('soloRun',null);
+ const done=R&&R.status==='done'&&R.mode!=='daily'&&R.res&&typeof R.res==='object'&&R.res.mode===R.mode;/* finished, results not seen yet (already counted) */
+ const ok=R&&typeof R==='object'&&SMODE[R.mode]&&(R.status==='play'||done)&&R.q&&Array.isArray(R.q.options)&&R.q.options.length===4&&Number.isInteger(R.ans)&&typeof R.gid==='string';
+ if(!ok){if(R)store.del('soloRun');return null}/* a finished Daily is shown from its saved result instead */
+ if(done){const r=R.res;for(const k of ['score','right','qs','streak','sb','tl','bonus','n','lives'])r[k]=+r[k]||0;r.grid=[...String(r.grid||'')].filter(ch=>ch===SQX||CATK.some(c=>SQ[c]===ch)).join('');r.wedges=Array.isArray(r.wedges)?r.wedges.filter(k=>CAT[k]):[];r.win=!!r.win;r.newBest=!!r.newBest;r.newPts=!!r.newPts}
+ for(const k of ['log','seen','wedges','dseq'])if(!Array.isArray(R[k]))R[k]=[];R.dpos=R.dpos&&typeof R.dpos==='object'?R.dpos:{};R.S=soloFixS(R.S);/* the settings it started with, made safe */
+ for(const k of ['score','streak','best','right','sbt','qNo','tl','dl'])R[k]=+R[k]||0;R.lives=Number.isInteger(R.lives)?Math.max(0,Math.min(3,R.lives)):3;R.wedges=R.wedges.filter(k=>CAT[k]);
+ if(R.last&&typeof R.last==='object'){const L=R.last;for(const k of ['pts','base','sb','mult','bonus'])L[k]=+L[k]||0;if(!CAT[L.wedge])L.wedge=null}else if(R.phase==='reveal')R.last={ok:false,up:false,pts:0,base:0,sb:0,mult:1,wedge:null,bonus:0,end:''};
+ return R}
+function soloSave(){if(A.R)store.set('soloRun',A.R)}
+function soloDrop(){hideRoll();A.R=null;store.del('soloRun')}
+/* if storage doesn't stick, everything still plays from memory; the picker says so */
+function soloProbe(){const v='p'+Math.random();store.set('soloProbe',v);const ok=store.get('soloProbe',null)===v;store.del('soloProbe');return ok}
+A.soloS=soloFixS(store.get('soloS',null));A.solo=soloLoadData();A.R=soloLoadRun();A.soloOK=soloProbe();A.res=null;A.shareText='';
+function soloBlock(){if(!A.bank)return '';const S=A.soloS,miss=CATS.filter(c=>!A.bank.some(q=>q.category===c.k&&fits(S,q)));if(!miss.length)return '';
+ const none=miss.find(c=>!A.bank.some(q=>q.category===c.k));
+ return none?`There are no ${none.n} questions yet. Pie Run and Endless need all six categories.`:`No ${miss[0].n} questions match your pop culture era and mix. Pie Run and Endless need all six categories. Turn more on in More options.`}
+function soloNew(mode){const S=mode==='daily'?{...soloFixS(null),shuffle:false,facts:A.soloS.facts,timer:30}:clone(A.soloS);
+ const R={v:1,gid:uid('r'),mode,S,tl:mode==='daily'?30:S.timer,date:todayStr(),status:'play',phase:'question',qNo:0,q:null,ans:null,fact:'',pick:null,dl:0,score:0,streak:0,best:0,right:0,sbt:0,lives:3,wedges:[],log:[],seen:[],dseq:[],dpos:{},last:null};
+ if(mode==='daily'){const d=dailyFor(R.date);R.ids=d.ids.slice();R.cats=d.cats.slice()}return R}
+/* Pie Run + Endless: unseen questions under the solo filters, level from the Standard bag (nearest level if that one is used up here) */
+function soloDraw(R,cat,want){const S=R.S,seen=new Set(R.seen),inC=q=>q.category===cat;
+ let all=A.bank.filter(q=>inC(q)&&fits(S,q));if(!all.length)all=A.bank.filter(inC);if(!all.length)all=A.bank;
+ let l=all.filter(q=>!seen.has(q.id)&&!A.used.has(q.id));
+ if(!l.length){const p=all.filter(q=>!seen.has(q.id));if(p.length){p.forEach(q=>A.used.delete(q.id));toast("You've seen every question in this mix, so it's been reshuffled.")}l=p.length?p:all}
+ {const nc=l.filter(q=>!clash(q,seen));if(nc.length)l=nc}/* give-away pairs stay apart within a run */
+ const lv=d=>l.filter(q=>q.difficulty===d),sub=(want==='medium'?['medium',...shuf(['easy','hard'])]:[want,'medium',want==='easy'?'hard':'easy']).map(lv).find(x=>x.length)||l;
+ const q=wpick(sub,x=>x.canada?CANW[S.canada]:1);A.used.add(q.id);store.set('used',[...A.used]);R.seen.push(q.id);return q}
+function soloDailyQ(R){const i=R.qNo,by=id=>id&&A.bank.find(q=>q.id===id);
+ let q=by((R.ids||[])[i]);if(!q){const d=dailyFor(R.date);q=by(d.ids[i])}/* the bank changed since this Daily started */
+ if(!q){const c=(R.cats||[])[i]||CATK[i%6];q=A.bank.find(x=>x.category===c&&!R.seen.includes(x.id))||A.bank.find(x=>!R.seen.includes(x.id))||A.bank[0]}
+ if(!A.used.has(q.id)){A.used.add(q.id);store.set('used',[...A.used])}R.seen.push(q.id);return q}
+function soloNextQ(R){let q;
+ if(R.mode==='daily')q=soloDailyQ(R);
+ else{const miss=CATK.filter(k=>!R.wedges.includes(k)),cat=R.mode==='pie'?miss[rnd(miss.length)]:catNext(R,CATK,()=>1);q=soloDraw(R,cat,bagNext(R))}
+ let o=q.options.slice(),a=q.answer;if(R.S.shuffle&&!o.every(x=>/\d/.test(x))){const p=shuf([0,1,2,3]);o=p.map(i=>q.options[i]);a=p.indexOf(q.answer)}/* numbers and years keep their order */
+ R.qNo++;R.q={id:q.id,category:q.category,difficulty:q.difficulty,question:q.question,options:o};R.ans=a;R.fact=R.S.facts===false?'':q.fact||'';R.phase='question';R.pick=null;R.last=null;
+ const roll=!RM.matches;R.dl=R.tl?Date.now()+R.tl*1000+(roll?ROLL_MS:0):0;/* the clock starts once the wheel stops */
+ soloSave();if(roll)showRoll(q.category,R.mode==='pie'?R.wedges:null)}
+function soloPick(i){const R=A.R;if(!R||R.status!=='play'||R.phase!=='question'||!(i>=0&&i<4))return;if(R.tl&&R.dl&&Date.now()>=R.dl)return;
+ if(R.pick===i){soloLock(false);return}R.pick=i;soloSave();paint()}
+/* lock in (or time's up): score it, move wedges/lives, and finish the run if this answer ends it */
+function soloLock(up){const R=A.R;if(!R||R.status!=='play'||R.phase!=='question')return;
+ const T=R.tl||0,ms=T?Math.max(0,Math.min(T*1000,(R.dl||0)-Date.now())):0,s=T?Math.ceil(ms/1000):0;up=!!up||(!!T&&ms<=0);
+ const c=Number.isInteger(R.pick)?R.pick:null,ok=c!==null&&c===R.ans,d=BASEP[R.q.difficulty]?R.q.difficulty:'easy',cat=R.q.category;
+ let pts=0,sb=0,mult=1,wedge=null,end='',bonus=0;
+ if(ok){R.streak++;R.best=Math.max(R.best,R.streak);mult=smult(R.streak);sb=T?Math.round(50*s/T):0;pts=Math.round((BASEP[d]+sb)*mult);R.score+=pts;R.sbt+=sb;R.right++}else R.streak=0;
+ if(R.mode==='pie'){if(ok){if(!R.wedges.includes(cat)){R.wedges.push(cat);wedge=cat}if(R.wedges.length>=6){end='win';bonus=500+250*R.lives;R.score+=bonus}}else{R.lives=Math.max(0,R.lives-1);if(!R.lives)end='out'}}
+ else if(R.mode==='endless'){if(!ok)end='miss'}
+ else if(R.qNo>=10){end='done';if(R.right===10){bonus=500;R.score+=bonus}}
+ const tu=up&&c===null;R.log.push({id:R.q.id,c:cat,d,ok,pts,s:ok?s:0,up:tu});
+ R.last={ok,up:tu,pts,base:BASEP[d],sb,mult,wedge,bonus,end};R.phase='reveal';R.dl=0;
+ if(end)soloEnd(R);soloSave();paint();soloShowReveal();tapGuard(['snext'])}
+/* taps on the new screen's buttons are ignored for a moment, so a double tap can't skip the reveal or the results.
+   Real time (document.timeline), not Date.now(): it also holds when the clock is faked. PN_TAPGUARD_MS is a test knob. */
+const tnow=()=>{try{const t=document.timeline&&document.timeline.currentTime;if(typeof t==='number')return t}catch(e){}return performance.now()};
+function tapGuard(acts){A.guard={t:tnow(),acts}}
+function tapBlocked(a){const G=A.guard;if(!G||!(G.acts.includes(a)||G.acts.includes('*')))return false;const ms=typeof window.PN_TAPGUARD_MS==='number'?window.PN_TAPGUARD_MS:450,dt=tnow()-G.t;return dt>=0&&dt<ms}
+/* Lock in stays pinned unless this question is too tall to fit above it (decided once per question, at the top of the page) */
+function soloFit(force){const el=$('r-sact'),R=A.R;if(!el||!R)return;if(R.phase!=='question'){A.sfit=null;el.classList.remove('flow');return}
+ const k=R.gid+':'+R.qNo;if(A.sfit&&A.sfit.k===k&&!force){el.classList.toggle('flow',A.sfit.flow);return}
+ el.classList.remove('flow');const os=document.querySelectorAll('.sopts .opt'),b=el.querySelector('.btn');if(!os.length||!b)return;
+ const d=os[os.length-1].getBoundingClientRect(),t=b.getBoundingClientRect(),flow=d.bottom>t.top-2;A.sfit={k,flow};el.classList.toggle('flow',flow)}
+window.addEventListener('resize',()=>{if(A.view==='srun'&&window.scrollY<4)soloFit(true)});
+try{document.fonts&&document.fonts.addEventListener&&document.fonts.addEventListener('loadingdone',()=>{if(A.view==='srun'&&window.scrollY<4)soloFit(true)})}catch(e){}
+/* on short phones the result line can sit under the sticky Next button: bring it into view (a scroll, not a layout change) */
+function soloShowReveal(){const st=document.querySelector('#r-ctx .state'),bar=$('r-sact');if(!st||!bar)return;const b=bar.getBoundingClientRect().top,r=st.getBoundingClientRect();
+ if(r.bottom>b-6)try{window.scrollBy({top:r.bottom-b+12,behavior:RM.matches?'auto':'smooth'})}catch(e){window.scrollBy(0,r.bottom-b+12)}}
+/* a run that ends on its own counts at once (bests, Daily result), even if the results screen is never opened */
+function soloEnd(R){R.status='done';const B=A.solo.best,grid=R.log.map(x=>x.ok?SQ[x.c]||SQX:SQX).join('');
+ const r={mode:R.mode,date:R.date,score:R.score,right:R.right,qs:R.log.length,streak:R.best,sb:R.sbt,tl:R.tl,grid,bonus:R.last&&R.last.bonus||0,newBest:false,newPts:false};
+ if(R.mode==='pie'){const p=B.pie;r.win=R.wedges.length>=6;r.wedges=R.wedges.slice();r.lives=R.lives;r.newBest=p?r.score>p.score:r.score>0;B.pie={score:Math.max(r.score,p?+p.score||0:0),qs:r.win?Math.min(r.qs,p&&p.qs||99):(p&&p.qs||0)}}
+ else if(R.mode==='endless'){const p=B.endless;r.n=R.right;r.newBest=p?r.n>p.n:r.n>0;r.newPts=!!p&&!r.newBest&&r.score>p.score;B.endless={n:Math.max(r.n,p?+p.n||0:0),score:Math.max(r.score,p?+p.score||0:0)}}
+ else{const p=B.daily;r.newBest=p?r.score>p.score:r.score>0;B.daily={score:Math.max(r.score,p?+p.score||0:0)};if(!A.solo.daily[R.date])A.solo.daily[R.date]={right:r.right,score:r.score,grid,closed:false,streak:r.streak,sb:r.sb}}
+ R.res=r;soloSaveData()}
+/* a Daily left open from an earlier date closes when the app or the picker opens: the rest count as misses */
+function soloMidnight(){const R=A.R;if(!R||R.mode!=='daily'||R.status!=='play'||A.view==='srun'||!(R.date<todayStr()))return false;
+ const log=R.log.slice();while(log.length<10)log.push({ok:false});const grid=log.map(x=>x.ok?SQ[x.c]||SQX:SQX).join(''),B=A.solo.best;
+ if(!A.solo.daily[R.date]){A.solo.daily[R.date]={right:R.right,score:R.score,grid,closed:true,streak:R.best,sb:R.sbt};if(!B.daily||R.score>B.daily.score)B.daily={score:Math.max(R.score,B.daily?+B.daily.score||0:0)};soloSaveData()}
+ A.R=null;store.del('soloRun');toast(`Your Daily for ${dlabel(R.date)} closed at midnight: ${R.right}/10.`);return true}
+function soloTick(){if(A.view!=='home'&&A.view!=='solo')return;if(soloMidnight()){paint();return}
+ const k=todayStr()+'/'+Math.floor(Date.now()/60000);if(A.soloTk!==k){const first=!A.soloTk;A.soloTk=k;if(!first)paint()}}/* Next Daily countdown + a new day */
+function soloBegin(mode){A.R=soloNew(mode);A.res=null;A.sheet=null;A.view='srun';soloNextQ(A.R);paint();tapGuard(['spick','slock'])}
+function soloStart(mode){if(!A.bank||!SMODE[mode])return;soloMidnight();const R=A.R&&A.R.status==='play'?A.R:null,t=todayStr();
+ if(R&&R.mode===mode)return soloResume();
+ if(mode==='daily'){if(A.solo.daily[t]){A.res=dayRes(t);A.view='sres';paint();tapGuard(['soloAgain','soloShare','soloStart','home']);return}if(!dailyOK()){toast('Today’s Daily needs questions in all six categories.');return}}
+ else{const b=soloBlock();if(b){toast(b);return}}
+ if(R&&R.mode==='daily'){ask('Finish today’s Daily first','Your Daily is in progress. Other modes open up once it’s done.','Continue Daily',soloResume);return}
+ if(R){ask('Start a new run?',`Your ${SRUN[R.mode]} in progress will be discarded. It won’t count.`,'Start new run',()=>{soloDrop();soloBegin(mode)},true);return}
+ soloBegin(mode)}
+function soloResume(){soloMidnight();if(!A.R){paint();return}if(A.R.status==='done'&&A.R.res){soloShowRes(A.R);return}A.res=null;A.sheet=null;A.modal=null;A.view='srun';paint();tapGuard(['spick','slock','snext'])}
+function soloNext(){const R=A.R;if(!R||R.phase!=='reveal')return;if(!A.bank&&R.status!=='done'){toast('Questions are still loading.');return}
+ if(R.status==='done'){soloShowRes(R);return}
+ soloNextQ(R);paint();tapGuard(['spick','slock'])}
+function soloShowRes(R){A.res=R.res;soloDrop();A.sheet=null;A.modal=null;A.view='sres';paint();tapGuard(['soloAgain','soloShare','soloStart','home'])}
+function dayRes(date){const e=A.solo.daily[date];if(!e)return null;return{mode:'daily',date,score:+e.score||0,right:+e.right||0,qs:10,streak:+e.streak||0,sb:+e.sb||0,tl:30,grid:String(e.grid||''),closed:!!e.closed,bonus:e.right===10&&!e.closed?500:0,saved:true}}
+function shareText(r){if(!r)return '';
+ if(r.mode==='daily')return `Pie Night Daily · ${dlabel(r.date,1)}\n${r.grid}\n${r.right}/10 · ${fmtN(r.score)} pts`;
+ if(r.mode==='endless')return `Pie Night Endless · ${r.n} in a row · ${fmtN(r.score)} pts`;
+ return `Pie Night · Pie Run\n${r.win?`Full pie in ${r.qs} questions`:`Out of lives with ${(r.wedges||[]).length} of 6 wedges`} · ${fmtN(r.score)} pts\n${r.grid}`}
+/* clipboard first, then the old copy command; if both fail, show the text in a read-only box to copy by hand (never window.open) */
+async function soloCopy(t){if(!t)return;let ok=false;
+ try{if(navigator.clipboard&&navigator.clipboard.writeText){await Promise.race([navigator.clipboard.writeText(t),sleep(2500).then(()=>{throw new Error('slow')})]);ok=true}}catch(e){}
+ if(!ok){try{const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none';document.body.appendChild(ta);ta.focus();ta.select();ta.setSelectionRange(0,t.length);ok=document.execCommand('copy')===true;ta.remove()}catch(e){}}
+ if(ok)toast('Copied. Paste it in your group chat.');else{A.shareText=t;A.sheet='sshare';paint()}}
+window.pnSolo={h32,dailySet,dayCats,qPoints,todayStr,shareText,fmtN};/* pure functions, for tests */
+
 /* ---------- rendering ---------- */
 function paint(){const r=render();
  if(A.cur!==r.k){main.innerHTML=Object.keys(r.parts).map(p=>`<div id="r-${p}"></div>`).join('');A.cur=r.k;A.parts={};window.scrollTo(0,0)}
  for(const [p,h] of Object.entries(r.parts)){if(A.parts[p]!==h){const el=$('r-'+p);if(el){el.innerHTML=h;A.parts[p]=h}}}
  /* a new question starts at the top, even if the last reveal was scrolled down to read the fact */
- {const m=A.view==='game'?M():null,qk=m&&m.status==='play'&&m.q?m.gid+':'+m.qNo:'';if(qk!==A.qk){A.qk=qk;if(qk)window.scrollTo(0,0)}}
- paintSheet();paintModal();maybeRoll();tmDraw();wakeSync()}
+ {const m=A.view==='game'?M():null,qk=m&&m.status==='play'&&m.q?m.gid+':'+m.qNo:A.view==='srun'&&A.R?A.R.gid+':'+A.R.qNo:'';if(qk!==A.qk){A.qk=qk;if(qk)window.scrollTo(0,0)}}
+ if(A.view==='srun')soloFit();paintSheet();paintModal();maybeRoll();tmDraw();wakeSync()}
 /* keep the screen on while a game is open (a phone that dims and locks mid-game can drop out of live play); does nothing where unsupported */
 let wakeL=null,wakeBusy=false;
-function wakeWant(){if(A.view!=='game'||document.visibilityState!=='visible')return false;const m=M();return !(m&&m.status==='final')}
+function wakeWant(){if(document.visibilityState!=='visible')return false;if(A.view==='srun')return true;if(A.view!=='game')return false;const m=M();return !(m&&m.status==='final')}
 async function wakeSync(){if(wakeBusy)return;wakeBusy=true;try{const want=wakeWant();
  if(want&&!wakeL&&navigator.wakeLock){const l=await navigator.wakeLock.request('screen');wakeL=l;l.addEventListener('release',()=>{if(wakeL===l)wakeL=null})}
  else if(!want&&wakeL){const l=wakeL;wakeL=null;await l.release()}}catch(e){}finally{wakeBusy=false}}
@@ -596,6 +796,9 @@ function render(){switch(A.view){
  case 'setup':return{k:'setup',parts:vSetup()};
  case 'join':return{k:'join',parts:{main:vJoin()}};
  case 'pteam':return{k:'pteam',parts:{main:vPTeam()}};
+ case 'solo':return{k:'solo',parts:vSoloPick()};
+ case 'srun':return A.R?{k:'srun',parts:vSRun()}:{k:'solo',parts:vSoloPick()};
+ case 'sres':return A.res?{k:'sres',parts:{main:vSoloRes()}}:{k:'solo',parts:vSoloPick()};
  case 'busy':return{k:'busy',parts:{main:`<div class="msg"><div class="spin"></div><p>${esc(A.busyMsg)}</p><div class="stack"><button class="btn" data-a="cancelBusy">Cancel</button></div></div>`}};
  default:return vGame()}}
 function msgView(t,b,btns,spin){return{k:'msg',parts:{main:`<div class="msg">${spin?'<div class="spin"></div>':''}<h2>${esc(t)}</h2><p>${esc(b)}</p><div class="stack">${btns||''}</div></div>`}}}
@@ -603,12 +806,17 @@ function msgView(t,b,btns,spin){return{k:'msg',parts:{main:`<div class="msg">${s
 function vHome(){const hs=store.get('host',null),ps=store.get('player',null);let res='';
  if(hs&&hs.G&&hs.G.status!=='final'&&Date.now()-(hs.at||0)<36*3600e3){const g=hs.G;res+=`<div class="resume">${pie(g.status==='play'?'all':[],44)}<div class="grow"><b>${g.mode==='live'?'Your live game '+esc(g.code):'Your one-phone game'}</b><small>${g.status==='lobby'?'In the lobby':'Round '+g.round+', question '+g.qNo}</small></div><button class="btn sm pri" data-a="resumeHost">Resume</button><button class="icon" data-a="forgetHost" aria-label="Forget this game">${IC.x}</button></div>`}
  if(ps&&ps.code&&ps.pid){res+=`<div class="resume">${pie([],44)}<div class="grow"><b>Game ${esc(ps.code)}</b><small>Playing as ${esc(ps.name)}</small></div><button class="btn sm pri" data-a="resumePlayer">Rejoin</button><button class="icon" data-a="forgetPlayer" aria-label="Forget this game">${IC.x}</button></div>`}
+ {const R=A.R;if(R&&R.status==='done'&&R.res)res+=`<div class="resume">${pie(R.mode==='pie'?R.wedges:CATK.filter(k=>R.log.some(x=>x.ok&&x.c===k)),44)}<div class="grow"><b>Your ${SRUN[R.mode]}</b><small>Finished · ${fmtN(R.res.score)} pts</small></div><button class="btn sm pri" data-a="soloResume">See results</button><button class="icon" data-a="soloDismiss" aria-label="Dismiss">${IC.x}</button></div>`;
+ else if(R&&R.status==='play'){const d=R.mode==='daily',t=R.mode==='pie'?['Your Pie Run',`${R.wedges.length} of 6 wedges · ${livesTxt(R.lives)}`]:R.mode==='endless'?['Your Endless run',`${R.right} in a row`]:['Today’s Daily',`question ${R.qNo} of 10`];
+  res+=`<div class="resume">${pie(R.mode==='pie'?R.wedges:CATK.filter(k=>R.log.some(x=>x.ok&&x.c===k)),44)}<div class="grow"><b>${t[0]}</b><small>${t[1]}</small></div><button class="btn sm pri" data-a="soloResume">${d?'Continue':'Resume'}</button>${d?'':`<button class="icon" data-a="soloForget" aria-label="Discard this run">${IC.x}</button>`}</div>`}}
+ const dd=A.solo.daily[todayStr()];
  const live=A.caps.db===undefined?'Checking whether live play works here…':A.caps.db?'Live play is ready on this page.':'Live play couldn’t connect right now. One-phone mode works anywhere.';
  const bank=A.bankErr?`<span class="err">Couldn’t load the questions (${esc(A.bankErr)}).</span> <button class="link" data-a="reloadBank">Try again</button>`:A.bank?`${A.bank.length} questions ready.`:'Loading questions…';
  return `<section class="home"><div class="hero">${pie('all',132)}<div><h1>Pie Night</h1><p class="lede">Trivia night on your phones. Fill your pie, keep the streak alive.</p></div></div>${res}
  <div class="stack"><button class="btn big pri" data-a="goSetup" data-m="live" ${A.bank?'':'disabled'}>Host a live game<small>Everyone answers on their own phone</small></button>
  <button class="btn big" data-a="goJoin">Join a game<small>Got a 4-letter code? Start here</small></button>
- <button class="btn big" data-a="goSetup" data-m="local" ${A.bank?'':'disabled'}>Play on one phone<small>You read out questions and tap in answers</small></button></div>
+ <button class="btn big" data-a="goSetup" data-m="local" ${A.bank?'':'disabled'}>Play on one phone<small>You read out questions and tap in answers</small></button>
+ <button class="btn big" data-a="goSolo" ${A.bank?'':'disabled'}>Play solo<small>${dd?`Today’s Daily: done, ${dd.right}/10`:'Pie Run, Endless and today’s Daily'}</small></button></div>
  <p class="status">${bank}<br>${esc(live)}</p>${IN_CLAUDE?`<p class="status">Playing with friends who don’t have Claude?</p><a class="btn sm freebtn" href="${FREE_SITE}" target="_blank" rel="noopener">Open the free version (no accounts)</a>`:''}</section>`}
 
 function rulesHTML(S,t,mid){const T=t?` data-t="${t}"`:'';const tg=(a,on,l,s)=>`<button class="sw" data-a="${a}"${T} aria-pressed="${!!on}"><span>${l}${s?`<small>${s}</small>`:''}</span><span class="tk"></span></button>`;
@@ -629,25 +837,25 @@ function catsHTML(S,t){const T=t?` data-t="${t}"`:'';
  <p class="hint">${S.dmode==='standard'?`Mostly easy and medium with the odd hard one (about 50 / 40 / 10), in random order, dealt evenly so every ${S.unit==='teams'?'team':'player'} gets the same mix.`:S.dmode==='ramp'?(S.endless?'Rounds 1–2 lean easy, 3–4 are mixed, then it leans hard. Everyone in a round gets the same odds.':'Early rounds lean easy and the last rounds lean hard. Everyone in a round gets the same odds.'):'Questions come randomly from the levels you pick.'}</p>
  ${S.dmode==='custom'?`<div class="diffs" style="margin-top:10px">${['easy','medium','hard'].map(d=>`<button data-a="togDiff" data-d="${d}"${T} aria-pressed="${!!S.diffs[d]}">${d[0].toUpperCase()+d.slice(1)}</button>`).join('')}</div>`:''}
  <p class="hint">${A.bank?`${freshCount(S)} unplayed questions match (${A.bank.length} in the bank).`:'Loading questions…'} <button class="link" data-a="resetSeen" ${A.used.size?'':'disabled'}>Reset seen questions</button></p></div>`}
-function moreSum(S){const o=S.topic?['Theme: '+topicName(S.topic)]:[],on=ERAS.filter(e=>S.era[e[0]]);
+function moreSum(S,solo){const o=S.topic&&!solo?['Theme: '+topicName(S.topic)]:[],on=ERAS.filter(e=>S.era[e[0]]);
  if(on.length<ERAS.length){const i=ERAS.indexOf(on[0]),j=ERAS.indexOf(on[on.length-1]);o.push(on.length>1&&j-i+1===on.length?(i===0?'Before '+(ERAS[j][4]+1):j===ERAS.length-1?ERAS[i][3]+'s & later':ERAS[i][3]+'–'+ERAS[j][4]):on.map(e=>e[5]).join(', '))}
  const mx=MIX.filter(x=>S.mix[x[0]]);if(mx.length<MIX.length)o.push(mx.map(x=>x[1]).join(', '));
- if(S.canada!=='normal')o.push(S.canada==='more'?'More Canadian':'Fewer Canadian');if(S.timer)o.push('Timer '+S.timer+' s');if(!S.shuffle)o.push('Answers not shuffled');if(!S.facts)o.push('No fun facts');return o}
+ if(S.canada!=='normal')o.push(S.canada==='more'?'More Canadian':'Fewer Canadian');if(S.timer&&!solo)o.push('Timer '+S.timer+' s');if(!S.shuffle)o.push('Answers not shuffled');if(!S.facts)o.push('No fun facts');return o}
 function topicHTML(S,T){const L=topicList();if(!L.length&&!S.topic)return '';
  const c=(v,l,n)=>`<button class="mc" data-a="topic" data-v="${esc(v)}"${T} aria-pressed="${S.topic===v}">${S.topic===v?IC.check:''}<span>${esc(l)}${n?` <small>${n}</small>`:''}</span></button>`;
  return `<h4>Theme</h4><div class="mchips">${c('','Everything',0)}${L.map(([k,n])=>c(k,topicName(k),n)).join('')}${S.topic&&!L.some(([k])=>k===S.topic)?c(S.topic,topicName(S.topic),0):''}</div>
  <p class="hint">${S.topic?`Only ${esc(topicName(S.topic))} questions. Your categories, difficulty and filters still apply. If the theme sits in one category, only that wedge can be won.`:'Play a whole game on one theme. New themes appear here once they have '+TOPIC_MIN+' questions.'}</p>`}
-function moreHTML(S,t){const T=t?` data-t="${t}"`:'',open=!!A.more[t||'d'],sum=moreSum(S);
+function moreHTML(S,t){const T=t?` data-t="${t}"`:'',solo=t==='solo',open=!!A.more[t||'d'],sum=moreSum(S,solo);
  const ch=(a,k,on,l)=>`<button class="mc" data-a="${a}" data-k="${k}"${T} aria-pressed="${!!on}">${on?IC.check:''}<span>${l}</span></button>`;
  const seg=(a,L,cur,lab)=>`<div class="seg sm" role="group" aria-label="${lab}">${L.map(([v,l])=>`<button data-a="${a}" data-v="${v}"${T} aria-pressed="${cur===v}">${l}</button>`).join('')}</div>`;
  const tg=(a,on,l,s)=>`<button class="sw" data-a="${a}"${T} aria-pressed="${!!on}"><span>${l}<small>${s}</small></span><span class="tk"></span></button>`;
  return `<div class="sec"><button class="mhd" data-a="more"${T} aria-expanded="${open}"><span>More options</span>${IC.chev}</button>${!open&&sum.length?`<p class="hint msum">${esc(sum.join(' · '))}</p>`:''}
- ${open?`<div class="mbody">${topicHTML(S,T)}<h4>Pop culture era</h4><div class="mchips">${ERAS.map(e=>ch('era',e[0],S.era[e[0]],e[1]+(e[2]?` <small>${e[2]}</small>`:''))).join('')}</div>
+ ${open?`<div class="mbody">${solo?'':topicHTML(S,T)}<h4>Pop culture era</h4><div class="mchips">${ERAS.map(e=>ch('era',e[0],S.era[e[0]],e[1]+(e[2]?` <small>${e[2]}</small>`:''))).join('')}</div>
  <h4>Pop culture mix</h4><div class="mchips">${MIX.map(([k,l])=>ch('mix',k,S.mix[k],l)).join('')}</div>
  <p class="hint">${S.cats.entertainment>0?'For Entertainment questions. Ones without a year or type always stay in.':'Entertainment is off, so era and mix don’t apply.'}</p>
  <h4>Canadian questions</h4>${seg('canada',[['fewer','Fewer'],['normal','Normal'],['more','More']],S.canada,'Canadian questions')}
- <h4>Answer timer</h4>${seg('timer',[[0,'Off'],[15,'15 s'],[30,'30 s'],[45,'45 s']],S.timer,'Answer timer')}
- <p class="hint">${S.timer?'A countdown shows for everyone. At zero, answers on phones lock; the host still taps Reveal.':'No time limit.'}</p>
+ ${solo?'':`<h4>Answer timer</h4>${seg('timer',[[0,'Off'],[15,'15 s'],[30,'30 s'],[45,'45 s']],S.timer,'Answer timer')}
+ <p class="hint">${S.timer?'A countdown shows for everyone. At zero, answers on phones lock; the host still taps Reveal.':'No time limit.'}</p>`}
  ${tg('shuffle',S.shuffle,'Shuffle answer order','Numbers and years stay in order')}${tg('facts',S.facts,'Show fun facts','A short fact after each reveal')}
  <p class="hint">${A.bank?`<b class="mcount">${freshCount(S)}</b> unplayed questions match these settings.`:''} <button class="link" data-a="moreReset"${T}>Reset to defaults</button></p></div>`:''}</div>`}
 function vSetup(){const S=D.S,live=A.setupMode==='live';let who='';
@@ -773,10 +981,71 @@ function vFinal(m){const H=m.hl||{champs:[],top:0},host=A.role==='host',names=H.
  ${boardHTML(m,false)}${hls.length?`<div class="hls">${hls.map(([a,b])=>`<div class="hl"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>`:''}
  <div class="stack" style="margin-top:16px">${host?`<button class="btn big pri" data-a="again">Play again</button><button class="btn" data-a="newSetup">New setup</button><button class="btn" data-a="finishHome">Back to start</button>`:`<div class="state"><span class="dot"></span>Waiting to see if the host starts another game…</div><button class="btn" data-a="leave">Leave game</button>`}</div></section>`}
 
+/* ---------- solo views ---------- */
+const HEART=on=>`<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 20.5s-7.4-4.5-9.3-9C1.3 8.1 3.3 4.6 6.8 4.6c2.1 0 3.6 1.2 5.2 3.1 1.6-1.9 3.1-3.1 5.2-3.1 3.5 0 5.5 3.5 4.1 6.9-1.9 4.5-9.3 9-9.3 9z" fill="${on?'var(--bad)':'none'}" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round"/></svg>`;
+const SCARD={pie:'Fill all six wedges. You have three lives.',endless:'Keep answering until you miss one. One wrong answer ends the run.',daily:'Today’s 10 questions, the same for everyone. Once a day, 30 s each.'};
+function vSoloPick(){const S=A.soloS,B=A.solo.best,R=A.R&&A.R.status==='play'?A.R:null,dd=A.solo.daily[todayStr()],blk=soloBlock(),dok=dailyOK();
+ const card=(m,st,dis)=>`<button class="btn big scard" data-a="soloStart" data-m="${m}" ${dis?'disabled':''}><span class="sct">${SMODE[m]}</span><small>${SCARD[m]}</small><span class="scs">${esc(st)}</span></button>`;
+ const pieSt=R&&R.mode==='pie'?`Continue · ${R.wedges.length} of 6 wedges · ${livesTxt(R.lives)}`:B.pie?`Best ${fmtN(B.pie.score)}${B.pie.qs?' · full pie in '+B.pie.qs:''}`:'No runs yet';
+ const endSt=R&&R.mode==='endless'?`Continue · ${R.streak} in a row`:B.endless?`Best ${B.endless.n} in a row · ${fmtN(B.endless.score)} pts`:'No runs yet';
+ const daily=dd?`<div class="sdone scard"><span class="sct">${SMODE.daily}</span><small>${SCARD.daily}</small><span class="scs">Done, ${dd.right}/10 · ${fmtN(dd.score)} pts${dd.closed?' (closed at midnight)':''}</span><div class="row sdrow"><button class="btn sm" data-a="soloDayRes">See result</button><button class="btn sm" data-a="soloDayShare">Share</button></div><span class="snext">Next Daily in ${untilMidnight()}</span></div>`
+  :card('daily',!dok?'Today’s Daily needs questions in all six categories.':R&&R.mode==='daily'?`Continue · question ${R.qNo} of 10`:'Play today’s Daily'+(B.daily?' · Best '+fmtN(B.daily.score):''),!dok&&!(R&&R.mode==='daily'));
+ const anyBest=!!(B.pie||B.endless||B.daily);
+ return{head:`<div class="top"><button class="icon" data-a="home" aria-label="Back">${IC.back}</button><h2>Play solo</h2></div>${A.soloOK?'':'<div class="banner bad"><span>This browser isn’t saving, so bests and the Daily lock reset when you leave.</span></div>'}`,
+  cards:`<div class="stack">${card('pie',pieSt,!!blk&&!(R&&R.mode==='pie'))}${card('endless',endSt,!!blk&&!(R&&R.mode==='endless'))}${daily}</div>${blk?`<p class="err" style="margin-top:10px">${esc(blk)}</p>`:''}`,
+  opts:`<div class="sec"><h3>Answer timer</h3><div class="seg ssel" role="group" aria-label="Answer timer">${[[0,'Off'],[15,'15 s'],[30,'30 s'],[45,'45 s']].map(([v,l])=>`<button data-a="timer" data-t="solo" data-v="${v}" aria-pressed="${S.timer===v}">${l}</button>`).join('')}</div>
+  <p class="hint">For Pie Run and Endless. Answer faster for bonus points. Today’s Daily always gives 30 s.</p></div>${moreHTML(S,'solo')}
+  <p class="hint" style="margin-top:14px">${A.bank?`${freshCount(S)} unplayed questions match (${A.bank.length} in the bank).`:'Loading questions…'} <button class="link" data-a="resetSeen" ${A.used.size?'':'disabled'}>Reset seen questions</button></p>
+  ${anyBest?'<p style="text-align:center;margin-top:8px"><button class="link mute" data-a="soloResetBests">Reset solo bests</button></p>':''}`}}
+function vSRun(){const R=A.R,q=R.q,c=CAT[q.category]||CATS[0],rev=R.phase==='reveal',L=R.last||{};
+ let bl,ex='';
+ if(R.mode==='pie'){bl=`<span class="nw"><b>Pie Run</b></span> <span class="nw">· Score <b>${fmtN(R.score)}</b></span>`;ex=`<span class="hearts" role="img" aria-label="${livesTxt(R.lives)} left">${[0,1,2].map(i=>HEART(i<R.lives)).join('')}</span>`}
+ else if(R.mode==='endless')bl=`<span class="nw"><b>Endless</b></span> <span class="nw">· Score <b>${fmtN(R.score)}</b></span>`;
+ else bl=`<span class="nw"><b>Daily</b> · ${dlabel(R.date)}</span> <span class="nw">· Score <b>${fmtN(R.score)}</b></span>`;
+ const bar=`<div class="bar sbar"><div class="bl">${bl}</div>${ex}<button class="pill" data-a="sheet" data-s="smenu" aria-label="Run menu">${IC.dots}</button></div>`;
+ const chip=R.streak>0?`<span class="stk">Streak ${R.streak} · ×${smult(R.streak)}</span>`:'';
+ let turn;
+ if(R.mode==='pie')turn=`<div class="turn sturn">${pie(R.wedges,40)}<div class="tt"><small>Your pie</small><b>${R.wedges.length} of 6 wedges</b></div>${chip}</div>`;
+ else if(R.mode==='endless'){const got=CATK.filter(k=>R.log.some(x=>x.ok&&x.c===k));turn=`<div class="turn sturn">${pie(got,40)}<div class="tt"><small>One miss ends the run</small><b>${R.right} in a row</b></div>${R.streak>=3?`<span class="stk">×${smult(R.streak)} points</span>`:''}</div>`}
+ else{const sq=Array.from({length:10},(_,i)=>{const x=R.log[i];if(x)return `<i class="${x.ok?'ok':'no'}" style="${catStyle(x.c)}"></i>`;return `<i class="${i===R.qNo-1?'cur':''}"></i>`}).join('');
+  turn=`<div class="turn sturn"><div class="tt"><small>Question ${R.qNo} of 10</small><span class="dsq" role="img" aria-label="${R.right} right so far">${sq}</span></div>${chip}</div>`}
+ const opts=q.options.map((o,i)=>{let cls='',mark='';
+  if(rev){if(i===R.ans){cls='right';mark='Answer'}else if(i===R.pick){cls='wrong';mark='Your pick'}else cls='dim'}
+  else if(i===R.pick){cls='mine';mark='Your pick'}
+  return `<button class="opt ${cls}" data-a="spick" data-i="${i}" ${rev?'disabled':''}><span class="L">${LT[i]}</span><span class="ot">${esc(o)}</span>${mark?`<span class="om">${mark}</span>`:''}</button>`}).join('');
+ const tm=R.tl?`<div class="tmr${rev?(L.up?' up':' off'):''}" role="timer" aria-label="Answer timer"><span class="trk"><i></i></span><b>${rev&&L.up?'Time’s up':''}</b></div>`:'';
+ const qh=`<article class="qcard sqc" style="${catStyle(q.category)}"><div class="band">${pie([q.category],30,q.category)}<span class="cn">${esc(c.n)}</span><span class="tag">${esc(q.difficulty)} · ${BASEP[q.difficulty]||100}</span></div>${tm}<h2 class="qtext">${esc(q.question)}</h2><div class="opts sopts">${opts}</div></article>`;
+ let ctx,sact;
+ if(!rev){const p=Number.isInteger(R.pick)?R.pick:null;ctx=`<div class="state">${p===null?'Pick an answer, then lock it in.':`Your pick: ${LT[p]}. Lock it in, or tap it again.`}</div>`;sact=`<div class="sticky"><button class="btn big pri" data-a="slock" ${p===null?'disabled':''}>${p===null?'Lock in':'Lock in '+LT[p]}</button></div>`}
+ else{const brk=L.ok?[L.base].concat(L.sb?[L.sb+' speed']:[]).join(' + ')+(L.mult>1?`, ×${L.mult} streak`:''):'';let chips='',msg='';
+  if(R.mode==='pie'){if(L.ok&&L.wedge)chips+=`<span class="wg" style="${catStyle(L.wedge)}">${esc(CAT[L.wedge].n)} wedge</span>`;if(!L.ok)chips+=`<span class="wg sbad">${R.lives?`Lost a life. ${R.lives} left.`:'Out of lives.'}</span>`;
+   if(L.end==='win')msg=`Full pie! Bonus +${fmtN(L.bonus)} (500 + 250 for each life left).`}
+  else if(R.mode==='endless'&&L.end)msg=`That ends the run: ${R.right} in a row.`;
+  else if(R.mode==='daily'&&L.end)msg=L.bonus?`10 out of 10! Bonus +${fmtN(L.bonus)}.`:`That was the last question: ${R.right} out of 10.`;
+  ctx=`<div class="state ${L.ok?'ok':'bad'} sst" role="status">${L.ok?IC.check:''}<span class="grow"><b>${L.ok?`Right! +${fmtN(L.pts)}`:L.up?'Time’s up!':'Not this time.'}</b>${brk&&brk!==String(L.base)?`<small>${brk}</small>`:''}</span>${chips}</div>${msg?`<p class="nextmsg">${esc(msg)}</p>`:''}
+  <div class="fact"><b>${LT[R.ans]}. ${esc(q.options[R.ans])}</b>${R.fact?`<p>${esc(R.fact)}</p>`:''}</div>`;sact=`<div class="sticky"><button class="btn big pri" data-a="snext">${R.status==='done'?'See results':'Next question'}</button></div>`}
+ return{bar,turn,q:qh,ctx:`<div class="ctx">${ctx}</div>`,sact}}
+function vSoloRes(){const r=A.res,B=A.solo.best;let title,sub,cw,best='';
+ const got=()=>[...(r.grid||'')].map(ch=>CATK.find(k=>SQ[k]===ch)).filter(Boolean);
+ if(r.mode==='pie'){title=r.win?'Full pie!':'Out of lives';sub='Pie Run';cw=r.wedges||[];best=r.newBest?'New best!':B.pie?'Best '+fmtN(B.pie.score):''}
+ else if(r.mode==='endless'){title=`${r.n} in a row`;sub='Endless';cw=got();best=r.newBest?'New best!':r.newPts?`New points best! Best run: ${B.endless.n} in a row`:B.endless?`Best ${B.endless.n} in a row · ${fmtN(B.endless.score)} pts`:''}
+ else{title=r.closed?'Daily closed':'Daily done';sub='Daily · '+dlabel(r.date,1);cw=got();best=r.newBest?'New best!':B.daily?'Best '+fmtN(B.daily.score):''}
+ const tiles=[['Questions',r.qs],['Right',r.right],['Best streak',r.streak]];if(r.tl)tiles.push(['Speed bonus',fmtN(r.sb)]);
+ if(r.mode==='pie'&&r.win)tiles.push(['Pie bonus',fmtN(r.bonus)]);if(r.mode==='daily'&&r.bonus)tiles.push(['Perfect bonus',fmtN(r.bonus)]);if(r.mode==='daily'&&r.closed)tiles.push(['Closed','at midnight']);
+ const hls=tiles.map(([a,b])=>`<div class="hl"><small>${a}</small><b>${esc(b)}</b></div>`).join('')+(r.mode!=='endless'&&r.grid?`<div class="hl wide"><small>${r.mode==='daily'?'Your Daily':'Your answers'}</small><b class="sq" aria-label="${r.right} of ${r.qs} right">${esc(r.grid)}</b></div>`:'');
+ const btns=r.mode==='daily'?`<button class="btn big pri" data-a="soloShare">Share</button><button class="btn" data-a="soloStart" data-m="pie">Play Pie Run</button>`:`<button class="btn big pri" data-a="soloAgain">Play again</button><button class="btn" data-a="soloShare">Share</button>`;
+ return `<section class="final sres"><div class="champ">${pie(cw,96)}<div><small>${esc(sub)}</small><h1>${esc(title)}</h1><p class="sbig">${fmtN(r.score)} pts</p>${best?`<p>${esc(best)}</p>`:''}</div></div>
+ <div class="hls shls">${hls}</div><div class="stack" style="margin-top:16px">${btns}<button class="link" data-a="home">Back to start</button></div></section>`}
+function soloSheet(){const close=`<button class="icon" data-a="close" aria-label="Close">${IC.x}</button>`,R=A.R;
+ if(A.sheet==='smenu'&&R&&A.view==='srun')return `<div class="grab"></div><div class="sh-h"><h3>${SMODE[R.mode]}</h3>${close}</div><div class="menu">${R.status==='done'?'<button class="btn pri" data-a="snext">See results</button>':`<button class="btn" data-a="soloLeave">Leave for now<small>${R.tl&&R.phase==='question'?'The timer keeps running while you’re away':'Pick it up again from the start screen'}</small></button>${R.mode!=='daily'?'<button class="btn warn" data-a="soloQuit">Quit run<small>It won’t count toward your best</small></button>':''}`}</div>`;
+ if(A.sheet==='sshare'&&A.shareText)return `<div class="grab"></div><div class="sh-h"><h3>Share your result</h3>${close}</div><p class="hint" style="margin:0 0 8px">Press and hold to copy.</p><textarea class="in sharebox" readonly rows="4" aria-label="Your result">${esc(A.shareText)}</textarea>`;
+ return ''}
+
 /* ---------- sheets, modal, roll, toast ---------- */
 let sheetHTML='';
 function paintSheet(){const el=$('sheet'),sc=$('scrim');let h='';const m=M();
- if(A.sheet&&m){const close=`<button class="icon" data-a="close" aria-label="Close">${IC.x}</button>`;
+ if(A.sheet&&(A.view==='solo'||A.view==='srun'||A.view==='sres'))h=soloSheet();
+ else if(A.sheet&&m){const close=`<button class="icon" data-a="close" aria-label="Close">${IC.x}</button>`;
   if(A.sheet==='scores')h=`<div class="grab"></div><div class="sh-h"><h3>Scores</h3>${close}</div>${boardHTML(m,A.role==='host'&&m.status==='play')}${A.role==='host'&&m.status==='play'?'<p class="hint">Use − and + to settle a dispute.</p>':''}`;
   else if(A.sheet==='menu'&&A.role==='host'){const G=A.G;h=`<div class="grab"></div><div class="sh-h"><h3>Host</h3>${close}</div><div class="menu">
    <button class="btn" data-a="skip" ${G.status==='play'&&G.phase!=='reveal'?'':'disabled'}>Skip this question<small>Same turn, new question</small></button>
@@ -788,7 +1057,7 @@ function paintSheet(){const el=$('sheet'),sc=$('scrim');let h='';const m=M();
   else if(A.sheet==='people'&&A.role==='host'){const G=A.G,ros=liveRoster(),teams=G.S.unit==='teams',inT=G.teams.filter(t=>G.order.includes(t.id));
    h=`<div class="grab"></div><div class="sh-h"><h3>Players &amp; teams</h3>${close}</div><ul class="plist">${ros.map(p=>`<li><span>${esc(p.name)}</span>${teams?`<select class="in" data-f="assign" data-p="${esc(p.id)}" aria-label="Team for ${esc(p.name)}">${inT.some(t=>t.id===teamOf(G,p))?'':'<option value="" selected>Not playing</option>'}${inT.map(t=>`<option value="${esc(t.id)}" ${teamOf(G,p)===t.id?'selected':''}>${esc(t.name)}</option>`).join('')}</select>`:(G.order.includes(p.id)?'<span class="mute">Playing</span>':`<button class="btn sm" data-a="addLate" data-p="${esc(p.id)}">Add</button>`)}</li>`).join('')||'<li><span class="mute">No players yet</span></li>'}</ul>`}
   else if(A.sheet==='pmenu'){h=`<div class="grab"></div><div class="sh-h"><h3>Menu</h3>${close}</div><div class="menu"><button class="btn" data-a="sheet" data-s="scores">Scores</button><button class="btn warn" data-a="askLeave">Leave game</button></div>`}}
- if(h!==sheetHTML){el.innerHTML=h;sheetHTML=h}
+ if(h!==sheetHTML){el.innerHTML=h;sheetHTML=h;const ta=A.sheet==='sshare'&&el.querySelector('textarea');if(ta){try{ta.focus();ta.select();ta.setSelectionRange(0,ta.value.length)}catch(e){}}}
  const on=!!h;el.classList.toggle('on',on);sc.classList.toggle('on',on||!!A.modal);el.setAttribute('aria-hidden',on?'false':'true');if(!on)el.innerHTML&&(sheetHTML='',el.innerHTML='')}
 function paintModal(){const el=$('modal'),M_=A.modal;if(!M_){el.classList.remove('on');el.innerHTML='';return}
  const h=`<div class="mod" role="alertdialog" aria-modal="true"><h3>${esc(M_.t)}</h3><p>${esc(M_.b)}</p><div class="row">${M_.act==='mclose'?'':'<button class="btn" data-a="mclose">Cancel</button>'}<button class="btn pri${M_.danger?' warn':''}" data-a="mok">${esc(M_.ok)}</button></div></div>`;
@@ -796,27 +1065,32 @@ function paintModal(){const el=$('modal'),M_=A.modal;if(!M_){el.classList.remove
 function ask(t,b,ok,fn,danger){A.modal={t,b,ok,fn,danger};paint()}
 function maybeRoll(){const m=A.view==='game'?M():null;if(!m||m.status!=='play'||!m.q)return;const k=m.gid+':'+m.qNo;if(A.rolled===k)return;const first=A.rolled===null;A.rolled=k;if(first||RM.matches||m.phase!=='question')return;showRoll(m.q.category)}
 let rollT=0;
-function showRoll(cat){const el=$('roll'),i=Math.max(0,CATS.findIndex(c=>c.k===cat)),c=CAT[cat];
- el.innerHTML=`<div class="ptr"></div><div class="wheel">${pie('all',200)}</div><div class="lab" style="background:${c.c};color:${c.t}">${esc(c.n)}</div>`;el.classList.add('on');
+function showRoll(cat,dim){const el=$('roll'),i=Math.max(0,CATS.findIndex(c=>c.k===cat)),c=CAT[cat];
+ el.innerHTML=`<div class="ptr"></div><div class="wheel">${pie('all',200,null,dim)}</div><div class="lab" style="background:${c.c};color:${c.t}">${esc(c.n)}</div>`;el.classList.add('on');
  const wh=el.querySelector('.wheel'),lab=el.querySelector('.lab');
  try{wh.animate([{transform:'rotate(0deg)'},{transform:`rotate(${1080-i*60}deg)`}],{duration:850,easing:'cubic-bezier(.15,.7,.2,1)',fill:'forwards'})}catch(e){}
  clearTimeout(rollT);setTimeout(()=>lab.classList.add('on'),650);rollT=setTimeout(hideRoll,1250)}
 function hideRoll(){clearTimeout(rollT);const el=$('roll');el.classList.remove('on');el.innerHTML=''}
 /* answer timer: the bar and seconds are drawn here (not in render) so repaints don't restart it */
-function tmDraw(){const el=document.querySelector('.tmr:not(.off):not(.up)'),m=el&&M(),l=tLeft(m);if(l==null)return;
+function tmDraw(){const el=document.querySelector('.tmr:not(.off):not(.up)'),m=el&&(A.view==='srun'?A.R:M()),l=tLeft(m);if(l==null)return;
  el.querySelector('i').style.width=(l/m.tl/10)+'%';el.querySelector('b').textContent=Math.ceil(l/1000)+' s';el.classList.toggle('low',l<=5000)}
-function tick(){const m=A.view==='game'?M():null,l=tLeft(m);tmDraw();if(l==null)return;const k=akOf(m);if(l>0){A.tRun=k;return}if(A.tUp===k)return;A.tUp=k;if(A.tRun===k)beep();
+function tick(){const m=A.view==='game'?M():A.view==='srun'?A.R:null,l=tLeft(m);tmDraw();soloTick();if(l==null)return;const k=akOf(m);if(l>0){A.tRun=k;return}
+ if(m===A.R&&(A.sheet==='smenu'||(A.modal&&A.modal.solo)))return;/* the run menu or Quit confirm is open: Time's up waits until it closes (picks are already locked out) */
+ if(A.tUp===k)return;A.tUp=k;if(A.tRun===k)beep();
+ if(m===A.R){soloLock(true);return}/* solo: a pick is locked in at zero, no pick is Time's up */
  if(A.role==='host'&&m.mode==='live'&&m.lk!==k){m.frz={ak:k,p:livePicks(m)};m.lk=k;afterChange()}else paint()}/* host freezes live picks at zero: late picks don't count */
 function beep(){try{const ac=A.ac;if(!ac)return;if(ac.state==='suspended')ac.resume();const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.frequency.value=880;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.25,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+.35);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.4)}catch(e){}}
 setInterval(tick,200);
 let toastT=0;function toast(t){const el=$('toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),2800)}
 
 /* ---------- actions ---------- */
-function tgtS(d){return d.t==='g'?A.G.S:D.S}
-function changed(d){if(d.t==='g'){afterChange()}else{saveDraft();A.setupErr='';paint()}}
+function tgtS(d){return d.t==='g'?A.G.S:d.t==='solo'?A.soloS:D.S}
+function changed(d){if(d.t==='g'){afterChange()}else if(d.t==='solo'){soloSaveS();paint()}else{saveDraft();A.setupErr='';paint()}}
 function act(a,d){const n=x=>parseInt(x,10);let S;
  switch(a){
-  case 'home':disconnectIfIdle();A.view='home';A.setupErr='';A.jf.err='';paint();break;
+  case 'home':{const from=A.view;disconnectIfIdle();A.view='home';A.setupErr='';A.jf.err='';paint();
+   /* landing on Home from a solo screen: a second tap of a double tap must not hit a Home button or the free-version link */
+   if(from==='sres'||from==='srun'||from==='solo')tapGuard(['*']);break}
   case 'goSetup':A.setupMode=d.m;A.setupErr='';A.view='setup';paint();break;
   case 'goJoin':A.view='join';A.jf.err='';A.jf.busy=false;paint();setTimeout(()=>{const e=$(A.jf.code?'jname':'jcode');if(e&&!e.value)e.focus()},50);break;
   case 'reloadBank':loadBank();break;
@@ -842,7 +1116,7 @@ function act(a,d){const n=x=>parseInt(x,10);let S;
   case 'timer':S=tgtS(d);S.timer=n(d.v);changed(d);break;
   case 'topic':S=tgtS(d);S.topic=typeof d.v==='string'?d.v:'';changed(d);break;
   case 'shuffle':case 'facts':S=tgtS(d);S[a]=!S[a];changed(d);break;
-  case 'moreReset':S=tgtS(d);['topic','era','mix','canada','timer','shuffle','facts'].forEach(k=>S[k]=clone(DEF[k]));changed(d);toast('More options are back to the defaults.');break;
+  case 'moreReset':S=tgtS(d);(d.t==='solo'?['era','mix','canada','shuffle','facts']:['topic','era','mix','canada','timer','shuffle','facts']).forEach(k=>S[k]=clone(DEF[k]));changed(d);toast('More options are back to the defaults.');break;
   case 'togDiff':S=tgtS(d);if(S.diffs[d.d]&&Object.values(S.diffs).filter(Boolean).length<=1){toast('Keep at least one difficulty on.');break}S.diffs[d.d]=!S.diffs[d.d];changed(d);break;
   case 'resetSeen':ask('Reset seen questions?','Questions you’ve already played on this phone can come up again.','Reset',()=>{A.used.clear();store.set('used',[]);toast('Seen questions reset.');paint()});break;
   case 'addTeam':D.teams.push({id:uid('t'),name:'Team '+(D.teams.length+1),members:[]});saveDraft();paint();break;
@@ -887,7 +1161,22 @@ function act(a,d){const n=x=>parseInt(x,10);let S;
   case 'close':A.sheet=null;if(A.modal&&A.modal.fn===undefined)A.modal=null;paint();break;
   case 'mclose':A.modal=null;paint();break;
   case 'mok':{const M_=A.modal;A.modal=null;if(M_&&M_.fn)M_.fn();else if(M_&&M_.act)act(M_.act,{});paint();break}
-  case 'skiproll':hideRoll();break}}
+  case 'skiproll':hideRoll();break;
+  case 'goSolo':if(!A.bank)break;soloMidnight();A.view='solo';A.sheet=null;A.res=null;paint();tapGuard(['soloStart','soloDayRes','soloDayShare']);break;
+  case 'soloStart':soloStart(d.m);break;
+  case 'soloResume':soloResume();break;
+  case 'soloDismiss':soloDrop();paint();break;
+  case 'soloForget':ask('Discard this run?','It won’t count toward your best.','Discard',()=>{soloDrop();paint()},true);break;
+  case 'spick':soloPick(n(d.i));break;
+  case 'slock':soloLock(false);break;
+  case 'snext':A.sheet=null;soloNext();break;
+  case 'soloLeave':hideRoll();A.sheet=null;A.view='home';paint();break;
+  case 'soloQuit':A.sheet=null;ask('Quit this run?','It won’t count toward your best.','Quit run',()=>{if(A.R&&A.R.status==='play')soloDrop();A.sheet=null;A.view='solo';paint()},true);if(A.modal)A.modal.solo=true;break;
+  case 'soloAgain':if(A.res)soloStart(A.res.mode);break;
+  case 'soloShare':soloCopy(shareText(A.res));break;
+  case 'soloDayRes':{const r=dayRes(todayStr());if(r){A.res=r;A.view='sres';paint();tapGuard(['soloAgain','soloShare','soloStart','home'])}break}
+  case 'soloDayShare':soloCopy(shareText(dayRes(todayStr())));break;
+  case 'soloResetBests':ask('Reset solo bests?','Your bests on this phone will be cleared. Daily results and seen questions stay, so today’s Daily stays done.','Reset',()=>{A.solo.best={};soloSaveData();toast('Solo bests reset.');paint()},true);break}}
 function disconnectIfIdle(){if(A.view==='game')return}
 function resumeHost(){const s=store.get('host',null);if(!s||!s.G)return;A.G=s.G;A.G.S=fixS(A.G.S);A.undo=s.undo||[];A.role='host';A.rolled=null;A.view='game';
  if(A.G.mode==='live'){connectHost().then(()=>{if(A.live)A.live.write(pubOut())}).catch(()=>{A.modal={t:'Live play isn’t available here',b:'This game was live, but the game server can’t be reached right now. You can keep going on one phone.',ok:'Switch to one phone',fn:()=>{A.G.mode='local';afterChange()}};paint()})}paint()}
@@ -901,14 +1190,15 @@ function field(f,v,d,el){const i=parseInt(d.i,10);
 
 /* ---------- events & init ---------- */
 document.addEventListener('click',e=>{/* the timer beep needs an AudioContext made inside a user gesture */
- if(!A.ac){const m=M();if(D.S.timer||(m&&m.S&&m.S.timer))try{const C=window.AudioContext||window.webkitAudioContext;if(C)A.ac=new C()}catch(x){}}
- const b=e.target.closest('[data-a]');if(!b||b.disabled)return;if(b.id==='scrim'&&A.modal)return;e.preventDefault();act(b.dataset.a,b.dataset)});
+ if(!A.ac){const m=M();if(D.S.timer||(m&&m.S&&m.S.timer)||A.view==='solo'||A.view==='srun')try{const C=window.AudioContext||window.webkitAudioContext;if(C)A.ac=new C()}catch(x){}}
+ if(e.target.closest('.freebtn')&&tapBlocked('freeLink')){e.preventDefault();return}
+ const b=e.target.closest('[data-a]');if(!b||b.disabled)return;if(b.id==='scrim'&&A.modal)return;e.preventDefault();if(tapBlocked(b.dataset.a))return;act(b.dataset.a,b.dataset)});
 document.addEventListener('input',e=>{const t=e.target;if(t.tagName!=='SELECT'&&t.dataset&&t.dataset.f)field(t.dataset.f,t.value,t.dataset,t)});
 document.addEventListener('change',e=>{const t=e.target;if(t.tagName==='SELECT'&&t.dataset.f)field(t.dataset.f,t.value,t.dataset,t)});
 document.addEventListener('keydown',e=>{const t=e.target;if(e.key==='Enter'&&t.dataset&&t.dataset.enter){e.preventDefault();act(t.dataset.enter,t.dataset)}if(e.key==='Escape'){if(A.modal){A.modal=null;paint()}else if(A.sheet){A.sheet=null;paint()}else if($('roll').classList.contains('on'))hideRoll()}});
 window.addEventListener('hashchange',()=>{const h=/^#join-([A-Z]{4})$/.exec(location.hash);if(h&&!A.role){A.jf.code=h[1];A.view='join';paint()}});
 (function init(){const h=/^#join-([A-Z]{4})$/.exec(location.hash);if(h&&!store.get('host',null)){A.jf.code=h[1];A.view='join'}
- paint();loadBank();['db','user','room'].forEach(n=>cap(n).then(()=>{if(A.view==='home')paint()}))})();
+ soloMidnight();paint();loadBank();['db','user','room'].forEach(n=>cap(n).then(()=>{if(A.view==='home')paint()}))})();
 }
 </script>
 </body>
