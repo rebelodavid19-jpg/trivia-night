@@ -14884,6 +14884,592 @@
 "canada": false
 },
 {
+"id": "b25fr-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "The party island of Ibiza belongs to which country?",
+"options": [
+"Greece",
+"Spain",
+"Italy",
+"Portugal"
+],
+"answer": 1,
+"fact": "Ibiza is one of the Balearic Islands in the Mediterranean, alongside Mallorca and Menorca.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b25fr-002",
+"category": "geography",
+"difficulty": "easy",
+"question": "The clifftop Maya ruins of Tulum overlook the Caribbean in which country?",
+"options": [
+"Guatemala",
+"Belize",
+"Mexico",
+"Cuba"
+],
+"answer": 2,
+"fact": "Tulum was a walled port town, and its best-known building, El Castillo, sits right above the beach.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world",
+"landmarks"
+]
+},
+{
+"id": "b25fr-003",
+"category": "geography",
+"difficulty": "easy",
+"question": "Key West, the sunny town at the end of a long highway across a chain of islands, is in which US state?",
+"options": [
+"Florida",
+"California",
+"Hawaii",
+"Louisiana"
+],
+"answer": 0,
+"fact": "A famous marker there notes that Cuba is just 90 miles away.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b25fr-004",
+"category": "geography",
+"difficulty": "medium",
+"question": "Cinque Terre, five colourful villages clinging to seaside cliffs, is in which country?",
+"options": [
+"Croatia",
+"France",
+"Greece",
+"Italy"
+],
+"answer": 3,
+"fact": "The name means 'Five Lands', and trains and hiking trails link the villages.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b25fr-005",
+"category": "geography",
+"difficulty": "hard",
+"question": "The Meteora monasteries, perched on top of towering rock pillars, are in which country?",
+"options": [
+"Bulgaria",
+"Serbia",
+"Greece",
+"Armenia"
+],
+"answer": 2,
+"fact": "Monks once got up by ladders or were hauled up in nets. The name means roughly 'suspended in the air'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b25fr-006",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In 'Legally Blonde', Elle Woods follows her ex to which university's law school?",
+"options": [
+"Harvard",
+"Yale",
+"Stanford",
+"Princeton"
+],
+"answer": 0,
+"fact": "Elle's sidekick is a Chihuahua named Bruiser.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b25fr-007",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In the video game 'Rocket League', players use rocket-powered cars to play a version of which sport?",
+"options": [
+"Hockey",
+"Basketball",
+"Volleyball",
+"Soccer"
+],
+"answer": 3,
+"fact": "It is a follow-up to a 2008 game with the mouthful of a name 'Supersonic Acrobatic Rocket-Powered Battle-Cars'.",
+"year": 2015,
+"sub": "games",
+"canada": false,
+"topics": [
+"soccer",
+"video games"
+]
+},
+{
+"id": "b25fr-008",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which singer had a huge breakout hit in 2021 with the ballad 'drivers license'?",
+"options": [
+"Sabrina Carpenter",
+"Olivia Rodrigo",
+"Tate McRae",
+"Billie Eilish"
+],
+"answer": 1,
+"fact": "It was her debut single and it entered the Billboard Hot 100 at No. 1.",
+"year": 2021,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b25fr-009",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In 'Avatar: The Last Airbender', which element can Katara bend?",
+"options": [
+"Fire",
+"Earth",
+"Water",
+"Air"
+],
+"answer": 2,
+"fact": "Katara comes from the Southern Water Tribe and travels with her brother Sokka.",
+"year": 2005,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b25fr-010",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In 'The Devil Wears Prada', what is the name of the fashion magazine run by Miranda Priestly?",
+"options": [
+"Vogue",
+"Glamour",
+"Catwalk",
+"Runway"
+],
+"answer": 3,
+"fact": "A sequel reuniting Meryl Streep and Anne Hathaway hit theatres in 2026.",
+"year": 2006,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b25fr-011",
+"category": "history",
+"difficulty": "easy",
+"question": "In the late 1990s, kids everywhere were feeding and cleaning up after which egg-shaped digital pet?",
+"options": [
+"Furby",
+"Neopet",
+"Tamagotchi",
+"Giga Puppy"
+],
+"answer": 2,
+"fact": "Japan's Bandai launched it in November 1996, so it turned 30 in 2026.",
+"year": 1996,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b25fr-012",
+"category": "history",
+"difficulty": "easy",
+"question": "Which draped garment was the classic formal wear of male citizens in ancient Rome?",
+"options": [
+"Kimono",
+"Toga",
+"Kilt",
+"Sari"
+],
+"answer": 1,
+"fact": "A full toga was a huge piece of wool, awkward enough that many Romans avoided wearing it day to day.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b25fr-013",
+"category": "history",
+"difficulty": "easy",
+"question": "When Canada swapped its $2 bill for a coin in 1996, what nickname did the coin quickly get?",
+"options": [
+"Toonie",
+"Doubloon",
+"Loonie",
+"Beaver buck"
+],
+"answer": 0,
+"fact": "The coin has a polar bear on one side.",
+"year": 1996,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b25fr-014",
+"category": "history",
+"difficulty": "medium",
+"question": "On MSN Messenger, what could you send to make a friend's chat window shake?",
+"options": [
+"A poke",
+"A buzz kill",
+"A ping",
+"A nudge"
+],
+"answer": 3,
+"fact": "Nudges arrived with MSN Messenger 7.0 in 2005, to the delight and annoyance of everyone.",
+"year": 2005,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b25fr-015",
+"category": "history",
+"difficulty": "medium",
+"question": "After giving up his throne in 1814, Napoleon was exiled to which Mediterranean island?",
+"options": [
+"Corsica",
+"Elba",
+"Sicily",
+"Malta"
+],
+"answer": 1,
+"fact": "He escaped less than a year later and returned to France for the 'Hundred Days'.",
+"year": 1814,
+"sub": null,
+"canada": false
+},
+{
+"id": "b25fr-016",
+"category": "arts",
+"difficulty": "easy",
+"question": "What is the name of the teacher who takes her class on wild field trips aboard 'The Magic School Bus'?",
+"options": [
+"Ms. Frizzle",
+"Miss Honey",
+"Mrs. Puff",
+"Miss Trunchbull"
+],
+"answer": 0,
+"fact": "Her class pet, a chameleon named Liz, often comes along for the ride.",
+"year": 1986,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b25fr-017",
+"category": "arts",
+"difficulty": "easy",
+"question": "Finish the title of the classic picture book: 'If You Give a Mouse a ...'",
+"options": [
+"Muffin",
+"Pancake",
+"Cookie",
+"Cupcake"
+],
+"answer": 2,
+"fact": "Laura Numeroff's story led to follow-ups starring a moose and a pig.",
+"year": 1985,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b25fr-018",
+"category": "arts",
+"difficulty": "easy",
+"question": "What do you call a sculpture that shows just a person's head and shoulders?",
+"options": [
+"A torso",
+"A relief",
+"A totem",
+"A bust"
+],
+"answer": 3,
+"fact": "The word comes from the Italian 'busto', meaning upper body.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b25fr-019",
+"category": "arts",
+"difficulty": "medium",
+"question": "The Manneken Pis, a famously cheeky little statue of a boy peeing into a fountain, is in which city?",
+"options": [
+"Amsterdam",
+"Brussels",
+"Copenhagen",
+"Vienna"
+],
+"answer": 1,
+"fact": "He has a wardrobe of hundreds of costumes and is regularly dressed up.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art",
+"landmarks"
+]
+},
+{
+"id": "b25fr-020",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Japanese artist is famous for polka dots, giant pumpkins and mirrored 'Infinity Rooms'?",
+"options": [
+"Takashi Murakami",
+"Yoko Ono",
+"Yayoi Kusama",
+"Yoshitomo Nara"
+],
+"answer": 2,
+"fact": "Her 2018 show at the Art Gallery of Ontario had Toronto queuing for tickets.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b25fr-021",
+"category": "science",
+"difficulty": "easy",
+"question": "What is the largest organ of the human body?",
+"options": [
+"Liver",
+"Brain",
+"Lungs",
+"Skin"
+],
+"answer": 3,
+"fact": "An adult's skin covers roughly one and a half to two square metres.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b25fr-022",
+"category": "science",
+"difficulty": "easy",
+"question": "An animal that sleeps by day and is mostly active at night is described as what?",
+"options": [
+"Nocturnal",
+"Diurnal",
+"Dormant",
+"Migratory"
+],
+"answer": 0,
+"fact": "Animals that are busiest at dawn and dusk have their own word: crepuscular.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b25fr-023",
+"category": "science",
+"difficulty": "easy",
+"question": "Frogs, toads and salamanders belong to which group of animals?",
+"options": [
+"Reptiles",
+"Amphibians",
+"Mammals",
+"Crustaceans"
+],
+"answer": 1,
+"fact": "The word comes from Greek for 'double life', a nod to living both in water and on land.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b25fr-024",
+"category": "science",
+"difficulty": "medium",
+"question": "The clavicle is the medical name for which bone?",
+"options": [
+"Shoulder blade",
+"Breastbone",
+"Collarbone",
+"Kneecap"
+],
+"answer": 2,
+"fact": "The name comes from the Latin for 'little key'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b25fr-025",
+"category": "science",
+"difficulty": "hard",
+"question": "A lepidopterist is a scientist who studies what?",
+"options": [
+"Spiders and scorpions",
+"Bees and wasps",
+"Snakes and lizards",
+"Butterflies and moths"
+],
+"answer": 3,
+"fact": "The name comes from Greek words for 'scale' and 'wing', after the tiny scales covering their wings.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
+"id": "b25fr-026",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which nut gives the chocolate spread Nutella its signature flavour?",
+"options": [
+"Almond",
+"Hazelnut",
+"Cashew",
+"Peanut"
+],
+"answer": 1,
+"fact": "Nutella is made by Ferrero, an Italian company, and first went by that name in 1964.",
+"year": 1964,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b25fr-027",
+"category": "sports",
+"difficulty": "easy",
+"question": "In bowling, what do you call three strikes in a row?",
+"options": [
+"A turkey",
+"A hat trick",
+"An eagle",
+"A grand slam"
+],
+"answer": 0,
+"fact": "The nickname is often traced to old tournaments that handed out turkeys as prizes.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b25fr-028",
+"category": "sports",
+"difficulty": "easy",
+"question": "In which classic game do you call out grid spots like 'B4' to sink your opponent's hidden fleet?",
+"options": [
+"Stratego",
+"Risk",
+"Battleship",
+"Connect Four"
+],
+"answer": 2,
+"fact": "It was played with pencil and paper long before the plastic pegboards came along.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b25fr-029",
+"category": "sports",
+"difficulty": "medium",
+"question": "In 2012, 'Linsanity' swept the NBA when Jeremy Lin suddenly starred for which team?",
+"options": [
+"Golden State Warriors",
+"Houston Rockets",
+"Toronto Raptors",
+"New York Knicks"
+],
+"answer": 3,
+"fact": "Lin dropped 38 points on Kobe Bryant's Lakers during the run.",
+"year": 2012,
+"sub": null,
+"canada": false,
+"topics": [
+"basketball"
+]
+},
+{
+"id": "b25fr-030",
+"category": "sports",
+"difficulty": "medium",
+"question": "Australian driver Daniel Ricciardo made the 'shoey' famous in Formula 1. What does it involve?",
+"options": [
+"Drinking champagne from his shoe",
+"Throwing his shoes to the crowd",
+"Signing a fan's sneaker",
+"Dancing barefoot on his car"
+],
+"answer": 0,
+"fact": "He brought it to the F1 podium at the 2016 German Grand Prix.",
+"year": 2016,
+"sub": null,
+"canada": false,
+"topics": [
+"racing"
+]
+},
+{
 "id": "geo-001",
 "category": "geography",
 "difficulty": "medium",
