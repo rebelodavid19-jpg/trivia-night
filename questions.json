@@ -5194,6 +5194,5711 @@
 "canada": false
 },
 {
+"id": "b27art-001",
+"category": "arts",
+"difficulty": "easy",
+"question": "In the Curious George books, what colour is the hat worn by George's human friend?",
+"options": [
+"Green",
+"Blue",
+"Yellow",
+"Red"
+],
+"answer": 2,
+"fact": "In the 2006 movie he's called Ted, though the original books never give him a name.",
+"year": 1941,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-002",
+"category": "arts",
+"difficulty": "easy",
+"question": "In the picture book 'The Rainbow Fish', what does the hero learn to share with the others?",
+"options": [
+"Colourful shells",
+"Tasty snacks",
+"Secret hiding spots",
+"Shiny scales"
+],
+"answer": 3,
+"fact": "Marcus Pfister's original books are known for their shimmering foil patches.",
+"year": 1992,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-003",
+"category": "arts",
+"difficulty": "easy",
+"question": "Mama, Papa, Brother and Sister make up which famous storybook family?",
+"options": [
+"The Little Bear Family",
+"The Berenstain Bears",
+"The Hillbilly Bears",
+"The Care Bears"
+],
+"answer": 1,
+"fact": "Many people swear it was spelled 'Berenstein', a classic case of the Mandela effect.",
+"year": 1962,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-004",
+"category": "arts",
+"difficulty": "easy",
+"question": "Franklin, star of a Canadian picture-book series by Paulette Bourgeois, is what kind of animal?",
+"options": [
+"A turtle",
+"A frog",
+"A bear",
+"A beaver"
+],
+"answer": 0,
+"fact": "Brenda Clark illustrated the books, which grew into an animated TV series.",
+"year": 1986,
+"sub": null,
+"canada": true,
+"topics": [
+"books",
+"canada"
+]
+},
+{
+"id": "b27art-005",
+"category": "arts",
+"difficulty": "easy",
+"question": "Babar, the storybook king famous for his green suit, is what kind of animal?",
+"options": [
+"A lion",
+"An elephant",
+"A rhinoceros",
+"A monkey"
+],
+"answer": 1,
+"fact": "Babar started as a bedtime story that Jean de Brunhoff's wife told their sons.",
+"year": 1931,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-006",
+"category": "arts",
+"difficulty": "easy",
+"question": "In the fairy tale, what does Jack trade away to get the magic beans?",
+"options": [
+"A cow",
+"A golden harp",
+"A goose",
+"A horse"
+],
+"answer": 0,
+"fact": "His mother is so cross that she tosses the beans out the window.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-007",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'Hansel and Gretel', the witch lures the children with a house made mostly of what?",
+"options": [
+"Toys and games",
+"Gold and jewels",
+"Cheese and crackers",
+"Gingerbread and sweets"
+],
+"answer": 3,
+"fact": "In the Grimms' 1812 version, the house is actually made of bread, with a cake roof and sugar windows.",
+"year": 1812,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-008",
+"category": "arts",
+"difficulty": "easy",
+"question": "What do you call the short section at the very end of a book, after the main story is over?",
+"options": [
+"Index",
+"Prologue",
+"Epilogue",
+"Preface"
+],
+"answer": 2,
+"fact": "It comes from Greek words for a speech added at the end.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-009",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'The Three Little Pigs', which house can the wolf NOT blow down?",
+"options": [
+"The straw house",
+"The mud house",
+"The brick house",
+"The stick house"
+],
+"answer": 2,
+"fact": "In many versions the wolf then tries the chimney, and lands in a pot.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-010",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Robert Louis Stevenson's classic, Dr. Jekyll turns into which sinister alter ego?",
+"options": [
+"Mr. Grimm",
+"Mr. Hook",
+"Mr. Hyde",
+"Mr. Sykes"
+],
+"answer": 2,
+"fact": "'Jekyll and Hyde' is now shorthand for someone with two very different sides.",
+"year": 1886,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-011",
+"category": "arts",
+"difficulty": "easy",
+"question": "What phrase does The Little Engine That Could repeat as it struggles up the hill?",
+"options": [
+"\"I think I can\"",
+"\"Never give up\"",
+"\"Full steam ahead\"",
+"\"Here I go\""
+],
+"answer": 0,
+"fact": "On the way down, the engine cheerfully switches to 'I thought I could'.",
+"year": 1930,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-012",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Hans Christian Andersen's tale, the 'ugly duckling' grows up to be what?",
+"options": [
+"A goose",
+"A flamingo",
+"A swan",
+"A peacock"
+],
+"answer": 2,
+"fact": "Andersen hinted the story was partly about his own life.",
+"year": 1843,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-013",
+"category": "arts",
+"difficulty": "easy",
+"question": "'Listen' and 'silent' use exactly the same letters. What do you call a pair of words like this?",
+"options": [
+"A palindrome",
+"A homonym",
+"An anagram",
+"An acronym"
+],
+"answer": 2,
+"fact": "'Dormitory' can be rearranged into 'dirty room'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-014",
+"category": "arts",
+"difficulty": "easy",
+"question": "What do you call a word that means the same, or nearly the same, as another word?",
+"options": [
+"A homonym",
+"An antonym",
+"A synonym",
+"A pseudonym"
+],
+"answer": 2,
+"fact": "A thesaurus is the place to go hunting for them.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-015",
+"category": "arts",
+"difficulty": "easy",
+"question": "Words like NASA and scuba, built from first letters and said as one word, are called what?",
+"options": [
+"Anagrams",
+"Palindromes",
+"Acronyms",
+"Idioms"
+],
+"answer": 2,
+"fact": "Scuba stands for 'self-contained underwater breathing apparatus'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-016",
+"category": "arts",
+"difficulty": "easy",
+"question": "'Peter Piper picked a peck of pickled peppers' is a classic example of what?",
+"options": [
+"A metaphor",
+"Rhyming slang",
+"Onomatopoeia",
+"Alliteration"
+],
+"answer": 3,
+"fact": "Comics love it too: think Peter Parker, Bruce Banner and Lois Lane.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-017",
+"category": "arts",
+"difficulty": "easy",
+"question": "What do you call the story of a person's life that is written by that same person?",
+"options": [
+"An autobiography",
+"An anthology",
+"A biography",
+"A bibliography"
+],
+"answer": 0,
+"fact": "'Auto' comes from the Greek word for 'self'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-018",
+"category": "arts",
+"difficulty": "easy",
+"question": "What is the name of the symbol '&'?",
+"options": [
+"Asterisk",
+"Ellipsis",
+"Apostrophe",
+"Ampersand"
+],
+"answer": 3,
+"fact": "The shape grew out of the letters in 'et', Latin for 'and'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-019",
+"category": "arts",
+"difficulty": "easy",
+"question": "If someone says they're feeling 'under the weather', what do they mean?",
+"options": [
+"They feel confused",
+"They feel cold",
+"They feel sick",
+"They feel bored"
+],
+"answer": 2,
+"fact": "One popular theory ties it to ailing sailors resting below deck, though nobody knows its origin for sure.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-020",
+"category": "arts",
+"difficulty": "easy",
+"question": "If something happens 'once in a blue moon', how often does it happen?",
+"options": [
+"Every month",
+"Very rarely",
+"Once a week",
+"Every night"
+],
+"answer": 1,
+"fact": "In astronomy, a 'blue moon' often means a second full moon in one calendar month.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-021",
+"category": "arts",
+"difficulty": "easy",
+"question": "In Canada, what is a 'toque'?",
+"options": [
+"A knitted winter hat",
+"A warm scarf",
+"A snow boot",
+"A pair of mittens"
+],
+"answer": 0,
+"fact": "Americans usually call it a beanie.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b27art-022",
+"category": "arts",
+"difficulty": "easy",
+"question": "Which Hawaiian word is used to say both 'hello' and 'goodbye'?",
+"options": [
+"Ohana",
+"Mahalo",
+"Luau",
+"Aloha"
+],
+"answer": 3,
+"fact": "'Mahalo' is the one to use for 'thank you'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-023",
+"category": "arts",
+"difficulty": "easy",
+"question": "What do you call a picture made from many small pieces of tile, glass or stone?",
+"options": [
+"A mosaic",
+"A tapestry",
+"A fresco",
+"An etching"
+],
+"answer": 0,
+"fact": "The ancient Romans covered many of their floors with them.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b27art-024",
+"category": "arts",
+"difficulty": "easy",
+"question": "What is the break between the acts of a play or musical called?",
+"options": [
+"Intermission",
+"Curtain call",
+"Encore",
+"Overture"
+],
+"answer": 0,
+"fact": "In Britain it's usually called the interval.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-025",
+"category": "arts",
+"difficulty": "easy",
+"question": "In art, what is a painting of objects such as a bowl of fruit or a vase of flowers called?",
+"options": [
+"An abstract",
+"A still life",
+"A landscape",
+"A portrait"
+],
+"answer": 1,
+"fact": "Fruit is popular with painters partly because it never fidgets, though it does rot.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b27art-026",
+"category": "arts",
+"difficulty": "easy",
+"question": "What do you call a large painting done directly on a wall?",
+"options": [
+"A collage",
+"A banner",
+"A mural",
+"A canvas"
+],
+"answer": 2,
+"fact": "The word comes from 'murus', Latin for wall.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b27art-027",
+"category": "arts",
+"difficulty": "easy",
+"question": "What is a drawing that comically exaggerates a person's features called?",
+"options": [
+"A self-portrait",
+"A silhouette",
+"A blueprint",
+"A caricature"
+],
+"answer": 3,
+"fact": "Street artists in tourist spots can often dash one off in minutes.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b27art-028",
+"category": "arts",
+"difficulty": "easy",
+"question": "What is the flat board that painters hold to mix their colours on called?",
+"options": [
+"A stencil",
+"A palette",
+"An easel",
+"A canvas"
+],
+"answer": 1,
+"fact": "The word also means the range of colours an artist likes to use.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b27art-029",
+"category": "arts",
+"difficulty": "easy",
+"question": "What do you call a follow-up story that takes place BEFORE the events of the original?",
+"options": [
+"A remake",
+"A spin-off",
+"A sequel",
+"A prequel"
+],
+"answer": 3,
+"fact": "The word only became common in the 1970s.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-030",
+"category": "arts",
+"difficulty": "medium",
+"question": "In the children's books by Ludwig Bemelmans, Madeline lives at a boarding school in which city?",
+"options": [
+"London",
+"Paris",
+"Brussels",
+"Rome"
+],
+"answer": 1,
+"fact": "She's the smallest of twelve girls in the care of Miss Clavel.",
+"year": 1939,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-031",
+"category": "arts",
+"difficulty": "medium",
+"question": "In Shel Silverstein's 'The Giving Tree', what kind of tree gives everything to the boy?",
+"options": [
+"An apple tree",
+"An oak tree",
+"A maple tree",
+"A cherry tree"
+],
+"answer": 0,
+"fact": "By the end, all that's left to offer is a stump to sit on.",
+"year": 1964,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-032",
+"category": "arts",
+"difficulty": "medium",
+"question": "Who wrote the twisty 2012 thriller 'Gone Girl'?",
+"options": [
+"Tana French",
+"Liane Moriarty",
+"Paula Hawkins",
+"Gillian Flynn"
+],
+"answer": 3,
+"fact": "Flynn also wrote the screenplay for the 2014 film.",
+"year": 2012,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-033",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which author wrote the romance novel 'The Notebook'?",
+"options": [
+"Nora Roberts",
+"Nicholas Sparks",
+"John Green",
+"Jojo Moyes"
+],
+"answer": 1,
+"fact": "The story was inspired by the grandparents of the author's then wife.",
+"year": 1996,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-034",
+"category": "arts",
+"difficulty": "medium",
+"question": "Kevin Kwan's novel 'Crazy Rich Asians' is mainly set in which place?",
+"options": [
+"Shanghai",
+"Singapore",
+"Hong Kong",
+"Tokyo"
+],
+"answer": 1,
+"fact": "Kwan was born there and drew on the world he knew as a child.",
+"year": 2013,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-035",
+"category": "arts",
+"difficulty": "easy",
+"question": "In 'A Series of Unfortunate Events', which villain is after the Baudelaire orphans' fortune?",
+"options": [
+"Lemony Snicket",
+"Uncle Monty",
+"Mr. Poe",
+"Count Olaf"
+],
+"answer": 3,
+"fact": "Lemony Snicket is the pen name of author Daniel Handler.",
+"year": 1999,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-036",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Nova Scotia author wrote the hockey romance novel 'Heated Rivalry'?",
+"options": [
+"Rachel Reid",
+"Elle Kennedy",
+"Carley Fortune",
+"Emily Henry"
+],
+"answer": 0,
+"fact": "It's part of the 'Game Changers' series and became a Crave TV hit in 2025.",
+"year": 2019,
+"sub": null,
+"canada": true,
+"topics": [
+"books",
+"canada"
+]
+},
+{
+"id": "b27art-037",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which author wrote both 'The Martian' and 'Project Hail Mary'?",
+"options": [
+"Hugh Howey",
+"Blake Crouch",
+"Ernest Cline",
+"Andy Weir"
+],
+"answer": 3,
+"fact": "'The Martian' first appeared as a serial on the author's own website.",
+"year": 2011,
+"sub": null,
+"canada": false,
+"topics": [
+"books",
+"space"
+]
+},
+{
+"id": "b27art-038",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which author wrote the bestselling novel 'It Ends with Us'?",
+"options": [
+"Taylor Jenkins Reid",
+"Sarah J. Maas",
+"Emily Henry",
+"Colleen Hoover"
+],
+"answer": 3,
+"fact": "The 2016 novel found a huge new audience years later thanks to BookTok.",
+"year": 2016,
+"sub": null,
+"canada": false,
+"topics": [
+"books"
+]
+},
+{
+"id": "b27art-039",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which 1980s New York artist is famous for bold outlines of dancing figures and a 'radiant baby'?",
+"options": [
+"Jeff Koons",
+"Keith Haring",
+"Shepard Fairey",
+"Andy Warhol"
+],
+"answer": 1,
+"fact": "Early on, Haring drew in chalk on blank advertising panels in the subway.",
+"year": 1980,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b27art-040",
+"category": "arts",
+"difficulty": "medium",
+"question": "What is the technique of painting on wet plaster, so the colour becomes part of the wall, called?",
+"options": [
+"Tempera",
+"Gouache",
+"Mosaic",
+"Fresco"
+],
+"answer": 3,
+"fact": "The name is Italian for 'fresh'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b27art-041",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which architectural style is known for massive blocks of raw, exposed concrete?",
+"options": [
+"Baroque",
+"Bauhaus",
+"Art Deco",
+"Brutalism"
+],
+"answer": 3,
+"fact": "The name is linked to 'béton brut', French for raw concrete.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b27art-042",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which pop star wrote the music and lyrics for the Broadway musical 'Kinky Boots'?",
+"options": [
+"Madonna",
+"Cyndi Lauper",
+"Sara Bareilles",
+"Elton John"
+],
+"answer": 1,
+"fact": "The show won the 2013 Tony Award for Best Musical.",
+"year": 2012,
+"sub": null,
+"canada": false,
+"topics": [
+"musicals"
+]
+},
+{
+"id": "b27art-043",
+"category": "arts",
+"difficulty": "medium",
+"question": "The musical 'Hairspray' is set in 1962 in which American city?",
+"options": [
+"Detroit",
+"Memphis",
+"Baltimore",
+"Philadelphia"
+],
+"answer": 2,
+"fact": "It's based on John Waters' 1988 film, set in Waters' hometown.",
+"year": 2002,
+"sub": null,
+"canada": false,
+"topics": [
+"musicals"
+]
+},
+{
+"id": "b27art-044",
+"category": "arts",
+"difficulty": "medium",
+"question": "The Broadway musical 'Hadestown' retells the Greek myth of Eurydice and which musician?",
+"options": [
+"Orpheus",
+"Apollo",
+"Pan",
+"Icarus"
+],
+"answer": 0,
+"fact": "It began as Anaïs Mitchell's small stage project in Vermont.",
+"year": 2019,
+"sub": null,
+"canada": false,
+"topics": [
+"musicals",
+"mythology"
+]
+},
+{
+"id": "b27art-045",
+"category": "arts",
+"difficulty": "medium",
+"question": "The musical 'Jersey Boys' tells the story of which vocal group?",
+"options": [
+"The Four Tops",
+"The Four Seasons",
+"The Temptations",
+"The Drifters"
+],
+"answer": 1,
+"fact": "Frankie Valli's falsetto drives hits like 'Sherry'.",
+"year": 2005,
+"sub": null,
+"canada": false,
+"topics": [
+"music",
+"musicals"
+]
+},
+{
+"id": "b27art-046",
+"category": "arts",
+"difficulty": "medium",
+"question": "What is a sentence that uses every letter of the alphabet, like one about a quick brown fox, called?",
+"options": [
+"A pangram",
+"A palindrome",
+"An anagram",
+"An acrostic"
+],
+"answer": 0,
+"fact": "'Pack my box with five dozen liquor jugs' does the job in just 32 letters.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-047",
+"category": "arts",
+"difficulty": "medium",
+"question": "Which Canadian poet wrote the beloved children's collection 'Alligator Pie'?",
+"options": [
+"Dennis Lee",
+"Phoebe Gilman",
+"Sean O'Huigin",
+"Sheree Fitch"
+],
+"answer": 0,
+"fact": "Lee also wrote song lyrics for the TV show 'Fraggle Rock'.",
+"year": 1974,
+"sub": null,
+"canada": true,
+"topics": [
+"books",
+"canada"
+]
+},
+{
+"id": "b27art-048",
+"category": "arts",
+"difficulty": "hard",
+"question": "The word 'clue' comes from 'clew', which originally meant what?",
+"options": [
+"A lantern",
+"A small key",
+"A ball of thread",
+"A footprint"
+],
+"answer": 2,
+"fact": "The modern meaning comes from following a thread to find your way out of a maze.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-049",
+"category": "arts",
+"difficulty": "hard",
+"question": "What is the small dot over a lowercase 'i' or 'j' called?",
+"options": [
+"A jot",
+"A tittle",
+"A tilde",
+"A serif"
+],
+"answer": 1,
+"fact": "'Jot' comes from 'iota', which explains the phrase 'every jot and tittle'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-050",
+"category": "arts",
+"difficulty": "hard",
+"question": "What is the punctuation mark that merges a question mark and an exclamation mark called?",
+"options": [
+"Interrobang",
+"Obelus",
+"Octothorpe",
+"Pilcrow"
+],
+"answer": 0,
+"fact": "A New York advertising executive, Martin Speckter, proposed it in 1962.",
+"year": 1962,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27art-051",
+"category": "arts",
+"difficulty": "hard",
+"question": "The word 'muscle' comes from a Latin word meaning what?",
+"options": [
+"Young bull",
+"Strong rope",
+"Little mouse",
+"Tight knot"
+],
+"answer": 2,
+"fact": "A flexing muscle apparently reminded people of a mouse moving under the skin.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b27art-052",
+"category": "arts",
+"difficulty": "hard",
+"question": "Before becoming a gallery star, which artist wrote cryptic graffiti in New York signed 'SAMO'?",
+"options": [
+"Keith Haring",
+"Jean-Michel Basquiat",
+"Kenny Scharf",
+"Futura 2000"
+],
+"answer": 1,
+"fact": "SAMO was a shared tag, created with friend Al Diaz.",
+"year": 1978,
+"sub": null,
+"canada": false,
+"topics": [
+"art"
+]
+},
+{
+"id": "b27ent-001",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "What is the name of the virtual currency used in Roblox?",
+"options": [
+"Gil",
+"V-Bucks",
+"Robux",
+"Minecoins"
+],
+"answer": 2,
+"fact": "Creators can earn it from players and, if eligible, cash it out for real money.",
+"year": null,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b27ent-003",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "On the Canadian kids' show 'The Big Comfy Couch', what is the name of the clown who lives on the couch?",
+"options": [
+"Lulu",
+"Loonette",
+"Bubbles",
+"Giggles"
+],
+"answer": 1,
+"fact": "She tidied up her mess at high speed in the 'Ten Second Tidy'.",
+"year": 1992,
+"sub": "tv",
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
+},
+{
+"id": "b27ent-004",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Which New Zealand singer duets with Gotye on 'Somebody That I Used to Know'?",
+"options": [
+"Kimbra",
+"Ladyhawke",
+"Lorde",
+"Bic Runga"
+],
+"answer": 0,
+"fact": "The pair's video covers them in body paint that blends into the backdrop.",
+"year": 2011,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b27ent-005",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In 'Phineas and Ferb', what kind of animal is Perry, the secret agent pet?",
+"options": [
+"A duck",
+"A platypus",
+"A beaver",
+"An otter"
+],
+"answer": 1,
+"fact": "His code name is Agent P.",
+"year": 2007,
+"sub": "tv",
+"canada": false,
+"topics": [
+"disney",
+"tv"
+]
+},
+{
+"id": "b27ent-006",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which game show invites contestants to 'Come on down!'?",
+"options": [
+"The Price Is Right",
+"Let's Make a Deal",
+"Family Feud",
+"Wheel of Fortune"
+],
+"answer": 0,
+"fact": "Bob Barker hosted it for 35 years before Drew Carey took over.",
+"year": null,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b27ent-007",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In 'Cast Away', what name does Tom Hanks give the volleyball that becomes his only friend?",
+"options": [
+"Spalding",
+"Buddy",
+"Friday",
+"Wilson"
+],
+"answer": 3,
+"fact": "The name comes straight from the sporting-goods brand printed on the ball.",
+"year": 2000,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b27ent-008",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In 'Fruit Ninja', what should you avoid slicing?",
+"options": [
+"Watermelons",
+"Pineapples",
+"Bombs",
+"Coconuts"
+],
+"answer": 2,
+"fact": "The game came out of an Australian studio, Halfbrick.",
+"year": 2010,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b27ent-009",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which 'virtual band' is made up of cartoon members 2-D, Murdoc, Noodle and Russel?",
+"options": [
+"Deadmau5",
+"Daft Punk",
+"Gorillaz",
+"The Archies"
+],
+"answer": 2,
+"fact": "Blur's Damon Albarn co-created the group with artist Jamie Hewlett.",
+"year": 1998,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b27ent-010",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "On which CBC show do entrepreneurs pitch their businesses to wealthy investors?",
+"options": [
+"The Apprentice",
+"Shark Tank",
+"Dragons' Den",
+"The Profit"
+],
+"answer": 2,
+"fact": "The format began in Japan before spreading around the world.",
+"year": 2006,
+"sub": "tv",
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
+},
+{
+"id": "b27ent-011",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "What is the name of Derek Zoolander's world-famous modelling look?",
+"options": [
+"Blue Steel",
+"Silver Fox",
+"Red Hot",
+"Golden Gaze"
+],
+"answer": 0,
+"fact": "His other looks, like 'Ferrari' and 'Le Tigre', are suspiciously similar.",
+"year": 2001,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b27ent-012",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which singer had a feel-good smash with 'Happy' from 'Despicable Me 2'?",
+"options": [
+"John Legend",
+"Justin Timberlake",
+"Pharrell Williams",
+"Bruno Mars"
+],
+"answer": 2,
+"fact": "Its video was billed as the world's first 24-hour music video.",
+"year": 2013,
+"sub": "music",
+"canada": false,
+"topics": [
+"movies",
+"music"
+]
+},
+{
+"id": "b27ent-013",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which classic card game came free on Windows computers and helped people learn to use a mouse?",
+"options": [
+"Go Fish",
+"Blackjack",
+"Solitaire",
+"Poker"
+],
+"answer": 2,
+"fact": "It first shipped with Windows 3.0 in 1990.",
+"year": 1990,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b27ent-015",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which pop star known for a sky-high ponytail sang '7 rings' and 'thank u, next'?",
+"options": [
+"Camila Cabello",
+"Selena Gomez",
+"Ariana Grande",
+"Dua Lipa"
+],
+"answer": 2,
+"fact": "She started out on Broadway in the musical '13' before landing on Nickelodeon.",
+"year": 2019,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b27ent-016",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "On 'The Bachelor', what does the lead hand out to the contestants who get to stay?",
+"options": [
+"A key",
+"A necklace",
+"A ring",
+"A rose"
+],
+"answer": 3,
+"fact": "A Canadian spin-off, The Bachelor Canada, has had its own seasons.",
+"year": 2002,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b27ent-018",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Australian singer of 'Chandelier' is known for hiding behind a giant wig?",
+"options": [
+"Halsey",
+"Iggy Azalea",
+"Lorde",
+"Sia"
+],
+"answer": 3,
+"fact": "Before solo stardom, Sia co-wrote hits for other big names, including Rihanna's 'Diamonds'.",
+"year": 2014,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b27ent-020",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which act had a 2009 chart-topper with the dreamy synth-pop song 'Fireflies'?",
+"options": [
+"MGMT",
+"Owl City",
+"Foster the People",
+"Passion Pit"
+],
+"answer": 1,
+"fact": "Owl City is Adam Young, who recorded the song in his parents' basement in Owatonna, Minnesota.",
+"year": 2009,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b27ent-021",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the movie 'Elf', Buddy leaves the North Pole to find his dad in which city?",
+"options": [
+"New York City",
+"Chicago",
+"Boston",
+"Toronto"
+],
+"answer": 0,
+"fact": "Santa's village was built inside Vancouver's Pacific Coliseum, a hockey arena.",
+"year": 2003,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b27ent-022",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which bald four-year-old starred in his own Canadian cartoon and always wore a yellow shirt?",
+"options": [
+"Little Bear",
+"Arthur",
+"Franklin",
+"Caillou"
+],
+"answer": 3,
+"fact": "Caillou started out in French-language picture books from Quebec.",
+"year": 1997,
+"sub": "tv",
+"canada": true,
+"topics": [
+"canada",
+"tv"
+]
+},
+{
+"id": "b27ent-023",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which big, cheerful purple dinosaur led kids in singalongs on his own TV show in the 1990s?",
+"options": [
+"Barney",
+"Dino",
+"Yoshi",
+"Rex"
+],
+"answer": 0,
+"fact": "His dinosaur pals on the show included Baby Bop and BJ.",
+"year": 1992,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b27ent-025",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who plays Dewey Finn, the fake substitute teacher in 'School of Rock'?",
+"options": [
+"Will Ferrell",
+"Jack Black",
+"Seth Rogen",
+"Jonah Hill"
+],
+"answer": 1,
+"fact": "The story was later turned into a Broadway musical with music by Andrew Lloyd Webber.",
+"year": 2003,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies",
+"music"
+]
+},
+{
+"id": "b27ent-026",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In James Cameron's 'Avatar', what colour is the skin of the Na'vi?",
+"options": [
+"Silver",
+"Purple",
+"Blue",
+"Green"
+],
+"answer": 2,
+"fact": "The Na'vi stand about 10 feet tall.",
+"year": 2009,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b27ent-027",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In 'Despicable Me', what does Gru plot to steal?",
+"options": [
+"The Statue of Liberty",
+"The Eiffel Tower",
+"The Crown Jewels",
+"The Moon"
+],
+"answer": 3,
+"fact": "His plan hinges on getting hold of a shrink ray.",
+"year": 2010,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b27ent-028",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the original 'Donkey Kong' arcade game, what does the big ape hurl down at you?",
+"options": [
+"Boulders",
+"Barrels",
+"Coconuts",
+"Bananas"
+],
+"answer": 1,
+"fact": "The 1981 game was designed by Shigeru Miyamoto.",
+"year": 1981,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b27ent-029",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which actor plays the overwhelmed new security guard in 'Night at the Museum'?",
+"options": [
+"Owen Wilson",
+"Adam Sandler",
+"Vince Vaughn",
+"Ben Stiller"
+],
+"answer": 3,
+"fact": "Robin Williams co-stars as a wax figure of Teddy Roosevelt.",
+"year": 2006,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b27ent-030",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which teenager went viral in 2011 with the much-mocked song 'Friday'?",
+"options": [
+"Carly Rose Sonenclar",
+"Rebecca Black",
+"Jessie J",
+"JoJo"
+],
+"answer": 1,
+"fact": "Katy Perry later gave her a cameo in the 'Last Friday Night' video.",
+"year": 2011,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b27ent-031",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In 'Angry Birds', what kind of animals are the birds trying to knock out?",
+"options": [
+"Pigs",
+"Frogs",
+"Monkeys",
+"Cats"
+],
+"answer": 0,
+"fact": "The villains earn the birds' anger by stealing their eggs.",
+"year": 2009,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b27ent-032",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "The group Eiffel 65, known for the 1999 dance hit 'Blue (Da Ba Dee)', came from which country?",
+"options": [
+"Sweden",
+"France",
+"Germany",
+"Italy"
+],
+"answer": 3,
+"fact": "The band formed in Turin.",
+"year": 1999,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b27ent-033",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Who sang the 1999 Latin-pop smash 'Livin' la Vida Loca'?",
+"options": [
+"Carlos Santana",
+"Ricky Martin",
+"Marc Anthony",
+"Enrique Iglesias"
+],
+"answer": 1,
+"fact": "He got his start as a kid in the boy band Menudo.",
+"year": 1999,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b27ent-035",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In 'Thomas & Friends', what colour is Thomas the Tank Engine?",
+"options": [
+"Red",
+"Yellow",
+"Green",
+"Blue"
+],
+"answer": 3,
+"fact": "Thomas wears the number 1 on his side.",
+"year": null,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b27ent-036",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which classmate's campaign for class president inspires the 'Vote for ___' shirt in 'Napoleon Dynamite'?",
+"options": [
+"Pedro",
+"Carlos",
+"Kip",
+"Rico"
+],
+"answer": 0,
+"fact": "Napoleon's surprise dance routine is what saves the campaign.",
+"year": 2004,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b27ent-037",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Olympic skeleton champion has hosted 'The Amazing Race Canada' since it began in 2013?",
+"options": [
+"Adam van Koeverden",
+"Mark McMorris",
+"Alexandre Bilodeau",
+"Jon Montgomery"
+],
+"answer": 3,
+"fact": "His auctioneer-style celebration in Whistler in 2010, pitcher of beer in hand, became famous.",
+"year": 2013,
+"sub": "tv",
+"canada": true,
+"topics": [
+"canada",
+"olympics",
+"tv"
+]
+},
+{
+"id": "b27ent-039",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which fighting game series is famous for the announcer's command 'Finish him!'?",
+"options": [
+"Tekken",
+"Mortal Kombat",
+"Street Fighter",
+"Soulcalibur"
+],
+"answer": 1,
+"fact": "Its gory finishing moves helped prompt the creation of the ESRB video game ratings.",
+"year": 1992,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b27ent-040",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which rapper in famously baggy pants had the 1990 hit 'U Can't Touch This'?",
+"options": [
+"Young MC",
+"Coolio",
+"LL Cool J",
+"MC Hammer"
+],
+"answer": 3,
+"fact": "The song is built on the groove from Rick James's 'Super Freak'.",
+"year": 1990,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b27ent-041",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "What was the name of the Xbox 360 camera sensor that let you play using your body as the controller?",
+"options": [
+"Wii Balance Board",
+"PlayStation Move",
+"EyeToy",
+"Kinect"
+],
+"answer": 3,
+"fact": "After its 2010 launch, it sold so fast that Guinness named it the fastest-selling consumer electronics device.",
+"year": 2010,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b27ent-042",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which TV host is nicknamed 'The Science Guy'?",
+"options": [
+"Adam Savage",
+"Bill Nye",
+"Neil deGrasse Tyson",
+"David Suzuki"
+],
+"answer": 1,
+"fact": "He worked as a mechanical engineer at Boeing before TV fame.",
+"year": 1993,
+"sub": "tv",
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b27ent-043",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In Pixar's 'Up', what does Carl use to float his house into the sky?",
+"options": [
+"A flock of birds",
+"Rocket boosters",
+"Balloons",
+"A giant kite"
+],
+"answer": 2,
+"fact": "Carl sold balloons before he retired, so he knew his way around them.",
+"year": 2009,
+"sub": "film",
+"canada": false,
+"topics": [
+"disney",
+"movies"
+]
+},
+{
+"id": "b27ent-044",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which band of brothers, Kevin, Joe and Nick, had hits like 'Burnin' Up' and 'Sucker'?",
+"options": [
+"Jonas Brothers",
+"The Vamps",
+"Hanson",
+"The Wanted"
+],
+"answer": 0,
+"fact": "Their 2019 comeback single 'Sucker' debuted at No. 1 on the Billboard Hot 100.",
+"year": 2019,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b27ent-045",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the Super Mario games, what does Mario usually grab to grow bigger?",
+"options": [
+"A coin",
+"A mushroom",
+"A star",
+"A feather"
+],
+"answer": 1,
+"fact": "Grabbing a Fire Flower instead lets him throw fireballs.",
+"year": null,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b27ent-046",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "Which Canadian singer had a breakout hit in 2000 with 'I'm Like a Bird'?",
+"options": [
+"Nelly Furtado",
+"Alanis Morissette",
+"Chantal Kreviazuk",
+"Sarah McLachlan"
+],
+"answer": 0,
+"fact": "She was born in Victoria, British Columbia, to Portuguese parents.",
+"year": 2000,
+"sub": "music",
+"canada": true,
+"topics": [
+"canada",
+"music"
+]
+},
+{
+"id": "b27ent-049",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which Village People hit gets whole dance floors spelling out letters with their arms?",
+"options": [
+"In the Navy",
+"Y.M.C.A.",
+"Go West",
+"Macho Man"
+],
+"answer": 1,
+"fact": "The group's members famously dressed as characters such as a cop and a construction worker.",
+"year": 1978,
+"sub": "music",
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b27ent-050",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the 1995 film 'Jumanji', what kind of object is Jumanji?",
+"options": [
+"A board game",
+"A music box",
+"A video game",
+"A magic book"
+],
+"answer": 0,
+"fact": "The 2017 sequel swapped the format and turned it into a video game.",
+"year": 1995,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b27ent-051",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "Which game, a hit on old Nokia phones, has you steer an ever-growing line around the screen?",
+"options": [
+"Tron",
+"Worm",
+"Snake",
+"Centipede"
+],
+"answer": 2,
+"fact": "The idea goes back to a 1976 arcade game called Blockade.",
+"year": null,
+"sub": "games",
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b27ent-052",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "In 'The Truman Show', what is the name of the picture-perfect town that is secretly a giant TV set?",
+"options": [
+"Pleasantville",
+"Seahaven",
+"Stepford",
+"Amity"
+],
+"answer": 1,
+"fact": "The outdoor scenes were shot in the real planned community of Seaside, Florida.",
+"year": 1998,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b27geo-001",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which famous street is the dividing line between 'East' and 'West' addresses in Toronto?",
+"options": [
+"Bay Street",
+"Bathurst Street",
+"Yonge Street",
+"University Avenue"
+],
+"answer": 2,
+"fact": "The first stretch of Toronto's subway, opened in 1954, ran underneath it.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b27geo-002",
+"category": "geography",
+"difficulty": "easy",
+"question": "Toronto's biggest airport is named after which former prime minister?",
+"options": [
+"Pierre Trudeau",
+"John A. Macdonald",
+"John Diefenbaker",
+"Lester B. Pearson"
+],
+"answer": 3,
+"fact": "Its airport code, YYZ, also inspired the title of a Rush instrumental.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b27geo-003",
+"category": "geography",
+"difficulty": "easy",
+"question": "Canada's Wonderland, home of the Behemoth and Leviathan roller coasters, is in which city?",
+"options": [
+"Mississauga",
+"Vaughan",
+"Brampton",
+"Markham"
+],
+"answer": 1,
+"fact": "The park opened in 1981, with a man-made mountain as its centrepiece.",
+"year": 1981,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b27geo-004",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which Ontario cottage-country region north of Toronto is famous for its lakes, docks and celebrity summer homes?",
+"options": [
+"Muskoka",
+"Niagara",
+"Prince Edward County",
+"The Ottawa Valley"
+],
+"answer": 0,
+"fact": "Its rocky shores and pine trees are classic Canadian Shield scenery.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b27geo-005",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which Toronto neighbourhood of cobblestone lanes and old red-brick buildings hosts a famous Christmas market every winter?",
+"options": [
+"Kensington Market",
+"The Distillery District",
+"Yorkville",
+"Leslieville"
+],
+"answer": 1,
+"fact": "Its buildings once made up the Gooderham and Worts whisky distillery.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b27geo-006",
+"category": "geography",
+"difficulty": "easy",
+"question": "Whistler, one of North America's best-known ski resorts, is in which province?",
+"options": [
+"British Columbia",
+"Alberta",
+"Quebec",
+"Ontario"
+],
+"answer": 0,
+"fact": "It hosted the alpine skiing events at the 2010 Winter Olympics.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b27geo-007",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country's flag is red with one large yellow star and four smaller ones?",
+"options": [
+"Vietnam",
+"Turkey",
+"North Korea",
+"China"
+],
+"answer": 3,
+"fact": "The design was adopted in 1949.",
+"year": 1949,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b27geo-008",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country's flag has saffron, white and green stripes with a navy blue wheel in the middle?",
+"options": [
+"Ireland",
+"Niger",
+"India",
+"Pakistan"
+],
+"answer": 2,
+"fact": "The wheel is called the Ashoka Chakra and has 24 spokes.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b27geo-009",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which Caribbean country's flag is black and green, divided by a big gold X?",
+"options": [
+"Barbados",
+"Trinidad and Tobago",
+"Jamaica",
+"The Bahamas"
+],
+"answer": 2,
+"fact": "Since Mauritania added red to its flag in 2017, it's the only national flag with no red, white or blue.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b27geo-010",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country's flag has three vertical stripes of green, white and orange?",
+"options": [
+"Italy",
+"Hungary",
+"Ireland",
+"Mexico"
+],
+"answer": 2,
+"fact": "Green and orange stand for two traditions, with white for peace between them.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b27geo-011",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country's flag has blue and white stripes, with a white cross in the top corner?",
+"options": [
+"Greece",
+"Finland",
+"Uruguay",
+"Israel"
+],
+"answer": 0,
+"fact": "The flag has nine stripes in total.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"flags"
+]
+},
+{
+"id": "b27geo-012",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital of Ireland?",
+"options": [
+"Belfast",
+"Cork",
+"Dublin",
+"Galway"
+],
+"answer": 2,
+"fact": "The River Liffey runs right through the middle of the city.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-013",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital of Portugal?",
+"options": [
+"Porto",
+"Faro",
+"Lisbon",
+"Seville"
+],
+"answer": 2,
+"fact": "The city is famous for its hills and vintage yellow trams.",
+"year": null,
+"sub": null,
+"canada": false,
+"avoid": [
+"geo-062"
+]
+},
+{
+"id": "b27geo-014",
+"category": "geography",
+"difficulty": "easy",
+"question": "The all-inclusive resort hotspot of Punta Cana is in which country?",
+"options": [
+"Cuba",
+"Mexico",
+"Dominican Republic",
+"Jamaica"
+],
+"answer": 2,
+"fact": "It sits on the eastern tip of its island.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-015",
+"category": "geography",
+"difficulty": "easy",
+"question": "Canadians flocking to the beach resorts of Varadero are visiting which country?",
+"options": [
+"Mexico",
+"Costa Rica",
+"Cuba",
+"The Bahamas"
+],
+"answer": 2,
+"fact": "Varadero sits on a long, skinny peninsula lined with white sand.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-016",
+"category": "geography",
+"difficulty": "easy",
+"question": "Silicon Valley, home to Apple and Google, is in which US state?",
+"options": [
+"Washington",
+"Texas",
+"Massachusetts",
+"California"
+],
+"answer": 3,
+"fact": "The name comes from the silicon used to make computer chips.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-017",
+"category": "geography",
+"difficulty": "easy",
+"question": "What do you call a piece of land that is surrounded by water on three sides?",
+"options": [
+"A peninsula",
+"An island",
+"An isthmus",
+"A delta"
+],
+"answer": 0,
+"fact": "The word comes from Latin for 'almost an island'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b27geo-018",
+"category": "geography",
+"difficulty": "easy",
+"question": "South Beach, known for its pastel art deco hotels and neon lights, is in which Florida city?",
+"options": [
+"Fort Lauderdale",
+"Key West",
+"Palm Beach",
+"Miami Beach"
+],
+"answer": 3,
+"fact": "It sits across Biscayne Bay from downtown Miami.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-019",
+"category": "geography",
+"difficulty": "easy",
+"question": "In which city can you ride the underground train system nicknamed 'the Tube'?",
+"options": [
+"New York",
+"Paris",
+"London",
+"Glasgow"
+],
+"answer": 2,
+"fact": "Its first line opened in 1863.",
+"year": 1863,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-020",
+"category": "geography",
+"difficulty": "easy",
+"question": "Walt Disney World and Universal's theme parks have made which Florida city a family vacation hotspot?",
+"options": [
+"Jacksonville",
+"Orlando",
+"Tampa",
+"Sarasota"
+],
+"answer": 1,
+"fact": "The city is far inland, about an hour's drive from the nearest ocean beach.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"disney"
+]
+},
+{
+"id": "b27geo-021",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which body of water separates England from France?",
+"options": [
+"The English Channel",
+"The Irish Sea",
+"The North Sea",
+"The Baltic Sea"
+],
+"answer": 0,
+"fact": "The French call it La Manche, meaning 'the sleeve'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-022",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which sea separates southern Europe from North Africa?",
+"options": [
+"The Caribbean Sea",
+"The Arabian Sea",
+"The Baltic Sea",
+"The Mediterranean Sea"
+],
+"answer": 3,
+"fact": "Its name comes from Latin words meaning 'middle of the land'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-023",
+"category": "geography",
+"difficulty": "easy",
+"question": "How many Great Lakes are there?",
+"options": [
+"Four",
+"Five",
+"Six",
+"Seven"
+],
+"answer": 1,
+"fact": "The word HOMES is a handy way to remember their names.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+],
+"avoid": [
+"b15mil-001"
+]
+},
+{
+"id": "b27geo-024",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which US city, famous for its chicken wings, sits just across the Niagara River from Fort Erie, Ontario?",
+"options": [
+"Buffalo",
+"Detroit",
+"Cleveland",
+"Rochester"
+],
+"answer": 0,
+"fact": "The Peace Bridge connects the two sides.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-025",
+"category": "geography",
+"difficulty": "easy",
+"question": "The tropical holiday island of Phuket is part of which country?",
+"options": [
+"Vietnam",
+"Thailand",
+"Indonesia",
+"The Philippines"
+],
+"answer": 1,
+"fact": "Phuket sits in the Andaman Sea and is joined to the mainland by bridge.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-026",
+"category": "geography",
+"difficulty": "easy",
+"question": "In which city can you visit the Lincoln Memorial and its giant seated statue?",
+"options": [
+"Chicago",
+"Philadelphia",
+"Washington, D.C.",
+"New York"
+],
+"answer": 2,
+"fact": "The memorial was dedicated in 1922.",
+"year": 1922,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b27geo-027",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which country is often affectionately called 'the land Down Under'?",
+"options": [
+"New Zealand",
+"South Africa",
+"Argentina",
+"Australia"
+],
+"answer": 3,
+"fact": "The nickname comes from its spot far down in the Southern Hemisphere.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-028",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the name of the British monarch's official London residence, famous for the Changing of the Guard?",
+"options": [
+"Windsor Castle",
+"Buckingham Palace",
+"Kensington Palace",
+"Westminster Abbey"
+],
+"answer": 1,
+"fact": "The palace has 775 rooms.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks",
+"royalty"
+]
+},
+{
+"id": "b27geo-029",
+"category": "geography",
+"difficulty": "easy",
+"question": "Which Italian city, host of a world-famous Fashion Week, is known as the country's fashion capital?",
+"options": [
+"Rome",
+"Florence",
+"Naples",
+"Milan"
+],
+"answer": 3,
+"fact": "Its huge Gothic cathedral took nearly six centuries to complete.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-030",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital of Poland?",
+"options": [
+"Kraków",
+"Warsaw",
+"Gdańsk",
+"Wrocław"
+],
+"answer": 1,
+"fact": "Its Old Town was painstakingly rebuilt, earning a spot on the UNESCO World Heritage list.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-031",
+"category": "geography",
+"difficulty": "medium",
+"question": "In which US city can you follow the red-lined Freedom Trail past historic sites?",
+"options": [
+"Boston",
+"Philadelphia",
+"New York",
+"Washington, D.C."
+],
+"answer": 0,
+"fact": "The walking route runs about 4 kilometres.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b27geo-032",
+"category": "geography",
+"difficulty": "medium",
+"question": "Santa Claus Village, right on the Arctic Circle in Rovaniemi, is in which country?",
+"options": [
+"Norway",
+"Sweden",
+"Iceland",
+"Finland"
+],
+"answer": 3,
+"fact": "You can have mail from there postmarked at Santa's own post office.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-033",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which mountain range forms a natural border between France and Spain?",
+"options": [
+"The Apennines",
+"The Pyrenees",
+"The Carpathians",
+"The Balkans"
+],
+"answer": 1,
+"fact": "Their highest peak, Aneto, is on the Spanish side and tops 3,400 metres.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b27geo-034",
+"category": "geography",
+"difficulty": "medium",
+"question": "The Nazca Lines, giant drawings etched into the desert floor, are in which country?",
+"options": [
+"Chile",
+"Peru",
+"Mexico",
+"Egypt"
+],
+"answer": 1,
+"fact": "The designs include a hummingbird and a monkey, best seen from the air.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world",
+"landmarks"
+]
+},
+{
+"id": "b27geo-035",
+"category": "geography",
+"difficulty": "medium",
+"question": "Mont-Saint-Michel, an abbey-topped island famous for its dramatic tides, is in which country?",
+"options": [
+"England",
+"Belgium",
+"Italy",
+"France"
+],
+"answer": 3,
+"fact": "A raised bridge opened in 2014 replaced the old causeway, though the biggest tides can still briefly cut the island off.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"landmarks"
+]
+},
+{
+"id": "b27geo-036",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which Indian city is nicknamed the 'Pink City'?",
+"options": [
+"Jaipur",
+"Jodhpur",
+"Udaipur",
+"Mumbai"
+],
+"answer": 0,
+"fact": "Its old town was painted pink to welcome the Prince of Wales in 1876.",
+"year": 1876,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-037",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which Moroccan mountain town is famous for its blue-painted streets?",
+"options": [
+"Fez",
+"Essaouira",
+"Tangier",
+"Chefchaouen"
+],
+"answer": 3,
+"fact": "It's tucked into the Rif Mountains and is a favourite with photographers.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-038",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the capital of Malaysia?",
+"options": [
+"Jakarta",
+"Johor Bahru",
+"George Town",
+"Kuala Lumpur"
+],
+"answer": 3,
+"fact": "Many government offices are in a newer planned city, Putrajaya.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-039",
+"category": "geography",
+"difficulty": "easy",
+"question": "What is the capital of the Philippines?",
+"options": [
+"Cebu City",
+"Manila",
+"Davao City",
+"Jakarta"
+],
+"answer": 1,
+"fact": "The city sits on a large bay on the island of Luzon.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-040",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the capital of Colombia?",
+"options": [
+"Medellín",
+"Cartagena",
+"Quito",
+"Bogotá"
+],
+"answer": 3,
+"fact": "It sits high in the Andes, about 2,600 metres above sea level.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-041",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which major river flows through Laos and Cambodia before fanning into a huge delta in Vietnam?",
+"options": [
+"Irrawaddy",
+"Yangtze",
+"Salween",
+"Mekong"
+],
+"answer": 3,
+"fact": "It begins high on the Tibetan Plateau.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b27geo-042",
+"category": "geography",
+"difficulty": "medium",
+"question": "Plitvice Lakes National Park, with its turquoise pools linked by waterfalls, is in which country?",
+"options": [
+"Slovenia",
+"Croatia",
+"Austria",
+"Montenegro"
+],
+"answer": 1,
+"fact": "Visitors explore it on wooden boardwalks just above the water.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b27geo-043",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which Swiss city is home to the European headquarters of the United Nations?",
+"options": [
+"Zurich",
+"Bern",
+"Geneva",
+"Basel"
+],
+"answer": 2,
+"fact": "Its giant lakeside fountain, the Jet d'Eau, shoots water about 140 metres high.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-044",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the largest city in Morocco?",
+"options": [
+"Casablanca",
+"Marrakech",
+"Tangier",
+"Fez"
+],
+"answer": 0,
+"fact": "Its Hassan II Mosque has one of the world's tallest minarets.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-045",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which desert surrounds much of the city of Las Vegas?",
+"options": [
+"Sonoran",
+"Mojave",
+"Chihuahuan",
+"Great Salt Lake"
+],
+"answer": 1,
+"fact": "Spiky Joshua trees are its best-known plant.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b27geo-046",
+"category": "geography",
+"difficulty": "medium",
+"question": "Nassau is the capital of which island country?",
+"options": [
+"The Bahamas",
+"Barbados",
+"Bermuda",
+"Antigua and Barbuda"
+],
+"answer": 0,
+"fact": "Nassau sits on the island of New Providence.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-047",
+"category": "geography",
+"difficulty": "medium",
+"question": "Which river flows past the great cathedral of Cologne, Germany?",
+"options": [
+"Rhine",
+"Elbe",
+"Danube",
+"Oder"
+],
+"answer": 0,
+"fact": "The river starts in the Swiss Alps and reaches the sea in the Netherlands.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-048",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which country has more ancient pyramids than any other?",
+"options": [
+"Egypt",
+"Mexico",
+"Sudan",
+"Peru"
+],
+"answer": 2,
+"fact": "Many were built by the rulers of the ancient Kingdom of Kush.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b27geo-049",
+"category": "geography",
+"difficulty": "hard",
+"question": "What is the capital of Bhutan?",
+"options": [
+"Paro",
+"Thimphu",
+"Lhasa",
+"Gangtok"
+],
+"answer": 1,
+"fact": "The city is famous for getting by without traffic lights.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27geo-050",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which Ontario island is the largest island in a freshwater lake anywhere in the world?",
+"options": [
+"Manitoulin Island",
+"Wolfe Island",
+"Pelee Island",
+"St. Joseph Island"
+],
+"answer": 0,
+"fact": "The island has more than 100 lakes of its own.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"nature"
+]
+},
+{
+"id": "b27geo-051",
+"category": "geography",
+"difficulty": "hard",
+"question": "Which remote South Atlantic island, home to only a few hundred people, is often called the most isolated inhabited island on Earth?",
+"options": [
+"Saint Helena",
+"Ascension Island",
+"Tristan da Cunha",
+"South Georgia"
+],
+"answer": 2,
+"fact": "It has no airport, so visitors arrive by boat after about a week at sea.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b27geo-052",
+"category": "geography",
+"difficulty": "medium",
+"question": "What is the highest mountain on mainland Australia?",
+"options": [
+"Mount Bogong",
+"Mount Kosciuszko",
+"Mount Ossa",
+"Mount Wellington"
+],
+"answer": 1,
+"fact": "It was named by a Polish explorer in honour of a Polish national hero.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"explorers",
+"nature"
+]
+},
+{
+"id": "b27his-001",
+"category": "history",
+"difficulty": "hard",
+"question": "One of the very first things sold on the site that became eBay, in 1995, was a broken what?",
+"options": [
+"Walkman",
+"Pager",
+"Laser pointer",
+"Camera"
+],
+"answer": 2,
+"fact": "It fetched US$14.83, and the buyer turned out to be Canadian.",
+"year": 1995,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-002",
+"category": "history",
+"difficulty": "easy",
+"question": "The hippie movement and its 'flower power' slogan are most closely linked with which decade?",
+"options": [
+"The 1990s",
+"The 1960s",
+"The 1920s",
+"The 1940s"
+],
+"answer": 1,
+"fact": "In 1967, crowds of young people flocked to San Francisco for the 'Summer of Love'.",
+"year": 1967,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-003",
+"category": "history",
+"difficulty": "easy",
+"question": "Which three letters make up the famous Morse code distress signal?",
+"options": [
+"SAS",
+"SOS",
+"OSO",
+"SMS"
+],
+"answer": 1,
+"fact": "The letters were chosen because they're easy to tap out, not because they stand for anything.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-004",
+"category": "history",
+"difficulty": "medium",
+"question": "What did the very first SMS text message, sent in December 1992, say?",
+"options": [
+"Merry Christmas",
+"Testing 1 2 3",
+"Hello World",
+"Can you hear me?"
+],
+"answer": 0,
+"fact": "Engineer Neil Papworth typed it on a computer and sent it to a Vodafone executive's mobile phone.",
+"year": 1992,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27his-005",
+"category": "history",
+"difficulty": "easy",
+"question": "Before cellphones were common, which little clip-on gadget beeped to tell you someone wanted a call back?",
+"options": [
+"A PalmPilot",
+"A pager",
+"A walkie-talkie",
+"A Discman"
+],
+"answer": 1,
+"fact": "Users swapped number codes such as 143 for 'I love you'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27his-006",
+"category": "history",
+"difficulty": "easy",
+"question": "Which medieval siege machine was used to hurl large rocks at castle walls?",
+"options": [
+"Catapult",
+"Crossbow",
+"Siege tower",
+"Battering ram"
+],
+"answer": 0,
+"fact": "A giant version called the trebuchet used a heavy counterweight.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-007",
+"category": "history",
+"difficulty": "easy",
+"question": "Which fuzzy, big-eyed talking toy from 1998 seemed to learn English the longer you played with it?",
+"options": [
+"Tamagotchi",
+"Zhu Zhu Pet",
+"Teddy Ruxpin",
+"Furby"
+],
+"answer": 3,
+"fact": "Furbies started out chattering in their own language, called Furbish.",
+"year": 1998,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-008",
+"category": "history",
+"difficulty": "easy",
+"question": "In 1971, programmer Ray Tomlinson picked which symbol to separate a user's name from the computer in email addresses?",
+"options": [
+"&",
+"#",
+"@",
+"%"
+],
+"answer": 2,
+"fact": "He chose it partly because it was unlikely to appear in anyone's name.",
+"year": 1971,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27his-009",
+"category": "history",
+"difficulty": "medium",
+"question": "Which Canadian athlete wheeled around the world on the 'Man in Motion' tour from 1985 to 1987?",
+"options": [
+"Jeff Adams",
+"Chantal Petitclerc",
+"Rick Hansen",
+"Steve Fonyo"
+],
+"answer": 2,
+"fact": "He covered about 40,000 km through 34 countries to support spinal cord research and accessibility.",
+"year": 1985,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b27his-010",
+"category": "history",
+"difficulty": "easy",
+"question": "What was the name of the thick printed phone directory of local businesses, sorted by type of service?",
+"options": [
+"The Blue Book",
+"The White Pages",
+"The Yellow Pages",
+"The Green Guide"
+],
+"answer": 2,
+"fact": "Its classic slogan urged people to 'let your fingers do the walking'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-011",
+"category": "history",
+"difficulty": "easy",
+"question": "Around 2010, kids stacked their wrists with colourful rubber bands shaped like animals and objects. What were they called?",
+"options": [
+"Silly Bandz",
+"Slap bracelets",
+"Rainbow Loom",
+"Friendship bracelets"
+],
+"answer": 0,
+"fact": "Take one off and it snapped back into its shape.",
+"year": 2010,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-012",
+"category": "history",
+"difficulty": "easy",
+"question": "Before metal pens, people often wrote by dipping a quill in ink. What was a quill usually made from?",
+"options": [
+"A thin bone",
+"A porcupine needle",
+"A bird's feather",
+"A reed"
+],
+"answer": 2,
+"fact": "Goose feathers were a favourite choice.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-013",
+"category": "history",
+"difficulty": "easy",
+"question": "On which website, launched in 1999, did kids adopt virtual creatures and earn Neopoints?",
+"options": [
+"Toontown",
+"Habbo Hotel",
+"Neopets",
+"Club Penguin"
+],
+"answer": 2,
+"fact": "Its world is called Neopia.",
+"year": 1999,
+"sub": null,
+"canada": false,
+"topics": [
+"video games"
+]
+},
+{
+"id": "b27his-014",
+"category": "history",
+"difficulty": "easy",
+"question": "What title was given to the rulers of ancient Egypt?",
+"options": [
+"Tsar",
+"Caesar",
+"Pharaoh",
+"Sultan"
+],
+"answer": 2,
+"fact": "The word originally meant 'great house', referring to the royal palace.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world",
+"royalty"
+]
+},
+{
+"id": "b27his-015",
+"category": "history",
+"difficulty": "medium",
+"question": "Encarta, the digital encyclopedia many students used for school projects in the '90s, was made by which company?",
+"options": [
+"Britannica",
+"Apple",
+"Microsoft",
+"IBM"
+],
+"answer": 2,
+"fact": "Microsoft retired it in 2009.",
+"year": 1993,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-016",
+"category": "history",
+"difficulty": "easy",
+"question": "On which classic red-framed toy do you draw by twisting two white knobs, then shake to erase?",
+"options": [
+"Magna Doodle",
+"Spirograph",
+"Lite-Brite",
+"Etch A Sketch"
+],
+"answer": 3,
+"fact": "The 'ink' is really a line scraped through aluminum powder on the inside of the screen.",
+"year": 1960,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-017",
+"category": "history",
+"difficulty": "easy",
+"question": "Video rental stores famously asked customers to 'Be Kind' and do what before returning a VHS tape?",
+"options": [
+"Rewind",
+"Relax",
+"Recycle",
+"Refund"
+],
+"answer": 0,
+"fact": "Some homes had a separate rewinding machine, sometimes shaped like a sports car.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b27his-018",
+"category": "history",
+"difficulty": "medium",
+"question": "In the '90s schoolyard game of pogs, what was the heavier piece you threw at the stack called?",
+"options": [
+"A striker",
+"A shooter",
+"A crusher",
+"A slammer"
+],
+"answer": 3,
+"fact": "The name 'pog' came from a Hawaiian passion fruit, orange and guava juice.",
+"year": 1993,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-019",
+"category": "history",
+"difficulty": "hard",
+"question": "Chester Greenwood of Maine, a teenage inventor honoured there every December 21, is famous for which winter item?",
+"options": [
+"Mittens",
+"The toque",
+"Earmuffs",
+"Snowshoes"
+],
+"answer": 2,
+"fact": "He patented his design in 1877, while still a teenager.",
+"year": 1877,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27his-020",
+"category": "history",
+"difficulty": "medium",
+"question": "Mother Teresa founded the Missionaries of Charity to serve the poor in which Indian city?",
+"options": [
+"New Delhi",
+"Kolkata (Calcutta)",
+"Chennai",
+"Mumbai"
+],
+"answer": 1,
+"fact": "She received the Nobel Peace Prize in 1979.",
+"year": 1950,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-021",
+"category": "history",
+"difficulty": "easy",
+"question": "The 'save' icon in many programs is a picture of which old storage device?",
+"options": [
+"A floppy disk",
+"A cassette tape",
+"A CD-ROM",
+"A USB stick"
+],
+"answer": 0,
+"fact": "The popular 3.5-inch version had a hard plastic shell and wasn't very floppy at all.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27his-022",
+"category": "history",
+"difficulty": "easy",
+"question": "Which springy coil toy is famous for 'walking' down a flight of stairs?",
+"options": [
+"Pogo stick",
+"Yo-yo",
+"Koosh ball",
+"Slinky"
+],
+"answer": 3,
+"fact": "Shipyard engineer Richard James got the idea after watching a spring tumble off a shelf.",
+"year": 1945,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27his-023",
+"category": "history",
+"difficulty": "easy",
+"question": "Which fabric-covered elastic hair tie was a must-have accessory of the late 1980s and '90s?",
+"options": [
+"A scrunchie",
+"A banana clip",
+"A barrette",
+"A headband"
+],
+"answer": 0,
+"fact": "The scrunchie has since made a big comeback.",
+"year": 1987,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-024",
+"category": "history",
+"difficulty": "medium",
+"question": "Before smartphone maps, many drivers printed turn-by-turn directions from which website?",
+"options": [
+"MapQuest",
+"Lycos",
+"GeoCities",
+"AltaVista"
+],
+"answer": 0,
+"fact": "A stack of printed pages on the passenger seat was a road-trip staple.",
+"year": 1996,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-025",
+"category": "history",
+"difficulty": "easy",
+"question": "Which small bean-filled plush toys with heart-shaped tags became a huge collecting craze in the 1990s?",
+"options": [
+"Care Bears",
+"Beanie Babies",
+"Squishmallows",
+"Popples"
+],
+"answer": 1,
+"fact": "Maker Ty 'retired' designs, which sent collectors scrambling.",
+"year": 1993,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-026",
+"category": "history",
+"difficulty": "easy",
+"question": "Which brand's instant cameras spit out a photo that developed right in your hand?",
+"options": [
+"Nikon",
+"Canon",
+"Polaroid",
+"Kodak"
+],
+"answer": 2,
+"fact": "Despite a famous pop lyric, shaking the print doesn't help it develop.",
+"year": 1948,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27his-027",
+"category": "history",
+"difficulty": "easy",
+"question": "Which 2000s sneakers had a wheel hidden in the heel, so kids could glide down mall hallways?",
+"options": [
+"Uggs",
+"Crocs",
+"Skechers",
+"Heelys"
+],
+"answer": 3,
+"fact": "Plenty of schools and malls banned them.",
+"year": 2000,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-028",
+"category": "history",
+"difficulty": "medium",
+"question": "Texting on an old number-pad phone without predictive text, how many times did you press 7 to get an 'S'?",
+"options": [
+"1",
+"2",
+"3",
+"4"
+],
+"answer": 3,
+"fact": "The 7 key held P, Q, R and S, so S came last.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-029",
+"category": "history",
+"difficulty": "easy",
+"question": "The screeches, beeps and static of getting online in the 1990s came from which device?",
+"options": [
+"A fax machine",
+"A pager",
+"A printer",
+"A dial-up modem"
+],
+"answer": 3,
+"fact": "Dial-up usually tied up the phone line, so one phone call could knock you offline.",
+"year": 1995,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-030",
+"category": "history",
+"difficulty": "easy",
+"question": "What were the long, narrow ships that carried Viking raiders and explorers called?",
+"options": [
+"Caravels",
+"Longships",
+"Galleons",
+"Triremes"
+],
+"answer": 1,
+"fact": "Their shallow hulls let crews row far up rivers and land right on beaches.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"explorers"
+]
+},
+{
+"id": "b27his-031",
+"category": "history",
+"difficulty": "medium",
+"question": "Pablum, a famous pre-cooked baby cereal, was developed around 1930 at which Canadian institution?",
+"options": [
+"Toronto's Hospital for Sick Children",
+"Montreal General Hospital",
+"University of Saskatchewan",
+"McGill University"
+],
+"answer": 0,
+"fact": "Royalties from its sales helped fund children's health research for years.",
+"year": 1930,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"food"
+]
+},
+{
+"id": "b27his-032",
+"category": "history",
+"difficulty": "medium",
+"question": "In the early 1990s, Cambridge researchers set up one of the first webcams to keep an eye on what?",
+"options": [
+"A vending machine",
+"A fish tank",
+"A parking lot",
+"A coffee pot"
+],
+"answer": 3,
+"fact": "It saved people a wasted walk to find the pot empty.",
+"year": 1991,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27his-033",
+"category": "history",
+"difficulty": "easy",
+"question": "Which plush pets from Ontario toy company Ganz came with a secret code that unlocked a virtual version online?",
+"options": [
+"Build-A-Bear",
+"Webkinz",
+"Littlest Pet Shop",
+"Neopets"
+],
+"answer": 1,
+"fact": "Webkinz launched in 2005 and came with tags that 'adopted' your pet online.",
+"year": 2005,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b27his-034",
+"category": "history",
+"difficulty": "hard",
+"question": "Bette Nesmith Graham, a secretary whose son later joined the Monkees, invented which office product?",
+"options": [
+"The highlighter",
+"Correction fluid",
+"Sticky tape",
+"The glue stick"
+],
+"answer": 1,
+"fact": "She mixed early batches at home and built the business into Liquid Paper.",
+"year": 1956,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27his-035",
+"category": "history",
+"difficulty": "easy",
+"question": "The late-'90s boy-band hairstyle of spiky hair with bleached ends was known as what?",
+"options": [
+"A perm",
+"Curtain bangs",
+"A mullet",
+"Frosted tips"
+],
+"answer": 3,
+"fact": "Lots of hair gel was essential to the look.",
+"year": 1998,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-036",
+"category": "history",
+"difficulty": "easy",
+"question": "Clippy, the animated helper that popped up in old versions of Microsoft Office, was shaped like what?",
+"options": [
+"A paperclip",
+"A stapler",
+"A light bulb",
+"A pencil"
+],
+"answer": 0,
+"fact": "Microsoft eventually switched it off by default, to few complaints.",
+"year": 1997,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-037",
+"category": "history",
+"difficulty": "easy",
+"question": "Which police force is famous for its red serge jackets and wide-brimmed Stetson hats?",
+"options": [
+"The Toronto Police",
+"The Sûreté du Québec",
+"The OPP",
+"The RCMP"
+],
+"answer": 3,
+"fact": "The red jacket is mainly ceremonial; everyday patrol uniforms look much plainer.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b27his-038",
+"category": "history",
+"difficulty": "hard",
+"question": "The first computer mouse, built in Douglas Engelbart's lab in the 1960s, had a shell made of what?",
+"options": [
+"Glass",
+"Leather",
+"Brass",
+"Wood"
+],
+"answer": 3,
+"fact": "It rolled on two metal wheels set at right angles.",
+"year": 1964,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27his-039",
+"category": "history",
+"difficulty": "medium",
+"question": "Tech Decks, a pocket-money craze of the late 1990s, were miniature finger-sized versions of what?",
+"options": [
+"Snowboards",
+"Skateboards",
+"BMX bikes",
+"Scooters"
+],
+"answer": 1,
+"fact": "Fans practised tiny kickflips on desks, textbooks and miniature ramps.",
+"year": 1998,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-040",
+"category": "history",
+"difficulty": "medium",
+"question": "Which company made the Razr, the super-thin flip phone everyone wanted in the mid-2000s?",
+"options": [
+"Sony Ericsson",
+"Samsung",
+"Nokia",
+"Motorola"
+],
+"answer": 3,
+"fact": "It was sold in bold colours, including a very popular hot pink.",
+"year": 2004,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-041",
+"category": "history",
+"difficulty": "hard",
+"question": "In industrial-era Britain, what was a 'knocker-up' paid to do?",
+"options": [
+"Announce the news",
+"Deliver coal to homes",
+"Light the street lamps",
+"Wake people up for work"
+],
+"answer": 3,
+"fact": "Some used long poles to tap on upstairs windows; others used pea shooters.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-042",
+"category": "history",
+"difficulty": "easy",
+"question": "In feudal Japan, which secretive agents were known for stealth and spying?",
+"options": [
+"Shoguns",
+"Ninjas",
+"Samurai",
+"Sumo wrestlers"
+],
+"answer": 1,
+"fact": "Real ninjas often disguised themselves as ordinary people rather than wearing all black.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-044",
+"category": "history",
+"difficulty": "easy",
+"question": "In ancient Rome, what were the fast, two-wheeled horse-drawn carts raced at the Circus Maximus?",
+"options": [
+"Chariots",
+"Stagecoaches",
+"Rickshaws",
+"Wagons"
+],
+"answer": 0,
+"fact": "Roman racing teams were known by colours, and fans were fiercely loyal.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"ancient world"
+]
+},
+{
+"id": "b27his-045",
+"category": "history",
+"difficulty": "medium",
+"question": "In the 2000s, millions wore a Livestrong wristband to support cancer charity work. What colour was it?",
+"options": [
+"Purple",
+"Yellow",
+"White",
+"Pink"
+],
+"answer": 1,
+"fact": "It set off a craze for coloured rubber cause bracelets.",
+"year": 2004,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-046",
+"category": "history",
+"difficulty": "medium",
+"question": "The early search engine Ask Jeeves used which kind of character as its mascot?",
+"options": [
+"A butler",
+"A detective",
+"A librarian",
+"A wizard"
+],
+"answer": 0,
+"fact": "The company later dropped Jeeves from its name and became Ask.com.",
+"year": 1997,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27his-047",
+"category": "history",
+"difficulty": "easy",
+"question": "In 2012, the Royal Canadian Mint struck its last one of which coin?",
+"options": [
+"The penny",
+"The dime",
+"The nickel",
+"The quarter"
+],
+"answer": 0,
+"fact": "Cash totals in Canada are now rounded to the nearest five cents.",
+"year": 2012,
+"sub": null,
+"canada": true,
+"topics": [
+"canada"
+]
+},
+{
+"id": "b27his-048",
+"category": "history",
+"difficulty": "easy",
+"question": "Which Sesame Street toy, which giggled and shook when squeezed, caused holiday shopping frenzies in 1996?",
+"options": [
+"Laughing Grover",
+"Talking Big Bird",
+"Tickle Me Elmo",
+"Cookie Monster Puppet"
+],
+"answer": 2,
+"fact": "Some shoppers paid many times the store price from resellers that Christmas.",
+"year": 1996,
+"sub": null,
+"canada": false,
+"topics": [
+"tv"
+]
+},
+{
+"id": "b27his-049",
+"category": "history",
+"difficulty": "easy",
+"question": "What do you call the coin-operated machine in diners and bars that plays the song you pick?",
+"options": [
+"A boombox",
+"A jukebox",
+"A karaoke machine",
+"A gramophone"
+],
+"answer": 1,
+"fact": "Classic 1950s models glowed with colourful lights and held stacks of records inside.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b27his-050",
+"category": "history",
+"difficulty": "easy",
+"question": "Friday night in the '90s often meant renting movies and games from which chain with a blue-and-yellow ticket logo?",
+"options": [
+"Blockbuster",
+"HMV",
+"Sam the Record Man",
+"RadioShack"
+],
+"answer": 0,
+"fact": "One Blockbuster in Bend, Oregon stayed open after the rest and became a tourist stop.",
+"year": 1985,
+"sub": null,
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b27his-051",
+"category": "history",
+"difficulty": "medium",
+"question": "In the original Easy-Bake Oven, what supplied the heat that baked the tiny cakes?",
+"options": [
+"A battery-powered coil",
+"A candle",
+"Light bulbs",
+"Hot water"
+],
+"answer": 2,
+"fact": "The original 1963 model used two ordinary 100-watt bulbs.",
+"year": 1963,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b27his-052",
+"category": "history",
+"difficulty": "easy",
+"question": "In the early 2000s, LimeWire was best known as a program for downloading what?",
+"options": [
+"Video game cheats",
+"Music files",
+"E-books",
+"Phone ringtones"
+],
+"answer": 1,
+"fact": "Its lime-slice logo was a familiar sight on family computers, often alongside a few viruses.",
+"year": 2000,
+"sub": null,
+"canada": false,
+"topics": [
+"music"
+]
+},
+{
+"id": "b27sci-001",
+"category": "science",
+"difficulty": "hard",
+"question": "Which planet has moons named after characters such as Titania, Oberon and Miranda?",
+"options": [
+"Jupiter",
+"Neptune",
+"Saturn",
+"Uranus"
+],
+"answer": 3,
+"fact": "Its moons take names from Shakespeare and Alexander Pope.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"space"
+]
+},
+{
+"id": "b27sci-002",
+"category": "science",
+"difficulty": "hard",
+"question": "Fossils of Tiktaalik, a famous 'fish with a neck' that helps explain life's move onto land, were found where in Canada?",
+"options": [
+"Nunavut",
+"Newfoundland",
+"Alberta",
+"Yukon"
+],
+"answer": 0,
+"fact": "Its name comes from an Inuktitut word suggested by Nunavut elders.",
+"year": 2004,
+"sub": null,
+"canada": true,
+"topics": [
+"animals",
+"canada"
+]
+},
+{
+"id": "b27sci-003",
+"category": "science",
+"difficulty": "medium",
+"question": "What is the medical name for the kneecap?",
+"options": [
+"Fibula",
+"Patella",
+"Sternum",
+"Scapula"
+],
+"answer": 1,
+"fact": "Babies' kneecaps start out as cartilage.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+],
+"avoid": [
+"sci-012"
+]
+},
+{
+"id": "b27sci-004",
+"category": "science",
+"difficulty": "hard",
+"question": "Yttrium and three other chemical elements are all named after one small village in which country?",
+"options": [
+"Switzerland",
+"Sweden",
+"Scotland",
+"Germany"
+],
+"answer": 1,
+"fact": "The village is Ytterby; the others are ytterbium, terbium and erbium.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27sci-005",
+"category": "science",
+"difficulty": "easy",
+"question": "What does 'GPS' stand for?",
+"options": [
+"Global Phone Satellite",
+"General Pathway Service",
+"Global Positioning System",
+"Geographic Pinpoint Signal"
+],
+"answer": 2,
+"fact": "The system relies on signals from satellites orbiting Earth.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27sci-006",
+"category": "science",
+"difficulty": "medium",
+"question": "The Python programming language is named after what?",
+"options": [
+"A British comedy troupe",
+"Its creator's pet",
+"A Greek myth",
+"A giant snake"
+],
+"answer": 0,
+"fact": "Creator Guido van Rossum was a fan of 'Monty Python's Flying Circus'.",
+"year": 1991,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27sci-007",
+"category": "science",
+"difficulty": "easy",
+"question": "What food makes up most of a giant panda's diet?",
+"options": [
+"Eucalyptus",
+"Berries",
+"Fish",
+"Bamboo"
+],
+"answer": 3,
+"fact": "Pandas can spend more than half the day eating.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"food"
+]
+},
+{
+"id": "b27sci-008",
+"category": "science",
+"difficulty": "easy",
+"question": "What is a baby frog called before it grows legs?",
+"options": [
+"Fry",
+"Nymph",
+"Joey",
+"Tadpole"
+],
+"answer": 3,
+"fact": "Tadpoles breathe with gills, much like fish.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-009",
+"category": "science",
+"difficulty": "medium",
+"question": "Which almond-shaped part of the brain is best known for processing fear?",
+"options": [
+"Brain stem",
+"Amygdala",
+"Cerebellum",
+"Hippocampus"
+],
+"answer": 1,
+"fact": "'Amygdala' comes from the Greek word for almond.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b27sci-010",
+"category": "science",
+"difficulty": "easy",
+"question": "What do we call mammals, like kangaroos, that carry their young in a pouch?",
+"options": [
+"Rodents",
+"Marsupials",
+"Primates",
+"Amphibians"
+],
+"answer": 1,
+"fact": "The Virginia opossum is the only marsupial native to North America north of Mexico.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-011",
+"category": "science",
+"difficulty": "easy",
+"question": "What name is given to the standard English keyboard layout, after its first few letters?",
+"options": [
+"QWERTY",
+"AZERTY",
+"ABCDEF",
+"ASDFGH"
+],
+"answer": 0,
+"fact": "The layout dates back to typewriters of the 1870s.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27sci-012",
+"category": "science",
+"difficulty": "easy",
+"question": "Home safety alarms are used to detect which deadly gas that you can't see or smell?",
+"options": [
+"Nitrogen",
+"Oxygen",
+"Helium",
+"Carbon monoxide"
+],
+"answer": 3,
+"fact": "In Ontario, they're required in homes with a fuel-burning appliance, fireplace or attached garage.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27sci-013",
+"category": "science",
+"difficulty": "medium",
+"question": "Canada's two-armed robot 'Dextre' was built to do what?",
+"options": [
+"Explore the deep ocean floor",
+"Defuse unexploded bombs",
+"Do repairs outside the space station",
+"Drill into the Martian surface"
+],
+"answer": 2,
+"fact": "Dextre appeared on the back of Canada's polymer $5 bill.",
+"year": 2008,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"space"
+]
+},
+{
+"id": "b27sci-014",
+"category": "science",
+"difficulty": "easy",
+"question": "Which type of radiation do doctors commonly use to get pictures of broken bones?",
+"options": [
+"Infrared rays",
+"X-rays",
+"Microwaves",
+"Radio waves"
+],
+"answer": 1,
+"fact": "Wilhelm Röntgen named them 'X' because they were unknown to him.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b27sci-015",
+"category": "science",
+"difficulty": "medium",
+"question": "Which sea animal can breathe by pumping water in through its rear end?",
+"options": [
+"Sea sponge",
+"Sea urchin",
+"Sea anemone",
+"Sea cucumber"
+],
+"answer": 3,
+"fact": "Some can also fling out their own innards to distract predators.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-016",
+"category": "science",
+"difficulty": "easy",
+"question": "Which nutrient, found in foods like meat, eggs and beans, is key for building and repairing muscle?",
+"options": [
+"Carbohydrates",
+"Cholesterol",
+"Protein",
+"Fibre"
+],
+"answer": 2,
+"fact": "Proteins are built from smaller units called amino acids.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food",
+"human body"
+]
+},
+{
+"id": "b27sci-017",
+"category": "science",
+"difficulty": "medium",
+"question": "Which gas makes up most of Earth's atmosphere?",
+"options": [
+"Nitrogen",
+"Argon",
+"Carbon dioxide",
+"Oxygen"
+],
+"answer": 0,
+"fact": "It makes up about 78% of the air; oxygen is only about 21%.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b27sci-018",
+"category": "science",
+"difficulty": "easy",
+"question": "Which dog breed is famous for its white coat covered in black or brown spots?",
+"options": [
+"Dalmatian",
+"Boxer",
+"Border collie",
+"Beagle"
+],
+"answer": 0,
+"fact": "Dalmatian puppies are born pure white.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-019",
+"category": "science",
+"difficulty": "easy",
+"question": "What is the name of Amazon's voice assistant?",
+"options": [
+"Cortana",
+"Bixby",
+"Alexa",
+"Siri"
+],
+"answer": 2,
+"fact": "Amazon launched it with the Echo speaker in 2014.",
+"year": 2014,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27sci-020",
+"category": "science",
+"difficulty": "medium",
+"question": "In 1947, Harvard computer engineers taped what into their logbook as the 'first actual case of bug being found'?",
+"options": [
+"A spider",
+"A beetle",
+"A cockroach",
+"A moth"
+],
+"answer": 3,
+"fact": "Engineers were already calling glitches 'bugs' long before this.",
+"year": 1947,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27sci-021",
+"category": "science",
+"difficulty": "easy",
+"question": "Which long-bodied, short-legged dog is often nicknamed the 'wiener dog'?",
+"options": [
+"Corgi",
+"Basset hound",
+"Dachshund",
+"Pug"
+],
+"answer": 2,
+"fact": "The name is German for 'badger dog'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-022",
+"category": "science",
+"difficulty": "medium",
+"question": "What is a male honeybee called?",
+"options": [
+"Soldier",
+"Drone",
+"Worker",
+"Queen"
+],
+"answer": 1,
+"fact": "Male bees have no stinger.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-023",
+"category": "science",
+"difficulty": "easy",
+"question": "Which spiky fish can puff itself up into a ball to scare off predators?",
+"options": [
+"Swordfish",
+"Clownfish",
+"Lionfish",
+"Pufferfish"
+],
+"answer": 3,
+"fact": "Many pufferfish carry a powerful toxin.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-024",
+"category": "science",
+"difficulty": "easy",
+"question": "Which bird is famous for copying human speech?",
+"options": [
+"Parrot",
+"Seagull",
+"Swan",
+"Pigeon"
+],
+"answer": 0,
+"fact": "African grey parrots are especially gifted mimics.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-025",
+"category": "science",
+"difficulty": "medium",
+"question": "Which snail-shaped part of the inner ear turns sound vibrations into nerve signals?",
+"options": [
+"Eardrum",
+"Anvil",
+"Cochlea",
+"Eustachian tube"
+],
+"answer": 2,
+"fact": "The name comes from the Greek word for a snail shell.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b27sci-026",
+"category": "science",
+"difficulty": "easy",
+"question": "Which is the largest member of the deer family?",
+"options": [
+"Reindeer",
+"Moose",
+"White-tailed deer",
+"Elk"
+],
+"answer": 1,
+"fact": "A big bull moose can stand about 2 metres tall at the shoulder.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-027",
+"category": "science",
+"difficulty": "hard",
+"question": "What is a young hare called?",
+"options": [
+"Fawn",
+"Kit",
+"Joey",
+"Leveret"
+],
+"answer": 3,
+"fact": "Unlike baby rabbits, leverets are born furry with their eyes open.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-028",
+"category": "science",
+"difficulty": "easy",
+"question": "Which animal is best known for spraying a stinky liquid when it feels threatened?",
+"options": [
+"Otter",
+"Badger",
+"Beaver",
+"Skunk"
+],
+"answer": 3,
+"fact": "A skunk usually stamps and raises its tail as a warning first.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-029",
+"category": "science",
+"difficulty": "medium",
+"question": "What instrument records the shaking of the ground during an earthquake?",
+"options": [
+"Barometer",
+"Seismograph",
+"Anemometer",
+"Altimeter"
+],
+"answer": 1,
+"fact": "Its recording is called a seismogram.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b27sci-030",
+"category": "science",
+"difficulty": "easy",
+"question": "What do we call an animal that eats only plants?",
+"options": [
+"Omnivore",
+"Carnivore",
+"Herbivore",
+"Insectivore"
+],
+"answer": 2,
+"fact": "Elephants, giraffes and rabbits are all in this club.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-031",
+"category": "science",
+"difficulty": "easy",
+"question": "What is the process of liquid water turning into water vapour called?",
+"options": [
+"Evaporation",
+"Precipitation",
+"Filtration",
+"Condensation"
+],
+"answer": 0,
+"fact": "Sweating cools you down thanks to this process.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"nature"
+]
+},
+{
+"id": "b27sci-032",
+"category": "science",
+"difficulty": "easy",
+"question": "Which snake warns you off by shaking the noisy tip of its tail?",
+"options": [
+"Anaconda",
+"Cobra",
+"Rattlesnake",
+"Python"
+],
+"answer": 2,
+"fact": "A snake usually adds a new segment to its rattle each time it sheds its skin.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-033",
+"category": "science",
+"difficulty": "easy",
+"question": "What instrument do doctors use to listen to your heart and lungs?",
+"options": [
+"Periscope",
+"Endoscope",
+"Stethoscope",
+"Otoscope"
+],
+"answer": 2,
+"fact": "A French doctor invented it in 1816; his first version was just a rolled-up tube of paper.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body",
+"inventions"
+]
+},
+{
+"id": "b27sci-034",
+"category": "science",
+"difficulty": "hard",
+"question": "What was the name of Canada's first satellite, launched in 1962?",
+"options": [
+"Anik A1",
+"Beaver 1",
+"Radarsat-1",
+"Alouette 1"
+],
+"answer": 3,
+"fact": "'Alouette' is French for lark.",
+"year": 1962,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"space"
+]
+},
+{
+"id": "b27sci-035",
+"category": "science",
+"difficulty": "medium",
+"question": "The word 'laser' is an acronym. What does the 'A' in it stand for?",
+"options": [
+"Amplification",
+"Automated",
+"Active",
+"Atomic"
+],
+"answer": 0,
+"fact": "It's short for 'light amplification by stimulated emission of radiation'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"inventions"
+]
+},
+{
+"id": "b27sci-036",
+"category": "science",
+"difficulty": "medium",
+"question": "What is the name of the largest artery in the human body?",
+"options": [
+"Femoral artery",
+"Carotid artery",
+"Aorta",
+"Vena cava"
+],
+"answer": 2,
+"fact": "In adults it is about as wide as a garden hose.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b27sci-037",
+"category": "science",
+"difficulty": "easy",
+"question": "What is the chemical symbol for gold?",
+"options": [
+"Ag",
+"Go",
+"Gd",
+"Au"
+],
+"answer": 3,
+"fact": "It comes from 'aurum', the Latin word for gold.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27sci-038",
+"category": "science",
+"difficulty": "easy",
+"question": "On a Windows computer, which keyboard shortcut undoes your last action?",
+"options": [
+"Ctrl + X",
+"Ctrl + Z",
+"Ctrl + Y",
+"Ctrl + U"
+],
+"answer": 1,
+"fact": "On a Mac, swap Ctrl for Command.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27sci-039",
+"category": "science",
+"difficulty": "easy",
+"question": "Which is the largest living primate?",
+"options": [
+"Chimpanzee",
+"Orangutan",
+"Gorilla",
+"Baboon"
+],
+"answer": 2,
+"fact": "Gorillas usually build a fresh sleeping nest every night.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-040",
+"category": "science",
+"difficulty": "easy",
+"question": "What is it called when an animal spends the winter in a deep, sleep-like state to save energy?",
+"options": [
+"Camouflage",
+"Hibernation",
+"Metamorphosis",
+"Migration"
+],
+"answer": 1,
+"fact": "A hibernating Arctic ground squirrel's heart may beat only about five times a minute.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
+"id": "b27sci-042",
+"category": "science",
+"difficulty": "easy",
+"question": "What is an adult female horse called?",
+"options": [
+"Sow",
+"Ewe",
+"Doe",
+"Mare"
+],
+"answer": 3,
+"fact": "A young female horse is called a filly.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-043",
+"category": "science",
+"difficulty": "medium",
+"question": "How many bones does a typical adult human skeleton have?",
+"options": [
+"206",
+"306",
+"226",
+"186"
+],
+"answer": 0,
+"fact": "More than half of them are in your hands and feet.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+],
+"avoid": [
+"b14mil-047"
+]
+},
+{
+"id": "b27sci-044",
+"category": "science",
+"difficulty": "easy",
+"question": "What is considered a normal human body temperature in degrees Celsius?",
+"options": [
+"About 40°C",
+"About 32°C",
+"About 37°C",
+"About 45°C"
+],
+"answer": 2,
+"fact": "It naturally varies a little over the course of the day.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b27sci-045",
+"category": "science",
+"difficulty": "medium",
+"question": "The Burgess Shale, a world-famous trove of ancient sea-creature fossils, is in which province?",
+"options": [
+"Newfoundland and Labrador",
+"British Columbia",
+"Nova Scotia",
+"Alberta"
+],
+"answer": 1,
+"fact": "Its fossils are about 500 million years old.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"animals",
+"canada"
+]
+},
+{
+"id": "b27sci-046",
+"category": "science",
+"difficulty": "easy",
+"question": "Which small pouch attached to the large intestine often has to be removed when it gets inflamed?",
+"options": [
+"Appendix",
+"Gallbladder",
+"Tonsil",
+"Spleen"
+],
+"answer": 0,
+"fact": "Most people live perfectly normal lives without one.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"human body"
+]
+},
+{
+"id": "b27sci-047",
+"category": "science",
+"difficulty": "easy",
+"question": "Which bird is known for fanning out a huge, colourful tail covered in 'eyes'?",
+"options": [
+"Toucan",
+"Pheasant",
+"Peacock",
+"Macaw"
+],
+"answer": 2,
+"fact": "Strictly speaking, only the males are peacocks; females are peahens.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-048",
+"category": "science",
+"difficulty": "easy",
+"question": "Which masked critter is famous for raiding Toronto's green bins, earning the nickname 'trash panda'?",
+"options": [
+"Squirrel",
+"Raccoon",
+"Opossum",
+"Skunk"
+],
+"answer": 1,
+"fact": "Their nimble front paws are great at working latches and lids.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"animals",
+"canada"
+]
+},
+{
+"id": "b27sci-049",
+"category": "science",
+"difficulty": "easy",
+"question": "Which large North American rodent is covered in sharp quills?",
+"options": [
+"Porcupine",
+"Armadillo",
+"Groundhog",
+"Hedgehog"
+],
+"answer": 0,
+"fact": "Porcupines can't shoot their quills; the quills come off on contact.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-050",
+"category": "science",
+"difficulty": "medium",
+"question": "Which small white whale lives year-round in Quebec's St. Lawrence estuary?",
+"options": [
+"Beluga",
+"Minke whale",
+"Narwhal",
+"Orca"
+],
+"answer": 0,
+"fact": "Their chatty calls earned belugas the nickname 'sea canaries'.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"animals",
+"canada"
+]
+},
+{
+"id": "b27sci-051",
+"category": "science",
+"difficulty": "hard",
+"question": "Despite its name, the electric eel is actually a type of what?",
+"options": [
+"Sea snake",
+"Knifefish",
+"True eel",
+"Lamprey"
+],
+"answer": 1,
+"fact": "One species can deliver a jolt of about 860 volts.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals"
+]
+},
+{
+"id": "b27sci-052",
+"category": "science",
+"difficulty": "medium",
+"question": "Silkworms are famous for feeding on the leaves of which tree?",
+"options": [
+"Maple",
+"Willow",
+"Fig",
+"Mulberry"
+],
+"answer": 3,
+"fact": "A single cocoon can hold hundreds of metres of silk thread.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"animals",
+"nature"
+]
+},
+{
+"id": "b27spo-001",
+"category": "sports",
+"difficulty": "hard",
+"question": "The official marathon distance of 42.195 km comes from which city's Olympics?",
+"options": [
+"Stockholm 1912",
+"Athens 1896",
+"London 1908",
+"Paris 1924"
+],
+"answer": 2,
+"fact": "The distance was officially standardized in 1921.",
+"year": 1908,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b27spo-002",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which fast-food chain made the slogan 'Finger lickin' good' famous?",
+"options": [
+"Mary Brown's",
+"Popeyes",
+"McDonald's",
+"KFC"
+],
+"answer": 3,
+"fact": "The face on the bucket is founder Colonel Harland Sanders.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b27spo-003",
+"category": "sports",
+"difficulty": "easy",
+"question": "A sommelier is an expert in what?",
+"options": [
+"Chocolate",
+"Wine",
+"Bread",
+"Cheese"
+],
+"answer": 1,
+"fact": "Sommeliers often help diners match a bottle to their meal.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b27spo-004",
+"category": "sports",
+"difficulty": "medium",
+"question": "The 'Green Monster' is a towering left-field wall at which ballpark?",
+"options": [
+"Fenway Park",
+"Dodger Stadium",
+"Wrigley Field",
+"Yankee Stadium"
+],
+"answer": 0,
+"fact": "Home of the Boston Red Sox, the park opened in 1912.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"baseball"
+]
+},
+{
+"id": "b27spo-005",
+"category": "sports",
+"difficulty": "easy",
+"question": "In car racing, what's the quick stop for fresh tyres called?",
+"options": [
+"A service break",
+"A pit stop",
+"A time-out",
+"A box lap"
+],
+"answer": 1,
+"fact": "Top Formula 1 crews can change all four wheels in about two seconds.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"racing"
+]
+},
+{
+"id": "b27spo-006",
+"category": "sports",
+"difficulty": "easy",
+"question": "Calamari is a dish made from which sea creature?",
+"options": [
+"Squid",
+"Eel",
+"Clam",
+"Octopus"
+],
+"answer": 0,
+"fact": "Calamari is the Italian word for squid.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b27spo-007",
+"category": "sports",
+"difficulty": "easy",
+"question": "As of 2026, superstar Stephen Curry has spent his whole NBA career with which team?",
+"options": [
+"Los Angeles Lakers",
+"Phoenix Suns",
+"Boston Celtics",
+"Golden State Warriors"
+],
+"answer": 3,
+"fact": "His father, Dell Curry, also played in the NBA, including for the Raptors.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"basketball"
+]
+},
+{
+"id": "b27spo-009",
+"category": "sports",
+"difficulty": "medium",
+"question": "At the 2026 Winter Olympics, Canada's Mikaël Kingsbury won gold in which event?",
+"options": [
+"Big air",
+"Slopestyle",
+"Dual moguls",
+"Ski cross"
+],
+"answer": 2,
+"fact": "It was the first time the men's event was held at the Olympics.",
+"year": 2026,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"olympics"
+]
+},
+{
+"id": "b27spo-010",
+"category": "sports",
+"difficulty": "easy",
+"question": "In baseball, what's it called when a runner dashes to the next base without the ball being hit?",
+"options": [
+"Tagging up",
+"Bunting",
+"Stealing a base",
+"Walking"
+],
+"answer": 2,
+"fact": "Rickey Henderson holds the career record with 1,406 steals.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"baseball"
+]
+},
+{
+"id": "b27spo-011",
+"category": "sports",
+"difficulty": "easy",
+"question": "What's the nickname of the outdoor square where Raptors fans pack in to watch playoff games on a big screen?",
+"options": [
+"Jurassic Park",
+"Raptor Ridge",
+"The Dino Den",
+"The Claw"
+],
+"answer": 0,
+"fact": "The original is Maple Leaf Square, right outside Scotiabank Arena.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"basketball",
+"canada"
+]
+},
+{
+"id": "b27spo-012",
+"category": "sports",
+"difficulty": "easy",
+"question": "What do you call slices of raw fish served on their own, without rice?",
+"options": [
+"Tempura",
+"Nigiri",
+"Sashimi",
+"Maki"
+],
+"answer": 2,
+"fact": "Sushi is defined by its vinegared rice, so sashimi technically isn't sushi.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b27spo-013",
+"category": "sports",
+"difficulty": "medium",
+"question": "In the North American board game Clue, what is the name of the murder victim?",
+"options": [
+"Mr. Green",
+"Professor Plum",
+"Mr. Boddy",
+"Colonel Mustard"
+],
+"answer": 2,
+"fact": "In Cluedo, as the game is known elsewhere, the victim is Dr. Black.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27spo-014",
+"category": "sports",
+"difficulty": "easy",
+"question": "A classic mimosa mixes sparkling wine with what?",
+"options": [
+"Grapefruit soda",
+"Peach purée",
+"Orange juice",
+"Cranberry juice"
+],
+"answer": 2,
+"fact": "Swap the orange juice for peach purée and you've got a Bellini.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b27spo-015",
+"category": "sports",
+"difficulty": "medium",
+"question": "In 2025, seven-time Formula 1 champion Lewis Hamilton left Mercedes to race for which team?",
+"options": [
+"Aston Martin",
+"McLaren",
+"Ferrari",
+"Red Bull"
+],
+"answer": 2,
+"fact": "Six of his seven titles came with Mercedes.",
+"year": 2025,
+"sub": null,
+"canada": false,
+"topics": [
+"racing"
+]
+},
+{
+"id": "b27spo-016",
+"category": "sports",
+"difficulty": "easy",
+"question": "In which board game do you try to remove tiny parts with tweezers without setting off a buzzer?",
+"options": [
+"KerPlunk",
+"Perfection",
+"Mouse Trap",
+"Operation"
+],
+"answer": 3,
+"fact": "The patient is known as Cavity Sam.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27spo-017",
+"category": "sports",
+"difficulty": "easy",
+"question": "In ten-pin bowling, what's it called when you knock down all the pins with your first ball?",
+"options": [
+"A strike",
+"A turkey",
+"A split",
+"A spare"
+],
+"answer": 0,
+"fact": "A perfect game takes 12 strikes in a row and scores 300.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27spo-018",
+"category": "sports",
+"difficulty": "medium",
+"question": "Who won women's singles figure skating gold at the 2026 Winter Olympics?",
+"options": [
+"Amber Glenn",
+"Ami Nakai",
+"Kaori Sakamoto",
+"Alysa Liu"
+],
+"answer": 3,
+"fact": "She had stepped away from the sport in 2022 before making a comeback.",
+"year": 2026,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b27spo-019",
+"category": "sports",
+"difficulty": "hard",
+"question": "By his own account, how old was Frank Epperson when he accidentally invented the Popsicle?",
+"options": [
+"11",
+"19",
+"27",
+"42"
+],
+"answer": 0,
+"fact": "A drink with a stirring stick in it froze outside on a cold night in 1905.",
+"year": 1905,
+"sub": null,
+"canada": false,
+"topics": [
+"food",
+"inventions"
+]
+},
+{
+"id": "b27spo-021",
+"category": "sports",
+"difficulty": "easy",
+"question": "In basketball, how many points is a shot from beyond the arc worth?",
+"options": [
+"2",
+"3",
+"4",
+"5"
+],
+"answer": 1,
+"fact": "The NBA added the three-point line in the 1979-80 season.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"basketball"
+]
+},
+{
+"id": "b27spo-022",
+"category": "sports",
+"difficulty": "easy",
+"question": "In chess, what's it called when a king is under attack and has no way to escape?",
+"options": [
+"Check",
+"Castling",
+"Stalemate",
+"Checkmate"
+],
+"answer": 3,
+"fact": "The word traces back to the Persian 'shah mat'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27spo-023",
+"category": "sports",
+"difficulty": "easy",
+"question": "In boxing, what does 'KO' stand for?",
+"options": [
+"Knockout",
+"Keep off",
+"Kick-off",
+"Killer opening"
+],
+"answer": 0,
+"fact": "A 'TKO', or technical knockout, is when the fight is stopped early.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27spo-024",
+"category": "sports",
+"difficulty": "medium",
+"question": "The fortune cookie is widely traced back to a cracker made in which country?",
+"options": [
+"Japan",
+"Vietnam",
+"China",
+"South Korea"
+],
+"answer": 0,
+"fact": "It became a Chinese restaurant staple in North America.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b27spo-025",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which swimming stroke shares its name with an insect?",
+"options": [
+"Breaststroke",
+"Butterfly",
+"Backstroke",
+"Freestyle"
+],
+"answer": 1,
+"fact": "Both arms swing over the water together while the legs do a 'dolphin kick'.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b27spo-026",
+"category": "sports",
+"difficulty": "easy",
+"question": "Tony Hawk is a legend of which sport?",
+"options": [
+"BMX racing",
+"Surfing",
+"Skateboarding",
+"Snowboarding"
+],
+"answer": 2,
+"fact": "In 1999 he famously landed the '900', two and a half spins in mid-air.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27spo-027",
+"category": "sports",
+"difficulty": "easy",
+"question": "When Travis Kelce started dating Taylor Swift in 2023, which NFL team did he play for?",
+"options": [
+"San Francisco 49ers",
+"Philadelphia Eagles",
+"Buffalo Bills",
+"Kansas City Chiefs"
+],
+"answer": 3,
+"fact": "His brother Jason played centre in the NFL too.",
+"year": 2023,
+"sub": null,
+"canada": false,
+"topics": [
+"football"
+]
+},
+{
+"id": "b27spo-028",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which Dodgers pitcher was named MVP of the 2025 World Series?",
+"options": [
+"Tyler Glasnow",
+"Yoshinobu Yamamoto",
+"Clayton Kershaw",
+"Blake Snell"
+],
+"answer": 1,
+"fact": "He won three games in the series, including Game 7 in relief.",
+"year": 2025,
+"sub": null,
+"canada": false,
+"topics": [
+"baseball"
+],
+"avoid": [
+"spo2-005"
+]
+},
+{
+"id": "b27spo-029",
+"category": "sports",
+"difficulty": "easy",
+"question": "In tennis, which word means a score of zero?",
+"options": [
+"Blank",
+"Nil",
+"Duck",
+"Love"
+],
+"answer": 3,
+"fact": "A game can go from 'love-love' to over in just four points.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"tennis"
+]
+},
+{
+"id": "b27spo-032",
+"category": "sports",
+"difficulty": "medium",
+"question": "Padel, the fast-growing racquet sport played inside glass walls, traces back to a 1969 court in which country?",
+"options": [
+"Argentina",
+"Spain",
+"United States",
+"Mexico"
+],
+"answer": 3,
+"fact": "Enrique Corcuera built the first court at his home in Acapulco.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27spo-033",
+"category": "sports",
+"difficulty": "medium",
+"question": "What is the name of Toronto's WNBA team, which played its first season in 2026?",
+"options": [
+"Toronto Valkyries",
+"Toronto Tempo",
+"Toronto Fire",
+"Toronto Sceptres"
+],
+"answer": 1,
+"fact": "It's the first WNBA franchise based outside the United States.",
+"year": 2026,
+"sub": null,
+"canada": true,
+"topics": [
+"basketball",
+"canada"
+]
+},
+{
+"id": "b27spo-034",
+"category": "sports",
+"difficulty": "medium",
+"question": "The soft drink Fanta was first created in which country?",
+"options": [
+"Spain",
+"Germany",
+"Italy",
+"United States"
+],
+"answer": 1,
+"fact": "It began in 1940, when Coca-Cola syrup couldn't be imported.",
+"year": 1940,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b27spo-035",
+"category": "sports",
+"difficulty": "easy",
+"question": "In which sport do teammates often 'bump, set and spike' the ball?",
+"options": [
+"Water polo",
+"Handball",
+"Badminton",
+"Volleyball"
+],
+"answer": 3,
+"fact": "Each side gets up to three touches to send the ball back over.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"olympics"
+]
+},
+{
+"id": "b27spo-036",
+"category": "sports",
+"difficulty": "easy",
+"question": "Which sportswear brand is famous for its three stripes?",
+"options": [
+"Adidas",
+"Puma",
+"Umbro",
+"Reebok"
+],
+"answer": 0,
+"fact": "The name comes from founder Adi Dassler.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27spo-037",
+"category": "sports",
+"difficulty": "easy",
+"question": "Prosciutto is an Italian style of what?",
+"options": [
+"Flatbread",
+"Stuffed pasta",
+"Soft cheese",
+"Cured ham"
+],
+"answer": 3,
+"fact": "It's sliced paper-thin and often wrapped around melon.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b27spo-038",
+"category": "sports",
+"difficulty": "hard",
+"question": "In a standard English-style deck of cards, which king has no moustache?",
+"options": [
+"King of clubs",
+"King of diamonds",
+"King of spades",
+"King of hearts"
+],
+"answer": 3,
+"fact": "He also appears to be holding his sword behind his own head.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27spo-039",
+"category": "sports",
+"difficulty": "medium",
+"question": "In the card game euchre, what is the top card, the jack of trumps, called?",
+"options": [
+"The top trick",
+"The right bower",
+"The big joker",
+"The high knave"
+],
+"answer": 1,
+"fact": "The other jack of the same colour is the 'left bower'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27spo-040",
+"category": "sports",
+"difficulty": "medium",
+"question": "Which of these sports will make its Olympic debut at the 2028 Summer Games?",
+"options": [
+"Lacrosse",
+"Baseball",
+"Cricket",
+"Flag football"
+],
+"answer": 3,
+"fact": "Squash is also set to debut then.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"football",
+"olympics"
+]
+},
+{
+"id": "b27spo-041",
+"category": "sports",
+"difficulty": "hard",
+"question": "The chocolate chip cookie was created in the 1930s at the Toll House Inn in which US state?",
+"options": [
+"Pennsylvania",
+"Vermont",
+"Connecticut",
+"Massachusetts"
+],
+"answer": 3,
+"fact": "Ruth Wakefield let Nestlé print her recipe in return for, as the story goes, a lifetime supply of chocolate.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food",
+"inventions"
+]
+},
+{
+"id": "b27spo-042",
+"category": "sports",
+"difficulty": "easy",
+"question": "At Tim Hortons, a 'double-double' coffee comes with what?",
+"options": [
+"A double-size cup, filled twice",
+"Two creams and two sugars",
+"Two milks and two sweeteners",
+"Two shots of espresso"
+],
+"answer": 1,
+"fact": "The term is so Canadian that it made it into the Canadian Oxford Dictionary.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"food"
+]
+},
+{
+"id": "b27spo-043",
+"category": "sports",
+"difficulty": "easy",
+"question": "In which sport do players pack together in a 'scrum' to fight for the ball?",
+"options": [
+"Handball",
+"Water polo",
+"Rugby",
+"Lacrosse"
+],
+"answer": 2,
+"fact": "'Scrum' is short for 'scrummage'.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27spo-044",
+"category": "sports",
+"difficulty": "easy",
+"question": "What are the fried dough sticks, often coated in sugar and popular in Spain and Mexico, called?",
+"options": [
+"Churros",
+"Cannoli",
+"Beignets",
+"Crullers"
+],
+"answer": 0,
+"fact": "In Spain they're often dunked in thick hot chocolate.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"food"
+]
+},
+{
+"id": "b27spo-047",
+"category": "sports",
+"difficulty": "easy",
+"question": "What makes a Canadian Caesar cocktail different from a Bloody Mary?",
+"options": [
+"It has clam juice in the mix",
+"It's made with carrot juice",
+"It's served hot",
+"It's made with rum"
+],
+"answer": 0,
+"fact": "Bartender Walter Chell created the Caesar in Calgary in 1969.",
+"year": null,
+"sub": null,
+"canada": true,
+"topics": [
+"canada",
+"food"
+]
+},
+{
+"id": "b27spo-048",
+"category": "sports",
+"difficulty": "easy",
+"question": "Toronto's Rogers Centre opened in 1989 under what name?",
+"options": [
+"Exhibition Stadium",
+"BMO Field",
+"SkyDome",
+"Maple Leaf Stadium"
+],
+"answer": 2,
+"fact": "It was billed as the world's first stadium with a fully retractable, motorized roof.",
+"year": 1989,
+"sub": null,
+"canada": true,
+"topics": [
+"baseball",
+"canada"
+]
+},
+{
+"id": "b27spo-049",
+"category": "sports",
+"difficulty": "easy",
+"question": "In which board game do you drive a little car and fill it with tiny peg people?",
+"options": [
+"Payday",
+"The Game of Life",
+"Monopoly",
+"Careers"
+],
+"answer": 1,
+"fact": "Its spinner takes the place of dice.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27spo-050",
+"category": "sports",
+"difficulty": "easy",
+"question": "In golf, what do you call the person who carries a player's clubs?",
+"options": [
+"A caddie",
+"A steward",
+"A marshal",
+"A porter"
+],
+"answer": 0,
+"fact": "Good caddies also give advice on distances and which club to use.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"golf"
+]
+},
+{
+"id": "b27spo-051",
+"category": "sports",
+"difficulty": "medium",
+"question": "Monopoly's top-hatted mascot was long known as Rich Uncle what?",
+"options": [
+"Goldbucks",
+"Cashmore",
+"Pennybags",
+"Moneybags"
+],
+"answer": 2,
+"fact": "Today he usually goes by Mr. Monopoly.",
+"year": null,
+"sub": null,
+"canada": false
+},
+{
+"id": "b27spo-052",
+"category": "sports",
+"difficulty": "easy",
+"question": "Baseball superstar Shohei Ohtani, famous for both pitching and hitting, is from which country?",
+"options": [
+"United States",
+"Japan",
+"South Korea",
+"Taiwan"
+],
+"answer": 1,
+"fact": "Before moving to the majors in 2018, he played for the Nippon-Ham Fighters.",
+"year": null,
+"sub": null,
+"canada": false,
+"topics": [
+"baseball"
+]
+},
+{
 "id": "b17cty-001",
 "category": "arts",
 "difficulty": "medium",
@@ -16636,7 +22341,10 @@
 "fact": "The Tagus is the Iberian Peninsula's longest river; the Douro reaches the sea at Porto.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b27geo-013"
+]
 },
 {
 "id": "geo-063",
@@ -28531,6 +34239,9 @@
 "canada": false,
 "topics": [
 "human body"
+],
+"avoid": [
+"b27sci-043"
 ]
 },
 {
@@ -28782,6 +34493,9 @@
 "canada": true,
 "topics": [
 "canada"
+],
+"avoid": [
+"b27geo-023"
 ]
 },
 {
@@ -43756,7 +49470,10 @@
 "fact": "The U-shaped hyoid sits in the neck, held in place by muscles and ligaments, and supports the tongue.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b27sci-003"
+]
 },
 {
 "id": "sci-013",
@@ -45044,6 +50761,9 @@
 "year": 2025,
 "sub": null,
 "canada": true,
+"avoid": [
+"b27spo-028"
+],
 "topics": [
 "baseball",
 "canada"
