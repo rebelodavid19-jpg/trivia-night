@@ -6690,6 +6690,106 @@
 ]
 },
 {
+"id": "b26dn-001",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the 2021 movie 'Dune' and its sequels, who plays the hero Paul Atreides?",
+"options": [
+"Timothée Chalamet",
+"Tom Holland",
+"Austin Butler",
+"Ansel Elgort"
+],
+"answer": 0,
+"fact": "He also played a young Willy Wonka in 'Wonka' (2023), released between the first two Dune films.",
+"year": 2021,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b26dn-002",
+"category": "entertainment",
+"difficulty": "easy",
+"question": "In the Dune movies, what are the giant creatures that tunnel through the desert sands?",
+"options": [
+"Sand dragons",
+"Sandworms",
+"Dune serpents",
+"Sand krakens"
+],
+"answer": 1,
+"fact": "The desert locals call them Shai-Hulud and ride them across the dunes.",
+"year": 2021,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b26dn-003",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In the Dune movies, Zendaya plays Chani, a warrior of which desert people?",
+"options": [
+"The Harkonnens",
+"The Bene Gesserit",
+"The Fremen",
+"The Atreides"
+],
+"answer": 2,
+"fact": "Chani has only a small part in the first film but becomes a lead in Dune: Part Two (2024).",
+"year": 2024,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b26dn-004",
+"category": "entertainment",
+"difficulty": "medium",
+"question": "In Dune: Part Two (2024), Austin Butler plays which pale, bald villain?",
+"options": [
+"Glossu Rabban",
+"Duncan Idaho",
+"Gurney Halleck",
+"Feyd-Rautha"
+],
+"answer": 3,
+"fact": "His arena scene was shot with infrared cameras to give it an eerie black-and-white look.",
+"year": 2024,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
+"id": "b26dn-005",
+"category": "entertainment",
+"difficulty": "hard",
+"question": "Dune (2021) won the most Oscars of any film at its ceremony. How many did it win?",
+"options": [
+"Four",
+"Six",
+"Eight",
+"Two"
+],
+"answer": 1,
+"fact": "Its wins included Best Visual Effects and Best Original Score for Hans Zimmer.",
+"year": 2022,
+"sub": "film",
+"canada": false,
+"topics": [
+"movies"
+]
+},
+{
 "id": "b23ez-001",
 "category": "geography",
 "difficulty": "easy",
