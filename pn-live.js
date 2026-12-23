@@ -5,22 +5,16 @@
    Nothing here is private: game data (names, picks, scores) passes through the public broker. */
 (function () {
   'use strict';
-  // updates: phones (and Home Screen apps) can keep an old copy of the page. Check for a newer build and offer a one-tap update.
+  // updates: phones (and Home Screen apps) can keep an old copy of the page. Check for a newer build; the app offers a one-tap
+  // update on its start screen and solo picker only (never over game controls, where a stray tap would reload mid-run).
   (function () {
-    var shown = false;
+    var seen = false;
     function check() {
-      if (shown || !window.PN_VERSION || document.visibilityState !== 'visible') return;
+      if (seen || !window.PN_VERSION || document.visibilityState !== 'visible') return;
       fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null }).then(function (d) {
-        if (!d || !d.v || d.v === window.PN_VERSION || shown) return;
-        shown = true;
-        var b = document.createElement('button');
-        b.type = 'button';
-        b.textContent = 'New version available. Tap to update';
-        b.setAttribute('style', 'position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:9999;' +
-          'min-height:48px;padding:10px 18px;border:0;border-radius:999px;background:#f2c230;color:#111827;font:800 16px/1.2 system-ui,sans-serif;' +
-          'box-shadow:0 4px 14px rgb(0 0 0/.3);max-width:calc(100% - 24px)');
-        b.onclick = function () { location.replace(location.pathname + '?v=' + encodeURIComponent(d.v) + location.hash) };
-        document.body.appendChild(b);
+        if (!d || !d.v || d.v === window.PN_VERSION || seen) return;
+        seen = true; window.PN_UPDATE = String(d.v).slice(0, 40);
+        try { window.dispatchEvent(new Event('pn-update')) } catch (e) {}
       }).catch(function () {});
     }
     document.addEventListener('visibilitychange', check);
@@ -270,4 +264,122 @@
     }
   });
   window.__pnLive = { status: function () { return status }, raw: function () { var o = {}; docs.forEach(function (v, k) { if (v != null) o[k] = JSON.parse(v) }); return o } };
+
+  /* ---------------- crew boards ----------------
+     Each crew member owns one retained message: PREFIX + 'crew/<CODE>/m/<memberId>' (an empty retained message clears it).
+     Records are published to EVERY broker that answers and read from all of them; per member, the copy with the newest `t` wins,
+     so a broker that loses its retained data is healed by the next republish. Separate connections from live play. */
+  var CREW_RE = /^[A-Z2-9]{8}$/, MID_RE = /^[A-Za-z0-9_-]{1,40}$/;
+  var cc = {};        // broker url -> {c, up, p, recs: {code: {id: raw}}}
+  var cw = {};        // code -> {cbs: Set, subd: {url: 1}, ready: bool, t: timer}
+  var mine = {};      // code -> {id: raw}: our own latest writes, shown at once
+  /* clears (leaving a crew) are kept per broker until THAT broker acknowledges, across launches: a broker that was unreachable at
+     Leave time gets the empty retained message when it's next reached, so it never keeps a ghost record */
+  var CLR_KEY = 'pn.crewClear';
+  function clrGet() { try { var o = JSON.parse(lsGet(CLR_KEY) || '{}'); return o && typeof o === 'object' && !Array.isArray(o) ? o : {} } catch (x) { return {} } }
+  function clrSet(o) { if (Object.keys(o).length) lsSet(CLR_KEY, JSON.stringify(o)); else { try { localStorage.removeItem(CLR_KEY) } catch (x) {} } }
+  function clrDone(path, url) { var o = clrGet(), l = o[path]; if (!Array.isArray(l)) return; o[path] = l.filter(function (u) { return u !== url }); if (!o[path].length) delete o[path]; clrSet(o) }
+  function clrFlush(url, c) {
+    var o = clrGet();
+    Object.keys(o).forEach(function (path) {
+      if (!Array.isArray(o[path]) || o[path].indexOf(url) < 0) return;
+      try { c.publish(PREFIX + path, '', { qos: 1, retain: true }, function (err) { if (!err) clrDone(path, url) }) } catch (x) {}
+    });
+  }
+  function cconn(url) {
+    var e = cc[url];
+    if (e && e.p) return e.p;
+    e = cc[url] = { c: null, up: false, recs: {}, p: null };
+    e.p = new Promise(function (resolve) {
+      if (!window.mqtt || typeof window.mqtt.connect !== 'function') { delete cc[url]; resolve(null); return }
+      var c, done = false;
+      try {
+        c = window.mqtt.connect(url, { clientId: 'pnc_' + myId + '_' + Math.random().toString(36).slice(2, 7), clean: true, keepalive: 30, connectTimeout: PER_BROKER_MS, reconnectPeriod: 0 });
+      } catch (x) { delete cc[url]; resolve(null); return }
+      var t = setTimeout(function () { fin(false) }, PER_BROKER_MS + 300);
+      function fin(ok) {
+        if (done) return; done = true; clearTimeout(t);
+        if (!ok) { try { c.end(true) } catch (x) {} if (cc[url] === e) delete cc[url]; resolve(null); return }
+        e.c = c; e.up = true; c.options.reconnectPeriod = 3000;
+        c.on('message', function (topic, payload) { cmsg(e, topic, payload) });
+        c.on('connect', function () { e.up = true; clrFlush(url, c); Object.keys(cw).forEach(function (code) { cnotify(code) }) });
+        clrFlush(url, c);
+        c.on('offline', function () { e.up = false; Object.keys(cw).forEach(function (code) { cnotify(code) }) });
+        c.on('close', function () { e.up = false });
+        c.on('error', function () {});
+        resolve(c);
+      }
+      c.once('connect', function () { fin(true) });
+      c.once('error', function () { fin(false) });
+      c.once('close', function () { fin(false) });
+    });
+    return e.p;
+  }
+  function cmsg(e, topic, payload) {
+    if (topic.indexOf(PREFIX + 'crew/') !== 0) return;
+    var s = topic.slice(PREFIX.length).split('/'); // crew, CODE, m, ID
+    if (s.length !== 4 || s[2] !== 'm' || !CREW_RE.test(s[1]) || !MID_RE.test(s[3])) return;
+    if (payload && payload.length > 8192) return; // far over a real record: never even decoded
+    var raw = payload && payload.length ? payload.toString() : null, r = e.recs[s[1]] || (e.recs[s[1]] = {});
+    if (raw == null) delete r[s[3]]; else r[s[3]] = raw;
+    cnotify(s[1]);
+  }
+  function tOf(raw) { try { var o = JSON.parse(raw); return o && typeof o.t === 'number' ? o.t : -1 } catch (x) { return -1 } }
+  function cmerge(code) {
+    var out = {}, best = {};
+    function add(id, raw) { var t = tOf(raw); if (!(id in best) || t > best[id]) { best[id] = t; out[id] = raw } }
+    Object.keys(cc).forEach(function (u) { var r = cc[u].recs[code]; if (r) Object.keys(r).forEach(function (id) { add(id, r[id]) }) });
+    var m = mine[code]; if (m) Object.keys(m).forEach(function (id) { if (m[id] == null) delete out[id]; else add(id, m[id]) });
+    return out;
+  }
+  function cup() { var n = 0; Object.keys(cc).forEach(function (u) { if (cc[u].up) n++ }); return n }
+  function cnotify(code) {
+    var w = cw[code]; if (!w || !w.ready || w.t) return;
+    w.t = setTimeout(function () { w.t = 0; var info = { recs: cmerge(code), up: cup(), ready: true }; w.cbs.forEach(function (cb) { try { cb(info) } catch (x) { setTimeout(function () { throw x }) } }) }, 40);
+  }
+  function cwatch(code, cb) {
+    if (!CREW_RE.test(code)) { setTimeout(function () { cb({ recs: {}, up: 0, ready: true, err: 'invalid_argument' }) }, 0); return function () {} }
+    var w = cw[code] || (cw[code] = { cbs: new Set(), subd: {}, ready: false, t: 0 }), topic = PREFIX + 'crew/' + code + '/m/+';
+    w.cbs.add(cb);
+    Promise.all(BROKERS.map(function (u) {
+      return cconn(u).then(function (c) {
+        if (!c) return false;
+        if (w.subd[u]) return true;
+        w.subd[u] = 1;
+        return new Promise(function (r) { c.subscribe(topic, { qos: 1 }, function (err) { setTimeout(function () { r(!err) }, SETTLE_MS) }) });
+      });
+    })).then(function () { if (cw[code] !== w) return; w.ready = true; cnotify(code) });
+    if (w.ready) cnotify(code);
+    return function () {
+      w.cbs.delete(cb);
+      if (w.cbs.size) return;
+      clearTimeout(w.t); delete cw[code];
+      Object.keys(cc).forEach(function (u) { if (w.subd[u] && cc[u].c) { try { cc[u].c.unsubscribe(topic) } catch (x) {} } delete cc[u].recs[code] });
+    };
+  }
+  function cput(code, id, obj) {
+    if (!CREW_RE.test(code) || !MID_RE.test(id)) return Promise.reject(E('invalid_argument', 'Bad crew path'));
+    var raw = obj == null ? '' : JSON.stringify(obj);
+    if (raw.length > 4096) return Promise.reject(E('invalid_argument', 'Record too large'));
+    (mine[code] || (mine[code] = {}))[id] = obj == null ? null : raw; cnotify(code);
+    var path = 'crew/' + code + '/m/' + id, pend = clrGet();
+    if (obj == null) pend[path] = BROKERS.slice(); else delete pend[path]; /* a newer record (rejoining) supersedes a pending clear */
+    clrSet(pend);
+    return new Promise(function (resolve, reject) {
+      var left = BROKERS.length, okN = 0; // resolves at the first broker that acknowledges; the others still get it
+      function one(ok) { if (ok && ++okN === 1) resolve(1); if (--left === 0 && !okN) reject(E('unavailable', 'No crew server answered')) }
+      BROKERS.forEach(function (u) {
+        cconn(u).then(function (c) {
+          if (!c) return one(false);
+          var fired = false, t = setTimeout(function () { if (fired) return; fired = true; one(false) }, WRITE_TIMEOUT);
+          try {
+            c.publish(PREFIX + 'crew/' + code + '/m/' + id, raw, { qos: 1, retain: true }, function (err) { if (!err && obj == null) clrDone(path, u); if (fired) return; fired = true; clearTimeout(t); one(!err) });
+          } catch (x) { if (!fired) { fired = true; clearTimeout(t); one(false) } }
+        });
+      });
+    });
+  }
+  /* next launch: reach the brokers that still owe a clear */
+  setTimeout(function () { var o = clrGet(), urls = {}; Object.keys(o).forEach(function (p) { (o[p] || []).forEach(function (u) { if (BROKERS.indexOf(u) >= 0) urls[u] = 1 }) }); Object.keys(urls).forEach(function (u) { cconn(u) }) }, 1500);
+  window.__pnCrew = Object.freeze({ kind: 'mqtt', watch: cwatch, put: cput, status: function () { return { up: cup(), brokers: BROKERS.length } } });
 })();
