@@ -238,7 +238,7 @@
 "Arthur Erickson"
 ],
 "answer": 1,
-"fact": "Toronto-born Gehry also designed Bilbao's Guggenheim; the ROM's angular Crystal is by Daniel Libeskind.",
+"fact": "Gehry was born in Toronto and grew up near the gallery; the ROM's angular Crystal is by Daniel Libeskind.",
 "year": 2008,
 "sub": null,
 "canada": true,
@@ -456,7 +456,7 @@
 {
 "id": "art2-027",
 "category": "arts",
-"difficulty": "hard",
+"difficulty": "medium",
 "question": "Gustav Klimt, painter of 'The Kiss', came from which country?",
 "options": [
 "Germany",
@@ -1358,7 +1358,7 @@
 {
 "id": "b1art-049",
 "category": "arts",
-"difficulty": "hard",
+"difficulty": "medium",
 "question": "Which ancient Greek playwright wrote 'Oedipus Rex'?",
 "options": [
 "Euripides",
@@ -1444,7 +1444,7 @@
 "id": "b2art-004",
 "category": "arts",
 "difficulty": "easy",
-"question": "In Dr. Seuss's 1957 book, which grumpy green creature tries to steal Christmas?",
+"question": "In Dr. Seuss's 1957 book, which grumpy creature tries to steal Christmas?",
 "options": [
 "The Lorax",
 "Horton",
@@ -2099,26 +2099,6 @@
 ]
 },
 {
-"id": "b3art-020",
-"category": "arts",
-"difficulty": "medium",
-"question": "Which surrealist painted 'The Son of Man', showing a man in a bowler hat with an apple over his face?",
-"options": [
-"Salvador Dali",
-"Max Ernst",
-"Joan Miro",
-"Rene Magritte"
-],
-"answer": 3,
-"fact": "Magritte was Belgian.",
-"year": 1964,
-"sub": null,
-"canada": false,
-"topics": [
-"art"
-]
-},
-{
 "id": "b5art-001",
 "category": "arts",
 "difficulty": "easy",
@@ -2450,7 +2430,7 @@
 {
 "id": "b5art-021",
 "category": "arts",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Which day of the week is named after the Norse god Thor?",
 "options": [
 "Friday",
@@ -2687,7 +2667,7 @@
 {
 "id": "b5art-034",
 "category": "arts",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Who wrote 'Twilight', the vampire romance about Bella Swan and Edward Cullen?",
 "options": [
 "Suzanne Collins",
@@ -2968,7 +2948,7 @@
 "id": "b5art-049",
 "category": "arts",
 "difficulty": "hard",
-"question": "'Whistler's Mother', the stern profile of a seated woman in grey and black, hangs in which museum?",
+"question": "'Whistler's Mother', the stern profile of a seated woman in grey and black, belongs to the collection of which museum?",
 "options": [
 "The Metropolitan Museum of Art",
 "The Louvre",
@@ -3483,7 +3463,7 @@
 "id": "ezart-007",
 "category": "arts",
 "difficulty": "easy",
-"question": "Which anonymous street artist's 'Girl with Balloon' shredded itself moments after selling at auction in 2018?",
+"question": "Which elusive street artist's 'Girl with Balloon' shredded itself moments after selling at auction in 2018?",
 "options": [
 "Shepard Fairey",
 "Keith Haring",
@@ -3525,7 +3505,7 @@
 "Hamlet"
 ],
 "answer": 3,
-"fact": "Hamlet is Shakespeare's longest play, running around four hours uncut.",
+"fact": "The Prince of Denmark speaks it in Act 3, and it is one of the most quoted lines in the English language.",
 "year": null,
 "sub": null,
 "canada": false
@@ -4220,7 +4200,7 @@
 {
 "id": "ezart-050",
 "category": "arts",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "A giant bronze spider sculpture called 'Maman' guards the National Gallery of Canada in which city?",
 "options": [
 "Ottawa",
@@ -4816,7 +4796,7 @@
 "Ludwig Mies van der Rohe"
 ],
 "answer": 1,
-"fact": "It opened in 1959; Toronto-born Frank Gehry designed the later Guggenheim Bilbao in Spain.",
+"fact": "It opened in 1959, about 16 years after Wright was first asked to design it.",
 "year": null,
 "sub": null,
 "canada": false
@@ -5142,7 +5122,7 @@
 {
 "id": "art-053",
 "category": "arts",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Winnie-the-Pooh was named after a real black bear, who was herself named after which Canadian city?",
 "options": [
 "Winnipeg",
@@ -6930,7 +6910,7 @@
 "id": "b27ent-044",
 "category": "entertainment",
 "difficulty": "easy",
-"question": "Which band of brothers, Kevin, Joe and Nick, had hits like 'Burnin' Up' and 'Sucker'?",
+"question": "Kevin, Joe and Nick had hits like 'Burnin' Up' and 'Sucker' as which band?",
 "options": [
 "Jonas Brothers",
 "The Vamps",
@@ -7345,7 +7325,7 @@
 "id": "b27geo-015",
 "category": "geography",
 "difficulty": "easy",
-"question": "Canadians flocking to the beach resorts of Varadero are visiting which country?",
+"question": "The beach resorts of Varadero, long a favourite winter escape for Canadians, are in which country?",
 "options": [
 "Mexico",
 "Costa Rica",
@@ -8502,7 +8482,7 @@
 "id": "b27his-026",
 "category": "history",
 "difficulty": "easy",
-"question": "Which brand's instant cameras spit out a photo that developed right in your hand?",
+"question": "Which company, founded by inventor Edwin Land, made instant cameras famous?",
 "options": [
 "Nikon",
 "Canon",
@@ -9946,7 +9926,7 @@
 {
 "id": "b27sci-050",
 "category": "science",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Which small white whale lives year-round in Quebec's St. Lawrence estuary?",
 "options": [
 "Beluga",
@@ -11350,7 +11330,7 @@
 "id": "dis-006",
 "category": "entertainment",
 "difficulty": "medium",
-"question": "Which character did Walt Disney create in 1927 before Mickey, only for Disney to regain the rights in 2006?",
+"question": "Which character did Walt Disney create in 1927, before Mickey, then lose the rights to until his company won them back in 2006?",
 "options": [
 "Felix the Cat",
 "Oswald the Lucky Rabbit",
@@ -11400,7 +11380,7 @@
 "Japan"
 ],
 "answer": 3,
-"fact": "Euro Disney in France followed in 1992.",
+"fact": "Tokyo Disneyland opened in April 1983, on land reclaimed from Tokyo Bay.",
 "year": 1983,
 "sub": "film",
 "canada": false,
@@ -11830,7 +11810,7 @@
 "id": "b7dis-004",
 "category": "entertainment",
 "difficulty": "easy",
-"question": "Which Toy Story character is the nervous green Tyrannosaurus rex toy?",
+"question": "In Toy Story, what is the name of the nervous green dinosaur toy?",
 "options": [
 "Slinky",
 "Rex",
@@ -11838,7 +11818,7 @@
 "Mr. Potato Head"
 ],
 "answer": 1,
-"fact": "Rex worries he is not scary enough, despite being a dinosaur.",
+"fact": "He worries that he isn't scary enough, despite being a dinosaur.",
 "year": 1995,
 "sub": "film",
 "canada": false,
@@ -12866,7 +12846,7 @@
 {
 "id": "b23ez-020",
 "category": "arts",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Which Japanese animation studio made 'Spirited Away' and 'My Neighbour Totoro'?",
 "options": [
 "Studio Ghibli",
@@ -13495,7 +13475,7 @@
 "id": "b18ea-019",
 "category": "sports",
 "difficulty": "medium",
-"question": "At the Olympic opening ceremony, which country's team always enters the stadium first in the Parade of Nations?",
+"question": "At the Olympic opening ceremony, which country's team traditionally enters the stadium first in the Parade of Nations?",
 "options": [
 "The host country",
 "Canada",
@@ -13566,7 +13546,7 @@
 "Soviet Union"
 ],
 "answer": 1,
-"fact": "The US also led the overall medal table at Paris 2024 with 126 medals, its eighth straight Summer Games on top.",
+"fact": "The US also won the most total medals at Paris 2024, 126, leading that count for an eighth straight Summer Games.",
 "year": 2024,
 "sub": null,
 "canada": false,
@@ -13742,7 +13722,7 @@
 "question": "In Fortnite, what do you win when you are the last player or squad standing?",
 "options": [
 "A Chicken Dinner",
-"A Golden Crown",
+"A Gold Medal",
 "A Victory Royale",
 "A Battle Pass"
 ],
@@ -15007,7 +14987,7 @@
 "You'll learn Italian"
 ],
 "answer": 0,
-"fact": "Visitors throw in coins, which are collected daily and given to charity.",
+"fact": "Visitors' coins are regularly scooped out and given to charity.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -15038,7 +15018,7 @@
 {
 "id": "b21b-023",
 "category": "geography",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Legend says that if the ravens ever leave the Tower of London, what will happen?",
 "options": [
 "The Thames will flood",
@@ -15209,7 +15189,7 @@
 "Spain"
 ],
 "answer": 0,
-"fact": "Neymar has played for Brazil since 2010 and passed Pelé as the country's all-time top men's scorer in September 2023 (79 goals to Pelé's 77 by FIFA's count).",
+"fact": "He made his Brazil debut in 2010, and in 2023 passed Pelé's 77 goals to become the country's top men's scorer.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -15400,7 +15380,7 @@
 {
 "id": "b21a-010",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which song, with the chorus 'It's coming home', became England fans' football anthem?",
 "options": [
 "Wonderwall",
@@ -15476,7 +15456,7 @@
 "30 minutes"
 ],
 "answer": 3,
-"fact": "Extra time is two 15-minute halves. If still level, the game goes to a penalty shootout.",
+"fact": "Extra time is split into two halves, with teams switching ends in between.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -16162,7 +16142,7 @@
 "id": "b1ent-017",
 "category": "entertainment",
 "difficulty": "hard",
-"question": "Gospel star Kirk Franklin was born and raised in which Texas city?",
+"question": "Grammy winner Kirk Franklin was born and raised in which Texas city?",
 "options": [
 "Austin",
 "Houston",
@@ -16279,7 +16259,7 @@
 "id": "b1ent-023",
 "category": "entertainment",
 "difficulty": "medium",
-"question": "In Severance, Mark, Helly, Dylan and Irving work in which Lumon department?",
+"question": "In Severance, Mark, Helly, Dylan and Irving work together in which department?",
 "options": [
 "Wellness",
 "Optics and Design",
@@ -16565,7 +16545,7 @@
 "The Bear"
 ],
 "answer": 1,
-"fact": "Vancouver-born Rogen also won Lead Actor, and the show set a record for most Emmy wins by a comedy in one season.",
+"fact": "Vancouver-born Rogen also won Lead Actor, and the show set a then-record for most Emmy wins by a comedy in one season.",
 "year": 2025,
 "sub": "tv",
 "canada": true,
@@ -16626,10 +16606,13 @@
 "Loverboy"
 ],
 "answer": 2,
-"fact": "Drummer Neil Peart wrote most of Rush's lyrics.",
+"fact": "The song opens the band's 1981 album Moving Pictures.",
 "year": 1981,
 "sub": "music",
 "canada": true,
+"avoid": [
+"b6ent-004"
+],
 "topics": [
 "canada",
 "music"
@@ -16924,8 +16907,8 @@
 {
 "id": "b1ent-056",
 "category": "entertainment",
-"difficulty": "hard",
-"question": "In Casablanca (1942), what is the name of Rick's nightclub?",
+"difficulty": "medium",
+"question": "In Casablanca (1942), what is the name of the nightclub run by Humphrey Bogart's character?",
 "options": [
 "Club Tropicana",
 "The Blue Parrot",
@@ -17286,7 +17269,7 @@
 {
 "id": "b3ent-018",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which US city is the setting of the classic sitcom Cheers?",
 "options": [
 "Chicago",
@@ -17405,6 +17388,9 @@
 "topics": [
 "canada",
 "music"
+],
+"avoid": [
+"b1ent-040"
 ]
 },
 {
@@ -17718,7 +17704,7 @@
 {
 "id": "b6ent-020",
 "category": "entertainment",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Which Canadian band is known for the hit 'If I Had $1000000'?",
 "options": [
 "The Guess Who",
@@ -18141,7 +18127,7 @@
 {
 "id": "b6ent-041",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In Citizen Kane (1941), what is 'Rosebud'?",
 "options": [
 "A mansion",
@@ -18343,7 +18329,7 @@
 "id": "b6ent-051",
 "category": "entertainment",
 "difficulty": "easy",
-"question": "Which Gordon Ramsay show pits red and blue kitchen teams against each other?",
+"question": "Which Gordon Ramsay show has a Red Kitchen and a Blue Kitchen battling it out through dinner service?",
 "options": [
 "Hell's Kitchen",
 "Top Chef",
@@ -19131,7 +19117,7 @@
 "Robin"
 ],
 "answer": 2,
-"fact": "Eleven, played by Millie Bobby Brown, has a soft spot for Eggo waffles.",
+"fact": "Eleven is played by British actress Millie Bobby Brown.",
 "year": 2016,
 "sub": "tv",
 "canada": false,
@@ -19576,12 +19562,12 @@
 "id": "b19fr-003",
 "category": "geography",
 "difficulty": "medium",
-"question": "Which lake, in Siberia, is the deepest in the world?",
+"question": "Which lake is the deepest in the world?",
 "options": [
 "Lake Superior",
-"Lake Victoria",
+"Lake Tanganyika",
 "Lake Baikal",
-"Caspian Lake"
+"Caspian Sea"
 ],
 "answer": 2,
 "fact": "Baikal plunges to about 1,642 metres and holds roughly a fifth of the world's unfrozen surface fresh water.",
@@ -20280,15 +20266,15 @@
 "id": "b22fr-010",
 "category": "entertainment",
 "difficulty": "medium",
-"question": "Who has hosted the reality competition RuPaul's Drag Race since it premiered in 2009?",
+"question": "On RuPaul's Drag Race, what must the bottom two queens usually do to avoid elimination?",
 "options": [
-"Michelle Visage",
-"Tyra Banks",
-"Ellen DeGeneres",
-"RuPaul"
+"Walk the runway again",
+"Answer a trivia question",
+"Design a new outfit",
+"Lip-sync for their lives"
 ],
 "answer": 3,
-"fact": "Contestants compete to be named 'America's Next Drag Superstar'.",
+"fact": "RuPaul has hosted the show since it premiered in 2009.",
 "year": 2009,
 "sub": "tv",
 "canada": false,
@@ -20683,7 +20669,7 @@
 "52-0"
 ],
 "answer": 2,
-"fact": "Mayweather retired with a perfect record, one win past Rocky Marciano's famous 49-0; his later bouts have been exhibitions.",
+"fact": "That took Mayweather one win past Rocky Marciano's famous 49-0. As of December 2026, the bouts since then have all been exhibitions.",
 "year": 2017,
 "sub": null,
 "canada": false
@@ -21294,7 +21280,7 @@
 {
 "id": "geo-002",
 "category": "geography",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Which is Canada's only officially bilingual province?",
 "options": [
 "Quebec",
@@ -22816,7 +22802,7 @@
 "id": "geo2-023",
 "category": "geography",
 "difficulty": "medium",
-"question": "Lake Hillier, famous for its bubblegum-pink water, is in which country?",
+"question": "Lake Hillier, long famous for its bubblegum-pink water, is in which country?",
 "options": [
 "Australia",
 "Senegal",
@@ -22824,7 +22810,7 @@
 "Canada"
 ],
 "answer": 0,
-"fact": "Salt-loving microalgae and bacteria are thought to give the Western Australian lake its colour.",
+"fact": "Salt-loving microbes gave this Western Australian lake its colour, but heavy rain in 2022 diluted it and washed out the bright pink.",
 "year": null,
 "sub": null,
 "canada": false
@@ -22909,7 +22895,7 @@
 "Nebraska"
 ],
 "answer": 2,
-"fact": "Boring is named after William H. Boring, an early settler; Bland, Australia, later joined the so-called 'Trinity of Tedium'.",
+"fact": "Boring is named after William H. Boring, an early settler; Bland Shire in Australia later joined the duo in the 'League of Extraordinary Communities'.",
 "year": null,
 "sub": null,
 "canada": false
@@ -23398,7 +23384,7 @@
 "Pigeon"
 ],
 "answer": 0,
-"fact": "Thought to be the world's rarest penguin, its Māori name means 'noise shouter'.",
+"fact": "It's one of the world's rarest penguins, and its Māori name means 'noise shouter'.",
 "year": 2024,
 "sub": null,
 "canada": false,
@@ -23418,7 +23404,7 @@
 "Sweden"
 ],
 "answer": 0,
-"fact": "The nearby Blue Lagoon spa was evacuated too. The peninsula's volcanoes had been quiet for about 800 years before waking in 2021.",
+"fact": "The town sits on the Reykjanes Peninsula, where the volcanoes woke up in 2021 after about 800 years of quiet.",
 "year": 2024,
 "sub": null,
 "canada": false
@@ -23523,7 +23509,7 @@
 "Sicily"
 ],
 "answer": 3,
-"fact": "It's home to Mount Etna, one of the world's most active volcanoes.",
+"fact": "Only the narrow Strait of Messina separates it from the 'toe' of Italy's boot.",
 "year": null,
 "sub": null,
 "canada": false
@@ -24870,7 +24856,7 @@
 "Puerto Rico"
 ],
 "answer": 2,
-"fact": "Cuba is bigger than Hispaniola, which is shared by Haiti and the Dominican Republic.",
+"fact": "Cuba is well ahead of the runner-up, Hispaniola.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -24881,7 +24867,7 @@
 {
 "id": "b3geo-015",
 "category": "geography",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "What is the capital of Alberta?",
 "options": [
 "Edmonton",
@@ -24945,7 +24931,7 @@
 {
 "id": "b3geo-018",
 "category": "geography",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Which country is the second-largest in the world by total area?",
 "options": [
 "China",
@@ -25032,7 +25018,7 @@
 "Los Angeles"
 ],
 "answer": 3,
-"fact": "It originally read 'Hollywoodland' in 1923, as an advertisement for a housing development.",
+"fact": "The sign stands on Mount Lee, and each of its giant letters is about 45 feet tall.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -25405,7 +25391,7 @@
 "San Antonio"
 ],
 "answer": 0,
-"fact": "Houston and Dallas are bigger, but Austin has been the capital since 1839.",
+"fact": "Houston and Dallas are bigger, but Austin was picked as the capital back in 1839.",
 "year": null,
 "sub": null,
 "canada": false
@@ -25430,7 +25416,7 @@
 {
 "id": "b5geo-025",
 "category": "geography",
-"difficulty": "hard",
+"difficulty": "medium",
 "question": "What is the capital of Nunavut?",
 "options": [
 "Yellowknife",
@@ -25755,7 +25741,7 @@
 "id": "b5geo-042",
 "category": "geography",
 "difficulty": "hard",
-"question": "Which desert along Namibia's Atlantic coast is home to some of the tallest sand dunes on Earth?",
+"question": "Which coastal desert in southwestern Africa is home to some of the tallest sand dunes on Earth?",
 "options": [
 "Kalahari Desert",
 "Sahara Desert",
@@ -25774,7 +25760,7 @@
 {
 "id": "b5geo-043",
 "category": "geography",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Greenland, the huge Arctic island, belongs to which country?",
 "options": [
 "Denmark",
@@ -26141,7 +26127,7 @@
 {
 "id": "b5geo-064",
 "category": "geography",
-"difficulty": "hard",
+"difficulty": "medium",
 "question": "The Sundarbans mangrove forest, a famous home of Bengal tigers, spans India and which other country?",
 "options": [
 "Myanmar",
@@ -26271,7 +26257,7 @@
 "Jordan"
 ],
 "answer": 0,
-"fact": "The Nile flows north through Egypt and empties into the Mediterranean Sea.",
+"fact": "Cairo sits just upstream of where the river fans out into its famous delta.",
 "year": null,
 "sub": null,
 "canada": false
@@ -26728,7 +26714,7 @@
 "Indonesia"
 ],
 "answer": 3,
-"fact": "Unlike the rest of mostly Muslim Indonesia, Bali's population is mainly Hindu.",
+"fact": "Unlike most of Muslim-majority Indonesia, Bali's population is mainly Hindu.",
 "year": null,
 "sub": null,
 "canada": false
@@ -27242,23 +27228,6 @@
 "canada": false
 },
 {
-"id": "his-008",
-"category": "history",
-"difficulty": "easy",
-"question": "The 1986 Chernobyl nuclear disaster happened in what is now which country?",
-"options": [
-"Ukraine",
-"Russia",
-"Belarus",
-"Lithuania"
-],
-"answer": 0,
-"fact": "The nearby city of Pripyat, home to roughly 50,000 people, was evacuated and remains abandoned.",
-"year": 1986,
-"sub": null,
-"canada": false
-},
-{
 "id": "his-009",
 "category": "history",
 "difficulty": "medium",
@@ -27537,7 +27506,7 @@
 "Leif Erikson"
 ],
 "answer": 3,
-"fact": "Norse remains at L'Anse aux Meadows, Newfoundland, show Vikings were in North America nearly 500 years before Columbus.",
+"fact": "He called one of the lands he explored Vinland. Norse remains in Canada show Vikings reached North America nearly 500 years before Columbus.",
 "year": 1000,
 "sub": null,
 "canada": true,
@@ -27574,7 +27543,7 @@
 "Roald Amundsen"
 ],
 "answer": 3,
-"fact": "Amundsen's Norwegian team arrived in December 1911, about five weeks ahead of Scott's British party.",
+"fact": "Amundsen's Norwegian team arrived in December 1911, about five weeks ahead of a rival British party.",
 "year": 1911,
 "sub": null,
 "canada": false
@@ -27646,7 +27615,7 @@
 "Sandringham"
 ],
 "answer": 0,
-"fact": "Alan Turing was among thousands who worked there, and the operation stayed secret for decades.",
+"fact": "Thousands of people worked there, and the operation stayed secret for decades.",
 "year": 1939,
 "sub": null,
 "canada": false,
@@ -27976,23 +27945,6 @@
 "canada": false
 },
 {
-"id": "his-049",
-"category": "history",
-"difficulty": "hard",
-"question": "Thomas Jefferson died on July 4, 1826, the same day as which other Founding Father?",
-"options": [
-"James Madison",
-"James Monroe",
-"Benjamin Franklin",
-"John Adams"
-],
-"answer": 3,
-"fact": "It was the Declaration's 50th anniversary. James Monroe also died on a July 4th, in 1831.",
-"year": 1826,
-"sub": null,
-"canada": false
-},
-{
 "id": "his-050",
 "category": "history",
 "difficulty": "hard",
@@ -28038,7 +27990,7 @@
 "Barack Obama"
 ],
 "answer": 1,
-"fact": "Roosevelt was 42 when McKinley's assassination put him in office; Kennedy, at 43, was the youngest elected.",
+"fact": "Roosevelt was 42 when he took over in 1901; Kennedy, at 43, is the youngest ever elected.",
 "year": 1901,
 "sub": null,
 "canada": false
@@ -28367,7 +28319,7 @@
 {
 "id": "his2-013",
 "category": "history",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Who was the first woman to fly solo across the Atlantic Ocean?",
 "options": [
 "Bessie Coleman",
@@ -28453,7 +28405,7 @@
 "id": "his2-018",
 "category": "history",
 "difficulty": "medium",
-"question": "A 2024 study found that Stonehenge's six-tonne Altar Stone was hauled there from which country?",
+"question": "A 2024 study found that Stonehenge's six-tonne Altar Stone originally came from which country?",
 "options": [
 "Wales",
 "Scotland",
@@ -28461,7 +28413,7 @@
 "France"
 ],
 "answer": 1,
-"fact": "It came from at least 750 km away in northeast Scotland; most of the smaller bluestones came from Wales.",
+"fact": "It started out roughly 700 km away in northeast Scotland; most of the smaller bluestones came from Wales.",
 "year": 2024,
 "sub": null,
 "canada": false
@@ -28979,6 +28931,9 @@
 "year": 1943,
 "sub": null,
 "canada": true,
+"avoid": [
+"b4ww2-006"
+],
 "topics": [
 "canada",
 "world war ii"
@@ -29263,7 +29218,7 @@
 "Khafre"
 ],
 "answer": 0,
-"fact": "It was the tallest human-made structure on Earth for more than 3,800 years.",
+"fact": "The ancient Greeks called him Cheops, and his pyramid is often still known by that name.",
 "year": null,
 "sub": null,
 "canada": false
@@ -29483,23 +29438,6 @@
 "canada": false
 },
 {
-"id": "b11his-006",
-"category": "history",
-"difficulty": "easy",
-"question": "The 'unsinkable' Titanic sank on its maiden voyage in 1912 after striking what?",
-"options": [
-"A coral reef",
-"An iceberg",
-"Another ship",
-"A German submarine"
-],
-"answer": 1,
-"fact": "It went down in the North Atlantic on its very first trip across the ocean.",
-"year": 1912,
-"sub": null,
-"canada": false
-},
-{
 "id": "b11his-007",
 "category": "history",
 "difficulty": "easy",
@@ -29652,7 +29590,7 @@
 {
 "id": "b11his-015",
 "category": "history",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Basketball was invented in 1891 by teacher James Naismith. Which country was he from?",
 "options": [
 "Canada",
@@ -29854,7 +29792,7 @@
 "UC Berkeley"
 ],
 "answer": 0,
-"fact": "Larry Page and Sergey Brin started it in 1998 and soon moved the company into a garage.",
+"fact": "Larry Page and Sergey Brin made it a company in 1998, famously working out of a garage.",
 "year": 1998,
 "sub": null,
 "canada": false,
@@ -29963,7 +29901,7 @@
 "question": "The US banned the sale of alcohol nationwide, an era called Prohibition, beginning in which decade?",
 "options": [
 "1900s",
-"1910s",
+"1890s",
 "1930s",
 "1920s"
 ],
@@ -30271,26 +30209,6 @@
 "answer": 3,
 "fact": "He was attending a performance of the comedy 'Our American Cousin' in Washington, D.C.",
 "year": 1865,
-"sub": null,
-"canada": false,
-"topics": [
-"american history"
-]
-},
-{
-"id": "b3his-003",
-"category": "history",
-"difficulty": "easy",
-"question": "In which US city was President John F. Kennedy assassinated in 1963?",
-"options": [
-"Dallas",
-"Houston",
-"Memphis",
-"Austin"
-],
-"answer": 0,
-"fact": "He was visiting Texas ahead of the 1964 election.",
-"year": 1963,
 "sub": null,
 "canada": false,
 "topics": [
@@ -32602,7 +32520,7 @@
 {
 "id": "ezhis-050",
 "category": "history",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which French king was known as 'the Sun King'?",
 "options": [
 "Louis XVI",
@@ -32826,7 +32744,7 @@
 "id": "b4hoc-011",
 "category": "sports",
 "difficulty": "medium",
-"question": "Which Canadian women's captain, nicknamed 'Captain Clutch', scored the overtime winner in the 2014 Olympic final?",
+"question": "Which Canadian star, nicknamed 'Captain Clutch', scored the overtime winner in the 2014 Olympic women's hockey final?",
 "options": [
 "Marie-Philip Poulin",
 "Hayley Wickenheiser",
@@ -33225,7 +33143,7 @@
 {
 "id": "b4hoc-030",
 "category": "sports",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "When the Stanley Cup is presented, who traditionally lifts it first?",
 "options": [
 "The winning team's captain",
@@ -33260,6 +33178,9 @@
 "canada": false,
 "topics": [
 "nature"
+],
+"avoid": [
+"b9ice-003"
 ]
 },
 {
@@ -33297,7 +33218,10 @@
 "fact": "'Jökull' is the Icelandic word for glacier, which is why so many Icelandic place names end with it.",
 "year": null,
 "sub": null,
-"canada": false
+"canada": false,
+"avoid": [
+"b9ice-001"
+]
 },
 {
 "id": "b9ice-004",
@@ -33403,7 +33327,7 @@
 {
 "id": "b9ice-011",
 "category": "geography",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Iceland is home to huge colonies of which seabird, known for its colourful striped beak?",
 "options": [
 "Toucan",
@@ -33528,13 +33452,13 @@
 "difficulty": "medium",
 "question": "What is the tallest mountain in North America?",
 "options": [
-"Denali",
+"Denali (Mount McKinley)",
 "Mount Logan",
 "Mount Whitney",
 "Mount Rainier"
 ],
 "answer": 0,
-"fact": "Denali, in Alaska, stands about 6,190 metres tall.",
+"fact": "It's in Alaska and stands about 6,190 metres tall.",
 "year": null,
 "sub": null,
 "canada": false
@@ -33797,7 +33721,8 @@
 "video games"
 ],
 "avoid": [
-"b18ea-034"
+"b18ea-034",
+"pr-037"
 ]
 },
 {
@@ -33889,7 +33814,7 @@
 "1920"
 ],
 "answer": 2,
-"fact": "Fighting stopped at 11 a.m. on 11 November 1918; the Treaty of Versailles followed in 1919.",
+"fact": "Fighting stopped at 11 a.m. on 11 November, the eleventh hour of the eleventh day of the eleventh month.",
 "year": 1918,
 "sub": null,
 "canada": false
@@ -34039,7 +33964,7 @@
 {
 "id": "b14mil-036",
 "category": "arts",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "In music, what does 'crescendo' tell the performer to do?",
 "options": [
 "Get gradually softer",
@@ -34059,7 +33984,7 @@
 {
 "id": "b14mil-037",
 "category": "arts",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "What is the term for words like 'buzz', 'sizzle' and 'bang' that imitate the sounds they describe?",
 "options": [
 "Alliteration",
@@ -34153,7 +34078,7 @@
 "Salamander"
 ],
 "answer": 2,
-"fact": "Frogs, toads and salamanders are amphibians, while reptiles have dry, scaly skin.",
+"fact": "For crocodiles, the temperature of the nest decides whether hatchlings are male or female.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -34424,10 +34349,10 @@
 "Pine",
 "Beech",
 "Birch",
-"Cork oak"
+"Oak"
 ],
 "answer": 3,
-"fact": "Bark can be stripped from a mature tree roughly every nine to twelve years without killing it.",
+"fact": "It's the cork oak, and its bark can be stripped roughly every nine to twelve years without killing the tree.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -34487,7 +34412,7 @@
 "Lake Winnipeg"
 ],
 "answer": 3,
-"fact": "Lake Winnipeg is huge, but it sits entirely inside Canada and isn't connected as one of the five.",
+"fact": "Lake Winnipeg is huge, but it sits entirely inside Manitoba and drains north towards Hudson Bay.",
 "year": null,
 "sub": null,
 "canada": true,
@@ -34589,7 +34514,7 @@
 {
 "id": "b15mil-007",
 "category": "geography",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Which of these Canadian cities is NOT a provincial capital?",
 "options": [
 "Victoria",
@@ -34618,7 +34543,7 @@
 "Abbey Road"
 ],
 "answer": 1,
-"fact": "The black door of No. 10 has been the PM's official residence for nearly three centuries.",
+"fact": "No. 10, with its famous black door, has been the PM's official residence for nearly three centuries.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -34814,7 +34739,7 @@
 {
 "id": "b15mil-019",
 "category": "entertainment",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Which band had the 1986 hit 'Livin' on a Prayer'?",
 "options": [
 "Def Leppard",
@@ -34855,7 +34780,7 @@
 "id": "b15mil-021",
 "category": "history",
 "difficulty": "hard",
-"question": "Which British ocean liner was sunk by a German U-boat off Ireland in 1915, killing nearly 1,200 people?",
+"question": "Which British ocean liner, torpedoed by a German U-boat off Ireland in 1915, helped turn American opinion against Germany?",
 "options": [
 "Olympic",
 "Lusitania",
@@ -34863,7 +34788,7 @@
 "Mauretania"
 ],
 "answer": 1,
-"fact": "The deaths of about 128 Americans on board helped shift US opinion against Germany.",
+"fact": "She was sailing from New York to Liverpool when she was hit, and went down in only about 18 minutes.",
 "year": 1915,
 "sub": null,
 "canada": false
@@ -34871,7 +34796,7 @@
 {
 "id": "b15mil-022",
 "category": "history",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Which revolutionary leader took power in Cuba in 1959?",
 "options": [
 "Che Guevara",
@@ -35001,7 +34926,7 @@
 "id": "b15mil-030",
 "category": "history",
 "difficulty": "medium",
-"question": "What kind of aircraft was the Hindenburg, which burst into flames over New Jersey in 1937?",
+"question": "What kind of aircraft was the Hindenburg, the giant German passenger carrier of the 1930s?",
 "options": [
 "A biplane",
 "A hot-air balloon",
@@ -35051,7 +34976,7 @@
 {
 "id": "b15mil-033",
 "category": "arts",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "A cappella singing is performed without what?",
 "options": [
 "Lyrics",
@@ -35136,7 +35061,7 @@
 {
 "id": "b15mil-038",
 "category": "arts",
-"difficulty": "hard",
+"difficulty": "medium",
 "question": "Which letter of the alphabet does NOT appear in the name of any US state?",
 "options": [
 "X",
@@ -35609,7 +35534,7 @@
 "Dominican Republic"
 ],
 "answer": 1,
-"fact": "Cancún is on the Yucatán Peninsula, not far from the Mayan ruins at Tulum and Chichén Itzá.",
+"fact": "Cancún was a tiny settlement until Mexico began developing it as a planned resort around 1970.",
 "year": null,
 "sub": null,
 "canada": false
@@ -35618,7 +35543,7 @@
 "id": "b16mod-005",
 "category": "geography",
 "difficulty": "medium",
-"question": "Until it was officially renamed in 1995, India's biggest city, Mumbai, was known by what name?",
+"question": "Until it was officially renamed in 1995, Mumbai, India's financial capital, was known by what name?",
 "options": [
 "Bombay",
 "Calcutta",
@@ -36011,7 +35936,7 @@
 {
 "id": "b16mod-029",
 "category": "arts",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Marie Kondo's bestselling tidying method tells you to keep only the items that do what?",
 "options": [
 "Cost the most",
@@ -36031,7 +35956,7 @@
 {
 "id": "b16mod-030",
 "category": "arts",
-"difficulty": "hard",
+"difficulty": "medium",
 "question": "Which Canadian poet's self-published 2014 collection 'milk and honey' became a worldwide bestseller?",
 "options": [
 "Margaret Atwood",
@@ -36055,7 +35980,7 @@
 "difficulty": "medium",
 "question": "Bluetooth wireless technology is named after a 10th-century king of which country?",
 "options": [
-"Norway",
+"Iceland",
 "Sweden",
 "Finland",
 "Denmark"
@@ -37021,7 +36946,7 @@
 "Clyde"
 ],
 "answer": 0,
-"fact": "Ross gives him to the San Diego Zoo, but he later turns up acting in a movie.",
+"fact": "Ross has to give him up to a zoo, but Marcel later turns up acting in a movie.",
 "year": 1994,
 "sub": "tv",
 "canada": false,
@@ -37779,7 +37704,7 @@
 {
 "id": "b8mus-005",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which Beatle took the lead vocal on 'Yellow Submarine'?",
 "options": [
 "John Lennon",
@@ -38267,7 +38192,7 @@
 {
 "id": "b8mus-029",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Debbie Harry fronted which New York band behind the disco-tinged hit 'Heart of Glass'?",
 "options": [
 "Talking Heads",
@@ -38489,7 +38414,7 @@
 "id": "b8mus-040",
 "category": "entertainment",
 "difficulty": "medium",
-"question": "The Jackson 5 were the first act whose first four singles all hit No. 1. Which 1970 ballad was the fourth?",
+"question": "The Jackson 5's first four Motown singles all hit No. 1 in the US, a first for any group. Which 1970 ballad was the fourth?",
 "options": [
 "Never Can Say Goodbye",
 "I'll Be There",
@@ -38528,7 +38453,7 @@
 {
 "id": "b8mus-042",
 "category": "entertainment",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Rihanna, who broke through in 2005 with 'Pon de Replay', is from which island country?",
 "options": [
 "Barbados",
@@ -39418,7 +39343,7 @@
 "A burning man"
 ],
 "answer": 2,
-"fact": "The floating pig and the burning man appear on Pink Floyd's 'Animals' and 'Wish You Were Here' covers.",
+"fact": "The design came from the British studio Hipgnosis, with the artwork drawn by George Hardie.",
 "year": 1973,
 "sub": "music",
 "canada": false,
@@ -39772,6 +39697,9 @@
 "year": 1984,
 "sub": "games",
 "canada": false,
+"avoid": [
+"pr-037"
+],
 "topics": [
 "video games"
 ]
@@ -40051,7 +39979,7 @@
 {
 "id": "pm-005",
 "category": "entertainment",
-"difficulty": "hard",
+"difficulty": "medium",
 "question": "In Pixar's Cars, what is Lightning McQueen's racing number?",
 "options": [
 "43",
@@ -40495,7 +40423,7 @@
 {
 "id": "pm-027",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which pop star made a cameo as a singing Lannister soldier in Game of Thrones?",
 "options": [
 "Harry Styles",
@@ -40576,7 +40504,7 @@
 {
 "id": "pm-031",
 "category": "entertainment",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "In Squid Game, what is the first game the players face?",
 "options": [
 "Tug-of-war",
@@ -41265,7 +41193,7 @@
 {
 "id": "pm-066",
 "category": "entertainment",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "At the 2009 VMAs, Kanye West interrupted Taylor Swift to say which artist deserved the award?",
 "options": [
 "Rihanna",
@@ -41370,7 +41298,7 @@
 {
 "id": "pr-002",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In Bewitched, what does Samantha famously do to cast a spell?",
 "options": [
 "Folds her arms and blinks",
@@ -41649,7 +41577,7 @@
 {
 "id": "pr-016",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which make of classic sports car do Ferris and Cameron 'borrow' in Ferris Bueller's Day Off (1986)?",
 "options": [
 "Porsche",
@@ -41970,13 +41898,13 @@
 {
 "id": "pr-032",
 "category": "entertainment",
-"difficulty": "hard",
+"difficulty": "medium",
 "question": "Which 1998 hit's robotic vocal effect made Auto-Tune famous?",
 "options": [
 "'Frozen' by Madonna",
 "'Believe' by Cher",
 "'Torn' by Natalie Imbruglia",
-"'Genie in a Bottle'"
+"'Genie in a Bottle' by Christina Aguilera"
 ],
 "answer": 1,
 "fact": "The warbly sound became nicknamed the 'Cher effect'.",
@@ -42073,7 +42001,7 @@
 {
 "id": "pr-037",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which game came bundled with the original Game Boy in North America in 1989?",
 "options": [
 "Tetris",
@@ -42086,6 +42014,10 @@
 "year": 1989,
 "sub": "games",
 "canada": false,
+"avoid": [
+"b14mil-020",
+"mus-044"
+],
 "topics": [
 "video games"
 ]
@@ -42113,7 +42045,7 @@
 {
 "id": "pr-039",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Each Cabbage Patch Kids doll came with what paperwork?",
 "options": [
 "A passport",
@@ -42904,7 +42836,7 @@
 "The Phantom of the Opera"
 ],
 "answer": 1,
-"fact": "Her song was 'I Dreamed a Dream', and the audition video passed 100 million YouTube views within about two weeks.",
+"fact": "Her song was 'I Dreamed a Dream', and clips of the audition passed 100 million online views in about nine days.",
 "year": 2009,
 "sub": null,
 "canada": false,
@@ -42937,7 +42869,7 @@
 "id": "b12pz-040",
 "category": "history",
 "difficulty": "hard",
-"question": "In January 2002, euro banknotes and coins replaced national currencies in how many countries?",
+"question": "When euro banknotes and coins first hit the streets, they replaced national currencies in how many European Union countries?",
 "options": [
 "8",
 "10",
@@ -43215,7 +43147,7 @@
 {
 "id": "b12pz-054",
 "category": "arts",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "'Matilda the Musical', a 2010 stage hit, is based on a children's book by which author?",
 "options": [
 "Dr. Seuss",
@@ -43278,7 +43210,7 @@
 "id": "b12pz-057",
 "category": "arts",
 "difficulty": "medium",
-"question": "The 2017 'Fearless Girl' statue was installed on Wall Street to face off against which famous statue?",
+"question": "The 2017 'Fearless Girl' statue was installed in New York's financial district to face off against which famous statue?",
 "options": [
 "Statue of Liberty",
 "Charging Bull",
@@ -43466,7 +43398,7 @@
 "id": "b13hp-006",
 "category": "arts",
 "difficulty": "easy",
-"question": "US editions retitled the first book with which word in place of 'Philosopher's'?",
+"question": "US editions retitled the first Harry Potter book, replacing 'Philosopher's' with which word?",
 "options": [
 "Wizard's",
 "Sorcerer's",
@@ -43696,7 +43628,7 @@
 {
 "id": "b13hp-017",
 "category": "entertainment",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Which actor played Ron Weasley in the Harry Potter films?",
 "options": [
 "Rupert Grint",
@@ -43936,7 +43868,7 @@
 "Maggie Smith"
 ],
 "answer": 3,
-"fact": "Smith appeared in all eight films, and later played the Dowager Countess in Downton Abbey.",
+"fact": "Smith appeared in seven of the eight films, and also played the Dowager Countess in Downton Abbey.",
 "year": 2001,
 "sub": "film",
 "canada": false,
@@ -44062,7 +43994,7 @@
 "Nagoya"
 ],
 "answer": 1,
-"fact": "Osaka's version was the second Wizarding World park area to open anywhere.",
+"fact": "It was the first Wizarding World theme park area to open outside the United States.",
 "year": 2014,
 "sub": null,
 "canada": false,
@@ -44096,7 +44028,7 @@
 "id": "b13hp-036",
 "category": "geography",
 "difficulty": "hard",
-"question": "Which London building's marble interior was used to film the goblin bank in the first film?",
+"question": "Which London building's marble interior was used to film the goblin bank in the first Harry Potter film?",
 "options": [
 "Somerset House",
 "Royal Albert Hall",
@@ -44577,7 +44509,7 @@
 "id": "b18ea-035",
 "category": "entertainment",
 "difficulty": "easy",
-"question": "In Frozen, which song asks 'Do you want to build a...' what?",
+"question": "In Frozen, Anna sings 'Do you want to build a...' what?",
 "options": [
 "Sandcastle",
 "Igloo",
@@ -44649,7 +44581,7 @@
 "id": "b4ww2-001",
 "category": "history",
 "difficulty": "medium",
-"question": "Which British mathematician led the Bletchley Park team that cracked German naval Enigma?",
+"question": "Which British mathematician led the codebreaking team that cracked German naval Enigma in the Second World War?",
 "options": [
 "Tommy Flowers",
 "Alan Turing",
@@ -44784,29 +44716,6 @@
 ],
 "avoid": [
 "b5sci-018"
-]
-},
-{
-"id": "b5his-056",
-"category": "history",
-"difficulty": "easy",
-"question": "Which 1940 battle saw RAF fighter pilots defend Britain against the German Luftwaffe?",
-"options": [
-"The Battle of the Bulge",
-"The Blitz",
-"Operation Sea Lion",
-"The Battle of Britain"
-],
-"answer": 3,
-"fact": "Winston Churchill praised the pilots in August 1940, saying never was so much owed by so many to so few.",
-"year": 1940,
-"sub": null,
-"canada": false,
-"topics": [
-"world war ii"
-],
-"avoid": [
-"b4ww2-012"
 ]
 },
 {
@@ -45240,7 +45149,7 @@
 "id": "sci2-023",
 "category": "science",
 "difficulty": "medium",
-"question": "Venus flytraps grow wild only in which part of the world?",
+"question": "Venus flytraps are native to only which part of the world?",
 "options": [
 "The Carolinas, USA",
 "Madagascar",
@@ -45347,7 +45256,7 @@
 {
 "id": "sci2-029",
 "category": "science",
-"difficulty": "hard",
+"difficulty": "medium",
 "question": "Which tiny animal, nicknamed the 'water bear', has survived direct exposure to outer space?",
 "options": [
 "Rotifer",
@@ -45421,7 +45330,7 @@
 {
 "id": "b1sci-003",
 "category": "science",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "What is the 'lead' in an ordinary pencil actually made of?",
 "options": [
 "Lead metal",
@@ -45594,7 +45503,7 @@
 {
 "id": "b1sci-013",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which colour is always on the outside edge of a single rainbow?",
 "options": [
 "Violet",
@@ -46179,7 +46088,7 @@
 "id": "b1sci-045",
 "category": "science",
 "difficulty": "hard",
-"question": "In 1974, what was the first product ever scanned with a barcode at a supermarket checkout?",
+"question": "In 1974, what was the first product ever scanned with a UPC barcode at a supermarket checkout?",
 "options": [
 "A pack of chewing gum",
 "A can of soup",
@@ -46187,7 +46096,7 @@
 "A bottle of cola"
 ],
 "answer": 0,
-"fact": "The 10-pack of Wrigley's Juicy Fruit, scanned in Troy, Ohio, now belongs to the Smithsonian.",
+"fact": "It was a 10-pack of Wrigley's Juicy Fruit, rung up at a Marsh supermarket in Troy, Ohio.",
 "year": 1974,
 "sub": null,
 "canada": false
@@ -46196,7 +46105,7 @@
 "id": "b1sci-046",
 "category": "science",
 "difficulty": "hard",
-"question": "Canadian Arthur McDonald shared the 2015 Nobel Prize in Physics for a neutrino detector deep in a mine near which city?",
+"question": "Canadian Arthur McDonald shared the 2015 Nobel Prize in Physics for discoveries made with a neutrino detector deep in a mine near which city?",
 "options": [
 "Timmins",
 "Thunder Bay",
@@ -46318,7 +46227,7 @@
 "10"
 ],
 "answer": 2,
-"fact": "Spiders have eight legs, so they are arachnids, not insects.",
+"fact": "An insect's body has three main parts: head, thorax and abdomen.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -47271,7 +47180,7 @@
 "id": "b5sci-014",
 "category": "science",
 "difficulty": "hard",
-"question": "What is a baby echidna or baby platypus called?",
+"question": "What cute name is given to a baby echidna, and informally to a baby platypus too?",
 "options": [
 "A joey",
 "A puggle",
@@ -47339,7 +47248,7 @@
 "Cabinet"
 ],
 "answer": 0,
-"fact": "The name is thought to come from owls' wise, solemn look.",
+"fact": "C.S. Lewis helped popularize the term: his Narnia book The Silver Chair features a 'parliament of owls'.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -47614,7 +47523,7 @@
 {
 "id": "b5sci-031",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "'Sue', the famous fossil star of Chicago's Field Museum, is which dinosaur?",
 "options": [
 "Triceratops",
@@ -47663,7 +47572,7 @@
 "Deinonychus"
 ],
 "answer": 0,
-"fact": "It got the unfair name because it was found near eggs, which later turned out to be its own.",
+"fact": "It got the unfair name because it was found near eggs, which were later shown to belong to its own family of dinosaurs, so it was likely no thief.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -47692,7 +47601,7 @@
 "id": "b5sci-035",
 "category": "science",
 "difficulty": "easy",
-"question": "Which noble gas glows reddish-orange inside classic 'neon' signs?",
+"question": "Which noble gas glows reddish-orange in classic glass-tube shop signs?",
 "options": [
 "Argon",
 "Helium",
@@ -47760,7 +47669,7 @@
 "id": "b5sci-039",
 "category": "science",
 "difficulty": "medium",
-"question": "Besides solid, liquid and gas, which state of matter makes up the Sun?",
+"question": "Beyond solid, liquid and gas, there's a fourth state of matter that makes up the Sun. What is it?",
 "options": [
 "Gel",
 "Bose-Einstein condensate",
@@ -47981,7 +47890,7 @@
 "The pacemaker"
 ],
 "answer": 3,
-"fact": "The first one was an external box that sent electrical pulses to the heart.",
+"fact": "Hopps's version was an external box that sent electrical pulses to the heart.",
 "year": 1950,
 "sub": null,
 "canada": true,
@@ -48014,7 +47923,7 @@
 {
 "id": "b5sci-054",
 "category": "science",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Which Canadian bay, between New Brunswick and Nova Scotia, is famous for some of the highest tides in the world?",
 "options": [
 "Hudson Bay",
@@ -48084,7 +47993,7 @@
 "Pinatubo"
 ],
 "answer": 1,
-"fact": "Its blast was reportedly heard nearly 5,000 km away and triggered deadly tsunamis.",
+"fact": "Its blast was reportedly heard nearly 5,000 km away, on the Indian Ocean island of Rodrigues.",
 "year": 1883,
 "sub": null,
 "canada": false,
@@ -48164,7 +48073,7 @@
 "Frozen dew"
 ],
 "answer": 1,
-"fact": "It forms when air cools to the point where water vapour condenses into tiny droplets.",
+"fact": "It often forms on clear, calm nights, when the ground cools the air just above it.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -48344,7 +48253,7 @@
 "Jupiter"
 ],
 "answer": 3,
-"fact": "Jupiter is so big that more than 1,000 Earths could fit inside it.",
+"fact": "The storm is so big that it is wider than planet Earth.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -48950,7 +48859,7 @@
 "Diamond"
 ],
 "answer": 3,
-"fact": "Diamond is pure carbon, the same element as the graphite in pencils.",
+"fact": "Its name comes from the Greek 'adamas', meaning unconquerable.",
 "year": null,
 "sub": null,
 "canada": false
@@ -49214,10 +49123,13 @@
 "Steve MacLean"
 ],
 "answer": 2,
-"fact": "The same year, he became the first Canadian to command the International Space Station.",
+"fact": "His zero-gravity cover has been viewed tens of millions of times online.",
 "year": 2013,
 "sub": null,
 "canada": true,
+"avoid": [
+"b4spa-003"
+],
 "topics": [
 "canada",
 "space"
@@ -49620,7 +49532,7 @@
 {
 "id": "sci-021",
 "category": "science",
-"difficulty": "hard",
+"difficulty": "medium",
 "question": "Which spacecraft became the first human-made object to reach interstellar space, in 2012?",
 "options": [
 "Pioneer 10",
@@ -49841,7 +49753,7 @@
 {
 "id": "sci-034",
 "category": "science",
-"difficulty": "hard",
+"difficulty": "medium",
 "question": "At what temperature do the Celsius and Fahrenheit scales show the same number?",
 "options": [
 "−32°",
@@ -50389,7 +50301,7 @@
 {
 "id": "b4spa-002",
 "category": "science",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Who became the first Canadian in space, in 1984?",
 "options": [
 "Marc Garneau",
@@ -50426,6 +50338,9 @@
 "topics": [
 "canada",
 "space"
+],
+"avoid": [
+"ezsci-049"
 ]
 },
 {
@@ -50520,7 +50435,7 @@
 "Fuel use"
 ],
 "answer": 2,
-"fact": "A parsec is about 3.26 light-years, so the boast is about distance, not speed.",
+"fact": "A parsec is about 31 trillion kilometres, so the boast is about distance, not speed.",
 "year": 1977,
 "sub": null,
 "canada": false,
@@ -51176,7 +51091,7 @@
 {
 "id": "spo2-028",
 "category": "sports",
-"difficulty": "hard",
+"difficulty": "medium",
 "question": "Which team won Super Bowl LX in February 2026?",
 "options": [
 "New England Patriots",
@@ -51513,7 +51428,7 @@
 "id": "b1spo-015",
 "category": "sports",
 "difficulty": "medium",
-"question": "During a 2002 Clásico at Camp Nou, angry Barça fans threw objects at Real Madrid's Luís Figo, including the head of which animal?",
+"question": "During a 2002 Clásico at Camp Nou, angry Barça fans hurled objects at their former star Luís Figo, including the head of which animal?",
 "options": [
 "Goat",
 "Cow",
@@ -51575,7 +51490,7 @@
 {
 "id": "b1spo-018",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Lionel Messi's first agreement with Barcelona, in 2000, was famously scribbled on what?",
 "options": [
 "A beer mat",
@@ -51899,7 +51814,7 @@
 {
 "id": "b1spo-034",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "In April 2025, which golfer completed the career Grand Slam by winning the Masters in a playoff?",
 "options": [
 "Jordan Spieth",
@@ -52411,7 +52326,7 @@
 {
 "id": "b2spo-018",
 "category": "sports",
-"difficulty": "medium",
+"difficulty": "easy",
 "question": "Which tabletop game is famous for its 20-sided dice?",
 "options": [
 "Risk",
@@ -52640,7 +52555,7 @@
 "Cashews"
 ],
 "answer": 0,
-"fact": "Basil, olive oil, garlic and Parmesan make up the rest of the sauce.",
+"fact": "Basil, olive oil, garlic and hard cheese such as Parmesan or pecorino do the rest.",
 "year": null,
 "sub": null,
 "canada": false,
@@ -52785,7 +52700,7 @@
 "Morocco"
 ],
 "answer": 2,
-"fact": "The tournament was famous for its buzzing vuvuzela horns, and Spain won it.",
+"fact": "Spain beat the Netherlands 1-0 in the final to lift its first World Cup.",
 "year": 2010,
 "sub": null,
 "canada": false,
@@ -54571,7 +54486,7 @@
 "Portugal"
 ],
 "answer": 2,
-"fact": "He won in 1958, 1962 and 1970, and was just 17 at the first.",
+"fact": "Pelé won in 1958, 1962 and 1970, and was still a teenager at the first.",
 "year": 1958,
 "sub": null,
 "canada": false,
@@ -54629,23 +54544,6 @@
 ],
 "answer": 1,
 "fact": "Many recent yokozuna, sumo's grand champions, have actually come from Mongolia.",
-"year": null,
-"sub": null,
-"canada": false
-},
-{
-"id": "ezspo-027",
-"category": "sports",
-"difficulty": "easy",
-"question": "Which country's rugby team famously performs the haka before matches?",
-"options": [
-"Australia",
-"Fiji",
-"New Zealand",
-"South Africa"
-],
-"answer": 2,
-"fact": "The All Blacks' best-known haka, 'Ka Mate', was composed by Māori chief Te Rauparaha.",
 "year": null,
 "sub": null,
 "canada": false
@@ -55236,7 +55134,7 @@
 "Toffee apples"
 ],
 "answer": 0,
-"fact": "Wimbledon is the only Grand Slam tennis tournament still played on grass.",
+"fact": "Fans at Wimbledon get through tonnes of strawberries during the fortnight.",
 "year": null,
 "sub": null,
 "canada": false
@@ -55244,7 +55142,7 @@
 {
 "id": "spo-010",
 "category": "sports",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "England's cricket rivalry known as 'The Ashes' is contested against which country?",
 "options": [
 "India",
@@ -56744,7 +56642,7 @@
 {
 "id": "b4ww2-005",
 "category": "history",
-"difficulty": "medium",
+"difficulty": "hard",
 "question": "Toronto factory worker Veronica Foster became a wartime icon as 'Ronnie the ___ Girl'. Which word fills the blank?",
 "options": [
 "Victory",
@@ -56774,13 +56672,16 @@
 "France"
 ],
 "answer": 1,
-"fact": "The Dutch gift began in 1945, thanking Canada for liberating the Netherlands and sheltering the Dutch royal family.",
+"fact": "The Dutch gift began in 1945, thanking Canada for its role in liberating the Netherlands.",
 "year": 1945,
 "sub": null,
 "canada": true,
 "topics": [
 "canada",
 "world war ii"
+],
+"avoid": [
+"b1his-017"
 ]
 },
 {
@@ -56844,26 +56745,6 @@
 ]
 },
 {
-"id": "b4ww2-010",
-"category": "history",
-"difficulty": "easy",
-"question": "Which Japanese city was the target of the first atomic bomb, in August 1945?",
-"options": [
-"Tokyo",
-"Nagasaki",
-"Kyoto",
-"Hiroshima"
-],
-"answer": 3,
-"fact": "A second bomb fell on Nagasaki three days later, and Japan announced its surrender in mid-August.",
-"year": 1945,
-"sub": null,
-"canada": false,
-"topics": [
-"world war ii"
-]
-},
-{
 "id": "b4ww2-011",
 "category": "history",
 "difficulty": "medium",
@@ -56901,9 +56782,6 @@
 "canada": false,
 "topics": [
 "world war ii"
-],
-"avoid": [
-"b5his-056"
 ]
 },
 {
@@ -57436,7 +57314,7 @@
 {
 "id": "b10yr-025",
 "category": "entertainment",
-"difficulty": "easy",
+"difficulty": "medium",
 "question": "Which comedian and late-night host hosted the 2026 Oscars, his second year in a row?",
 "options": [
 "Jimmy Kimmel",
