@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pie Night: trivia night on your phones</title>
+<meta name="description" content="Thousands of fact-checked trivia questions. Play together on your phones, no sign-up.">
+<meta name="theme-color" content="#fff7ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141218" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pie Night Trivia">
+<meta property="og:description" content="Thousands of fact-checked trivia questions. Play together on your phones, no sign-up.">
+<meta property="og:image" content="preview.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="fonts/fredoka.woff2?v=7fc6c545c4" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Fredoka;font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/fredoka.woff2?v=7fc6c545c4) format('woff2')}
+@font-face{font-family:Nunito;font-style:normal;font-weight:200 1000;font-display:swap;src:url(fonts/nunito.woff2?v=7fc6c545c4) format('woff2')}
+/* the game's palette and type: cream paper, ink, the six category colours */
+:root{color-scheme:light dark;--bg:light-dark(#fff7ec,#141218);--card:light-dark(#fff,#211d28);--ink:light-dark(#201a28,#f5efe6);--mute:light-dark(#685f72,#aba3b7);--tint:light-dark(#f6ead9,#26222d);
+ --geo:#2773c8;--ent:#bf4077;--his:#edb120;--art:#904e21;--sci:#238744;--spo:#f0720a;--sh:0 0 0 1px light-dark(rgb(90 50 10/.075),rgb(255 255 255/.075)),0 2px 4px light-dark(rgb(70 40 10/.07),rgb(0 0 0/.32)),0 10px 26px light-dark(rgb(70 40 10/.08),rgb(0 0 0/.3))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:Fredoka,Nunito,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+main{max-width:980px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 20px 40px}
+.hero{display:grid;gap:24px;align-items:center;padding:16px 0 28px}
+@media(min-width:760px){.hero{grid-template-columns:1.1fr .9fr}}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:14px}.brand svg{flex:none;filter:drop-shadow(0 6px 14px rgb(70 40 10/.18))}
+h1{font-size:clamp(44px,11vw,72px);font-weight:700;letter-spacing:-.5px}
+.lede{font-size:clamp(19px,4.6vw,23px);color:var(--mute);max-width:30ch;margin:6px 0 22px}
+.play{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:12px 26px;border-radius:16px;background:var(--ink);color:var(--bg);font:700 20px/1 Fredoka,Nunito,sans-serif;text-decoration:none;box-shadow:0 6px 16px rgb(32 26 40/.24)}
+.play:focus-visible{outline:3px solid #2f7fd8;outline-offset:3px}
+.small{display:block;margin-top:10px;color:var(--mute);font-size:15px}
+.shots{display:flex;gap:14px;justify-content:center}
+.shots img{width:min(46%,220px);height:auto;border-radius:22px;box-shadow:var(--sh);background:var(--card)}
+.shots img:nth-child(2){margin-top:34px}
+.grid{display:grid;gap:14px;margin:8px 0 26px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{padding:18px;border-radius:18px;background:var(--card);box-shadow:var(--sh)}
+.card h2{font-size:22px;margin-bottom:6px;display:flex;align-items:center;gap:10px}
+.card p{margin:0;color:var(--mute)}
+.dot{width:14px;height:14px;border-radius:50%;flex:none}
+.wide{display:grid;gap:18px;align-items:center;margin:18px 0 26px}
+@media(min-width:640px){.wide{grid-template-columns:1fr 1fr}}
+.wide img{width:min(100%,300px);justify-self:center;height:auto;border-radius:22px;box-shadow:var(--sh)}
+.wide h2{font-size:28px;margin-bottom:8px}.wide p{margin:0 0 10px;color:var(--mute)}
+footer{border-top:1px solid light-dark(#e6d6bf,#3b3544);padding-top:18px;color:var(--mute);font-size:15px;display:flex;flex-wrap:wrap;gap:6px 18px}
+footer a{color:var(--ink);font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 4px}footer span{display:inline-flex;align-items:center;min-height:44px}footer span:last-child{min-height:0;flex-basis:100%}
+</style>
+</head>
+<body>
+<main>
+ <section class="hero">
+  <div>
+   <div class="brand">
+    <svg width="64" height="64" viewBox="-2 -2 104 104" aria-hidden="true"><circle cx="50" cy="50" r="51" fill="#fff" stroke="#e6d6bf" stroke-width="2.5"/>
+     <path d="M50 50L26 8.43A48 48 0 0 1 74 8.43Z" fill="#2773c8"/><path d="M50 50L74 8.43A48 48 0 0 1 98 50Z" fill="#bf4077"/><path d="M50 50L98 50A48 48 0 0 1 74 91.57Z" fill="#edb120"/>
+     <path d="M50 50L74 91.57A48 48 0 0 1 26 91.57Z" fill="#904e21"/><path d="M50 50L26 91.57A48 48 0 0 1 2 50Z" fill="#238744"/><path d="M50 50L2 50A48 48 0 0 1 26 8.43Z" fill="#f0720a"/>
+     <g stroke="#fff" stroke-width="2.6"><line x1="50" y1="50" x2="26" y2="8.43"/><line x1="50" y1="50" x2="74" y2="8.43"/><line x1="50" y1="50" x2="98" y2="50"/><line x1="50" y1="50" x2="74" y2="91.57"/><line x1="50" y1="50" x2="26" y2="91.57"/><line x1="50" y1="50" x2="2" y2="50"/></g>
+     <circle cx="50" cy="50" r="8" fill="#fff" stroke="#e6d6bf" stroke-width="2.5"/></svg>
+   </div>
+   <h1>Pie Night</h1>
+   <p class="lede">Trivia night on your phones. Fill your pie, keep the streak alive.</p>
+   <a class="play" href="./">Play now</a>
+   <span class="small">Free. No sign-up, no ads. Works offline once it’s on your phone.</span>
+  </div>
+  <div class="shots"><img src="about/home.webp" width="390" height="844" alt="The Pie Night start screen: Host a live game, Join a game, Play on one phone, Play solo"><img src="about/question.webp" width="390" height="844" alt="A question in a game: the category band, the question and four answers"></div>
+ </section>
+ <section class="grid">
+  <div class="card"><h2><span class="dot" style="background:var(--geo)"></span>Play together</h2><p>The host opens a room; friends join with a 4-letter code or a QR code and answer on their own phones. Or pass one phone around and read the questions out loud.</p></div>
+  <div class="card"><h2><span class="dot" style="background:var(--ent)"></span>Fill your pie</h2><p>Six categories, six wedges. Win a wedge for each one you get right, keep your streak going, steal when the others miss.</p></div>
+  <div class="card"><h2><span class="dot" style="background:var(--sci)"></span>Or play solo</h2><p>Pie Run, Endless and today’s Daily: the same ten questions for everyone. Start a crew to compare scores with friends.</p></div>
+ </section>
+ <section class="wide"><img src="about/podium.webp" width="390" height="844" alt="The final screen: a podium with the winners’ pies"><div><h2>Thousands of fact-checked questions</h2><p>Writers draft each question, independent checkers verify it, and anything from 2024 to 2026 gets a two-key check. Every reveal has a Report button.</p><p>Pick your themes, from Disney to the World Cup, or play everything.</p></div></section>
+ <section class="wide"><div><h2>Your crew</h2><p>A crew board shows who did best on today’s Daily, this week, and in their best runs. No accounts: just share the crew link.</p><a class="play" href="./">Play now</a></div><img src="about/crew.webp" width="390" height="844" alt="A crew board with today’s Daily scores"></section>
+ <footer><span>Pie Night · build 7fc6c545c4</span><a href="./">Play</a><a href="LICENSES.txt">Credits and licences</a><span>No accounts, ads or tracking. Live games, and crew boards if you join a crew, go through public relay servers that anyone could read, so don’t put private info in names.</span></footer>
+</main>
+</body>
+</html>
